@@ -12,7 +12,7 @@
   "city": "Adelaide",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Brisbane Heat Women won the toss and bowl first.",
   "teams": [
     {
       "name": "Brisbane Heat Women",
@@ -24,9 +24,9 @@
         "Yastika Bhatia",
         "Orla Prendergast",
         "Lucy Hamilton",
+        "Annie O'Neil",
         "Sianna Ginger",
         "Lucinda Bourke",
-        "Mikayla Wrigley",
         "Sarah Glenn",
         "Lily Bassingthwaighte"
       ],
@@ -37,8 +37,8 @@
         "BAT",
         "AR",
         "BOWL",
-        "AR",
         "BAT",
+        "AR",
         "BAT",
         "BOWL",
         "BOWL"
@@ -63,16 +63,16 @@
       "short": "PS-W",
       "players": [
         "Beth Mooney",
-        "Katie Mack",
+        "Ines Mckeon",
         "Sophie Devine",
         "Freya Kemp",
         "Mikayla Hinkley",
         "Chloe Piparo",
         "Chloe Ainsworth",
         "Alana King",
+        "Taneale Peschel",
         "Ruby Strange",
-        "Lilly Mills",
-        "Amy Edgar"
+        "Lilly Mills"
       ],
       "roles": [
         "WK",
@@ -83,9 +83,9 @@
         "BAT",
         "BOWL",
         "BOWL",
-        "AR",
         "BOWL",
-        "AR"
+        "AR",
+        "BOWL"
       ],
       "captain": "Beth Mooney",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 40339,
     "url": "https://khelnow.com/live-cricket-score/brisbane-heat-women-vs-perth-scorchers-women-women's-big-bash-league-29th-november-2026-40339",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
