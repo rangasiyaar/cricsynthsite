@@ -12,7 +12,7 @@
   "city": "Sydney",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. England won the toss and bat first.",
   "teams": [
     {
       "name": "Australia",
@@ -23,12 +23,12 @@
         "Sam Harper",
         "Nikhil Chaudhary",
         "Tim David",
+        "Lachlan Shaw",
         "Joel Davies",
-        "Mitchell Owen",
-        "Ben Dwarshuis",
+        "Jack Edwards",
         "Adam Zampa",
         "Riley Meredith",
-        "Billy Stanlake"
+        "Spencer Johnson"
       ],
       "roles": [
         "BAT",
@@ -36,9 +36,9 @@
         "WK",
         "AR",
         "BAT",
+        "BAT",
         "AR",
         "AR",
-        "BOWL",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -66,9 +66,9 @@
         "Aneurin Donald",
         "Harry Brook",
         "Tom Banton",
+        "Jordan Cox",
         "James Coles",
         "Sam Curran",
-        "Jordan Cox",
         "Liam Dawson",
         "Jamie Overton",
         "Adil Rashid",
@@ -79,9 +79,9 @@
         "BAT",
         "BAT",
         "BAT",
-        "AR",
-        "AR",
         "WK",
+        "AR",
+        "AR",
         "AR",
         "AR",
         "BOWL",
@@ -107,6 +107,7 @@
     "kn": 38652,
     "url": "https://khelnow.com/live-cricket-score/australia-vs-england-england-tour-of-australia-29th-november-2026-38652",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
