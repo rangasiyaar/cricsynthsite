@@ -1,0 +1,405 @@
+{
+ "id": "dv-v-gg-t20-dubai-2026-11-29",
+ "innings": [
+  {
+   "team": "Desert Vipers",
+   "runs": 118,
+   "wickets": 9,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Fakhar Zaman",
+     "dismissal": "b T Shamsi",
+     "runs": 14,
+     "balls": 25,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Babar Azam",
+     "dismissal": "c R Gurbaz b Haider Razzaq",
+     "runs": 19,
+     "balls": 18,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Andries Gous",
+     "dismissal": "c R Gurbaz b L Livingstone",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shimron Hetmyer",
+     "dismissal": "c Haider Razzaq b T Shamsi",
+     "runs": 2,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Joe Clarke",
+     "dismissal": "c L Livingstone b AJ Hosein",
+     "runs": 34,
+     "balls": 31,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Shadab Khan",
+     "dismissal": "runout (R Gurbaz / AJ Hosein)",
+     "runs": 20,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Tom Curran",
+     "dismissal": "c Haider Razzaq b AJ Hosein",
+     "runs": 12,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Vritiya Aravind",
+     "dismissal": "st R Gurbaz b AJ Hosein",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Khuzaima Bin Tanvir",
+     "dismissal": "st R Gurbaz b AJ Hosein",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nangeyalia kharote",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mujeeb Ur Rahman",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Alzarri Joseph",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "David Wiese",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Haider Razzaq",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Liam Livingstone",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Tabraiz Shamsi",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Akeal Hosein",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Babar Azam",
+     "score": 30,
+     "over": "6.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Andries Gous",
+     "score": 35,
+     "over": "7.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Fakhar Zaman",
+     "score": 37,
+     "over": "8.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Shimron Hetmyer",
+     "score": 38,
+     "over": "8.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Shadab Khan",
+     "score": 77,
+     "over": "13.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Tom Curran",
+     "score": 104,
+     "over": "17.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Vritiya Aravind",
+     "score": 104,
+     "over": "17.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Joe Clarke",
+     "score": 112,
+     "over": "19.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Khuzaima Bin Tanvir",
+     "score": 115,
+     "over": "19.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 30
+  },
+  {
+   "team": "Gulf Giants",
+   "runs": 120,
+   "wickets": 6,
+   "overs": "18.3",
+   "batting": [
+    {
+     "name": "Rahmanullah Gurbaz",
+     "dismissal": "c S Hetmyer b TK Curran",
+     "runs": 16,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Ibrahim Zadran",
+     "dismissal": "c S Khan b N kharote",
+     "runs": 19,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Liam Livingstone",
+     "dismissal": "c S Hetmyer b TK Curran",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "dismissal": "c KB Tanvir b S Khan",
+     "runs": 20,
+     "balls": 25,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Heinrich Klaasen",
+     "dismissal": "c TK Curran b MU Rahman",
+     "runs": 10,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "David Miller",
+     "dismissal": "not out",
+     "runs": 23,
+     "balls": 29,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Sagar Kalyan",
+     "dismissal": "lbw b N kharote",
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "David Wiese",
+     "dismissal": "not out",
+     "runs": 17,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Khuzaima Bin Tanvir",
+     "overs": "2.3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tom Curran",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Hunain Shah",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Mujeeb Ur Rahman",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Shadab Khan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Nangeyalia kharote",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rahmanullah Gurbaz",
+     "score": 28,
+     "over": "3.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Liam Livingstone",
+     "score": 28,
+     "over": "3.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ibrahim Zadran",
+     "score": 56,
+     "over": "8.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Azmatullah Omarzai",
+     "score": 60,
+     "over": "9.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Heinrich Klaasen",
+     "score": 84,
+     "over": "13.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sagar Kalyan",
+     "score": 89,
+     "over": "14.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 9,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Gulf Giants won by 4 wickets",
+ "winner": "Gulf Giants"
+}
