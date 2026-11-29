@@ -1,0 +1,322 @@
+{
+ "id": "adkr-v-sw-t20-abu-dhabi-2026-11-29",
+ "innings": [
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": 213,
+   "wickets": 6,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Andre Fletcher",
+     "dismissal": "c TL Seifert b A Milne",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Finn Allen",
+     "dismissal": "c J Vince b S Ashraf",
+     "runs": 53,
+     "balls": 26,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Colin Munro",
+     "dismissal": "c S Ashraf b J Siddique",
+     "runs": 80,
+     "balls": 52,
+     "fours": 9,
+     "sixes": 3
+    },
+    {
+     "name": "Alishan Sharafu",
+     "dismissal": "c S Ashraf b M Nabi",
+     "runs": 23,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Gulbadin Naib",
+     "dismissal": "not out",
+     "runs": 26,
+     "balls": 21,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Moeen Ali",
+     "dismissal": "c & b PI Walter",
+     "runs": 3,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jason Holder",
+     "dismissal": "lbw b RJ Gleeson",
+     "runs": 18,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Adam Milne",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Richard Gleeson",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Junaid Siddique",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Paul Walter",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Sikandar Raza",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sharafuddin Ashraf",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Mohammad Nabi",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Andre Fletcher",
+     "score": 4,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Finn Allen",
+     "score": 95,
+     "over": "8.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Alishan Sharafu",
+     "score": 136,
+     "over": "11.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Colin Munro",
+     "score": 179,
+     "over": "17.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Moeen Ali",
+     "score": 187,
+     "over": "18.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Jason Holder",
+     "score": 213,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 57
+  },
+  {
+   "team": "Sharjah Warriorz",
+   "runs": 210,
+   "wickets": 3,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Tim Seifert",
+     "dismissal": "c G Naib b J Holder",
+     "runs": 49,
+     "balls": 37,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Paul Walter",
+     "dismissal": "b J Holder",
+     "runs": 24,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "James Vince",
+     "dismissal": "c G Naib b Amshi de Silva",
+     "runs": 19,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "James Rew",
+     "dismissal": "not out",
+     "runs": 57,
+     "balls": 28,
+     "fours": 4,
+     "sixes": 4
+    },
+    {
+     "name": "Sikandar Raza",
+     "dismissal": "not out",
+     "runs": 51,
+     "balls": 24,
+     "fours": 4,
+     "sixes": 3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sunil Narine",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Muhammad Rohid Khan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Jason Holder",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Amshi de Silva",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Usman Tariq",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gulbadin Naib",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Qais Ahmad",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Paul Walter",
+     "score": 47,
+     "over": "4.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "James Vince",
+     "score": 70,
+     "over": "7.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tim Seifert",
+     "score": 137,
+     "over": "14.3"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 0,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Abu Dhabi Knight Riders won",
+ "winner": "Abu Dhabi Knight Riders"
+}
