@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.3.37",
+  "date": "2026-11-30",
+  "notes": [
+   "Pro tab previews: the unlock button now fits on screen, just above the bottom menu"
+  ]
+ },
+ {
   "version": "0.3.36",
   "date": "2026-11-30",
   "notes": [
