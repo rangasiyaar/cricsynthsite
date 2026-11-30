@@ -87,15 +87,42 @@ function ProSection({ section, doc, pending, children, onBack, render }: { secti
 
 /** The match-centre tabs for any summary: the published forecast, or a MatchSynth Lab scenario (live = false hides the
  *  live engine, which always runs the published match). */
-export function ForecastTabs({ doc: shown, extra, live = true, initial, onTab }: { doc: MatchDoc; extra?: React.ReactNode; live?: boolean;
-                                                                       initial?: string | null; onTab?: (t: string) => void }) {
+export function ForecastTabs({ doc: shown, extra, live = true, initial, onTab, labHref }: { doc: MatchDoc; extra?: React.ReactNode; live?: boolean;
+                                                                       initial?: string | null; onTab?: (t: string) => void;
+                                                                       labHref?: string }) {
   const { plan } = usePlan();
   const { doc, pending } = useUnlocked(shown, plan === "pro");
   const tabs = sectionsFor(doc);
   const [tab, setTab] = useState<Tab>(() => tabs.find((t) => t.toLowerCase() === (initial ?? "").toLowerCase()) ?? "Overview");
-  useEffect(() => { onTab?.(tab); }, [tab, onTab]);
+  // phones (with labHref, the match page): the app's layout, a list of the sections that each open on their own with a way
+  // back to the list; it starts on the list unless the address names a section. Wider screens keep the tab bar.
+  const [menu, setMenu] = useState(() => !tabs.some((t) => t.toLowerCase() === (initial ?? "").toLowerCase()));
+  const shownTab = labHref && menu ? "Overview" : tab;
+  useEffect(() => { onTab?.(shownTab); }, [shownTab, onTab]);
+  const open = (t: Tab) => { track("match_tab", { tab: t, match_id: doc.match.id }); setTab(t); setMenu(false); window.scrollTo({ top: 0 }); };
   return (
-    <>
+    <div className={labHref ? `mc-phone${menu ? " mc-menu" : ""}` : undefined}>
+      {labHref && (
+        <div className="mc-list">
+          <Link href={labHref} className="btn mc-lab">{TAB_ICONS.Lab}<span>Open in MatchSynth Lab</span></Link>
+          <div className="mc-list-label">Match centre</div>
+          <div className="mc-rows">
+            {tabs.map((t) => (
+              <button key={t} type="button" className="mc-row" onClick={() => open(t)}>
+                <span className="mc-row-ico" aria-hidden="true">{TAB_ICONS[t]}</span>
+                <span className="mc-row-name">{FULL[t] ?? t}</span>
+                <span className="mc-row-go" aria-hidden="true">›</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      )}
+      {labHref && (
+        <div className="mc-back">
+          <button type="button" className="linkish" onClick={() => { setMenu(true); window.scrollTo({ top: 0 }); }}>‹ Match centre</button>
+          <h2>{FULL[tab] ?? tab}</h2>
+        </div>
+      )}
       <div className="tabs mc-tabs" role="tablist" style={{ "--mc-n": tabs.length + (extra ? 1 : 0) } as React.CSSProperties}>
         {tabs.map((t) => (
           <button key={t} role="tab" aria-selected={tab === t} onClick={() => {
@@ -107,10 +134,10 @@ export function ForecastTabs({ doc: shown, extra, live = true, initial, onTab }:
         ))}
         {extra}
       </div>
-      <div key={tab} className="anim-fade"><ProSection section={tab} doc={doc} pending={pending} onBack={() => setTab("Overview")}
+      <div key={tab} className="anim-fade mc-body"><ProSection section={tab} doc={doc} pending={pending} onBack={() => { setTab("Overview"); if (labHref) setMenu(true); }}
         render={(d) => <SectionView doc={d} section={tab} live={false} />}><SectionView doc={doc} section={tab} live={live} scoreboard={live}
-        onOpen={(t) => { if (tabs.includes(t)) { setTab(t); window.scrollTo({ top: 0, behavior: "smooth" }); } }} /></ProSection></div>
-    </>
+        onOpen={(t) => { if (tabs.includes(t)) { setTab(t); setMenu(false); window.scrollTo({ top: 0, behavior: "smooth" }); } }} /></ProSection></div>
+    </div>
   );
 }
 
@@ -127,7 +154,7 @@ export default function MatchCentre({ doc, initialTab, heading = true }: { doc: 
       {heading && <h1 className="sr-only">{a} v {b}</h1>}
       <Scoreboard doc={doc} slim={tab !== "Overview"} foot={tab === "Overview" && s.result.tie > 0.002 ? <span className="sb-note">Tie {pct(s.result.tie, 1)}</span> : undefined} />
 
-      <ForecastTabs doc={doc} initial={initialTab} onTab={setTab} extra={
+      <ForecastTabs doc={doc} initial={initialTab} onTab={setTab} labHref={`/lab/?id=${encodeURIComponent(match.id)}`} extra={
         <Link role="tab" className="tab-link" href={`/lab/?id=${encodeURIComponent(match.id)}`}>
           <span className="mc-ico" aria-hidden="true">{TAB_ICONS.Lab}</span>
           <span className="mc-label"><span className="mc-full">MatchSynth Lab</span><span className="mc-short">Lab</span></span>
