@@ -1,0 +1,112 @@
+{
+  "id": "pun-v-mum-t20-nagpur-2026-12-02",
+  "title": "Punjab v Mumbai",
+  "date": "2026-12-02",
+  "start_time": "16:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 120th Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+  "venue_search": "vidarbha cricket association stadium, jamtha",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Prabhsimran Singh",
+        "Naman Dhir",
+        "Uday Saharan",
+        "Salil Arora",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Abhishek Sharma",
+        "Harpreet Brar",
+        "Krish Bhagat",
+        "Sukhdeep Singh Bajwa",
+        "Umesh Yadav"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Abhishek Sharma",
+      "squad": [
+        "Prabhsimran Singh",
+        "Naman Dhir",
+        "Uday Saharan",
+        "Salil Arora",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Abhishek Sharma",
+        "Harpreet Brar",
+        "Krish Bhagat",
+        "Sukhdeep Singh Bajwa",
+        "Umesh Yadav"
+      ]
+    },
+    {
+      "name": "Mumbai",
+      "short": "MUM",
+      "players": [
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Shreyas Iyer",
+        "Surya Kumar Yadav",
+        "Sarfaraz Khan",
+        "Shivam Dube",
+        "Suryansh Shedge",
+        "Sairaj Patil",
+        "Atharva Ankolekar",
+        "Shardul Thakur",
+        "Tushar Deshpande"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Surya Kumar Yadav",
+      "squad": [
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Shreyas Iyer",
+        "Surya Kumar Yadav",
+        "Sarfaraz Khan",
+        "Shivam Dube",
+        "Suryansh Shedge",
+        "Sairaj Patil",
+        "Atharva Ankolekar",
+        "Shardul Thakur",
+        "Tushar Deshpande"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41991,
+    "url": "https://khelnow.com/live-cricket-score/punjab-vs-mumbai-syed-mushtaq-ali-trophy-elite-2nd-december-2026-41991",
+    "auto": true,
+    "xis": false
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "adkr-v-dv-t20-abu-dhabi-2026-12-02",
+  "title": "Abu Dhabi Knight Riders v Desert Vipers",
+  "date": "2026-12-02",
+  "start_time": "15:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 15th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+  "venue_search": "sheikh zayed stadium",
+  "city": "Abu Dhabi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Abu Dhabi Knight Riders",
+      "short": "ADKR",
+      "players": [
+        "Andre Fletcher",
+        "Finn Allen",
+        "Gulbadin Naib",
+        "Colin Munro",
+        "Alishan Sharafu",
+        "Moeen Ali",
+        "Sunil Narine",
+        "Qais Ahmad",
+        "Jason Holder",
+        "Muhammad Rohid Khan",
+        "Amshi de Silva"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Jason Holder",
+      "squad": [
+        "Andre Fletcher",
+        "Finn Allen",
+        "Gulbadin Naib",
+        "Colin Munro",
+        "Alishan Sharafu",
+        "Moeen Ali",
+        "Sunil Narine",
+        "Qais Ahmad",
+        "Jason Holder",
+        "Muhammad Rohid Khan",
+        "Amshi de Silva"
+      ]
+    },
+    {
+      "name": "Desert Vipers",
+      "short": "DV",
+      "players": [
+        "Babar Azam",
+        "Andries Gous",
+        "Joe Clarke",
+        "Vritiya Aravind",
+        "Shadab Khan",
+        "Tom Curran",
+        "Mohammad Saleem Safi",
+        "Khuzaima Bin Tanvir",
+        "Shimron Hetmyer",
+        "Mujeeb Ur Rahman",
+        "David Payne"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Shadab Khan",
+      "squad": [
+        "Babar Azam",
+        "Andries Gous",
+        "Joe Clarke",
+        "Vritiya Aravind",
+        "Shadab Khan",
+        "Tom Curran",
+        "Mohammad Saleem Safi",
+        "Khuzaima Bin Tanvir",
+        "Shimron Hetmyer",
+        "Mujeeb Ur Rahman",
+        "David Payne"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41733,
+    "url": "https://khelnow.com/live-cricket-score/abu-dhabi-knight-riders-vs-desert-vipers-international-league-t20-2nd-december-2026-41733",
+    "auto": true,
+    "xis": false
+  }
+}
