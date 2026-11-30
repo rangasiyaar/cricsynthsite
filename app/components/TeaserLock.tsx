@@ -122,18 +122,24 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
         const shift = anchor.getBoundingClientRect().top - nav - 12;
         if (Math.abs(shift) > 16) { window.scrollTo({ top: window.scrollY + shift }); top -= shift; }
       }
-      // the app ends the preview just above its bottom menu, so the offer is on screen without scrolling
+      // the app: a new screen opens at the top of the page (it can still be at the last screen's scroll for a moment,
+      // so measure from the page's top), and the preview ends just above the bottom menu (fixed to the screen)
+      if (app) top += window.scrollY;
       const floor = app ? document.querySelector<HTMLElement>(".a-tabbar")?.getBoundingClientRect().top ?? window.innerHeight : window.innerHeight;
       const h = floor - top - (app ? 12 : 8);
-      box.current.style.setProperty("--tl-h", `${Math.round(Math.max(app ? 340 : 460, Math.min(h, 1100)))}px`);
+      box.current.style.setProperty("--tl-h", `${Math.round(Math.max(app ? 300 : 460, Math.min(h, 1100)))}px`);
     };
     measure(false);
     const raf = requestAnimationFrame(() => requestAnimationFrame(() => measure(true)));
+    // again once the screen has settled (its entry animation, the bottom menu, a rotated phone)
+    const later = [setTimeout(() => measure(false), 350), setTimeout(() => measure(false), 1000)];
+    const onResize = () => measure(false);
+    window.addEventListener("resize", onResize);
     shape();
     const watch = { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] };
     const mo = new MutationObserver(() => { mo.disconnect(); shape(); mo.observe(root, watch); });
     mo.observe(root, watch);
-    return () => { mo.disconnect(); cancelAnimationFrame(raf); };
+    return () => { mo.disconnect(); cancelAnimationFrame(raf); later.forEach(clearTimeout); window.removeEventListener("resize", onResize); };
   }, [children, app, doc.match.id, section]);
   return (
     <div className={`tl${app ? " tl-app" : ""}`} ref={box}>
