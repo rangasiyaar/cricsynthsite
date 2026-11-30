@@ -1,0 +1,112 @@
+{
+  "id": "aus-v-eng-t20i-canberra-2026-12-02",
+  "title": "Australia v England",
+  "date": "2026-12-02",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "England tour of Australia · 5th Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Manuka Oval, Canberra",
+  "venue_search": "manuka oval",
+  "city": "Canberra",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Australia",
+      "short": "AUS",
+      "players": [
+        "Mitchell Marsh",
+        "Jake Fraser-McGurk",
+        "Sam Harper",
+        "Nikhil Chaudhary",
+        "Tim David",
+        "Lachlan Shaw",
+        "Joel Davies",
+        "Jack Edwards",
+        "Adam Zampa",
+        "Riley Meredith",
+        "Spencer Johnson"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Mitchell Marsh",
+      "squad": [
+        "Mitchell Marsh",
+        "Jake Fraser-McGurk",
+        "Sam Harper",
+        "Nikhil Chaudhary",
+        "Tim David",
+        "Lachlan Shaw",
+        "Joel Davies",
+        "Jack Edwards",
+        "Adam Zampa",
+        "Riley Meredith",
+        "Spencer Johnson"
+      ]
+    },
+    {
+      "name": "England",
+      "short": "ENG",
+      "players": [
+        "Phil Salt",
+        "Aneurin Donald",
+        "Harry Brook",
+        "Tom Banton",
+        "Jordan Cox",
+        "James Coles",
+        "Sam Curran",
+        "Liam Dawson",
+        "Jamie Overton",
+        "Adil Rashid",
+        "Henry Thomas Crocombe"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Harry Brook",
+      "squad": [
+        "Phil Salt",
+        "Aneurin Donald",
+        "Harry Brook",
+        "Tom Banton",
+        "Jordan Cox",
+        "James Coles",
+        "Sam Curran",
+        "Liam Dawson",
+        "Jamie Overton",
+        "Adil Rashid",
+        "Henry Thomas Crocombe"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 38654,
+    "url": "https://khelnow.com/live-cricket-score/australia-vs-england-england-tour-of-australia-2nd-december-2026-38654",
+    "auto": true,
+    "xis": false
+  }
+}

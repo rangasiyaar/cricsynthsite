@@ -1,0 +1,112 @@
+{
+  "id": "del-v-vid-t20-nagpur-2026-12-02",
+  "title": "Delhi v Vidarbha",
+  "date": "2026-12-02",
+  "start_time": "13:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 119th Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha C.A. Ground, Nagpur",
+  "venue_search": "vidarbha c.a. ground",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Delhi",
+      "short": "DEL",
+      "players": [
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Nitish Rana",
+        "Anuj Rawat",
+        "Himmat Singh",
+        "Tejasvi Dahiya",
+        "Simarjeet Singh",
+        "Mayank Yadav",
+        "Digvesh Singh Rathi",
+        "Suyash Sharma",
+        "Rajneesh Dadar"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Priyansh Arya",
+      "squad": [
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Nitish Rana",
+        "Anuj Rawat",
+        "Himmat Singh",
+        "Tejasvi Dahiya",
+        "Simarjeet Singh",
+        "Mayank Yadav",
+        "Digvesh Singh Rathi",
+        "Suyash Sharma",
+        "Rajneesh Dadar"
+      ]
+    },
+    {
+      "name": "Vidarbha",
+      "short": "VID",
+      "players": [
+        "Atharva Taide",
+        "Danish Malewar",
+        "Shubham Dubey",
+        "Ravikumar Samarth",
+        "Vedant Jajoo",
+        "Varun Bisht",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Nachiket Bhute",
+        "Saurabh Dubey",
+        "Harsh Dubey"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Atharva Taide",
+      "squad": [
+        "Atharva Taide",
+        "Danish Malewar",
+        "Shubham Dubey",
+        "Ravikumar Samarth",
+        "Vedant Jajoo",
+        "Varun Bisht",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Nachiket Bhute",
+        "Saurabh Dubey",
+        "Harsh Dubey"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41990,
+    "url": "https://khelnow.com/live-cricket-score/delhi-vs-vidarbha-syed-mushtaq-ali-trophy-elite-2nd-december-2026-41990",
+    "auto": true,
+    "xis": false
+  }
+}
