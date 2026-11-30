@@ -1,0 +1,112 @@
+{
+  "id": "raj-v-and-t20-nagpur-2026-12-02",
+  "title": "Rajasthan v Andhra",
+  "date": "2026-12-02",
+  "start_time": "11:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 118th Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+  "venue_search": "vidarbha cricket association stadium, jamtha",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Abhijeet Tomar",
+        "Ramnivas Golada",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Kunal Singh Rathore",
+        "Mukul Choudhary",
+        "Deepak Chahar",
+        "Manav Suthar",
+        "Kukna Ajay Singh",
+        "Nilesh Tank",
+        "Arafat Khan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Deepak Chahar",
+      "squad": [
+        "Abhijeet Tomar",
+        "Ramnivas Golada",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Kunal Singh Rathore",
+        "Mukul Choudhary",
+        "Deepak Chahar",
+        "Manav Suthar",
+        "Kukna Ajay Singh",
+        "Nilesh Tank",
+        "Arafat Khan"
+      ]
+    },
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "Maramreddy Hemanth Reddy",
+        "Shaik Rasheed",
+        "Ricky Bhui",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "KS Narasimha Raju",
+        "Satyanarayana Raju",
+        "Bailapudi Yeswanth",
+        "Saurabh Kumar",
+        "Seeram Rahul"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "AR"
+      ],
+      "captain": "Ricky Bhui",
+      "squad": [
+        "Maramreddy Hemanth Reddy",
+        "Shaik Rasheed",
+        "Ricky Bhui",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "KS Narasimha Raju",
+        "Satyanarayana Raju",
+        "Bailapudi Yeswanth",
+        "Saurabh Kumar",
+        "Seeram Rahul"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41989,
+    "url": "https://khelnow.com/live-cricket-score/rajasthan-vs-andhra-syed-mushtaq-ali-trophy-elite-2nd-december-2026-41989",
+    "auto": true,
+    "xis": false
+  }
+}
