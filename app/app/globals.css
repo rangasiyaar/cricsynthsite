@@ -840,6 +840,9 @@ body:has(.cs-consent) .app-promo { display: none; }
 .tl-over { position: absolute; left: 0; right: 0; top: 46%; bottom: 0; z-index: 5; display: flex; align-items: center; justify-content: center;
   padding: 0 16px; }
 .tl-app .tl-over { align-items: flex-end; padding-bottom: 4px; }   /* app: the offer sits just above the bottom menu */
+.tl-app .tl-card h3 { font-size: 1.05rem; margin: 4px 0 8px; }
+.tl-app .tl-card .tl-line { font-size: .84rem; line-height: 1.4; margin-bottom: 10px; }
+.tl-app .tl-fine { margin: 8px 0 10px !important; }
 .tl-card { width: 100%; max-width: 560px; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .tl-card h3 { margin: 10px 0 8px; font-size: 1.35rem; }
 .tl-card p { margin: 0 0 14px; color: var(--cs-ink-2); }
@@ -854,7 +857,9 @@ body:has(.cs-consent) .app-promo { display: none; }
 .tl-ghost { display: grid; gap: 16px; }
 .tl-ghost .card { min-height: 220px; }
 @media (max-width: 640px) {
-  .tl-card h3 { font-size: 1.15rem; margin: 6px 0 14px; }
-  .tl-card > p:not(.tl-fine) { display: none; }   /* phones: headline, button and links fit the faded half */
+  .tl-card h3 { margin: 4px 0 8px; }
+  .tl-card .tl-line { font-size: .84rem; line-height: 1.4; margin-bottom: 10px; }
+  .tl-card h3 { font-size: 1.05rem; }
+  .tl-fine { margin: 8px 0 10px !important; }
   .tl-over { top: 50%; }
 }
