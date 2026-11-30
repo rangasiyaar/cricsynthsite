@@ -15,9 +15,8 @@ import type { MatchDoc } from "@/lib/types";
 
 // The offer: the same headline and description on every Pro tab, website and app.
 const HEAD = "Unlock full predictive analysis for all upcoming matches";
-const LINE = "Check projected scores, projected innings progression, projected fall of wickets, key matchups, venue stats, "
-  + "individual players' projected performances, projected top players and MVPs, and fantasy teams optimised for Small "
-  + "League and Mega League, and much more.";
+const LINE = "See projected scores and fall of wickets, key batter v bowler matchups, venue stats, every player's projected "
+  + "runs and wickets, MVPs, and fantasy teams for Small and Mega Leagues.";
 
 /** Rows at the top of each section whose figures stay readable. */
 const KEEP_ROWS = 2;
