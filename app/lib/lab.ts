@@ -13,8 +13,8 @@ export type Levers = {
 export const DEFAULT: Levers = { battingFirst: "", boundary: 1, wickets: 1, spin: 1, pace: 1, dew: 0, form: {}, exclude: [],
                                  useSituation: false, innings: 1, runs: 50, wkts: 2, overs: 8, firstTotal: 170 };
 
-export type PresetGroup = "Pitch" | "Weather" | "Toss" | "Batting" | "Bowling" | "Situations";
-export const PRESET_GROUPS: PresetGroup[] = ["Pitch", "Weather", "Toss", "Batting", "Bowling", "Situations"];
+export type PresetGroup = "Pitch" | "Weather" | "Toss" | "Batting" | "Bowling" | "Match scripts";
+export const PRESET_GROUPS: PresetGroup[] = ["Pitch", "Weather", "Toss", "Batting", "Bowling", "Match scripts"];
 export type Preset = { id: string; group: PresetGroup; title: string; blurb: string; set: Partial<Levers> };
 
 const SPIN = new Set(["off_spin", "leg_spin", "left_arm_orthodox", "left_arm_wrist", "slow"]);
@@ -97,27 +97,28 @@ export function buildPresets(pack: Pack, base: Summary | null): Preset[] {
     if (spinners.length && spinners.length < a.length) out.push({ id: `nospin${k}`, group: "Bowling", title: `${t} go all pace`, blurb: "No spin bowled. The seamers cover every over.", set: { exclude: spinners } });
   });
 
-  // ── match situations (the side batting first is the one already chosen, else the first team)
+  // ── match scripts: a situation as a pre-match input, "the match goes like this" (engine/script.ts); the side batting
+  //    first is the one already chosen, else the first team
   const sit = (x: Partial<Levers>): Partial<Levers> => ({ useSituation: true, ...x });
   const r = (share: number) => Math.round(par * share);
   const rr = (runs: number, o: number) => (o ? (runs / o).toFixed(1) : "0");
   const reqRate = O >= 40 ? 9 : 12;
   const o70 = at(0.7), need70 = Math.max(0, par + 1 - Math.round(reqRate * (O - o70)));
   out.push(
-    { id: "flyer", group: "Situations", title: "Fast powerplay", blurb: `${r(0.42)}/0 after ${ov(PP)} (${rr(r(0.42), PP)} an over). No wickets lost, so the platform is there.`, set: sit({ innings: 1, runs: r(0.42), wkts: 0, overs: PP }) },
-    { id: "ppcollapse", group: "Situations", title: "Powerplay collapse", blurb: `${r(0.18)}/3 after ${ov(PP)}. Three down inside the fielding restrictions.`, set: sit({ innings: 1, runs: r(0.18), wkts: 3, overs: PP }) },
-    { id: "fivedown", group: "Situations", title: "Five down early", blurb: `${r(0.26)}/5 after ${ov(at(0.35))}. The lower order has most of the innings to bat.`, set: sit({ innings: 1, runs: r(0.26), wkts: 5, overs: at(0.35) }) },
-    { id: "squeeze", group: "Situations", title: "Middle-overs squeeze", blurb: `${r(0.45)}/3 after ${ov(at(0.6))} (${rr(r(0.45), at(0.6))} an over). Wickets in hand, but the rate has dropped.`, set: sit({ innings: 1, runs: r(0.45), wkts: 3, overs: at(0.6) }) },
-    { id: "launch", group: "Situations", title: "Platform for the death", blurb: `${r(0.64)}/2 after ${ov(at(0.75))}. Eight wickets in hand for the last ${ov(O - at(0.75))}.`, set: sit({ innings: 1, runs: r(0.64), wkts: 2, overs: at(0.75) }) },
-    { id: "rescue", group: "Situations", title: "Tail-end recovery", blurb: `${r(0.5)}/7 after ${ov(at(0.65))}. Three wickets left to bat out ${ov(O - at(0.65))}.`, set: sit({ innings: 1, runs: r(0.5), wkts: 7, overs: at(0.65) }) },
-    { id: "bigtarget", group: "Situations", title: "Big chase", blurb: `Target ${r(1.2) + 1}, about 20% above par. ${(((r(1.2) + 1) / O)).toFixed(1)} an over from the first ball.`, set: sit({ innings: 2, firstTotal: r(1.2), runs: 0, wkts: 0, overs: 0 }) },
-    { id: "lowtotal", group: "Situations", title: "Small total to defend", blurb: `Target ${r(0.78) + 1}, about 20% below par. The bowling side needs early wickets.`, set: sit({ innings: 2, firstTotal: r(0.78), runs: 0, wkts: 0, overs: 0 }) },
-    { id: "ontrack", group: "Situations", title: "Chase ahead of the rate", blurb: chase(par, r(0.65), 2, at(0.6)), set: sit({ innings: 2, firstTotal: par, runs: r(0.65), wkts: 2, overs: at(0.6) }) },
-    { id: "trouble", group: "Situations", title: "Chase in trouble", blurb: chase(par, r(0.38), 5, at(0.5)), set: sit({ innings: 2, firstTotal: par, runs: r(0.38), wkts: 5, overs: at(0.5) }) },
-    { id: "rate12", group: "Situations", title: `Required rate ${reqRate}+`, blurb: chase(par, need70, 4, o70), set: sit({ innings: 2, firstTotal: par, runs: need70, wkts: 4, overs: o70 }) },
-    { id: "wobble", group: "Situations", title: "Late wobble in the chase", blurb: chase(par, r(0.78), 6, at(0.75)), set: sit({ innings: 2, firstTotal: par, runs: r(0.78), wkts: 6, overs: at(0.75) }) },
-    { id: "lastover", group: "Situations", title: "Final over", blurb: chase(par, par + 1 - (O >= 40 ? 10 : 12), 7, O - 1), set: sit({ innings: 2, firstTotal: par, runs: par + 1 - (O >= 40 ? 10 : 12), wkts: 7, overs: O - 1 }) },
-    { id: "lastpair", group: "Situations", title: "Last wicket standing", blurb: chase(par, par - 15, 9, at(0.85)), set: sit({ innings: 2, firstTotal: par, runs: par - 15, wkts: 9, overs: at(0.85) }) },
+    { id: "flyer", group: "Match scripts", title: "Fast powerplay", blurb: `${r(0.42)}/0 after ${ov(PP)} (${rr(r(0.42), PP)} an over). No wickets lost, so the platform is there.`, set: sit({ innings: 1, runs: r(0.42), wkts: 0, overs: PP }) },
+    { id: "ppcollapse", group: "Match scripts", title: "Powerplay collapse", blurb: `${r(0.18)}/3 after ${ov(PP)}. Three down inside the fielding restrictions.`, set: sit({ innings: 1, runs: r(0.18), wkts: 3, overs: PP }) },
+    { id: "fivedown", group: "Match scripts", title: "Five down early", blurb: `${r(0.26)}/5 after ${ov(at(0.35))}. The lower order has most of the innings to bat.`, set: sit({ innings: 1, runs: r(0.26), wkts: 5, overs: at(0.35) }) },
+    { id: "squeeze", group: "Match scripts", title: "Middle-overs squeeze", blurb: `${r(0.45)}/3 after ${ov(at(0.6))} (${rr(r(0.45), at(0.6))} an over). Wickets in hand, but the rate has dropped.`, set: sit({ innings: 1, runs: r(0.45), wkts: 3, overs: at(0.6) }) },
+    { id: "launch", group: "Match scripts", title: "Platform for the death", blurb: `${r(0.64)}/2 after ${ov(at(0.75))}. Eight wickets in hand for the last ${ov(O - at(0.75))}.`, set: sit({ innings: 1, runs: r(0.64), wkts: 2, overs: at(0.75) }) },
+    { id: "rescue", group: "Match scripts", title: "Tail-end recovery", blurb: `${r(0.5)}/7 after ${ov(at(0.65))}. Three wickets left to bat out ${ov(O - at(0.65))}.`, set: sit({ innings: 1, runs: r(0.5), wkts: 7, overs: at(0.65) }) },
+    { id: "bigtarget", group: "Match scripts", title: "Big chase", blurb: `Target ${r(1.2) + 1}, about 20% above par. ${(((r(1.2) + 1) / O)).toFixed(1)} an over from the first ball.`, set: sit({ innings: 2, firstTotal: r(1.2), runs: 0, wkts: 0, overs: 0 }) },
+    { id: "lowtotal", group: "Match scripts", title: "Small total to defend", blurb: `Target ${r(0.78) + 1}, about 20% below par. The bowling side needs early wickets.`, set: sit({ innings: 2, firstTotal: r(0.78), runs: 0, wkts: 0, overs: 0 }) },
+    { id: "ontrack", group: "Match scripts", title: "Chase ahead of the rate", blurb: chase(par, r(0.65), 2, at(0.6)), set: sit({ innings: 2, firstTotal: par, runs: r(0.65), wkts: 2, overs: at(0.6) }) },
+    { id: "trouble", group: "Match scripts", title: "Chase in trouble", blurb: chase(par, r(0.38), 5, at(0.5)), set: sit({ innings: 2, firstTotal: par, runs: r(0.38), wkts: 5, overs: at(0.5) }) },
+    { id: "rate12", group: "Match scripts", title: `Required rate ${reqRate}+`, blurb: chase(par, need70, 4, o70), set: sit({ innings: 2, firstTotal: par, runs: need70, wkts: 4, overs: o70 }) },
+    { id: "wobble", group: "Match scripts", title: "Late wobble in the chase", blurb: chase(par, r(0.78), 6, at(0.75)), set: sit({ innings: 2, firstTotal: par, runs: r(0.78), wkts: 6, overs: at(0.75) }) },
+    { id: "lastover", group: "Match scripts", title: "Final over", blurb: chase(par, par + 1 - (O >= 40 ? 10 : 12), 7, O - 1), set: sit({ innings: 2, firstTotal: par, runs: par + 1 - (O >= 40 ? 10 : 12), wkts: 7, overs: O - 1 }) },
+    { id: "lastpair", group: "Match scripts", title: "Last wicket standing", blurb: chase(par, par - 15, 9, at(0.85)), set: sit({ innings: 2, firstTotal: par, runs: par - 15, wkts: 9, overs: at(0.85) }) },
   );
   return out;
 }
@@ -223,6 +224,6 @@ export function partsOf(l: Levers, pack: Pack): Part[] {
     parts.push({ key: g, label, without: (x) => kind === "x" ? { ...x, exclude: x.exclude.filter((e) => !ids.includes(e)) }
       : { ...x, form: Object.fromEntries(Object.entries(x.form).filter(([id]) => !ids.includes(id))) } });
   }
-  if (l.useSituation) parts.push({ key: "sit", label: "The match situation", without: (x) => ({ ...x, useSituation: false }) });
+  if (l.useSituation) parts.push({ key: "sit", label: "The match script", without: (x) => ({ ...x, useSituation: false }) });
   return parts;
 }

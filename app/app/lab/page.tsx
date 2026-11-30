@@ -1,5 +1,5 @@
 "use client";
-// MatchSynth Lab (Pro): re-simulate any covered match with your own conditions, form and match situation.
+// MatchSynth Lab (Pro): re-simulate any covered match with your own conditions, form and match scripts.
 import { useSearchParams } from "next/navigation";
 import { Suspense, useEffect, useState } from "react";
 import { RequireSignIn } from "@/components/Gate";

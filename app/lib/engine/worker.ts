@@ -5,6 +5,7 @@ import { simulateMatches, type Pack, type Scenario } from "./sim.ts";
 import { summarizeFull } from "./full.ts";
 import { summarizeLab } from "./summary.ts";
 import { fantasyPicks } from "./fantasy.ts";
+import { scriptSims } from "./script.ts";
 import { rate } from "../ratings.ts";
 
 type Req = { id: number; pack: Pack; scenario: Scenario; n: number; seed: number; raw?: boolean; full?: boolean };
@@ -19,17 +20,21 @@ self.onmessage = (e: MessageEvent<Req>) => {
   const { id, pack, scenario, n, seed, raw, full } = e.data;
   try {
     const t0 = performance.now();
-    const sims = simulateMatches(pack, n, scenario, seed);
     if (full) {
+      // a match script: full matches from the first ball that went that way (engine/script.ts)
+      const scripted = scenario.script ? scriptSims(pack, scenario.script, scenario, seed) : null;
+      const sims = scripted ? scripted.sims : simulateMatches(pack, n, scenario, seed);
       let fantasy = null;
       const summary = summarizeFull(pack, sims);
       try {                                                    // picks are pre-match only; the single XI blends in MVP rank
         const mvp = Object.fromEntries(rate(summary).map((r) => [r.p.id, r.mvp]));
         fantasy = scenario.start ? null : fantasyPicks(pack, sims, 6, mvp);
       } catch { fantasy = null; }
-      (self as unknown as Worker).postMessage({ id, full: summary, fantasy, ms: performance.now() - t0 });
+      (self as unknown as Worker).postMessage({ id, full: summary, fantasy, rare: scripted?.rare ?? false, ms: performance.now() - t0 });
       return;
     }
+    // quick runs (win chances for "what moved it") start a script part-way, which is far cheaper
+    const sims = simulateMatches(pack, n, scenario.script ? { ...scenario, start: scenario.script, script: undefined } : scenario, seed);
     if (!raw) {
       (self as unknown as Worker).postMessage({ id, summary: summarizeLab(pack, sims), ms: performance.now() - t0 });
       return;

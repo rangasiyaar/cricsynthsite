@@ -116,6 +116,8 @@ only run once the repo variable `GCP_ENABLED=true` is set.
   publish-site.yml as `edge-kit-*`, restored by edge-data.yml and deploy-worker.yml, which refuse to deploy without it).
 - `cricmcp/src/cricmcp/sim.py` is a third copy of the browser engine (pure Python, same RNG); `cricmcp/tests/test_parity.py`
   requires it to reproduce `sim.ts` exactly, so change both together.
+- MatchSynth Lab "match scripts" (a situation as a pre-match input) play full matches and keep the closest ones
+  (`app/lib/engine/script.ts`, in the Lab worker); `sim.ts` itself is untouched by them, so parity is unaffected.
 - `cricsim/engine/states.py` is the single definition of outcome classes and situation buckets; the
   browser port `app/lib/engine/sim.ts` must mirror `simulate.py` — `test_browser_parity.py` enforces it.
 - Only Pattern Lab effects that verified as real go into the ball model; myths stay out.

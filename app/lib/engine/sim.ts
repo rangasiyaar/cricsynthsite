@@ -28,6 +28,7 @@ export type Scenario = {
   boundaryMult?: number; wicketMult?: number; spinWicketMult?: number; paceWicketMult?: number;
   dew?: number; extrasMult?: number; playerForm?: Record<string, number>; excludeBowlers?: string[];
   battingFirst?: 0 | 1 | null; target?: number; conditions?: boolean; start?: StartState;
+  script?: StartState;                 // MatchSynth Lab only (engine/script.ts): a situation used as a pre-match input; the engine ignores it
 };
 
 const K = 10;

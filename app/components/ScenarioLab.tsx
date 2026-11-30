@@ -23,8 +23,9 @@ function toScenario(l: Levers, pack: Pack): Scenario {
   if (l.battingFirst !== "") sc.battingFirst = Number(l.battingFirst) as 0 | 1;
   if (l.useSituation) {
     sc.battingFirst = (l.battingFirst === "" ? 0 : Number(l.battingFirst)) as 0 | 1;
-    sc.start = { innings: l.innings, runs: l.runs, wickets: l.wkts, balls: Math.round(l.overs * pack.rules.bpo),
-                 firstInningsTotal: l.innings === 2 ? l.firstTotal : undefined };
+    // a match script: a pre-match input (engine/script.ts plays full matches and keeps those that went this way)
+    sc.script = { innings: l.innings, runs: l.runs, wickets: l.wkts, balls: Math.round(l.overs * pack.rules.bpo),
+                  firstInningsTotal: l.innings === 2 ? l.firstTotal : undefined };
   }
   return sc;
 }
@@ -85,6 +86,7 @@ export function useLab(doc: MatchDoc) {
   const mainId = useRef(0);           // the latest full scenario run
   const pending = useRef(new Map<number, (s: any) => void>()); // eslint-disable-line @typescript-eslint/no-explicit-any
   const [fantasy, setFantasy] = useState<FantasyPicks | null>(null);
+  const [rare, setRare] = useState(false);           // a match script few played matches came close to
   const [savedList, setSavedList] = useState<Saved[]>([]);
   const [why, setWhy] = useState<{ label: string; d: number }[] | null>(null);
 
@@ -96,7 +98,7 @@ export function useLab(doc: MatchDoc) {
       pending.current.delete(e.data.id);
       if (e.data.error) setErr(e.data.error);
       else {
-        if (e.data.full && e.data.id === mainId.current) setFantasy(e.data.fantasy ?? null);      // only the latest scenario's picks
+        if (e.data.full && e.data.id === mainId.current) { setFantasy(e.data.fantasy ?? null); setRare(!!e.data.rare); }      // only the latest scenario's
         cb?.(e.data.full ?? e.data.summary);
       }
     };
@@ -167,9 +169,9 @@ export function useLab(doc: MatchDoc) {
   }, [busy, levers, pack, restored]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const cur = res ?? base;
-  const labDoc = useMemo<MatchDoc | null>(() => (cur ? { ...doc, summary: cur, insights: [], fantasy: fantasy ? { ...fantasy, scenario: true } : levers.useSituation && doc.fantasy ? { ...doc.fantasy, prematch: true } : undefined,
+  const labDoc = useMemo<MatchDoc | null>(() => (cur ? { ...doc, summary: cur, insights: [], fantasy: fantasy ? { ...fantasy, scenario: true } : undefined,
                                                           generated_at: new Date().toISOString() } : null),
-                                            [cur, doc, fantasy, levers.useSituation]);
+                                            [cur, doc, fantasy]);
   const set = <K extends keyof Levers>(k: K, v: Levers[K]) => setLevers((l) => ({ ...l, [k]: v }));
   const ready = !!(pack && base && cur && labDoc);
   const presets = useMemo(() => (pack ? buildPresets(pack, base) : []), [pack, base]);
@@ -178,7 +180,7 @@ export function useLab(doc: MatchDoc) {
     setSavedList(list); storeSaved(doc.match.id, list);
   };
   const unsave = (name: string) => { const list = savedList.filter((x) => x.name !== name); setSavedList(list); storeSaved(doc.match.id, list); };
-  return { err, ready, pack, base, cur, labDoc, busy, levers, set, setLevers, reset: () => setLevers(DEFAULT), changed: changed(levers),
+  return { err, ready, pack, base, cur, labDoc, busy, levers, set, setLevers, reset: () => setLevers(DEFAULT), changed: changed(levers), rare: rare && levers.useSituation,
            changes: countChanges(levers), teams: pack ? pack.teams.map((t) => t.name) : [], presets, why,
            saved: savedList, save, unsave, matchId: doc.match.id };
 }
@@ -193,7 +195,7 @@ function countChanges(l: Levers): number {
 const winOf = (lab: Lab, s: Summary, k: number) => s.result.win[lab.teams[k]] ?? 0;
 const medianOf = (s: Summary, k: number) => s.teams[k].batting.score.q["50"] ?? 0;
 
-/** The levers: conditions, form, availability and an optional match situation. */
+/** The levers: conditions, form, availability and an optional match script. */
 export function LabLevers({ lab }: { lab: Lab }) {
   const { pack, levers, set, teams } = lab;
   if (!pack) return null;
@@ -293,6 +295,7 @@ export function LabPresets({ lab }: { lab: Lab }) {
         })}
       </div>
       {onNow.length > 0 && <p className="small" style={{ margin: 0 }}><span className="muted">On:</span> {onNow.map((p) => p.title).join(" · ")}</p>}
+      {lab.rare && <p className="small muted" style={{ margin: 0 }}>Few matches go this way, so these numbers are rougher than usual.</p>}
     </div>
   );
 }
@@ -420,7 +423,7 @@ function Situation({ levers, set, teams, pack }: { levers: Levers; set: <K exten
   const batting = levers.innings === 1 ? teams[bf] : teams[1 - bf];
   return (
     <div className="lever">
-      <label><span><input type="checkbox" checked={levers.useSituation} onChange={(e) => set("useSituation", e.target.checked)} /> Jump to a match situation</span></label>
+      <label><span><input type="checkbox" checked={levers.useSituation} onChange={(e) => set("useSituation", e.target.checked)} /> Follow a match script</span></label>
       {levers.useSituation && (
         <div className="grid" style={{ gridTemplateColumns: "1fr 1fr", gap: 8 }}>
           <span className="small">Innings<select value={levers.innings} onChange={(e) => set("innings", Number(e.target.value) as 1 | 2)}><option value={1}>1st</option><option value={2}>2nd (chase)</option></select></span>
