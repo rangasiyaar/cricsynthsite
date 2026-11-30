@@ -1,6 +1,7 @@
-// Read-only (run by .github/workflows/account-orphans.yml): accounts the console's Users list shows but whose user page
-// says "No such account": no sign-in, no profile doc, no keys and no usage, yet something is left under users/{uid}.
-// Prints a short id (first 6 characters), what is left and when it was last written. No names or emails.
+// Run by .github/workflows/account-orphans.yml: records left under users/{uid} by a deleted account (no sign-in, no
+// profile doc, no keys and no usage), e.g. a late visit recreating activity/recent. Prints a short id (first 6
+// characters), what is left and when it was last written; no names or emails. Read-only unless REMOVE=yes, which
+// deletes exactly those leftover records.
 import { Google } from "../src/gcp.ts";
 
 const env = process.env;
@@ -27,4 +28,8 @@ console.log(`Sign-ins: ${auth.size} · profile docs: ${profile.size}`);
 console.log(`Listed but "No such account": ${ghosts.length}`);
 for (const [uid, r] of ghosts) {
   console.log(`- ${uid.slice(0, 6)}…  left: ${r.what.filter((w) => !w.startsWith("(")).join(", ") || "nothing but the parent"}  · last written ${r.updated.slice(0, 16).replace("T", " ") || "?"} UTC`);
+  if (env.REMOVE === "yes") {
+    for (const w of r.what.filter((x) => !x.startsWith("("))) await g.remove(`users/${uid}/${w}`);
+    console.log(`  removed`);
+  }
 }

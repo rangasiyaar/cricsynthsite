@@ -144,6 +144,11 @@ export function snapshot(inp: Inputs) {
   const profBy = new Map(inp.profiles.map((p) => [p._id, p]));
   const keysBy = group(inp.keys), reqBy = group(inp.requests);
   const uids = new Set<string>([...authBy.keys(), ...profBy.keys(), ...keysBy.keys(), ...reqBy.keys(), ...Object.keys(inp.usage)]);
+  // a deleted account can leave a record behind (a late visit or webhook); with no sign-in, profile, keys or usage it is
+  // not an account, so it stays off the list (the same rule as the user page's "No such account")
+  for (const uid of uids) {
+    if (!authBy.has(uid) && !profBy.get(uid)?._created && !keysBy.has(uid) && !inp.usage[uid]) uids.delete(uid);
+  }
   const billBy = new Map((inp.billing || []).filter((b) => b._id !== "admin").map((b) => [uidOf(b._path), b]));
   const adminBy = new Map((inp.billing || []).filter((b) => b._id === "admin").map((b) => [uidOf(b._path), b]));
   const actBy = new Map((inp.activity || []).filter((d) => d._id === "recent").map((d) => [uidOf(d._path), d]));

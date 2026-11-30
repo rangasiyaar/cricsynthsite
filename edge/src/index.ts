@@ -178,6 +178,8 @@ async function accountSeen(req: Request, env: Env): Promise<Response> {
   const user = token ? await OA.firebaseUser(env, token).catch(() => null) : null;
   if (!user) return fail(req, env, 401, "Sign in first");
   const fs = new Firestore(env.GOOGLE_SA, env.FIRESTORE_PROJECT);
+  // a sign-in token outlives a deleted account by up to an hour: don't recreate its activity record
+  if ((await fs.authUser(user.uid).catch(() => undefined)) === null) return json(req, env, { ok: false });
   const body = await req.json().catch(() => null);
   try {
     return json(req, env, await A.seen({ get: (p) => fs.getDoc(p), set: (p, f) => fs.setFields(p, f) }, user.uid, body,

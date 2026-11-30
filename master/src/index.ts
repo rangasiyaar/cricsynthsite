@@ -162,7 +162,7 @@ async function api(req: Request, env: Env, path: string, url: URL): Promise<Resp
         g.user(uid).catch(() => null), g.get(`users/${uid}`), g.list(`users/${uid}/keys`), g.list(`users/${uid}/requests`), g.usage(uid, daysAgo(89, now)),
         g.get(`users/${uid}/billing/pro`).catch(() => null), g.get(`users/${uid}/billing/admin`).catch(() => null),
         g.get(`users/${uid}/activity/recent`).catch(() => null)]);
-      if (!a && !prof && !keys.length && !usage.length) return fail(404, "No such account");
+      if (!a && !prof && !keys.length && !usage.length) return fail(404, "This account was deleted");
       return json(profile(uid, a, prof, keys, requests, usage, now, billing, admin, act));
     }
     case "/api/traffic": return json(await cached("traffic", 600, () => traffic(env)));

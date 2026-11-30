@@ -62,7 +62,7 @@ test("pages carry the security headers and are never indexed", async () => {
 
 // ── data ──
 const now = new Date("2026-11-17T12:00:00Z");
-const doc = (path: string, f: Record<string, any> = {}): Doc => ({ ...f, _path: path, _id: path.split("/").pop()! }) as Doc;
+const doc = (path: string, f: Record<string, any> = {}): Doc => ({ _created: "2026-01-01T00:00:00Z", ...f, _path: path, _id: path.split("/").pop()! }) as Doc;   // real docs carry createTime
 const au = (uid: string, email: string, created: string, extra: Partial<AuthUser> = {}): AuthUser => ({
   uid, email, name: uid.toUpperCase(), photo: null, verified: true, providers: ["google.com"], created, lastLogin: created,
   lastActive: created, disabled: false, claims: {}, ...extra });
@@ -474,4 +474,12 @@ test("plan-ending reminder follows the account's Plan reminders switch", async (
   assert.deepEqual(mails, ["on"]);
   assert.deepEqual(sent, ["on: ending", "off: ending (reminders off)"]);
   assert.equal(docs["users/off/billing/admin"].endingMailed, until);           // not asked again
+});
+
+test("a deleted account's leftover record (no sign-in, profile, keys or usage) stays off the users list", () => {
+  const now = new Date("2026-11-30T08:00:00Z");
+  const missing = { _path: "users/gone", _id: "gone" } as Doc;            // listed with showMissing: no createTime
+  const s = snapshot({ now, auth: [], profiles: [missing], keys: [], requests: [], usage: {},
+    activity: [doc("users/gone/activity/recent", { lastWeb: "2026-11-28T07:47:00Z" })] });
+  assert.equal(s.users.length, 0);
 });

@@ -1,8 +1,14 @@
 name: Check leftover account records
 
-# Read-only: accounts the console lists but can't open (no sign-in or profile, records left under users/{uid}),
-# with what is left and when it was written (master/scripts/account-orphans.ts). Changes nothing.
-on: workflow_dispatch
+# Records left under users/{uid} by deleted accounts (no sign-in, profile, keys or usage), with what is left and when it
+# was written (master/scripts/account-orphans.ts). Read-only unless "remove" is ticked, which deletes only those records.
+on:
+  workflow_dispatch:
+    inputs:
+      remove:
+        description: "Delete the leftover records it finds"
+        type: boolean
+        default: false
 
 permissions:
   contents: read
@@ -19,4 +25,5 @@ jobs:
         working-directory: master
         env:
           GOOGLE_SA: ${{ secrets.FIRESTORE_SA_KEY }}
+          REMOVE: ${{ inputs.remove && 'yes' || 'no' }}
         run: node --experimental-strip-types --no-warnings scripts/account-orphans.ts | tee -a "$GITHUB_STEP_SUMMARY"
