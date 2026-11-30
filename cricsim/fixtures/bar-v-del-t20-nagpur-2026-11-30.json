@@ -12,38 +12,38 @@
   "city": "Nagpur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Delhi won the toss and bat first.",
   "teams": [
     {
       "name": "Baroda",
       "short": "BAR",
       "players": [
+        "Krunal Pandya",
+        "Atit Sheth",
         "Jitesh Sharma",
-        "Deepak Hooda",
-        "Shivalik Sharma",
         "Shashwat Rawat",
-        "Parikshit Patidar",
-        "Amit Passi",
+        "Shivalik Sharma",
+        "Deepak Hooda",
         "Bhanu Pania",
-        "Safvan Patel",
         "Raj Limbani",
-        "Dhruv Patel",
-        "Chintal Gandhi"
+        "Safvan Patel",
+        "Rasikh Salam Dar",
+        "Vishnu Solanki"
       ],
       "roles": [
+        "AR",
+        "AR",
         "WK",
         "BAT",
         "AR",
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
-        "BOWL",
-        "BOWL",
         "AR",
-        "BOWL"
+        "BOWL",
+        "BOWL",
+        "BAT"
       ],
-      "captain": "Jitesh Sharma",
+      "captain": "Krunal Pandya",
       "squad": [
         "Jitesh Sharma",
         "Deepak Hooda",
@@ -62,23 +62,23 @@
       "name": "Delhi",
       "short": "DEL",
       "players": [
+        "Ayush Badoni",
         "Priyansh Arya",
         "Yash Dhull",
         "Nitish Rana",
-        "Anuj Rawat",
         "Himmat Singh",
         "Tejasvi Dahiya",
+        "Ishant Sharma",
         "Simarjeet Singh",
-        "Mayank Yadav",
         "Digvesh Singh Rathi",
-        "Suyash Sharma",
-        "Rajneesh Dadar"
+        "Prince Yadav",
+        "Suyash Sharma"
       ],
       "roles": [
+        "AR",
         "BAT",
         "BAT",
         "AR",
-        "BAT",
         "BAT",
         "WK",
         "BOWL",
@@ -87,7 +87,7 @@
         "BOWL",
         "BOWL"
       ],
-      "captain": "Priyansh Arya",
+      "captain": "Ayush Badoni",
       "squad": [
         "Priyansh Arya",
         "Yash Dhull",
@@ -107,6 +107,7 @@
     "kn": 41968,
     "url": "https://khelnow.com/live-cricket-score/baroda-vs-delhi-syed-mushtaq-ali-trophy-elite-30th-november-2026-41968",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
