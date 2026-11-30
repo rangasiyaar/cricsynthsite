@@ -585,3 +585,20 @@ html body .lab-main .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .mcp-facts dt { font-weight: 600; color: var(--cs-ink); }
 .mcp-facts dd { margin: 0; color: var(--cs-ink-2); line-height: 1.6; }
 @media (max-width: 640px) { .mcp-facts > div { grid-template-columns: minmax(0, 1fr); gap: 4px; } }
+
+/* the match-centre tabs after the Overview: the win chance as one short strip */
+.sb-slim .sb-top, .sb-slim .sb-mid, .sb-slim .sb-name, .sb-slim .sb-foot { display: none; }
+.sb-slim .sb-main { grid-template-columns: 1fr 1fr; padding: 12px 20px 8px; gap: 12px; }
+.sb-slim .sb-team { gap: 10px; }
+.sb-slim .sb-badge { width: 34px; height: 34px; font-size: 13px; }
+.sb-slim .sb-pct { font-size: 26px; margin: 0; }
+.sb-slim .sb-bar { padding: 0 20px 12px; }
+.page-head > .scoreboard.sb-slim { margin-bottom: 16px; }
+@media (max-width: 760px) {
+  .sb-slim .sb-main { padding: 10px 16px 6px; }
+  .sb-slim .sb-team { flex-direction: row; align-items: center; gap: 8px; }
+  .sb-slim .sb-team.right { flex-direction: row-reverse; }
+  .sb-slim .sb-badge { width: 28px; height: 28px; font-size: 11px; }
+  .sb-slim .sb-pct { font-size: 22px; }
+  .sb-slim .sb-bar { padding: 0 16px 10px; }
+}

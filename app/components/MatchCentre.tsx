@@ -87,12 +87,13 @@ function ProSection({ section, doc, pending, children, onBack, render }: { secti
 
 /** The match-centre tabs for any summary: the published forecast, or a MatchSynth Lab scenario (live = false hides the
  *  live engine, which always runs the published match). */
-export function ForecastTabs({ doc: shown, extra, live = true, initial }: { doc: MatchDoc; extra?: React.ReactNode; live?: boolean;
-                                                                       initial?: string | null }) {
+export function ForecastTabs({ doc: shown, extra, live = true, initial, onTab }: { doc: MatchDoc; extra?: React.ReactNode; live?: boolean;
+                                                                       initial?: string | null; onTab?: (t: string) => void }) {
   const { plan } = usePlan();
   const { doc, pending } = useUnlocked(shown, plan === "pro");
   const tabs = sectionsFor(doc);
   const [tab, setTab] = useState<Tab>(() => tabs.find((t) => t.toLowerCase() === (initial ?? "").toLowerCase()) ?? "Overview");
+  useEffect(() => { onTab?.(tab); }, [tab, onTab]);
   return (
     <>
       <div className="tabs mc-tabs" role="tablist" style={{ "--mc-n": tabs.length + (extra ? 1 : 0) } as React.CSSProperties}>
@@ -120,12 +121,13 @@ export default function MatchCentre({ doc, initialTab, heading = true }: { doc: 
   useEffect(() => { track("match_view", { match_id: match.id, format: match.format, competition: match.competition }); }, [match.id]); // eslint-disable-line react-hooks/exhaustive-deps
   const [a, b] = s.teams.map((t) => t.name);
   const pa = s.result.win[a], pb = s.result.win[b];
+  const [tab, setTab] = useState("Overview");
   return (
     <div className="page-head" style={{ paddingTop: 40, paddingBottom: 80 }}>
       {heading && <h1 className="sr-only">{a} v {b}</h1>}
-      <Scoreboard doc={doc} foot={s.result.tie > 0.002 ? <span className="sb-note">Tie {pct(s.result.tie, 1)}</span> : undefined} />
+      <Scoreboard doc={doc} slim={tab !== "Overview"} foot={tab === "Overview" && s.result.tie > 0.002 ? <span className="sb-note">Tie {pct(s.result.tie, 1)}</span> : undefined} />
 
-      <ForecastTabs doc={doc} initial={initialTab} extra={
+      <ForecastTabs doc={doc} initial={initialTab} onTab={setTab} extra={
         <Link role="tab" className="tab-link" href={`/lab/?id=${encodeURIComponent(match.id)}`}>
           <span className="mc-ico" aria-hidden="true">{TAB_ICONS.Lab}</span>
           <span className="mc-label"><span className="mc-full">MatchSynth Lab</span><span className="mc-short">Lab</span></span>

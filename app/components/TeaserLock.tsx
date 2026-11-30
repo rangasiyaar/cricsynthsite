@@ -1,7 +1,9 @@
 "use client";
 // A Pro tab opened without Pro, shown in place on the match (website and app): the tab drawn from the masked teaser
-// (lib/unlock.ts teaserDoc: the players that open each section real, the rest masked). Each section on screen shows its
-// top 20% clear (some figures turned into soft bars at random), then fades out; the offer sits over the middle, and there's an easy way back to the Overview. Counts each view (paywall_view) and each tap on the offer (pro_cta, source paywall).
+// (lib/unlock.ts teaserDoc: the players that open each section real, the rest masked). The top quarter of the screen
+// below the tab bar stays clear (figures after each section's first two rows turned into soft bars), fading out by
+// halfway; the offer sits on the faded half, with an easy way back to the Overview. Counts each view (paywall_view)
+// and each tap on the offer (pro_cta, source paywall).
 import Link from "next/link";
 import { useEffect, useLayoutEffect, useRef } from "react";
 import { loginHref } from "@/components/Gate";
@@ -45,16 +47,10 @@ const COPY: Record<string, (d: MatchDoc) => Copy> = {
 const FALLBACK = (d: MatchDoc): Copy => ({ head: `Unlock the full match centre for ${vs(d)}`,
   line: "Every tab for every match we cover, plus MatchSynth Lab.", points: PRO_HIGHLIGHTS.slice(0, 3) });
 
-/** Phones: the length of the preview before the offer (the offer starts 120px above its end). */
-const PHONE_H = 600;
 // Headings, column titles, tabs and chart axes keep their numbers ("by over 10", "50+").
+/** Rows at the top of each section whose figures stay readable. */
+const KEEP_ROWS = 2;
 const FIXED = "h2, h3, h4, th, thead, button, [role=tab], svg, .cs-k, .card-head";
-/** A number in [0, 1) from a string: the same string gives the same number. */
-function pick(s: string): number {
-  let h = 2166136261;
-  for (let i = 0; i < s.length; i++) { h ^= s.charCodeAt(i); h = Math.imul(h, 16777619); }
-  return ((h >>> 0) % 10000) / 10000;
-}
 
 export default function TeaserLock({ doc, section, label, children, onBack, backHref, app = false }: {
   doc: MatchDoc; section: string; label: string; children: React.ReactNode | null;
@@ -69,14 +65,12 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
   const btn = app ? "a-btn" : "btn";
   const copy = (COPY[section] ?? FALLBACK)(doc);
   const box = useRef<HTMLDivElement>(null);
-  // Only what fits on the screen when the tab opens. Every section shows its top 20% clear (real figures: the teaser
-  // keeps the players that open each section real), with some of its figures picked at random and turned into soft
-  // bars, then fades into the page colour inside its frame. Hidden players become soft bars (their figures removed).
-  // The offer covers the middle 60%.
+  // The screen below the tab bar: the top 25% clear (the teaser keeps the players that open each section real; in each
+  // section only the figures in its first two rows stay, the rest become soft bars), fading out by halfway, with the
+  // offer on the faded half. Hidden players become soft bars (their figures removed).
   useLayoutEffect(() => {
     const root = box.current?.querySelector<HTMLElement>(".tl-content");
     if (!root) return;
-    const seed = `${doc.match.id}:${section}`;
     const shape = () => {
       const walker = document.createTreeWalker(root, NodeFilter.SHOW_TEXT);
       const hits: Text[] = [], figures: Text[] = [];
@@ -95,56 +89,60 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
         if (row) row.classList.add("tl-hide");
         else pill.parentElement?.parentElement?.classList.add("tl-soft");
       }
-      // about a third of the figures that are still readable, picked from the match, tab and figure (the same ones
-      // each time the tab opens)
-      figures.forEach((t, i) => {
+      // in each list (a table, a team's column) or section, the figures in its first two rows stay; every figure after
+      // them becomes a soft bar
+      const lines = new Map<HTMLElement, HTMLElement[]>();
+      for (const t of figures) {
+        const el = t.parentElement;
+        if (!el) continue;
+        const row = el.closest<HTMLElement>("tr, li, [class*='row']");
+        const line = row ?? el;
+        const group = (row ? row.parentElement : null) ?? el.closest<HTMLElement>(".card") ?? root;
+        const seen = lines.get(group) ?? [];
+        if (!seen.includes(line)) seen.push(line);
+        lines.set(group, seen);
+        if (seen.indexOf(line) < KEEP_ROWS) continue;
         const v = (t.nodeValue || "").trim();
-        if (!v || /^\d{1,2}$/.test(v) || pick(`${seed}:${i}:${v}`) >= 0.35) return;   // ranks and counts stay
+        if (!v) continue;
         const bar = document.createElement("span");
         bar.className = "tl-pill tl-fig";
         bar.style.width = `${Math.min(84, Math.max(26, v.length * 9))}px`;
         t.replaceWith(bar);
-      });
-      const cards = [...root.querySelectorAll<HTMLElement>(".card")].filter((c) => !c.parentElement?.closest(".card"));
-      // React can reuse a box (a loading placeholder that becomes the tab's layout): drop the fade and marks left on
-      // anything that is no longer a top-level section
-      for (const f of root.querySelectorAll<HTMLElement>(".tl-fade")) if (!cards.includes(f.parentElement as HTMLElement)) f.remove();
-      for (const e of root.querySelectorAll<HTMLElement>(".tl-sec")) if (!cards.includes(e)) e.classList.remove("tl-sec");
-      cards.forEach((c) => {
-        c.classList.add("tl-sec");
-        if (!c.querySelector(":scope > .tl-fade")) {
-          const f = document.createElement("div");
-          f.className = "tl-fade";
-          c.appendChild(f);
-        }
-      });
+      }
     };
-    // the height on screen below the tab bar when the tab opened (a sensible height when it opens further down)
-    if (box.current) {
-      const top = box.current.getBoundingClientRect().top;
-      // phones: one fixed length on every tab, whatever the scroll, so the offer always starts at the same place
-      // below the tab bar, after the clear tops (PHONE_H; the offer overlaps only the faded bottom)
-      const phone = window.matchMedia("(max-width: 640px)").matches;
-      const h = phone ? PHONE_H : top > 0 && top < window.innerHeight - 320 ? window.innerHeight - top - 12 : 640;
-      box.current.style.setProperty("--tl-h", `${Math.round(phone ? h : Math.max(380, Math.min(h, 900)))}px`);
+    // The screen below the tab bar: the slim win-chance strip and the tab bar are brought to the top of the screen
+    // (the same place on every tab), then the preview takes the rest of the screen: top 25% clear, fading out by
+    // halfway, the offer on the faded half. Measured again a frame later, once the strip above has slimmed down.
+    const measure = (scroll: boolean) => {
+      if (!box.current) return;
+      const nav = document.querySelector<HTMLElement>("body .nav")?.getBoundingClientRect().bottom ?? 0;
+      const anchor = app ? null : document.querySelector<HTMLElement>(".page-head > .scoreboard") ?? document.querySelector<HTMLElement>(".mc-tabs");
+      let top = box.current.getBoundingClientRect().top;
+      if (anchor && scroll) {
+        const shift = anchor.getBoundingClientRect().top - nav - 12;
+        if (Math.abs(shift) > 16) { window.scrollTo({ top: window.scrollY + shift }); top -= shift; }
+      }
+      const h = window.innerHeight - top - 8;
+      box.current.style.setProperty("--tl-h", `${Math.round(Math.max(460, Math.min(h, 1100)))}px`);
     };
+    measure(false);
+    const raf = requestAnimationFrame(() => requestAnimationFrame(() => measure(true)));
     shape();
     const watch = { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] };
     const mo = new MutationObserver(() => { mo.disconnect(); shape(); mo.observe(root, watch); });
     mo.observe(root, watch);
-    return () => mo.disconnect();
+    return () => { mo.disconnect(); cancelAnimationFrame(raf); };
   }, [children, app, doc.match.id, section]);
   return (
     <div className={`tl${app ? " tl-app" : ""}`} ref={box}>
       <div className="tl-content" aria-hidden="true" inert>
         {children ?? <div className="tl-ghost"><div className="skeleton card" /><div className="skeleton card" /><div className="skeleton card" /></div>}
       </div>
-      <div className="tl-over">
-        <div className="tl-card" role="region" aria-label={`Unlock ${label} with CricSynthesis Pro`}>
+      <div className="tl-over" role="region" aria-label={`Unlock ${label} with CricSynthesis Pro`}>
+        <div className="tl-card">
           <span className="tl-tag">CricSynthesis Pro</span>
           <h3>{copy.head}</h3>
           <p>{copy.line}</p>
-          <ul className="tl-list">{copy.points.map((l) => <li key={l}>{l}</li>)}</ul>
           {!paid && <Link className={`${btn} tl-go`} href={go} onClick={() => track("pro_cta", { source: "paywall", section, billing: "monthly", trial, where: app ? "app" : "web" })}>
             {trial ? `Unlock free for a day` : user === null ? "Sign in to unlock" : ctaLabel(false)}</Link>}
           <p className="tl-fine">{trial ? `Unlocks every Pro tab and MatchSynth Lab. Then ${rupees(PRO.monthly)} a month, cancel any time.` : `Every Pro tab and MatchSynth Lab for ${rupees(PRO.monthly)} a month. Cancel any time.`}</p>

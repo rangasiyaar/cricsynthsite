@@ -826,13 +826,9 @@ body:has(.cs-consent) .app-promo { display: none; }
    bars; every section on screen clear for its top 20%, then blurred and faded out to the bottom; the offer over the
    middle 60% */
 .tl { position: relative; margin-top: 8px; --tl-h: 640px; height: var(--tl-h); }
-.tl-content { height: var(--tl-h); overflow: hidden; pointer-events: none; user-select: none; position: relative; }
-.tl-content .card { position: relative; }
-/* each section on screen: its top 20% clear and real, then blurring harder and fading from full to no visibility at the bottom */
-.tl-sec { max-height: var(--tl-h); overflow: hidden; --tl-clear: max(20%, 104px); }   /* short sections keep their title and first line */
-/* inside each section's frame (the border stays whole): clear at the top, then fading into the page colour */
-.tl-fade { position: absolute; left: 0; right: 0; bottom: 0; top: var(--tl-clear, 20%); pointer-events: none; z-index: 3;
-  background: linear-gradient(to bottom, transparent 0, color-mix(in srgb, var(--cs-bg) 85%, transparent) 45%, var(--cs-bg) 80%); }
+/* the screen below the tab bar: top 25% clear, fading evenly to nothing by halfway; the offer sits on the faded half */
+.tl-content { height: var(--tl-h); overflow: hidden; pointer-events: none; user-select: none; position: relative;
+  -webkit-mask-image: linear-gradient(to bottom, #000 0, #000 25%, transparent 50%); mask-image: linear-gradient(to bottom, #000 0, #000 25%, transparent 50%); }
 .tl-fig { height: 11px; max-height: 11px; align-self: center; flex: none; }   /* the same size whatever the figure's font size */
 .tl-pill { display: inline-block; width: 7.5em; max-width: 100%; height: .8em; border-radius: 999px; background: rgba(128, 128, 128, .38); vertical-align: middle; }
 .tl-hide, .tl-hide * { color: transparent !important; }
@@ -841,10 +837,9 @@ body:has(.cs-consent) .app-promo { display: none; }
   background-size: 3.2em .7em; background-repeat: no-repeat; background-position: right center; }
 .tl-soft { color: transparent !important; }
 .tl-soft :not(svg):not(svg *):not(.tl-pill) { color: transparent !important; }
-.tl-over { position: absolute; inset: 0; z-index: 5; display: flex; align-items: center; justify-content: center; padding: 0 16px; pointer-events: none; }
-.tl-card { pointer-events: auto; width: 60%; min-width: 320px; max-width: 760px; min-height: 60%; display: flex; flex-direction: column; justify-content: center;
-  background: var(--cs-card, var(--cs-bg)); border: 1px solid var(--cs-line); border-radius: 16px; padding: 28px 32px 22px;
-  box-shadow: 0 24px 60px rgba(20, 34, 49, .2); text-align: center; }
+.tl-over { position: absolute; left: 0; right: 0; top: 46%; bottom: 0; z-index: 5; display: flex; align-items: center; justify-content: center;
+  padding: 0 16px; }
+.tl-card { width: 100%; max-width: 560px; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .tl-card h3 { margin: 10px 0 8px; font-size: 1.35rem; }
 .tl-card p { margin: 0 0 14px; color: var(--cs-ink-2); }
 .tl-tag { font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; font-weight: 700; color: var(--cs-accent, #416180); }
@@ -858,11 +853,7 @@ body:has(.cs-consent) .app-promo { display: none; }
 .tl-ghost { display: grid; gap: 16px; }
 .tl-ghost .card { min-height: 220px; }
 @media (max-width: 640px) {
-  .tl-card { width: 100%; min-width: 0; padding: 22px 18px 18px; min-height: 0; }
-  .tl-card h3 { font-size: 1.15rem; }
-  .tl-list { display: none; }
-  /* phones: a fixed length of preview (--tl-h from TeaserLock), then the offer, overlapping only its faded end */
-  .tl { height: auto; }
-  .tl-over { position: relative; inset: auto; margin-top: -120px; padding: 0; }
-  .tl-sec { max-height: 400px; }
+  .tl-card h3 { font-size: 1.15rem; margin: 6px 0 14px; }
+  .tl-card > p:not(.tl-fine) { display: none; }   /* phones: headline, button and links fit the faded half */
+  .tl-over { top: 50%; }
 }

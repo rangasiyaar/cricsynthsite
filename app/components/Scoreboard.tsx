@@ -14,7 +14,8 @@ export function kickoff(date?: string | null, time?: string | null) {
   }) + (time ? " IST" : "");
 }
 
-export default function Scoreboard({ doc, mid, foot }: { doc: MatchDoc; mid?: ReactNode; foot?: ReactNode }) {
+/** `slim`: one short strip (badges, win chances, bar) for the match-centre tabs after the Overview. */
+export default function Scoreboard({ doc, mid, foot, slim = false }: { doc: MatchDoc; mid?: ReactNode; foot?: ReactNode; slim?: boolean }) {
   const { match, summary: s } = doc;
   const [a, b] = s.teams.map((t) => t.name);
   const short = match.teams.map((t) => t.short) as [string, string];
@@ -29,7 +30,7 @@ export default function Scoreboard({ doc, mid, foot }: { doc: MatchDoc; mid?: Re
     </div>
   );
   return (
-    <div className="card scoreboard">
+    <div className={`card scoreboard${slim ? " sb-slim" : ""}`}>
       <div className="sb-top">
         <span><b>{match.competition ?? "Upcoming match"}</b></span>
         <span>{[match.venue, FORMAT[match.format] ?? match.format].filter(Boolean).join(", ")}</span>
