@@ -1,0 +1,22 @@
+name: Check leftover account records
+
+# Read-only: accounts the console lists but can't open (no sign-in or profile, records left under users/{uid}),
+# with what is left and when it was written (master/scripts/account-orphans.ts). Changes nothing.
+on: workflow_dispatch
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Check
+        working-directory: master
+        env:
+          GOOGLE_SA: ${{ secrets.FIRESTORE_SA_KEY }}
+        run: node --experimental-strip-types --no-warnings scripts/account-orphans.ts | tee -a "$GITHUB_STEP_SUMMARY"
