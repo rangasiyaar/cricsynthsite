@@ -122,8 +122,10 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
         const shift = anchor.getBoundingClientRect().top - nav - 12;
         if (Math.abs(shift) > 16) { window.scrollTo({ top: window.scrollY + shift }); top -= shift; }
       }
-      const h = window.innerHeight - top - 8;
-      box.current.style.setProperty("--tl-h", `${Math.round(Math.max(460, Math.min(h, 1100)))}px`);
+      // the app ends the preview just above its bottom menu, so the offer is on screen without scrolling
+      const floor = app ? document.querySelector<HTMLElement>(".a-tabbar")?.getBoundingClientRect().top ?? window.innerHeight : window.innerHeight;
+      const h = floor - top - (app ? 12 : 8);
+      box.current.style.setProperty("--tl-h", `${Math.round(Math.max(app ? 340 : 460, Math.min(h, 1100)))}px`);
     };
     measure(false);
     const raf = requestAnimationFrame(() => requestAnimationFrame(() => measure(true)));

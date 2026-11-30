@@ -839,6 +839,7 @@ body:has(.cs-consent) .app-promo { display: none; }
 .tl-soft :not(svg):not(svg *):not(.tl-pill) { color: transparent !important; }
 .tl-over { position: absolute; left: 0; right: 0; top: 46%; bottom: 0; z-index: 5; display: flex; align-items: center; justify-content: center;
   padding: 0 16px; }
+.tl-app .tl-over { align-items: flex-end; padding-bottom: 4px; }   /* app: the offer sits just above the bottom menu */
 .tl-card { width: 100%; max-width: 560px; text-align: center; display: flex; flex-direction: column; align-items: center; }
 .tl-card h3 { margin: 10px 0 8px; font-size: 1.35rem; }
 .tl-card p { margin: 0 0 14px; color: var(--cs-ink-2); }
