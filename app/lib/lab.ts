@@ -143,6 +143,24 @@ export function removePreset(l: Levers, p: Preset): Levers {
   return next;
 }
 
+/** Switch a preset on or off, given the presets already on (in the order they were switched on). Off takes its levers
+ *  back off and puts back what the others still on share with it; on first switches off any preset in the same group
+ *  that sets the same levers (two pitches can't both apply). Returns the new levers and the presets now on. */
+export function togglePreset(l: Levers, on: Preset[], p: Preset): { levers: Levers; on: Preset[] } {
+  const isOn = on.some((q) => q.id === p.id);
+  const clash = (q: Preset) => q.group === p.group && (Object.keys(q.set) as (keyof Levers)[]).some((k) => {
+    if (!(k in p.set)) return false;
+    if (k === "form") return Object.keys(q.set.form!).some((id) => id in p.set.form!);     // only when they change the same players
+    if (k === "exclude") return q.set.exclude!.some((id) => p.set.exclude!.includes(id));
+    return true;
+  });
+  const out = isOn ? on.filter((q) => q.id === p.id) : on.filter(clash);
+  const keep = on.filter((q) => !out.includes(q));
+  let next = out.reduce((x, q) => removePreset(x, q), l);
+  for (const q of keep) next = applyPreset(next, q);
+  return isOn ? { levers: next, on: keep } : { levers: applyPreset(next, p), on: [...keep, p] };
+}
+
 /** Whether the current levers already include everything a preset sets. */
 export function presetOn(l: Levers, p: Preset): boolean {
   const keys = Object.keys(p.set) as (keyof Levers)[];

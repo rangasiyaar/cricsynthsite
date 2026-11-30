@@ -9,7 +9,7 @@ import { track } from "@/lib/analytics";
 import { loadPack } from "@/lib/data";
 import type { Pack, Scenario } from "@/lib/engine/sim";
 import { num, signed } from "@/lib/format";
-import { DEFAULT, PRESET_GROUPS, applyPreset, removePreset, buildPresets, decodeLevers, partsOf, presetOn, type Levers, type PresetGroup } from "@/lib/lab";
+import { DEFAULT, PRESET_GROUPS, buildPresets, decodeLevers, partsOf, presetOn, togglePreset, type Levers, type Preset, type PresetGroup } from "@/lib/lab";
 import type { FantasyPicks, MatchDoc, PlayerRow, Summary } from "@/lib/types";
 
 const N = 5000;
@@ -167,9 +167,9 @@ export function useLab(doc: MatchDoc) {
   }, [busy, levers, pack, restored]); // eslint-disable-line react-hooks/exhaustive-deps
 
   const cur = res ?? base;
-  const labDoc = useMemo<MatchDoc | null>(() => (cur ? { ...doc, summary: cur, insights: [], fantasy: fantasy ? { ...fantasy, scenario: true } : undefined,
+  const labDoc = useMemo<MatchDoc | null>(() => (cur ? { ...doc, summary: cur, insights: [], fantasy: fantasy ? { ...fantasy, scenario: true } : levers.useSituation && doc.fantasy ? { ...doc.fantasy, prematch: true } : undefined,
                                                           generated_at: new Date().toISOString() } : null),
-                                            [cur, doc, fantasy]);
+                                            [cur, doc, fantasy, levers.useSituation]);
   const set = <K extends keyof Levers>(k: K, v: Levers[K]) => setLevers((l) => ({ ...l, [k]: v }));
   const ready = !!(pack && base && cur && labDoc);
   const presets = useMemo(() => (pack ? buildPresets(pack, base) : []), [pack, base]);
@@ -254,36 +254,45 @@ export function LabResult({ lab, movers = true }: { lab: Lab; movers?: boolean }
   );
 }
 
-/** Ready-made scenarios, grouped. Selecting one adds its parameters to what's set; selecting it again removes them. */
+/** Ready-made scenarios, grouped, each a switch: on adds its parameters to what's set, off takes them back off (the
+ *  rest stays). A preset stays on until switched off, even when the engine adjusts one of its values; another preset
+ *  in the same group that sets the same things replaces it. */
 export function LabPresets({ lab }: { lab: Lab }) {
   const [group, setGroup] = useState<PresetGroup>("Pitch");
-  const [last, setLast] = useState<string | null>(null);
+  const [chosen, setChosen] = useState<string[]>(() => lab.presets.filter((p) => lab.changed && presetOn(lab.levers, p)).map((p) => p.id));
+  useEffect(() => { if (!lab.changed) setChosen([]); }, [lab.changed]);      // reset or a cleared scenario
+  const byId = (id: string) => lab.presets.find((p) => p.id === id);
+  const toggle = (p: Preset) => {
+    const was = chosen.map(byId).filter((q): q is Preset => !!q);
+    const r = togglePreset(lab.levers, was, p);
+    lab.setLevers(r.levers);
+    setChosen(r.on.map((q) => q.id));
+    if (r.on.includes(p)) track("lab_preset", { preset: p.id.replace(/\d+$/, "") });
+  };
   const list = lab.presets.filter((p) => p.group === group);
-  const onNow = lab.presets.filter((p) => presetOn(lab.levers, p) && lab.changed);
+  const onNow = chosen.map(byId).filter((p): p is Preset => !!p);
   return (
     <div className="lever lab-presets">
       <h4 className="lab-sec">Presets</h4>
-      <p className="small muted" style={{ margin: 0 }}>Combine presets from different groups. Select one again to remove it.</p>
+      <p className="small muted" style={{ margin: 0 }}>Switch presets on and off, and combine them across groups.</p>
       <div className="lab-preset-groups" role="tablist" aria-label="Scenario groups">
-        {PRESET_GROUPS.map((g) => (
-          <button key={g} type="button" role="tab" aria-selected={g === group} className={g === group ? "on" : undefined} onClick={() => setGroup(g)}>{g}</button>
-        ))}
+        {PRESET_GROUPS.map((g) => {
+          const n = onNow.filter((p) => p.group === g).length;
+          return <button key={g} type="button" role="tab" aria-selected={g === group} className={g === group ? "on" : undefined} onClick={() => setGroup(g)}>{g}{n > 0 && <i className="lab-preset-n">{n}</i>}</button>;
+        })}
       </div>
       <div className="lab-preset-list">
         {list.map((p) => {
-          const on = presetOn(lab.levers, p) && lab.changed;
+          const on = chosen.includes(p.id);
           return (
-            <button key={p.id} type="button" className={`lab-preset${on ? " on" : ""}`} aria-pressed={on}
-                    onClick={() => {
-                      if (on) { lab.setLevers((l) => removePreset(l, p)); setLast(null); return; }
-                      lab.setLevers((l) => applyPreset(l, p)); setLast(p.id); track("lab_preset", { preset: p.id.replace(/\d+$/, "") });
-                    }}>
-              <b>{p.title}</b>{(on || last === p.id) && <span>{p.blurb}</span>}
+            <button key={p.id} type="button" role="switch" className={`lab-preset${on ? " on" : ""}`} aria-checked={on} onClick={() => toggle(p)}>
+              <span className="lab-preset-text"><b>{p.title}</b>{on && <span>{p.blurb}</span>}</span>
+              <span className="lab-switch" aria-hidden="true" />
             </button>
           );
         })}
       </div>
-      {onNow.length > 0 && <p className="small" style={{ margin: 0 }}><span className="muted">Selected:</span> {onNow.map((p) => p.title).join(" · ")}</p>}
+      {onNow.length > 0 && <p className="small" style={{ margin: 0 }}><span className="muted">On:</span> {onNow.map((p) => p.title).join(" · ")}</p>}
     </div>
   );
 }

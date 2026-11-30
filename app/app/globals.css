@@ -799,10 +799,18 @@ body:has(.cs-consent) .app-promo { display: none; }
 .lab-preset-groups button { font: 600 12px var(--cs-body, inherit); padding: 5px 10px; border-radius: 999px; border: 1px solid var(--cs-line); background: none; color: var(--cs-ink-2); cursor: pointer; }
 .lab-preset-groups button.on { background: var(--cs-steel); border-color: var(--cs-steel); color: var(--cs-paper); }
 .lab-preset-list { display: grid; gap: 6px; }
-.lab-preset { display: grid; gap: 3px; text-align: left; padding: 9px 12px; border-radius: var(--r-btn, 8px); border: 1px solid var(--cs-line); background: var(--cs-bg); color: var(--cs-ink); cursor: pointer; font: inherit; }
+.lab-preset { display: flex; align-items: center; justify-content: space-between; gap: 12px; text-align: left; padding: 9px 12px; border-radius: var(--r-btn, 8px); border: 1px solid var(--cs-line); background: var(--cs-bg); color: var(--cs-ink); cursor: pointer; font: inherit; }
 .lab-preset b { font-size: 14px; font-weight: 600; }
 .lab-preset span { font-size: 12.5px; line-height: 1.45; color: var(--cs-ink-2); }
 .lab-preset:hover { border-color: var(--cs-steel); }
+.lab-preset-text { display: grid; gap: 3px; }
+/* each preset is a switch (on / off) */
+.lab-switch { position: relative; flex: none; width: 34px; height: 20px; border-radius: 999px; background: var(--cs-line); transition: background .15s; }
+.lab-switch::after { content: ""; position: absolute; top: 2px; left: 2px; width: 16px; height: 16px; border-radius: 50%; background: var(--cs-bg);
+  box-shadow: 0 1px 2px rgba(0, 0, 0, .25); transition: transform .15s; }
+.lab-preset.on .lab-switch { background: var(--cs-steel); }
+.lab-preset.on .lab-switch::after { transform: translateX(14px); }
+.lab-preset-n { font-style: normal; font-size: 10px; margin-left: 6px; padding: 0 5px; border-radius: 999px; background: var(--cs-steel); color: var(--cs-paper); }
 .lab-preset.on { border-color: var(--cs-steel); box-shadow: inset 3px 0 0 var(--cs-steel); }
 .lab-saved { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 .lab-saved-item { display: inline-flex; align-items: center; gap: 4px; }

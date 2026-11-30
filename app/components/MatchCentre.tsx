@@ -495,6 +495,7 @@ function Fantasy({ doc }: { doc: MatchDoc }) {
   const split = doc.match.teams.map((t, k) => `${f.single.players.filter((p) => f.players[p].team === k).length} ${t.short}`).join(" · ");
   return (
     <div className="grid">
+      {f.prematch && <p className="small muted" style={{ margin: 0 }}>Fantasy teams are picked before the first ball, so a scenario that starts with the match under way doesn&apos;t change them. These are the pre-match picks.</p>}
       <div className="card">
         <div className="card-head"><h3>Small league team<Info k="fantasy-small" /></h3><span className="small muted">{split}</span></div>
         <FantasyCard doc={doc} t={f.single} />
