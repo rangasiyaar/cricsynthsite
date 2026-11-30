@@ -1,0 +1,112 @@
+{
+  "id": "bar-v-ker-t20-nagpur-2026-12-02",
+  "title": "Baroda v Kerala",
+  "date": "2026-12-02",
+  "start_time": "09:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 117th Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha C.A. Ground, Nagpur",
+  "venue_search": "vidarbha c.a. ground",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Baroda",
+      "short": "BAR",
+      "players": [
+        "Jitesh Sharma",
+        "Deepak Hooda",
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Parikshit Patidar",
+        "Amit Passi",
+        "Bhanu Pania",
+        "Safvan Patel",
+        "Raj Limbani",
+        "Dhruv Patel",
+        "Chintal Gandhi"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Jitesh Sharma",
+      "squad": [
+        "Jitesh Sharma",
+        "Deepak Hooda",
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Parikshit Patidar",
+        "Amit Passi",
+        "Bhanu Pania",
+        "Safvan Patel",
+        "Raj Limbani",
+        "Dhruv Patel",
+        "Chintal Gandhi"
+      ]
+    },
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Sanju Samson",
+        "Mohammed Azharuddeen",
+        "Vishnu Vinod",
+        "Rohan  Kunnummal",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Sharafuddeen",
+        "Abdul Basith",
+        "KM Asif",
+        "MD Nidheesh",
+        "Vaisakh Chandran"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Sanju Samson",
+      "squad": [
+        "Sanju Samson",
+        "Mohammed Azharuddeen",
+        "Vishnu Vinod",
+        "Rohan  Kunnummal",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Sharafuddeen",
+        "Abdul Basith",
+        "KM Asif",
+        "MD Nidheesh",
+        "Vaisakh Chandran"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41988,
+    "url": "https://khelnow.com/live-cricket-score/baroda-vs-kerala-syed-mushtaq-ali-trophy-elite-2nd-december-2026-41988",
+    "auto": true,
+    "xis": false
+  }
+}

@@ -1,0 +1,380 @@
+{
+ "id": "aus-v-eng-t20i-sydney-2026-11-29",
+ "innings": [
+  {
+   "team": "England",
+   "runs": 181,
+   "wickets": 7,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Phil Salt",
+     "dismissal": "c J Edwards b SH Johnson",
+     "runs": 7,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aneurin Donald",
+     "dismissal": "c J Davies b RP Meredith",
+     "runs": 7,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Harry Brook",
+     "dismissal": "c TH David b SH Johnson",
+     "runs": 9,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Tom Banton",
+     "dismissal": "c M Marsh b RP Meredith",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jordan Cox",
+     "dismissal": "c J Fraser-McGurk b N Chaudhary",
+     "runs": 23,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "James Coles",
+     "dismissal": "c J Fraser-McGurk b A Zampa",
+     "runs": 33,
+     "balls": 29,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Sam Curran",
+     "dismissal": "not out",
+     "runs": 50,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 4
+    },
+    {
+     "name": "Liam Dawson",
+     "dismissal": "c L  Shaw b J Edwards",
+     "runs": 23,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Jamie Overton",
+     "dismissal": "not out",
+     "runs": 20,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Joel Davies",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Spencer Johnson",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 2,
+     "no_balls": 2,
+     "wides": 0
+    },
+    {
+     "name": "Riley Meredith",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Adam Zampa",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jack Edwards",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Phil Salt",
+     "score": 7,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Aneurin Donald",
+     "score": 15,
+     "over": "2.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Harry Brook",
+     "score": 28,
+     "over": "3.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Tom Banton",
+     "score": 32,
+     "over": "4.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Jordan Cox",
+     "score": 76,
+     "over": "10.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "James Coles",
+     "score": 93,
+     "over": "13.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Liam Dawson",
+     "score": 130,
+     "over": "16.4"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 3,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 47
+  },
+  {
+   "team": "Australia",
+   "runs": 174,
+   "wickets": 7,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Mitchell Marsh",
+     "dismissal": "c J Cox b H T Crocombe",
+     "runs": 119,
+     "balls": 57,
+     "fours": 9,
+     "sixes": 9
+    },
+    {
+     "name": "Jake Fraser-McGurk",
+     "dismissal": "c J Cox b H T Crocombe",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sam Harper",
+     "dismissal": "st J Cox b A Rashid",
+     "runs": 18,
+     "balls": 16,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "dismissal": "c S Curran b J Overton",
+     "runs": 12,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Tim David",
+     "dismissal": "c J Cox b L Dawson",
+     "runs": 12,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Lachlan Shaw",
+     "dismissal": "c J Overton b S Curran",
+     "runs": 6,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jack Edwards",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Joel Davies",
+     "dismissal": "lbw b H T Crocombe",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Adam Zampa",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "James Coles",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Henry Thomas Crocombe",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Sam Curran",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Liam Dawson",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Adil Rashid",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jamie Overton",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jake Fraser-McGurk",
+     "score": 15,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sam Harper",
+     "score": 67,
+     "over": "6.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Nikhil Chaudhary",
+     "score": 82,
+     "over": "9.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Tim David",
+     "score": 111,
+     "over": "12.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Lachlan Shaw",
+     "score": 150,
+     "over": "17.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Mitchell Marsh",
+     "score": 173,
+     "over": "19.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Joel Davies",
+     "score": 173,
+     "over": "19.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 1,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}

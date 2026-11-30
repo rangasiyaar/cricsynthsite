@@ -1,0 +1,112 @@
+{
+  "id": "sa-v-ban-odi-east-london-2026-12-01",
+  "title": "South Africa v Bangladesh",
+  "date": "2026-12-01",
+  "start_time": "17:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Bangladesh tour of South Africa · 1st Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Buffalo Park, East London",
+  "venue_search": "buffalo park",
+  "city": "East London",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "South Africa",
+      "short": "SA",
+      "players": [
+        "Aiden Markram",
+        "Marques Ackerman",
+        "Zubayr Hamza",
+        "Tony de Zorzi",
+        "Matthew Breetzke",
+        "Ryan Rickelton",
+        "Wiaan Mulder",
+        "Marco Jansen",
+        "Simon Harmer",
+        "Kagiso Rabada",
+        "Anrich Nortje"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Aiden Markram",
+      "squad": [
+        "Aiden Markram",
+        "Marques Ackerman",
+        "Zubayr Hamza",
+        "Tony de Zorzi",
+        "Matthew Breetzke",
+        "Ryan Rickelton",
+        "Wiaan Mulder",
+        "Marco Jansen",
+        "Simon Harmer",
+        "Kagiso Rabada",
+        "Anrich Nortje"
+      ]
+    },
+    {
+      "name": "Bangladesh",
+      "short": "BAN",
+      "players": [
+        "Tanzid Hasan Tamim",
+        "Mahfijul Islam",
+        "Najmul Hossain Shanto",
+        "Towhid Hridoy",
+        "Jaker Ali Anik",
+        "Litton Das",
+        "Khaled Ahmed",
+        "Mominul Haque",
+        "Ebadot Hossain",
+        "Shoriful Islam",
+        "Taskin Ahmed"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Najmul Hossain Shanto",
+      "squad": [
+        "Tanzid Hasan Tamim",
+        "Mahfijul Islam",
+        "Najmul Hossain Shanto",
+        "Towhid Hridoy",
+        "Jaker Ali Anik",
+        "Litton Das",
+        "Khaled Ahmed",
+        "Mominul Haque",
+        "Ebadot Hossain",
+        "Shoriful Islam",
+        "Taskin Ahmed"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41713,
+    "url": "https://khelnow.com/live-cricket-score/south-africa-vs-bangladesh-bangladesh-tour-of-south-africa-1st-december-2026-41713",
+    "auto": true,
+    "xis": false
+  }
+}

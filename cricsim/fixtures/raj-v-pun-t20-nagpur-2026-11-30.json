@@ -1,0 +1,113 @@
+{
+  "id": "raj-v-pun-t20-nagpur-2026-11-30",
+  "title": "Rajasthan v Punjab",
+  "date": "2026-11-30",
+  "start_time": "09:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 113th Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha C.A. Ground, Nagpur",
+  "venue_search": "vidarbha c.a. ground",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Rajasthan won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Abhijeet Tomar",
+        "Ramnivas Golada",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Kunal Singh Rathore",
+        "Mukul Choudhary",
+        "Deepak Chahar",
+        "Manav Suthar",
+        "Kukna Ajay Singh",
+        "Nilesh Tank",
+        "Arafat Khan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Deepak Chahar",
+      "squad": [
+        "Kunal Singh Rathore",
+        "Mukul Choudhary",
+        "Kartik Sharma",
+        "Abhijeet Tomar",
+        "Rohan Rajbar",
+        "Manav Suthar",
+        "Mahipal Lomror",
+        "Rahul Chahar",
+        "Deepak Chahar",
+        "Arafat Khan",
+        "Nilesh Tank"
+      ]
+    },
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Prabhsimran Singh",
+        "Naman Dhir",
+        "Uday Saharan",
+        "Salil Arora",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Abhishek Sharma",
+        "Harpreet Brar",
+        "Krish Bhagat",
+        "Sukhdeep Singh Bajwa",
+        "Umesh Yadav"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Abhishek Sharma",
+      "squad": [
+        "Vihaan Malhotra",
+        "Anmolpreet Singh",
+        "Naman Dhir",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Salil Arora",
+        "Krish Bhagat",
+        "Sukhdeep Singh Bajwa",
+        "Emanjot Singh Chahal",
+        "Jasan Jindal",
+        "Harpreet Brar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41965,
+    "url": "https://khelnow.com/live-cricket-score/rajasthan-vs-punjab-syed-mushtaq-ali-trophy-elite-30th-november-2026-41965",
+    "auto": true,
+    "xis": true
+  },
+  "batting_first": 1
+}

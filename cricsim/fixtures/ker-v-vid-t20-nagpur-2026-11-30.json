@@ -1,0 +1,113 @@
+{
+  "id": "ker-v-vid-t20-nagpur-2026-11-30",
+  "title": "Kerala v Vidarbha",
+  "date": "2026-11-30",
+  "start_time": "11:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 114th Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+  "venue_search": "vidarbha cricket association stadium, jamtha",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Kerala won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Rohan  Kunnummal",
+        "Mohammed Azharuddeen",
+        "Vishnu Vinod",
+        "Sanju Samson",
+        "Abdul Basith",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Vaisakh Chandran",
+        "KM Asif",
+        "MD Nidheesh",
+        "Nedumankuzhy Basil"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sanju Samson",
+      "squad": [
+        "Sanju Samson",
+        "Mohammed Azharuddeen",
+        "Vishnu Vinod",
+        "Rohan  Kunnummal",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Sharafuddeen",
+        "Abdul Basith",
+        "KM Asif",
+        "MD Nidheesh",
+        "Vaisakh Chandran"
+      ]
+    },
+    {
+      "name": "Vidarbha",
+      "short": "VID",
+      "players": [
+        "Atharva Taide",
+        "Danish Malewar",
+        "Shubham Dubey",
+        "Ravikumar Samarth",
+        "Vedant Jajoo",
+        "Varun Bisht",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Nachiket Bhute",
+        "Saurabh Dubey",
+        "Harsh Dubey"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Atharva Taide",
+      "squad": [
+        "Atharva Taide",
+        "Danish Malewar",
+        "Aman Mokhade",
+        "Yash Rathod",
+        "Varun Bisht",
+        "Yash Kadam",
+        "Vedant Jajoo",
+        "Darshan Nalkande",
+        "Parth Rekhade",
+        "Nachiket Bhute",
+        "Praful Hinge"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41966,
+    "url": "https://khelnow.com/live-cricket-score/kerala-vs-vidarbha-syed-mushtaq-ali-trophy-elite-30th-november-2026-41966",
+    "auto": true,
+    "xis": true
+  },
+  "batting_first": 1
+}

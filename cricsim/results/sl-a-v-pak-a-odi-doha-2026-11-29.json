@@ -1,0 +1,445 @@
+{
+ "id": "sl-a-v-pak-a-odi-doha-2026-11-29",
+ "innings": [
+  {
+   "team": "Pakistan A",
+   "runs": 216,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Shamyl Hussain",
+     "dismissal": "c J Liyanage b G Sanketh",
+     "runs": 40,
+     "balls": 43,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Maaz Sadaqat",
+     "dismissal": "c W Sahan b R Fernando",
+     "runs": 5,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Shahzaib Khan",
+     "dismissal": "lbw b R Fernando",
+     "runs": 60,
+     "balls": 91,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Hasan Nawaz",
+     "dismissal": "c V Viyaskanth b W Sahan",
+     "runs": 9,
+     "balls": 26,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abdul Samad",
+     "dismissal": "c V Viyaskanth b N Dananjaya",
+     "runs": 33,
+     "balls": 43,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Farhan Yousaf",
+     "dismissal": "c V Viyaskanth b R Fernando",
+     "runs": 7,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rohail Nazir",
+     "dismissal": "c J Liyanage b G Sanketh",
+     "runs": 37,
+     "balls": 43,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Mohammad Imran Randhawa",
+     "dismissal": "lbw b G Sanketh",
+     "runs": 2,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ahmed Daniyal",
+     "dismissal": "c N Madushka b W Sahan",
+     "runs": 2,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sufyan Moqim",
+     "dismissal": "not out",
+     "runs": 16,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Ali Raza",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Janith Liyanage",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Lahiru Samarakoon",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ravindu Fernando",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 26,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nipun Dananjaya",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Garuka Sanketh",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Wanuja Sahan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vijayakanth Viyaskanth",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Maaz Sadaqat",
+     "score": 13,
+     "over": "2.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Shamyl Hussain",
+     "score": 61,
+     "over": "13.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Hasan Nawaz",
+     "score": 92,
+     "over": "20.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Abdul Samad",
+     "score": 144,
+     "over": "32.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Farhan Yousaf",
+     "score": 156,
+     "over": "36.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shahzaib Khan",
+     "score": 157,
+     "over": "36.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Mohammad Imran Randhawa",
+     "score": 164,
+     "over": "39.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Ahmed Daniyal",
+     "score": 167,
+     "over": "40.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Rohail Nazir",
+     "score": 213,
+     "over": "48.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 2,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 52
+  },
+  {
+   "team": "Sri Lanka A",
+   "runs": 220,
+   "wickets": 9,
+   "overs": "41.3",
+   "batting": [
+    {
+     "name": "Lasith Croospulle",
+     "dismissal": "c R Nazir b A Raza",
+     "runs": 26,
+     "balls": 31,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Sineth Jayawardena",
+     "dismissal": "c R Nazir b H Nawaz",
+     "runs": 20,
+     "balls": 13,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Nishan Madushka",
+     "dismissal": "c R Nazir b A Daniyal",
+     "runs": 87,
+     "balls": 95,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Pavan Rathnayake",
+     "dismissal": "b Sufyan Moqim",
+     "runs": 30,
+     "balls": 39,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nipun Dananjaya",
+     "dismissal": "c M Sadaqat b Sufyan Moqim",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Janith Liyanage",
+     "dismissal": "c H Nawaz b M Sadaqat",
+     "runs": 11,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Ravindu Fernando",
+     "dismissal": "c R Nazir b A Raza",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vijayakanth Viyaskanth",
+     "dismissal": "runout (A Samad)",
+     "runs": 13,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Wanuja Sahan",
+     "dismissal": "c R Nazir b A Raza",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lahiru Samarakoon",
+     "dismissal": "not out",
+     "runs": 15,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Garuka Sanketh",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ali Raza",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 58,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Mohammad Imran Randhawa",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Hasan Nawaz",
+     "overs": "4.3",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Maaz Sadaqat",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sufyan Moqim",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 55,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ahmed Daniyal",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sineth Jayawardena",
+     "score": 38,
+     "over": "4.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Lasith Croospulle",
+     "score": 60,
+     "over": "9.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Pavan Rathnayake",
+     "score": 140,
+     "over": "23.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nipun Dananjaya",
+     "score": 140,
+     "over": "23.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Janith Liyanage",
+     "score": 168,
+     "over": "27.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ravindu Fernando",
+     "score": 176,
+     "over": "30.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Nishan Madushka",
+     "score": 198,
+     "over": "35.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Vijayakanth Viyaskanth",
+     "score": 198,
+     "over": "36.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Wanuja Sahan",
+     "score": 198,
+     "over": "36.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}

@@ -12,7 +12,7 @@
   "city": "Adelaide",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Adelaide Strikers Women won the toss and bat first.",
   "teams": [
     {
       "name": "Adelaide Strikers Women",
@@ -63,25 +63,25 @@
       "short": "HH-W",
       "players": [
         "Lizelle Lee",
-        "Kate Pelle",
+        "Ella Hayward",
         "Rachel Trenaman",
         "Nicola Carey",
-        "Heather Graham",
         "Maddy Green",
         "Chinelle Henry",
         "Hayley Silver holmes",
         "Molly Strano",
         "Lauren Smith",
+        "Isabella Malgioglio",
         "Linsey Smith"
       ],
       "roles": [
         "WK",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
+        "BOWL",
         "BAT",
         "AR",
+        "BAT",
+        "AR",
+        "BOWL",
         "BOWL",
         "BOWL",
         "BOWL",
@@ -107,6 +107,7 @@
     "kn": 40340,
     "url": "https://khelnow.com/live-cricket-score/adelaide-strikers-women-vs-hobart-hurricanes-women-women's-big-bash-league-29th-november-2026-40340",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
