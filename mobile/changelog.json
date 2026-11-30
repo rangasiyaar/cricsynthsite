@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.3.36",
+  "date": "2026-11-30",
+  "notes": [
+   "New Pro tab previews: the top of the screen stays clear and fades out, with the unlock button right below"
+  ]
+ },
+ {
   "version": "0.3.35",
   "date": "2026-11-27",
   "notes": [
