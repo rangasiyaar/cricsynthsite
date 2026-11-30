@@ -1,0 +1,112 @@
+{
+  "id": "dc-v-mie-t20-dubai-2026-12-02",
+  "title": "Dubai Capitals v MI Emirates",
+  "date": "2026-12-02",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 16th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Dubai International Cricket Stadium, Dubai",
+  "venue_search": "dubai international cricket stadium",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Dubai Capitals",
+      "short": "DC",
+      "players": [
+        "Faf du Plessis",
+        "Masood Gurbaz",
+        "Marcus Stoinis",
+        "Rovman Powell",
+        "Sam Billings",
+        "Karim Janat",
+        "Hassan Khan",
+        "Noor Ahmad",
+        "Muhammad Arfan",
+        "Dushmantha Chameera",
+        "Tymal Mills"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sam Billings",
+      "squad": [
+        "Faf du Plessis",
+        "Masood Gurbaz",
+        "Marcus Stoinis",
+        "Rovman Powell",
+        "Sam Billings",
+        "Karim Janat",
+        "Hassan Khan",
+        "Noor Ahmad",
+        "Muhammad Arfan",
+        "Dushmantha Chameera",
+        "Tymal Mills"
+      ]
+    },
+    {
+      "name": "MI Emirates",
+      "short": "MIE",
+      "players": [
+        "Kusal Perera",
+        "Sherfane Rutherford",
+        "Muhammad Waseem",
+        "Kyle Mayers",
+        "Tajinder Singh",
+        "Rashid Khan",
+        "Kieron Pollard",
+        "Chris Jordan",
+        "Allah Mohammad Ghazanfar",
+        "Fazalhaq Farooqi",
+        "Zahoor Khan"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kieron Pollard",
+      "squad": [
+        "Kusal Perera",
+        "Sherfane Rutherford",
+        "Muhammad Waseem",
+        "Kyle Mayers",
+        "Tajinder Singh",
+        "Rashid Khan",
+        "Kieron Pollard",
+        "Chris Jordan",
+        "Allah Mohammad Ghazanfar",
+        "Fazalhaq Farooqi",
+        "Zahoor Khan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41734,
+    "url": "https://khelnow.com/live-cricket-score/dubai-capitals-vs-mi-emirates-international-league-t20-2nd-december-2026-41734",
+    "auto": true,
+    "xis": false
+  }
+}
