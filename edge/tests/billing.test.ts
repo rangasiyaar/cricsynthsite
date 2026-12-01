@@ -303,7 +303,7 @@ test("first charge failed: the first-payment email, logged as a first charge", a
   assert.equal((day.events as B.Rec[]).at(-1)!.step, "first charge");
 });
 
-test("cron: free-day reminder once, unfinished-checkout email once, a month's pause restarts", async () => {
+test("cron: no free-day reminder, unfinished-checkout email once, a month's pause restarts", async () => {
   const w = world(), sent: [string, B.Notice][] = [];
   w.deps.notify = async (u, n) => { sent.push([u, n]); };
   const docs = () => [...w.docs.entries()].filter(([p]) => p.endsWith("/billing/pro")).map(([p, d]) => ({ ...d, uid: p.split("/")[1] }));
@@ -312,10 +312,8 @@ test("cron: free-day reminder once, unfinished-checkout email once, a month's pa
   const s = w.subs.get(r.subscription_id);
   Object.assign(s, { status: "authenticated", start_at: S0 + 5 * 3600 }); await hook(w, s);
   sent.length = 0;
-  assert.deepEqual(await B.billingCron(w.deps, docs()), ["u1: free day ending"]);
-  assert.deepEqual(await B.billingCron(w.deps, docs()), []);
-  assert.equal(sent[0][1].kind, "trialEnding");
-  assert.equal((sent[0][1] as any).chargeAt.getTime(), (S0 + 5 * 3600) * 1000);
+  assert.deepEqual(await B.billingCron(w.deps, docs()), []);                 // the free-day reminder is switched off
+  assert.equal(sent.length, 0);
   // someone else started a checkout and left: nothing for 2 hours, then one email
   await B.checkout(w.deps, { uid: "u2", email: "b@example.com" }, { billing: "yearly" });
   w.tick(3600);

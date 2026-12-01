@@ -193,22 +193,6 @@ export function proPaused(d: { name?: string | null; until: Date | null; resumeO
   };
 }
 
-/** A few hours before the free day ends and the first charge is taken. */
-export function trialEnding(d: { name?: string | null; billing: "monthly" | "yearly"; amount: number; chargeAt: Date }): Email {
-  const per = d.billing === "monthly" ? "month" : "year";
-  const rows: [string, string][] = [["Free day ends", dayTime(d.chargeAt)], ["First charge", `${rupees(d.amount)}, then every ${per}`],
-    ["Cancel", "Any time before then, in one tap, and you won't be charged"]];
-  return {
-    subject: `Your free day of CricSynthesis Pro ends ${d.chargeAt.toLocaleDateString("en-IN", { timeZone: "Asia/Kolkata", day: "numeric", month: "short" })}`,
-    html: layout(p(`Hi ${esc(firstName(d.name))},`) + p(`A quick reminder that your free day of CricSynthesis Pro ends soon.`) + facts(rows) +
-      p(`Keeping Pro? Nothing to do. Your UPI app or bank may also send a notice before the payment.`),
-      { eyebrow: "CricSynthesis Pro", heading: "Your free day ends soon.", title: "CricSynthesis Pro free day", reason: PRO_REASON,
-        cta: "Manage your plan", ctaUrl: `${SITE}/account/#subscription` }),
-    text: `Hi ${firstName(d.name)},\n\nA quick reminder that your free day of CricSynthesis Pro ends soon.\n\n${rows.map(([k, v]) => `${k}: ${v}`).join("\n")}\n\n` +
-      `Keeping Pro? Nothing to do. Manage or cancel: ${SITE}/account/#subscription${sign}`,
-  };
-}
-
 /** Started a checkout and didn't finish it. */
 export function checkoutHelp(d: { name?: string | null; billing: "monthly" | "yearly" }): Email {
   const url = `${SITE}/checkout/?plan=${d.billing}`;

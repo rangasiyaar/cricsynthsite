@@ -12,8 +12,8 @@
 //   POST /billing/attempt  {kind, where, …}              → the checkout page reports a failed payment, an error before
 //                                                          the payment window or a closed window (for the console)
 //   POST /billing/webhook                                → Razorpay events (signed with RAZORPAY_WEBHOOK_SECRET)
-// billingCron (the Worker's scheduled run, every 3 hours): the free-day-ending reminder, the "having trouble paying?"
-// email after an unfinished checkout, and restarting plans paused for a month.
+// billingCron (the Worker's scheduled run, every 3 hours): the "having trouble paying?" email after an unfinished checkout,
+// and restarting plans paused for a month. (There is no free-day-ending reminder: switched off for good, 1 Dec 2026.)
 //
 // The result lives in Firestore users/{uid}/billing/pro, written only here; the website and app read it (rules allow
 // the owner to read) and treat Pro as on while proUntil is in the future. Missed renewals get 3 days' grace.
@@ -45,7 +45,6 @@ export type Notice =
   | { kind: "failed"; billing: Billing; amount: number; graceUntil: Date; first?: boolean }
   | { kind: "paused"; until: Date | null }                                  // autopay paused in the UPI app or bank
   | { kind: "pausedByYou"; until: Date | null; resumeOn: Date }             // the account's own "pause for a month"
-  | { kind: "trialEnding"; billing: Billing; amount: number; chargeAt: Date }
   | { kind: "checkoutHelp"; billing: Billing };
 
 export interface Deps {
@@ -269,7 +268,6 @@ export async function resume(deps: Deps, uid: string) {
   return publicView(await save(deps, uid, sub, { pausedByUs: false, resumeOn: null }), deps.now());
 }
 
-export const REMIND_BEFORE_MS = 8 * 3600_000;        // free day ending: sent in the last 8 hours (the cron runs every 3)
 const HELP_AFTER_MS = 2 * 3600_000, HELP_UNTIL_MS = 48 * 3600_000;
 const CRON_MAX = 15;                                   // emails or Razorpay calls per run (the free plan allows 50 subrequests)
 /** The scheduled jobs over every account's billing doc (users/{uid}/billing/pro, with `uid`). Each email goes once
@@ -285,14 +283,6 @@ export async function billingCron(deps: Deps, docs: (Rec & { uid: string })[]) {
       // a month's pause is up: restart it
       if (d.status === "paused" && d.pausedByUs === true && ms(d.resumeOn) <= now) {
         await resume(deps, uid); done.push(`${uid}: resumed`); continue;
-      }
-      // the free day ends within 8 hours and the plan is still on
-      const trialEnd = ms(d.trialEnd);
-      if (d.status === "trial" && d.cancelAtEnd !== true && Number.isFinite(trialEnd) && trialEnd > now
-          && trialEnd - now <= REMIND_BEFORE_MS && d.mailTrialEnding !== subId) {
-        await deps.store.set(docPath(uid), { mailTrialEnding: subId });
-        if (deps.notify) await deps.notify(uid, { kind: "trialEnding", billing, amount: PRICE[billing] / 100, chargeAt: new Date(trialEnd) });
-        done.push(`${uid}: free day ending`); continue;
       }
       // started a checkout 2 to 48 hours ago and never finished it
       const started = ms(d.updated);

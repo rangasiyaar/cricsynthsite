@@ -260,7 +260,6 @@ function billingNotify(env: Env) {
       case "failed": return E.paymentFailed({ name, ...n });
       case "paused": return E.autopayPaused({ name, ...n });
       case "pausedByYou": return E.proPaused({ name, ...n });
-      case "trialEnding": return E.trialEnding({ name, ...n });
       case "checkoutHelp": return E.checkoutHelp({ name, ...n });
     }
   }, undefined, n.kind === "checkoutHelp" ? "notifyBilling" : undefined);
