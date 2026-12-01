@@ -12,8 +12,12 @@ const g = new Google(env.GOOGLE_SA);
 const now = Date.now(), from = now - days * 86400_000;
 const t = (v: unknown) => (v == null ? NaN : typeof v === "number" ? v : Date.parse(String(v)));
 const fmt = (ms: number) => new Date(ms + 5.5 * 3600_000).toISOString().slice(0, 16).replace("T", " ") + " IST";
-const rows = (await g.group("billing"))
-  .filter((d) => d._id === "pro" && d.mailTrialEnding && d._path.startsWith("users/"))
+const docs = (await g.group("billing")).filter((d) => d._id === "pro" && d._path.startsWith("users/"));
+// every free day that ended in the window, reminded or not (a free day cancelled early gets no reminder, by design)
+const ended = docs.map((d) => ({ uid: d._path.split("/")[1], d, end: t(d.trialEnd) }))
+  .filter((r) => Number.isFinite(r.end) && r.end >= from && r.end - 8 * 3600_000 <= now).sort((a, b) => a.end - b.end);
+const rows = docs
+  .filter((d) => d.mailTrialEnding)
   .map((d) => ({ uid: d._path.split("/")[1], d, end: t(d.trialEnd) }))
   .filter((r) => Number.isFinite(r.end) && r.end - 8 * 3600_000 <= now && r.end >= from)
   .sort((a, b) => a.end - b.end);
@@ -24,3 +28,12 @@ console.log("|---|---|---|---|---|---|");
 rows.forEach((r, i) => {
   console.log(`| ${i + 1} | ${r.uid.slice(0, 6)}… | ${r.d.billing ?? "monthly"} | ${fmt(r.end)} | ${r.d.status ?? "?"} | ${r.d.mailTrialEnding === r.d.subscriptionId ? "yes" : "no, a newer one since"} |`);
 });
+
+console.log("");
+console.log(`Free days ending in the same window: ${ended.length} (with a trialEnd on record; ${docs.length} billing records in all)`);
+console.log("| # | Account | Free day ends | Status now | Cancelled early | Reminder recorded |");
+console.log("|---|---|---|---|---|---|");
+ended.forEach((r, i) => console.log(`| ${i + 1} | ${r.uid.slice(0, 6)}… | ${fmt(r.end)} | ${r.d.status ?? "?"} | ${r.d.cancelAtEnd === true || r.d.status === "cancelled" ? "yes" : "no"} | ${r.d.mailTrialEnding ? "yes" : "no"} |`));
+const recent = docs.filter((d) => Number.isFinite(t(d.trialEnd))).map((d) => t(d.trialEnd)).sort((a, b) => b - a)[0];
+console.log("");
+console.log(`Latest free-day end on record: ${Number.isFinite(recent) ? fmt(recent) : "none"} · records with a reminder ever: ${docs.filter((d) => d.mailTrialEnding).length}`);
