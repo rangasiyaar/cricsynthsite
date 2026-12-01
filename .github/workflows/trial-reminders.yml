@@ -1,0 +1,26 @@
+name: List free-day reminders
+
+# Read-only: the "your free day ends tonight" reminders of the last N days, by short account id, no names or emails
+# (master/scripts/trial-reminders.ts).
+on:
+  workflow_dispatch:
+    inputs:
+      days: { description: "How many days back", default: "3", required: false }
+
+permissions:
+  contents: read
+
+jobs:
+  list:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: List
+        working-directory: master
+        env:
+          GOOGLE_SA: ${{ secrets.FIRESTORE_SA_KEY }}
+          DAYS: ${{ inputs.days }}
+        run: node --experimental-strip-types --no-warnings scripts/trial-reminders.ts | tee -a "$GITHUB_STEP_SUMMARY"
