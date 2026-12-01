@@ -1,0 +1,112 @@
+{
+  "id": "ps-w-v-bh-w-t20-perth-2026-12-03",
+  "title": "Perth Scorchers Women v Brisbane Heat Women",
+  "date": "2026-12-03",
+  "start_time": "13:40",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Women's Big Bash League · Challenger",
+  "comp_key": "women-s-big-bash-league",
+  "venue": "W.A.C.A. Ground, Perth",
+  "venue_search": "w.a.c.a. ground",
+  "city": "Perth",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Perth Scorchers Women",
+      "short": "PS-W",
+      "players": [
+        "Beth Mooney",
+        "Ines Mckeon",
+        "Sophie Devine",
+        "Freya Kemp",
+        "Mikayla Hinkley",
+        "Chloe Piparo",
+        "Chloe Ainsworth",
+        "Alana King",
+        "Taneale Peschel",
+        "Ruby Strange",
+        "Lilly Mills"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Beth Mooney",
+      "squad": [
+        "Beth Mooney",
+        "Ines Mckeon",
+        "Sophie Devine",
+        "Freya Kemp",
+        "Mikayla Hinkley",
+        "Chloe Piparo",
+        "Chloe Ainsworth",
+        "Alana King",
+        "Taneale Peschel",
+        "Ruby Strange",
+        "Lilly Mills"
+      ]
+    },
+    {
+      "name": "Brisbane Heat Women",
+      "short": "BH-W",
+      "players": [
+        "Grace Harris",
+        "Charli Knott",
+        "Georgia Redmayne",
+        "Orla Prendergast",
+        "Lucy Hamilton",
+        "Annie O'Neil",
+        "Sianna Ginger",
+        "Lucinda Bourke",
+        "Lily Bassingthwaighte",
+        "Sarah Glenn",
+        "Ayaka Kato-Stafford"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Georgia Redmayne",
+      "squad": [
+        "Grace Harris",
+        "Charli Knott",
+        "Georgia Redmayne",
+        "Orla Prendergast",
+        "Lucy Hamilton",
+        "Annie O'Neil",
+        "Sianna Ginger",
+        "Lucinda Bourke",
+        "Lily Bassingthwaighte",
+        "Sarah Glenn",
+        "Ayaka Kato-Stafford"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40342,
+    "url": "https://khelnow.com/live-cricket-score/perth-scorchers-women-vs-tba-women's-big-bash-league-3rd-december-2026-40342",
+    "auto": true,
+    "xis": false
+  }
+}
