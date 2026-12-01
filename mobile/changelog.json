@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.39",
+  "date": "2026-12-01",
+  "notes": [
+   "MatchSynth Lab presets are now switches: tap to turn each one on or off",
+   "Match scripts (formerly Situations) are pre-match inputs: every tab, fantasy teams included, follows the script",
+   "New unlock offer on Pro tabs"
+  ]
+ },
+ {
   "version": "0.3.38",
   "date": "2026-11-30",
   "notes": [
