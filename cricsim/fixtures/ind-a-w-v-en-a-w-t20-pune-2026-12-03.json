@@ -1,0 +1,112 @@
+{
+  "id": "ind-a-w-v-en-a-w-t20-pune-2026-12-03",
+  "title": "India A Women v England A Women",
+  "date": "2026-12-03",
+  "start_time": "18:00",
+  "format": "T20",
+  "gender": "female",
+  "competition": "England A Women tour of India · 2nd Match",
+  "comp_key": "england-a-women-tour-of-india",
+  "venue": "Maharashtra Cricket Association Stadium, Pune",
+  "venue_search": "maharashtra cricket association stadium",
+  "city": "Pune",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "India A Women",
+      "short": "IND-A-W",
+      "players": [
+        "Vrinda Dinesh",
+        "Tanisha Singh",
+        "Anushka Sharma",
+        "Nikki Prasad",
+        "Gunalan Kamalini",
+        "Amanjot Kaur",
+        "Prema Rawat",
+        "Shreyanka Patil",
+        "Kashvee Gautam",
+        "Saima Thakor",
+        "Vaishnavi Sharma"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Anushka Sharma",
+      "squad": [
+        "Vrinda Dinesh",
+        "Tanisha Singh",
+        "Anushka Sharma",
+        "Nikki Prasad",
+        "Gunalan Kamalini",
+        "Amanjot Kaur",
+        "Prema Rawat",
+        "Shreyanka Patil",
+        "Kashvee Gautam",
+        "Saima Thakor",
+        "Vaishnavi Sharma"
+      ]
+    },
+    {
+      "name": "England A Women",
+      "short": "EN-A-W",
+      "players": [
+        "Kira Chathli",
+        "Tilly Corteen-Coleman",
+        "Lauren Filer",
+        "Bess Heath",
+        "Niamh Holland",
+        "Emma Jones",
+        "Ryana Macdonald-Gay",
+        "Charis Pavely",
+        "Grace Potts",
+        "Grace Thompson",
+        "Mady Villiers"
+      ],
+      "roles": [
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR"
+      ],
+      "captain": "Ryana Macdonald-Gay",
+      "squad": [
+        "Kira Chathli",
+        "Tilly Corteen-Coleman",
+        "Lauren Filer",
+        "Bess Heath",
+        "Niamh Holland",
+        "Emma Jones",
+        "Ryana Macdonald-Gay",
+        "Charis Pavely",
+        "Grace Potts",
+        "Grace Thompson",
+        "Mady Villiers"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41428,
+    "url": "https://khelnow.com/live-cricket-score/india-a-women-vs-england-a-women-england-a-women-tour-of-india-3rd-december-2026-41428",
+    "auto": true,
+    "xis": false
+  }
+}
