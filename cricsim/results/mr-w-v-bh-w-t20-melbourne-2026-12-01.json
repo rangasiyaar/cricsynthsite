@@ -1,0 +1,415 @@
+{
+ "id": "mr-w-v-bh-w-t20-melbourne-2026-12-01",
+ "innings": [
+  {
+   "team": "Melbourne Renegades Women",
+   "runs": 133,
+   "wickets": 10,
+   "overs": "19.4",
+   "batting": [
+    {
+     "name": "Tess Flintoff",
+     "dismissal": "b AK Stafford",
+     "runs": 31,
+     "balls": 26,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Hayley Matthews",
+     "dismissal": "c & b AK Stafford",
+     "runs": 23,
+     "balls": 22,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Sophie Molineux",
+     "dismissal": "c L Bassingthwaighte b AK Stafford",
+     "runs": 17,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Georgia Wareham",
+     "dismissal": "c G Redmayne b LK Hamilton",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chloe Tryon",
+     "dismissal": "c G Redmayne b S Glenn",
+     "runs": 19,
+     "balls": 20,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Nicole Faltum",
+     "dismissal": "b AK Stafford",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Courtney Webb",
+     "dismissal": "c & b GM Harris",
+     "runs": 10,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Deandra Dottin",
+     "dismissal": "c L Bassingthwaighte b LK Hamilton",
+     "runs": 19,
+     "balls": 10,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Annie Wikman",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Milly Illingworth",
+     "dismissal": "b GM Harris",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tayla Vlaeminck",
+     "dismissal": "runout (G Redmayne / S Ginger)",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Lily Bassingthwaighte",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Charli Knott",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Lucy Hamilton",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sarah Glenn",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ayaka Kato-Stafford",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sianna Ginger",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Grace Harris",
+     "overs": "1.4",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Hayley Matthews",
+     "score": 32,
+     "over": "5.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sophie Molineux",
+     "score": 66,
+     "over": "9.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Georgia Wareham",
+     "score": 73,
+     "over": "10.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Tess Flintoff",
+     "score": 75,
+     "over": "11.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nicole Faltum",
+     "score": 75,
+     "over": "11.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Courtney Webb",
+     "score": 100,
+     "over": "15.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Chloe Tryon",
+     "score": 111,
+     "over": "17.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Deandra Dottin",
+     "score": 129,
+     "over": "18.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Milly Illingworth",
+     "score": 132,
+     "over": "19.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Tayla Vlaeminck",
+     "score": 133,
+     "over": "19.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 35
+  },
+  {
+   "team": "Brisbane Heat Women",
+   "runs": 133,
+   "wickets": 7,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Charli Knott",
+     "dismissal": "c DJS Dottin b CL Tryon",
+     "runs": 44,
+     "balls": 46,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Grace Harris",
+     "dismissal": "c G Wareham b CL Tryon",
+     "runs": 29,
+     "balls": 25,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Georgia Redmayne",
+     "dismissal": "b G Wareham",
+     "runs": 22,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Orla Prendergast",
+     "dismissal": "b S Molineux",
+     "runs": 10,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Annie O'Neil",
+     "dismissal": "runout (CL Tryon / T Flintoff)",
+     "runs": 4,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lucy Hamilton",
+     "dismissal": "c S Molineux b H Matthews",
+     "runs": 13,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sianna Ginger",
+     "dismissal": "runout (N Faltum / M Illingworth)",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lucinda Bourke",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tayla Vlaeminck",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sophie Molineux",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Georgia Wareham",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Hayley Matthews",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Milly Illingworth",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Chloe Tryon",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Grace Harris",
+     "score": 55,
+     "over": "7.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Georgia Redmayne",
+     "score": 100,
+     "over": "14.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Charli Knott",
+     "score": 100,
+     "over": "15.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Annie O'Neil",
+     "score": 113,
+     "over": "17.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Orla Prendergast",
+     "score": 126,
+     "over": "18.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Lucy Hamilton",
+     "score": 132,
+     "over": "19.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sianna Ginger",
+     "score": 133,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 4,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
