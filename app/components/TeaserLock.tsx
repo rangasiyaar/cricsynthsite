@@ -82,19 +82,24 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
     // The screen below the tab bar: the slim win-chance strip and the tab bar are brought to the top of the screen
     // (the same place on every tab), then the preview takes the rest of the screen: top 25% clear, fading out by
     // halfway, the offer on the faded half. Measured again a frame later, once the strip above has slimmed down.
+    // Measured for one scroll position and screen size, fixed once the tab opens: Android Chrome resizes the page as its
+    // address bar hides and shows while scrolling, and re-measuring then would move the offer up and down.
+    let aligned = app ? 0 : window.scrollY;             // the scroll the preview is laid out for (the app: the page top)
+    let screenH = window.innerHeight, screenW = window.innerWidth;
     const measure = (scroll: boolean) => {
       if (!box.current) return;
       const nav = document.querySelector<HTMLElement>("body .nav")?.getBoundingClientRect().bottom ?? 0;
       const anchor = app ? null : document.querySelector<HTMLElement>(".page-head > .scoreboard") ?? document.querySelector<HTMLElement>(".mc-tabs");
-      let top = box.current.getBoundingClientRect().top;
       if (anchor && scroll) {
         const shift = anchor.getBoundingClientRect().top - nav - 12;
-        if (Math.abs(shift) > 16) { window.scrollTo({ top: window.scrollY + shift }); top -= shift; }
+        aligned = window.scrollY + (Math.abs(shift) > 16 ? shift : 0);
+        if (Math.abs(shift) > 16) window.scrollTo({ top: aligned });
       }
-      // the app: a new screen opens at the top of the page (it can still be at the last screen's scroll for a moment,
-      // so measure from the page's top), and the preview ends just above the bottom menu (fixed to the screen)
-      if (app) top += window.scrollY;
-      const floor = app ? document.querySelector<HTMLElement>(".a-tabbar")?.getBoundingClientRect().top ?? window.innerHeight : window.innerHeight;
+      // where the preview starts on screen at that scroll (the app: a new screen opens at the top of the page, though it
+      // can still be at the last screen's scroll for a moment), and where it ends: the screen's foot, or in the app just
+      // above the bottom menu (fixed to the screen)
+      const top = box.current.getBoundingClientRect().top + window.scrollY - aligned;
+      const floor = app ? document.querySelector<HTMLElement>(".a-tabbar")?.getBoundingClientRect().top ?? screenH : screenH;
       const h = floor - top - (app ? 12 : 8);
       const H = Math.round(Math.max(app ? 300 : 460, Math.min(h, 1100)));
       box.current.style.setProperty("--tl-h", `${H}px`);
@@ -112,9 +117,13 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
     };
     measure(false);
     const raf = requestAnimationFrame(() => requestAnimationFrame(() => measure(true)));
-    // again once the screen has settled (its entry animation, the bottom menu, a rotated phone)
+    // again once the screen has settled (its entry animation, the bottom menu), and when the phone is turned; a change
+    // of height alone (an address bar, the keyboard) leaves it as it is
     const later = [setTimeout(() => measure(false), 350), setTimeout(() => measure(false), 1000)];
-    const onResize = () => measure(false);
+    const onResize = () => {
+      if (window.innerWidth === screenW) return;
+      screenW = window.innerWidth; screenH = window.innerHeight; measure(false);
+    };
     window.addEventListener("resize", onResize);
     shape();
     const watch = { childList: true, subtree: true, attributes: true, attributeFilter: ["class"] };
