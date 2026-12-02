@@ -1,0 +1,112 @@
+{
+  "id": "del-v-ker-t20-nagpur-2026-12-04",
+  "title": "Delhi v Kerala",
+  "date": "2026-12-04",
+  "start_time": "16:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 12th Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+  "venue_search": "vidarbha cricket association stadium, jamtha",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Delhi",
+      "short": "DEL",
+      "players": [
+        "Ayush Badoni",
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Nitish Rana",
+        "Himmat Singh",
+        "Tejasvi Dahiya",
+        "Prince Yadav",
+        "Harshit Rana",
+        "Simarjeet Singh",
+        "Digvesh Singh Rathi",
+        "Suyash Sharma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ayush Badoni",
+      "squad": [
+        "Ayush Badoni",
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Nitish Rana",
+        "Himmat Singh",
+        "Tejasvi Dahiya",
+        "Prince Yadav",
+        "Harshit Rana",
+        "Simarjeet Singh",
+        "Digvesh Singh Rathi",
+        "Suyash Sharma"
+      ]
+    },
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Rohan  Kunnummal",
+        "Mohammed Azharuddeen",
+        "Vishnu Vinod",
+        "Sanju Samson",
+        "Abdul Basith",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Vaisakh Chandran",
+        "Sharafuddeen",
+        "MD Nidheesh",
+        "KM Asif"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sanju Samson",
+      "squad": [
+        "Rohan  Kunnummal",
+        "Mohammed Azharuddeen",
+        "Vishnu Vinod",
+        "Sanju Samson",
+        "Abdul Basith",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Vaisakh Chandran",
+        "Sharafuddeen",
+        "MD Nidheesh",
+        "KM Asif"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41995,
+    "url": "https://khelnow.com/live-cricket-score/delhi-vs-kerala-syed-mushtaq-ali-trophy-elite-4th-december-2026-41995",
+    "auto": true,
+    "xis": false
+  }
+}
