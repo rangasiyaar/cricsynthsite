@@ -12,29 +12,29 @@
   "city": "Nagpur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Vidarbha won the toss and bowl first.",
   "teams": [
     {
       "name": "Delhi",
       "short": "DEL",
       "players": [
+        "Ayush Badoni",
         "Priyansh Arya",
         "Yash Dhull",
         "Nitish Rana",
-        "Anuj Rawat",
         "Himmat Singh",
         "Tejasvi Dahiya",
+        "Prince Yadav",
+        "Harshit Rana",
         "Simarjeet Singh",
-        "Mayank Yadav",
         "Digvesh Singh Rathi",
-        "Suyash Sharma",
-        "Rajneesh Dadar"
+        "Suyash Sharma"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "AR",
         "BAT",
+        "AR",
         "BAT",
         "WK",
         "BOWL",
@@ -43,7 +43,7 @@
         "BOWL",
         "BOWL"
       ],
-      "captain": "Priyansh Arya",
+      "captain": "Ayush Badoni",
       "squad": [
         "Priyansh Arya",
         "Yash Dhull",
@@ -65,27 +65,27 @@
         "Atharva Taide",
         "Danish Malewar",
         "Shubham Dubey",
-        "Ravikumar Samarth",
-        "Vedant Jajoo",
+        "Aman Mokhade",
         "Varun Bisht",
         "Yash Kadam",
+        "Vedant Jajoo",
         "Yash Thakur",
+        "Harsh Dubey",
         "Nachiket Bhute",
-        "Saurabh Dubey",
-        "Harsh Dubey"
+        "Saurabh Dubey"
       ],
       "roles": [
         "BAT",
         "BAT",
         "BAT",
         "BAT",
+        "AR",
+        "AR",
         "WK",
         "AR",
         "AR",
         "AR",
-        "AR",
-        "BOWL",
-        "AR"
+        "BOWL"
       ],
       "captain": "Atharva Taide",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 41990,
     "url": "https://khelnow.com/live-cricket-score/delhi-vs-vidarbha-syed-mushtaq-ali-trophy-elite-2nd-december-2026-41990",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
