@@ -32,17 +32,17 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const frames = []; let n = 0, done = false, paused = false, busy = false; const marks = [];
   const loop = (async () => { while (!done) { if (paused) { busy = false; await sleep(30); continue; } busy = true; const name = `f${String(n++).padStart(5, '0')}.jpg`; const t = Date.now() / 1000; try { await p.screenshot({ path: OUT + name, type: 'jpeg', quality: 93 }); frames.push([name, t]); } catch {} } })();
   const mark = (m) => marks.push([m, Date.now() / 1000]);
-  const settle = async (m) => { await p.evaluate(() => scrollTo({ top: 0, behavior: 'smooth' })); await p.waitForFunction(() => !document.body.innerText.includes('Working it out'), null, { timeout: 90000 }).catch(() => {}); await sleep(200); mark(m); await sleep(1600); };
+  const settle = async (m) => { await p.evaluate(() => scrollTo({ top: 0, behavior: 'smooth' })); await p.waitForFunction(() => !document.body.innerText.includes('Working it out'), null, { timeout: 240000 }).catch(() => {}); await sleep(200); mark(m); await sleep(1600); };
   const tap = async (sel) => { const el = p.locator(sel).first(); await el.evaluate((e) => e.scrollIntoView({ block: 'center', behavior: 'smooth' })); await sleep(800); const bx = await el.boundingBox(); await p.touchscreen.tap(bx.x + bx.width * 0.85, bx.y + bx.height / 2); };
   const tapAt = async (sel) => { const el = p.locator(sel).first(); await el.scrollIntoViewIfNeeded(); await sleep(150); const bx = await el.boundingBox(); await p.touchscreen.tap(bx.x + bx.width / 2, bx.y + bx.height / 2); };
   await sleep(600); mark('menu');
   await tapAt('text=Match parameters'); await sleep(900); mark('params');
-  await tapAt('.lab-preset-groups button:has-text("Weather")'); await sleep(350);
-  await tap('.lab-preset:has-text("Heavy dew")'); mark('tap1'); await sleep(250); await settle('res1');
-  await tapAt('.lab-preset-groups button:has-text("Toss")'); await sleep(350);
-  await tap('.lab-preset:has-text("' + A + ' chase with dew")'); mark('tap2'); await sleep(250); await settle('res2');
-  await tapAt('.lab-preset-groups button:has-text("Bowling")'); await sleep(350);
-  await tap('.lab-preset:has-text("' + Bn + ' without their lead bowler")'); mark('tap3'); await sleep(250); await settle('res3');
+  const STEPS = [['Pitch', 'Flat deck'], ['Weather', 'Heavy dew'], ['Toss', A + ' chase with dew'], ['Batting', A + ': openers fire'], ['Bowling', Bn + ' without their lead bowler'], ['Match scripts', 'Chase ahead of the rate']];
+  for (let k = 0; k < STEPS.length; k++) {
+    const [g, x] = STEPS[k];
+    await tapAt(`.lab-preset-groups button:has-text("${g}")`); await sleep(350);
+    await tap(`.lab-preset:has-text("${x}")`); mark('tap' + (k + 1)); await sleep(250); await settle('res' + (k + 1));
+  }
   await p.evaluate(() => scrollTo({ top: 0, behavior: 'smooth' })); await sleep(700);
   paused = true; while (busy) await sleep(20);
   await p.goto('http://localhost:3124/m/lab/?id=' + ID + '&s=fantasy', { waitUntil: 'load' }).catch(() => {}); paused = false;

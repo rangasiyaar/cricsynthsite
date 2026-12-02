@@ -9,9 +9,9 @@ def at(src):  # last frame captured at or before src
         else: break
     return best
 SEG = []  # (src_start, out_duration, speed)
-for k in (1, 2, 3):
-    SEG.append((M[f'tap{k}'] - 0.5, 0.9, 1.0))   # 0.5 s before the tap, 0.4 s after
-    SEG.append((M[f'res{k}'] - 0.15, 1.6, 2.0))  # the win card counting, What-moved bars growing
+for k in range(1, 7):
+    SEG.append((M[f'tap{k}'] - 0.45, 0.8, 1.0))  # 0.45 s before the tap, 0.35 s after
+    SEG.append((M[f'res{k}'] - 0.15, 1.2, 2.0))  # the win card counting, What-moved bars growing
 SEG.append((M['fantasy'] + 0.1, 2.0, 1.0))
 os.makedirs('labcutind', exist_ok=True); [os.remove('labcutind/' + f) for f in os.listdir('labcutind')]
 k = 0

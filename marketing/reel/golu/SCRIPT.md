@@ -70,7 +70,7 @@ a beat of silence before it starts, and leave the end card completely still. Lou
 - `golu-reel.mp4`: the finished reel, fully screen-native (no actors): lock-screen open, chat flood, "ruko.", the real
   Lab (demo match with made-up teams and players), the team card in the chat, Golu's reply in the chat, end card, button.
   Temp music; swap in a licensed track for paid use.
-- `golu-reel-indpak-internal.mp4`: the same reel on India v Pakistan with real players' names. Internal demo only.
+- `golu-reel-indpak.mp4`: the same reel on India v Pakistan with real players' names (no consent from the players; check before paid use).
 - Golu's voice: when a human or ElevenLabs take is ready, it becomes a voice note from Golu in the chat at 17.55 s
   (`golu-audio.py out.wav <take.wav>` places a take; the chat bubble switches to a voice-note waveform).
 - `golu.html` / `golu-indpak.html`: graphics layer, `window.seek(t)`, rendered with `--alpha` over `labcut.mp4` at 7.0 s.

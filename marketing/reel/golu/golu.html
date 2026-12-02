@@ -3,7 +3,7 @@
 <!-- "Golu" reel: the edit's graphics layer. Chat screens, end card, button, and a lock-screen open and Golu's
      replies in the chat (fully screen-native: no actors needed). Transparent during the Lab section, where the real
      app recording (labcut.mp4) shows through. Timeline set by window.seek(t); render with
-     render/frames.cjs golu.html <dir> 0 1035 --alpha --size 1080x1920. No real players: the Lab footage and the team card
+     render/frames.cjs golu.html <dir> 0 1170 --alpha --size 1080x1920. No real players: the Lab footage and the team card
      come from a demo match with made-up teams and players. -->
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=Barlow+Condensed:wght@600;700&family=Roboto:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -104,7 +104,7 @@ body{font-family:Roboto,"Noto Color Emoji",sans-serif}
 <script>
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=(x)=>{x=cl(x);return 1-Math.pow(1-x,3)};
 // timeline (seconds)
-const T={A:[0,2.6],CHAT:[2.6,8.6],RUKO:[8.6,9.4],LAB:[9.4,18.9],EXP:[18.9,22.9],D:[22.9,26.4],BTN:[26.4,28.0],END:[28.0,31.0],OUT:[31.0,34.5]}, DUR=34.5;
+const T={A:[0,2.6],CHAT:[2.6,8.6],RUKO:[8.6,9.4],LAB:[9.4,23.4],EXP:[23.4,27.4],D:[27.4,30.9],BTN:[30.9,32.5],END:[32.5,35.5],OUT:[35.5,39.0]}, DUR=39.0;
 const WHO={bunty:['Bunty','#f5a524'],pinky:['Pinky','#f06aa8'],monty:['Monty','#4cc38a'],chacha:['Chacha ji','#6fb0ff']};
 const WAVE='<div class="vn"><div class="pl">▶</div><div class="wf">'+Array.from({length:30},(_,i)=>`<i style="height:${14+Math.round(40*Math.abs(Math.sin(i*1.7)*Math.cos(i*.6)))}px"></i>`).join('')+'</div><span style="font-size:30px;color:#9aa7b1">0:47</span></div>';
 // the thread: [time, from, html]
@@ -115,11 +115,11 @@ const M=[
  [7.25,'monty','toss ho gaya kya'],[7.45,'bunty','C?'],[7.60,'pinky','dew?'],[7.75,'monty','golu'],[7.90,'bunty','golu'],
  [8.05,'pinky','golu'],[8.20,'chacha','golu'],[8.35,'monty','GOLU'],[8.45,'bunty','🙏🙏'],[8.52,'pinky','golu'],
  [8.75,'golu','ruko.'],
- [19.00,'golu','<img src="assets/team.png">'],
- [19.90,'bunty','GOLU BHAI 🙏🙏'],[20.45,'pinky','bhai tu scientist hai kya'],[21.00,'chacha','Shabash beta 👍'],
- [21.50,'monty','legend 🙌'],[22.00,'monty','copy kar raha hu'],[22.40,'bunty','🙏🙏🙏'],[22.70,'pinky','🙌🙌'],
- [23.00,'golu','expert nahi hoon 😌'],[23.80,'golu','bas pehle khel ke dekh leta hoon'],[24.80,'bunty','😂😂😂'],[25.30,'chacha','👍👍'],[25.80,'pinky','golu for captain'],
- [26.60,'bunty','golu kal ka match?'],[27.40,'golu','ruko.'],
+ [23.50,'golu','<img src="assets/team.png">'],
+ [24.40,'bunty','GOLU BHAI 🙏🙏'],[24.95,'pinky','bhai tu scientist hai kya'],[25.50,'chacha','Shabash beta 👍'],
+ [26.00,'monty','legend 🙌'],[26.50,'monty','copy kar raha hu'],[26.90,'bunty','🙏🙏🙏'],[27.20,'pinky','🙌🙌'],
+ [27.50,'golu','expert nahi hoon 😌'],[28.30,'golu','bas pehle khel ke dekh leta hoon'],[29.30,'bunty','😂😂😂'],[29.80,'chacha','👍👍'],[30.30,'pinky','golu for captain'],
+ [31.10,'bunty','golu kal ka match?'],[31.90,'golu','ruko.'],
 ];
 const NOTES=[[0.10,'Bunty','golu aaj C kisko?'],[0.50,'Pinky','golu dew padegi kya'],[0.88,'Monty','golu meri team dekh 🙏'],[1.22,'Chacha ji','Golu beta reply karo'],
  [1.52,'Bunty','🎤 Voice message (0:47)'],[1.78,'Pinky','golu??'],[2.00,'Bunty','GOLU'],[2.20,'Monty','golu'],[2.38,'Pinky','golu 😭']];
@@ -128,7 +128,7 @@ const nEls=NOTES.map(([at,who,txt])=>{const d=document.createElement('div');d.cl
 const more=document.createElement('div');more.className='more';
 const thread=document.getElementById('thread');
 const els=M.map(([at,who,html],i)=>{const d=document.createElement('div');const out=who==='golu';d.className='m '+(out?'out':'in');
-  const hh=String(22+Math.floor(at/26)).padStart(2,'0');
+  const hh=String(22+Math.floor(at/30)).padStart(2,'0');
   d.innerHTML=(out?'':`<div class="who" style="color:${WHO[who][1]}">${WHO[who][0]}</div>`)+html+`<div class="tm">7:${hh} pm${out?' ✓✓':''}</div>`;
   if(i===22){const r=document.createElement('div');r.className='react';r.id='react';r.textContent='🙏 🔥 😂 7';d.appendChild(r)}
   d.style.display='none';thread.appendChild(d);return d});
@@ -151,10 +151,10 @@ window.seek=function(t){
   // the thread: messages up to now, the newest popping in
   els.forEach((d,i)=>{const a=t-M[i][0];if(a<0){d.style.display='none';return}d.style.display='block';const p=eo(a/.12);
     d.style.transform=`translateY(${(1-p)*24}px) scale(${.86+.14*p})`;d.style.opacity=String(Math.min(1,a/.08))});
-  const r=document.getElementById('react');if(r){const a=t-19.6;r.style.display=a>0?'block':'none';r.style.transform=`scale(${a>0?.6+.4*eo(a/.15):1})`}
+  const r=document.getElementById('react');if(r){const a=t-24.1;r.style.display=a>0?'block':'none';r.style.transform=`scale(${a>0?.6+.4*eo(a/.15):1})`}
   const u=document.getElementById('unread');const ua=t-5.0;u.style.display=inR(t,T.CHAT)&&ua>0?'block':'none';u.textContent=`${Math.min(38,4+Math.floor(ua*10.3))} new ↓`;
-  const sub=document.getElementById('sub');const typing=(t>2.6&&t<8.4)||(t>19.7&&t<22.6)||(t>22.9&&t<23.7);sub.className='sub'+(typing?' typing':'');
-  sub.textContent=typing?(t>22.9&&t<23.7?'':(Math.floor(t*3)%2?'Bunty, Pinky typing…':'Monty typing…')):'Bunty, Pinky, Monty, Chacha ji, You';
+  const sub=document.getElementById('sub');const typing=(t>2.6&&t<8.4)||(t>24.2&&t<27.1)||(t>27.4&&t<28.2);sub.className='sub'+(typing?' typing':'');
+  sub.textContent=typing?(t>27.4&&t<28.2?'':(Math.floor(t*3)%2?'Bunty, Pinky typing…':'Monty typing…')):'Bunty, Pinky, Monty, Chacha ji, You';
 };
 document.fonts.ready.then(()=>Promise.all([...document.images].map((im)=>im.complete?1:new Promise((r)=>{im.onload=im.onerror=r})))).then(()=>{window.ready=true;seek(0)});
 </script>

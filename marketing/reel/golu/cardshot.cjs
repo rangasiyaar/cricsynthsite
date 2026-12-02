@@ -9,10 +9,10 @@ const DD = __dirname + '/data/'; const ID = process.env.ID, OUTF = process.env.O
   await p.goto('http://localhost:3124/m/lab/?id=' + ID, { waitUntil: 'load' }); await p.waitForTimeout(2000);
   // same scenario as the recording
   await p.click('text=Match parameters'); await p.waitForTimeout(800);
-  for (const [g, x] of [['Weather', 'Heavy dew'], ['Toss', process.env.TA + ' chase with dew'], ['Bowling', process.env.TB + ' without their lead bowler']]) {
+  for (const [g, x] of [['Pitch', 'Flat deck'], ['Weather', 'Heavy dew'], ['Toss', process.env.TA + ' chase with dew'], ['Batting', process.env.TA + ': openers fire'], ['Bowling', process.env.TB + ' without their lead bowler'], ['Match scripts', 'Chase ahead of the rate']]) {
     await p.click(`.lab-preset-groups button:has-text("${g}")`); await p.waitForTimeout(200); await p.click(`.lab-preset:has-text("${x}") >> nth=0`); await p.waitForTimeout(300);
   }
-  await p.waitForFunction(() => !document.body.innerText.includes('Working it out'), null, { timeout: 90000 });
+  await p.waitForFunction(() => !document.body.innerText.includes('Working it out'), null, { timeout: 240000 });
   await p.goto('http://localhost:3124/m/lab/?id=' + ID + '&s=fantasy', { waitUntil: 'load' });
   await p.waitForSelector('figure[aria-label^="Fantasy XI"]', { timeout: 90000 }); await p.waitForTimeout(1500);
   await p.addStyleTag({ content: 'nav, .a-tabbar, [class*="tabbar"] { display: none !important }' });

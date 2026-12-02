@@ -1,4 +1,4 @@
-"""Soundtrack for the "Golu" reel (34.5 s): the phone buzzing on Golu's chest (the rhythm of the open), a chat pop for
+"""Soundtrack for the "Golu" reel (39 s): the phone buzzing on Golu's chest (the rhythm of the open), a chat pop for
 every message, dead silence for "ruko.", a temp desi-trap loop (dholak, 808, claps, a plucked hook) that drops on the
 first Lab tap, a cheer under the chat explosion, the music ducked for Golu's line, one hit on the end card.
 Timings match golu.html. The music is a temp track: swap in a licensed one (e.g. Meta Sound Collection) for paid use.
@@ -8,7 +8,7 @@ import sys
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 
-SR, DUR = 48000, 34.5
+SR, DUR = 48000, 39.0
 N = int(SR * DUR); t = np.arange(N) / SR
 rng = np.random.default_rng(5)
 sfx = np.zeros((N, 2)); mus = np.zeros((N, 2))
@@ -59,27 +59,27 @@ while x < 8.5:
     add(sfx, buzz(0.2), x, 0.55 if x < 2.6 else 0.2); add(sfx, buzz(0.12), x + 0.3, 0.45 if x < 2.6 else 0.16); x += 1.0
 # chat pops at every message (golu.html's thread)
 MSG = [2.70, 3.30, 3.90, 4.50, 5.05, 5.60, 6.05, 6.35, 6.60, 6.85, 7.05, 7.25, 7.45, 7.60, 7.75, 7.90, 8.05, 8.20, 8.35, 8.45, 8.52,
-       19.90, 20.45, 21.00, 21.50, 22.00, 22.40, 22.70, 26.60]
+       24.40, 24.95, 25.50, 26.00, 26.50, 26.90, 27.20, 31.10]
 for i, m in enumerate(MSG): add(sfx, pop(1000 + 160 * (i % 3), 0.5), m, pan=0.15 * ((i % 3) - 1))
-for m in (8.75, 19.00, 23.00, 23.80, 27.40): add(sfx, send(), m, 0.5)
-for i, m in enumerate((24.80, 25.30, 25.80)): add(sfx, pop(1000 + 160 * i, 0.5), m)
+for m in (8.75, 23.50, 27.50, 28.30, 31.90): add(sfx, send(), m, 0.5)
+for i, m in enumerate((29.30, 29.80, 30.30)): add(sfx, pop(1000 + 160 * i, 0.5), m)
 for i, m in enumerate((0.10, 0.50, 0.88, 1.22, 1.52, 1.78, 2.00, 2.20, 2.38)): add(sfx, pop(1500 + 120 * (i % 2), 0.35), m)   # lock-screen pings
 # "ruko.": everything cuts out at 6.0 except a breath of room tone
 cut = np.ones(N); cut[int(8.6 * SR): int(9.4 * SR)] = 0.0
 sfx *= np.maximum(cut, 0.35)[:, None]
 # the Lab: taps on the beat, a lift as each result lands, a hit on the fantasy team
-TAPS = [9.9, 12.4, 14.9]; RES = [10.3, 12.8, 15.3]
+TAPS = [9.85 + 2 * k for k in range(6)]; RES = [10.2 + 2 * k for k in range(6)]
 for tp in TAPS: add(sfx, tick(), tp, 0.6); add(sfx, thud(0.5), tp, 0.45)
 for r in RES: add(sfx, riser(0.35, 800, 7000), r - 0.3, 0.07)
-add(sfx, thud(0.9), 16.9, 0.5); add(sfx, riser(0.5, 1500, 9000)[::-1], 16.9, 0.05)
+add(sfx, thud(0.9), 21.4, 0.5); add(sfx, riser(0.5, 1500, 9000)[::-1], 21.4, 0.05)
 add(sfx, riser(0.5), 9.4, 0.12)                  # into the drop
-add(sfx, cheer(), 19.85, 0.16)                   # the chat explodes
-add(sfx, thud(1.2), 28.0, 0.7)                   # the CTA card
+add(sfx, cheer(), 24.35, 0.16)                   # the chat explodes
+add(sfx, thud(1.2), 32.5, 0.7)                   # the CTA card
 def chime(f=660, d=3.5):  # the outro: a soft bell, long decay
     x = tt(d); return sum(a * np.sin(2 * np.pi * f * m * x) * np.exp(-x * k) for m, a, k in ((1, 1, 1.2), (2.01, .35, 2.2), (3.02, .15, 3.4), (4.1, .06, 5)))
-add(sfx, chime(587.3), 31.55, 0.09); add(sfx, chime(880), 31.62, 0.05)
+add(sfx, chime(587.3), 36.05, 0.09); add(sfx, chime(880), 36.12, 0.05)
 # ── temp music: desi trap, 120 BPM, D minor, drop on the first Lab tap ──────────────────────────────────────────────
-B = 0.5; START = 9.9
+B = 0.5; START = 9.85
 def kick808(f=48, d=0.6):
     x = tt(d); return np.tanh(2.2 * np.sin(2 * np.pi * np.cumsum(f + 90 * np.exp(-x * 30)) / SR) * np.exp(-x * 4.5))
 def clap():
@@ -96,7 +96,7 @@ def pluck(f, d=0.45):
     return hp(y, 300) * np.exp(-np.arange(n) / SR * 4)
 NOTE = lambda m: 440 * 2 ** ((m - 69) / 12)
 HOOK = [74, 77, 79, 77, 74, 72, 74, None, 74, 77, 81, 79, 77, 74, 72, None]   # D F G F D C D · D F A G F D C ·
-END = 28.0
+END = 32.5
 tb = START; bar = 0
 while tb < END - 0.01:
     for q in range(8):                                   # 8th notes
@@ -113,9 +113,9 @@ while tb < END - 0.01:
         if nm and bar >= 1: add(mus, pluck(NOTE(nm), 0.4), at, 0.16, 0.3)
     tb += 4 * B; bar += 1
 # the half-beat of nothing before the explosion: music filtered right down, then back
-dip = 1 - 0.85 * env(18.9, 19.85, 0.03, 0.05)
+dip = 1 - 0.85 * env(23.4, 24.35, 0.03, 0.05)
 mus *= dip[:, None]
-mus *= (1 - 0.35 * env(22.9, 26.4, 0.15, 0.1))[:, None]     # under Golu's reply (a voice note later)
+mus *= (1 - 0.35 * env(27.4, 30.9, 0.15, 0.1))[:, None]     # under Golu's reply (a voice note later)
 mus *= np.clip((END + 0.05 - t) / 0.05, 0, 1)[:, None]      # stops dead on the end card
 add(mus, kick808(NOTE(38), 1.4), END, 0.6)
 # a held chord under the CTA card that fades into the outro
