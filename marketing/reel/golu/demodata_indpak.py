@@ -28,6 +28,13 @@ p=open(PACK).read()
 for k,v in TEAMS.items(): p=p.replace(f'"{k}"',f'"{v}"')
 for t,names in (('P0',A),('P1',B)):
     for k in range(12): p=re.sub(rf'"{t}-{k}"', f'"{names[k]}"', p)
+pk=json.loads(p)
+ORDER_ROLE=['BAT','WK','BAT','BAT','AR','AR',None,'AR','BOWL','BOWL','BOWL','BOWL']
+for t,names in (('P0',A),('P1',B)):
+    for k in range(12):
+        nm=names[k]
+        if nm in pk['players']: pk['players'][nm]['role']=(ROLE.get(nm) if 'ROLE' in globals() and ROLE.get(nm) else ORDER_ROLE[k])
+p=json.dumps(pk)
 open(f'data/{ID}.pack.json','w').write(p)
 left=[n for n in real if n in s]; print('real names left:', left)
 print('teams in pack:', [t['name'] for t in json.loads(p)['teams']])

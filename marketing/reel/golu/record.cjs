@@ -11,6 +11,12 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   const p = await ctx.newPage();
   // a visible touch: soft circle where the finger lands
   await p.addInitScript(() => {
+    addEventListener('DOMContentLoaded', () => { const st = document.createElement('style'); st.textContent = `
+      .lab-why > div { animation: wm-in .9s cubic-bezier(.2,.8,.2,1) both } .lab-why > div:nth-child(2) { animation-delay: .35s } .lab-why > div:nth-child(3) { animation-delay: .7s }
+      .lab-why-bar i { display:block; transform-origin: left center; animation: wm-bar 1.4s cubic-bezier(.2,.8,.2,1) both } .lab-why > div:nth-child(2) .lab-why-bar i { animation-delay: .35s } .lab-why > div:nth-child(3) .lab-why-bar i { animation-delay: .7s }
+      @keyframes wm-in { from { opacity: 0; transform: translateY(14px) } } @keyframes wm-bar { from { transform: scaleX(0) } }`; document.head.appendChild(st); });
+  });
+  await p.addInitScript(() => {
     addEventListener('pointerdown', (e) => {
       const host = (e.target.closest && e.target.closest('.lab-preset, button, a, [role=button]')) || document.body;
       const r = host.getBoundingClientRect(); if (getComputedStyle(host).position === 'static') host.style.position = 'relative';
@@ -41,6 +47,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
   paused = true; while (busy) await sleep(20);
   await p.goto('http://localhost:3124/m/lab/?id=' + ID + '&s=fantasy', { waitUntil: 'load' }).catch(() => {}); paused = false;
   mark('fantasy0'); await p.waitForFunction(() => /captain|Mega|Small/i.test(document.body.innerText), null, { timeout: 90000 }).catch(() => {}); mark('fantasy'); await sleep(2500);
+  const card = p.locator('figure[aria-label^="Fantasy XI"]').first(); await card.scrollIntoViewIfNeeded().catch(() => {}); await sleep(300);
+  paused = true; while (busy) await sleep(20); await card.screenshot({ path: OUT + 'team.png' }).catch((e) => console.log('card', e.message)); paused = false;
   await p.evaluate(() => scrollBy({ top: 420, behavior: 'smooth' })); await sleep(2500); mark('end');
   done = true; await loop;
   fs.writeFileSync(OUT + 'frames.json', JSON.stringify({ frames, marks }));

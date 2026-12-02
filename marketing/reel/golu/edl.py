@@ -11,8 +11,8 @@ def at(src):  # last frame captured at or before src
 SEG = []  # (src_start, out_duration, speed)
 for k in (1, 2, 3):
     SEG.append((M[f'tap{k}'] - 0.5, 0.9, 1.0))   # 0.5 s before the tap, 0.4 s after
-    SEG.append((M[f'res{k}'] - 0.05, 1.1, 1.0))  # the win card with the change
-SEG.append((M['fantasy'] + 0.1, 1.6, 1.0))
+    SEG.append((M[f'res{k}'] - 0.15, 1.6, 2.0))  # the win card counting, What-moved bars growing
+SEG.append((M['fantasy'] + 0.1, 2.0, 1.0))
 os.makedirs('labcut', exist_ok=True); [os.remove('labcut/' + f) for f in os.listdir('labcut')]
 k = 0
 for s0, dur, sp in SEG:
