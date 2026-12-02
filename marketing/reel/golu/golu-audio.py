@@ -100,10 +100,11 @@ NOTE = lambda m: 440 * 2 ** ((m - 69) / 12)
 HOOK = [74, 77, 79, 77, 74, 72, 74, None, 74, 77, 81, 79, 77, 74, 72, None]   # D F G F D C D · D F A G F D C ·
 END = 32.5
 tb = START; bar = 0
-while tb < END - 0.01:
+MEND = END + 3.0 + CTA_EXTRA      # the beat carries on under the end card, out at the logo
+while tb < MEND - 0.01:
     for q in range(8):                                   # 8th notes
         at = tb + q * B / 2
-        if at >= END: break
+        if at >= MEND: break
         if q in (0, 3, 6): add(mus, kick808(NOTE(38 if bar % 2 == 0 else 36)), at, 0.55)
         if q in (2, 6): add(mus, clap(), at, 0.7)
         add(mus, hat(1.0 if q % 2 == 0 else 0.6), at, 0.8, 0.25)
@@ -118,11 +119,10 @@ while tb < END - 0.01:
 dip = 1 - 0.85 * env(23.4, 24.35, 0.03, 0.05)
 mus *= dip[:, None]
 mus *= (1 - 0.35 * env(27.4, 30.9, 0.15, 0.1))[:, None]     # under Golu's reply (a voice note later)
-mus *= np.clip((END + 0.05 - t) / 0.05, 0, 1)[:, None]      # stops dead on the end card
+mus *= np.where(t < END, 1.0, 0.6)[:, None]                   # lower under the end card (the voiceover ducks it further)
+mus *= np.clip((MEND + 0.3 - t) / 0.7, 0, 1)[:, None]         # fades out into the logo
 add(mus, kick808(NOTE(38), 1.4), END, 0.6)
 # a held chord under the CTA card that fades into the outro
-HOLD = 3.6 + CTA_EXTRA
-for f in (293.7, 349.2, 440.0): add(mus, np.sin(2 * np.pi * f * tt(HOLD)) * np.minimum(1, tt(HOLD) / 0.4) * np.minimum(1, (HOLD - tt(HOLD)) / 1.2) * np.exp(-tt(HOLD) * 0.12) * 0.05, END + 0.1)
 
 mix = sfx + mus * 0.9
 mix *= np.clip((DUR - t) / 0.3, 0, 1)[:, None]
@@ -143,7 +143,7 @@ if len(sys.argv) > 3:
     from scipy.signal import resample_poly
     T_ALL = np.arange(len(mix)) / SR
     duck = np.zeros(len(mix)); vo = np.zeros(len(mix))
-    for f, at in ((sys.argv[2], 0.3), (sys.argv[3], 32.5 + OPEN_EXTRA + 0.3)):
+    for f, at in ((sys.argv[2], 0.3), (sys.argv[3], 32.5 + OPEN_EXTRA + 0.6)):
         v, vsr = sf.read(f); v = v.mean(1) if v.ndim > 1 else v
         v = resample_poly(v, SR, vsr) if vsr != SR else v
         idx = np.flatnonzero(np.abs(v) > 0.02 * np.abs(v).max()); v = v[max(0, idx[0] - 480): idx[-1] + 4800]
