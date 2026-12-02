@@ -1,0 +1,112 @@
+{
+  "id": "bar-v-vid-t20-nagpur-2026-12-04",
+  "title": "Baroda v Vidarbha",
+  "date": "2026-12-04",
+  "start_time": "11:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 10th Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+  "venue_search": "vidarbha cricket association stadium, jamtha",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Baroda",
+      "short": "BAR",
+      "players": [
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Shashwat Rawat",
+        "Deepak Hooda",
+        "Jitesh Sharma",
+        "Krunal Pandya",
+        "Bhanu Pania",
+        "Atit Sheth",
+        "Raj Limbani",
+        "Safvan Patel",
+        "Rasikh Salam Dar"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Krunal Pandya",
+      "squad": [
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Shashwat Rawat",
+        "Deepak Hooda",
+        "Jitesh Sharma",
+        "Krunal Pandya",
+        "Bhanu Pania",
+        "Atit Sheth",
+        "Raj Limbani",
+        "Safvan Patel",
+        "Rasikh Salam Dar"
+      ]
+    },
+    {
+      "name": "Vidarbha",
+      "short": "VID",
+      "players": [
+        "Atharva Taide",
+        "Danish Malewar",
+        "Shubham Dubey",
+        "Ravikumar Samarth",
+        "Vedant Jajoo",
+        "Varun Bisht",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Nachiket Bhute",
+        "Saurabh Dubey",
+        "Harsh Dubey"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Atharva Taide",
+      "squad": [
+        "Atharva Taide",
+        "Danish Malewar",
+        "Shubham Dubey",
+        "Ravikumar Samarth",
+        "Vedant Jajoo",
+        "Varun Bisht",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Nachiket Bhute",
+        "Saurabh Dubey",
+        "Harsh Dubey"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41993,
+    "url": "https://khelnow.com/live-cricket-score/baroda-vs-vidarbha-syed-mushtaq-ali-trophy-elite-4th-december-2026-41993",
+    "auto": true,
+    "xis": false
+  }
+}
