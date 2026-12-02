@@ -1,0 +1,457 @@
+{
+ "id": "aus-v-eng-t20i-canberra-2026-12-02",
+ "innings": [
+  {
+   "team": "Australia",
+   "runs": 164,
+   "wickets": 10,
+   "overs": "19.4",
+   "batting": [
+    {
+     "name": "Mitchell Owen",
+     "dismissal": "c P Salt b S Curran",
+     "runs": 15,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Mitchell Marsh",
+     "dismissal": "c P Salt b J Overton",
+     "runs": 105,
+     "balls": 58,
+     "fours": 7,
+     "sixes": 9
+    },
+    {
+     "name": "Sam Harper",
+     "dismissal": "c AM Tribe b H T Crocombe",
+     "runs": 21,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "dismissal": "c AM Tribe b S Curran",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tim David",
+     "dismissal": "c & b L Dawson",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lachlan Shaw",
+     "dismissal": "c T Rew b J Overton",
+     "runs": 4,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jack Edwards",
+     "dismissal": "runout (T Rew / P Salt)",
+     "runs": 8,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Joel Davies",
+     "dismissal": "c A Donald b A Rashid",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Adam Zampa",
+     "dismissal": "runout (S Curran)",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Spencer Johnson",
+     "dismissal": "c L Dawson b H T Crocombe",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Riley Meredith",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "James Coles",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Liam Dawson",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Henry Thomas Crocombe",
+     "overs": "2.4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Sam Curran",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Adil Rashid",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jamie Overton",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Asa Tribe",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Mitchell Owen",
+     "score": 33,
+     "over": "3.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sam Harper",
+     "score": 97,
+     "over": "11.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Nikhil Chaudhary",
+     "score": 143,
+     "over": "14.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Tim David",
+     "score": 147,
+     "over": "15.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mitchell Marsh",
+     "score": 150,
+     "over": "16.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Lachlan Shaw",
+     "score": 153,
+     "over": "16.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Joel Davies",
+     "score": 154,
+     "over": "17.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Adam Zampa",
+     "score": 160,
+     "over": "18.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Jack Edwards",
+     "score": 163,
+     "over": "19.2"
+    },
+    {
+     "wicket": 10,
+     "batter": "Spencer Johnson",
+     "score": 164,
+     "over": "19.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 40
+  },
+  {
+   "team": "England",
+   "runs": 131,
+   "wickets": 10,
+   "overs": "19.2",
+   "batting": [
+    {
+     "name": "Phil Salt",
+     "dismissal": "c & b SH Johnson",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aneurin Donald",
+     "dismissal": "c TH David b J Davies",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tom Banton",
+     "dismissal": "c N Chaudhary b J Davies",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Thomas Rew",
+     "dismissal": "st SB Harper b J Davies",
+     "runs": 1,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Asa Tribe",
+     "dismissal": "c M Marsh b SH Johnson",
+     "runs": 5,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "James Coles",
+     "dismissal": "b A Zampa",
+     "runs": 16,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Sam Curran",
+     "dismissal": "c TH David b RP Meredith",
+     "runs": 44,
+     "balls": 29,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Liam Dawson",
+     "dismissal": "runout (SB Harper / J Davies)",
+     "runs": 39,
+     "balls": 30,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Jamie Overton",
+     "dismissal": "c N Chaudhary b A Zampa",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Adil Rashid",
+     "dismissal": "c RP Meredith b J Edwards",
+     "runs": 7,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Henry Thomas Crocombe",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Joel Davies",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Spencer Johnson",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Riley Meredith",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Adam Zampa",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jack Edwards",
+     "overs": "3.2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aneurin Donald",
+     "score": 1,
+     "over": "0.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Phil Salt",
+     "score": 1,
+     "over": "1.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Thomas Rew",
+     "score": 3,
+     "over": "2.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Asa Tribe",
+     "score": 12,
+     "over": "3.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Tom Banton",
+     "score": 12,
+     "over": "4.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "James Coles",
+     "score": 54,
+     "over": "9.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sam Curran",
+     "score": 104,
+     "over": "15.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Jamie Overton",
+     "score": 113,
+     "over": "16.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Liam Dawson",
+     "score": 123,
+     "over": "18.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Adil Rashid",
+     "score": 131,
+     "over": "19.2"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 3,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
