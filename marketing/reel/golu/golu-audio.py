@@ -3,7 +3,7 @@ every message, dead silence for "ruko.", a temp desi-trap loop (dholak, 808, cla
 first Lab tap, a cheer under the chat explosion, the music ducked for Golu's line, one hit on the end card.
 Timings match golu.html. The music is a temp track: swap in a licensed one (e.g. Meta Sound Collection) for paid use.
 
-  python golu-audio.py out.wav"""
+  python golu-audio.py out.wav [golu-line.wav]"""
 import sys
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
@@ -114,6 +114,17 @@ mus *= (1 - 0.7 * env(17.4, 20.4, 0.15, 0.1))[:, None]      # under Golu's line 
 mus *= np.clip((END + 0.05 - t) / 0.05, 0, 1)[:, None]      # stops dead on the end card
 add(mus, kick808(NOTE(38), 1.4), END, 0.6)
 
+# Golu's line under shot D (a recorded take, or the Indic Parler-TTS stand-in)
+if len(sys.argv) > 2:
+    from scipy.signal import resample_poly
+    v, vsr = sf.read(sys.argv[2]); v = v.mean(1) if v.ndim > 1 else v
+    v = resample_poly(v, SR, vsr) if vsr != SR else v
+    idx = np.flatnonzero(np.abs(v) > 0.02 * np.abs(v).max()); v = v[max(0, idx[0] - 480): idx[-1] + 2400]
+    v = hp(v / np.abs(v).max(), 90); e = np.sqrt(np.convolve(v * v, np.ones(480) / 480, 'same')) + 1e-9
+    v = v * np.where(e > 0.2, (0.2 + (e - 0.2) / 3) / e, 1.0)          # gentle compression
+    ir = rng.standard_normal(int(SR * 0.25)) * np.exp(-tt(0.25) * 18); ir[0] = 8; ir /= np.abs(ir).sum() / 4
+    v = 0.88 * v + 0.12 * fftconvolve(v, ir)[: len(v)]                  # a small bedroom
+    add(sfx, v, 17.75, 0.95)
 mix = sfx + mus * 0.9
 mix *= np.clip((DUR - t) / 0.3, 0, 1)[:, None]
 mix = np.tanh(mix * 1.1) / np.tanh(1.1); mix = mix / np.abs(mix).max() * 0.92

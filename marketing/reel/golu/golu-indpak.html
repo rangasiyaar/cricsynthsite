@@ -75,7 +75,7 @@ body{font-family:Roboto,"Noto Color Emoji",sans-serif}
 <div class="scene board" id="shotD">
   <div class="card" style="bottom:760px"><div class="tag">SHOT D · LIVE · TO CAMERA</div>
     <div class="what">Golu looks into the lens, mouth half full, completely flat. Then a long noodle slurp.</div>
-    <div class="how">His line is recorded on set.</div></div>
+    <div class="how">His line: young-adult Hindi voice (Indic Parler-TTS) until it is recorded on set.</div></div>
   <div class="cap" id="capD" style="top:1300px"></div>
 </div>
 
@@ -140,7 +140,7 @@ window.seek=function(t){
   const sub=document.getElementById('sub');const typing=(t>2&&t<5.9)||(t>15.1&&t<16.9);sub.className='sub'+(typing?' typing':'');
   sub.textContent=typing?(Math.floor(t*3)%2?'Bunty, Pinky typing…':'Monty typing…'):'Bunty, Pinky, Monty, Chacha ji, You';
   // Golu's line: words in time with the take (timing set to the recorded line in the final edit)
-  const c0=T.D[0]+.35,c1=T.D[0]+2.4;document.querySelectorAll('#capD span').forEach((s,i)=>{const at=c0+(c1-c0)*i/capWords.length;s.style.opacity=t>=at?'1':'0'});
+  const c0=T.D[0]+.35,c1=T.D[0]+.35+3.0;document.querySelectorAll('#capD span').forEach((s,i)=>{const at=c0+(c1-c0)*i/capWords.length;s.style.opacity=t>=at?'1':'0'});
 };
 document.fonts.ready.then(()=>Promise.all([...document.images].map((im)=>im.complete?1:new Promise((r)=>{im.onload=im.onerror=r})))).then(()=>{window.ready=true;seek(0)});
 </script>
