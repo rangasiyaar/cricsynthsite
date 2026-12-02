@@ -1,4 +1,4 @@
-"""Soundtrack for the "Golu" reel (39 s): the phone buzzing on Golu's chest (the rhythm of the open), a chat pop for
+"""Soundtrack for the "Golu" reel (40 s): the phone buzzing on Golu's chest (the rhythm of the open), a chat pop for
 every message, dead silence for "ruko.", a temp desi-trap loop (dholak, 808, claps, a plucked hook) that drops on the
 first Lab tap, a cheer under the chat explosion, the music ducked for Golu's line, one hit on the end card.
 Timings match golu.html. The music is a temp track: swap in a licensed one (e.g. Meta Sound Collection) for paid use.
@@ -135,4 +135,8 @@ if len(sys.argv) > 2:
 mix = sfx + mus * 0.9
 mix *= np.clip((DUR - t) / 0.3, 0, 1)[:, None]
 mix = np.tanh(mix * 1.1) / np.tanh(1.1); mix = mix / np.abs(mix).max() * 0.92
+# a longer open: one more second of the lock screen (its buzz) before the chat; everything after moves 1 s later
+OPEN_EXTRA = 1.0
+i0, i1 = int(1.6 * SR), int(2.6 * SR)
+mix = np.concatenate([mix[:i1], mix[i0:i1], mix[i1:]])[: int((DUR + OPEN_EXTRA) * SR)]
 sf.write(sys.argv[1], mix.astype(np.float32), SR)
