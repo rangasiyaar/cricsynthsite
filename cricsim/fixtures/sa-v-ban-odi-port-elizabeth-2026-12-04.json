@@ -1,0 +1,112 @@
+{
+  "id": "sa-v-ban-odi-port-elizabeth-2026-12-04",
+  "title": "South Africa v Bangladesh",
+  "date": "2026-12-04",
+  "start_time": "17:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Bangladesh tour of South Africa · 2nd Match",
+  "comp_key": "intl-international-OD",
+  "venue": "St George's Park, Port Elizabeth",
+  "venue_search": "st george's park",
+  "city": "Port Elizabeth",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "South Africa",
+      "short": "SA",
+      "players": [
+        "Quinton De Kock",
+        "Lhuan dre Pretorius",
+        "Tony de Zorzi",
+        "Sinethemba Qeshile",
+        "Dewald Brevis",
+        "Tristan Stubbs",
+        "Corbin Bosch",
+        "Duan Jansen",
+        "Bjorn Fortuin",
+        "Keshav Maharaj",
+        "Lungisani Ngidi"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Keshav Maharaj",
+      "squad": [
+        "Quinton De Kock",
+        "Lhuan dre Pretorius",
+        "Tony de Zorzi",
+        "Sinethemba Qeshile",
+        "Dewald Brevis",
+        "Tristan Stubbs",
+        "Corbin Bosch",
+        "Duan Jansen",
+        "Bjorn Fortuin",
+        "Keshav Maharaj",
+        "Lungisani Ngidi"
+      ]
+    },
+    {
+      "name": "Bangladesh",
+      "short": "BAN",
+      "players": [
+        "Tanzid Hasan Tamim",
+        "Parvez Hossain Emon",
+        "Litton Das",
+        "Najmul Hossain Shanto",
+        "Towhid Hridoy",
+        "Yasir Ali Chowdhury",
+        "Mehidy Hasan Miraz",
+        "Tanvir Islam",
+        "Shoriful Islam",
+        "Taskin Ahmed",
+        "Mustafizur Rahman"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Litton Das",
+      "squad": [
+        "Tanzid Hasan Tamim",
+        "Parvez Hossain Emon",
+        "Litton Das",
+        "Najmul Hossain Shanto",
+        "Towhid Hridoy",
+        "Yasir Ali Chowdhury",
+        "Mehidy Hasan Miraz",
+        "Tanvir Islam",
+        "Shoriful Islam",
+        "Taskin Ahmed",
+        "Mustafizur Rahman"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41714,
+    "url": "https://khelnow.com/live-cricket-score/south-africa-vs-bangladesh-bangladesh-tour-of-south-africa-4th-december-2026-41714",
+    "auto": true,
+    "xis": false
+  }
+}
