@@ -1,0 +1,112 @@
+{
+  "id": "raj-v-mum-t20-nagpur-2026-12-04",
+  "title": "Rajasthan v Mumbai",
+  "date": "2026-12-04",
+  "start_time": "13:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 11rd Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha C.A. Ground, Nagpur",
+  "venue_search": "vidarbha c.a. ground",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Abhijeet Tomar",
+        "Ramnivas Golada",
+        "Kunal Singh Rathore",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Mukul Choudhary",
+        "Deepak Chahar",
+        "Manav Suthar",
+        "Nilesh Tank",
+        "Kukna Ajay Singh",
+        "Arafat Khan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Deepak Chahar",
+      "squad": [
+        "Abhijeet Tomar",
+        "Ramnivas Golada",
+        "Kunal Singh Rathore",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Mukul Choudhary",
+        "Deepak Chahar",
+        "Manav Suthar",
+        "Nilesh Tank",
+        "Kukna Ajay Singh",
+        "Arafat Khan"
+      ]
+    },
+    {
+      "name": "Mumbai",
+      "short": "MUM",
+      "players": [
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Shreyas Iyer",
+        "Surya Kumar Yadav",
+        "Sarfaraz Khan",
+        "Shivam Dube",
+        "Suryansh Shedge",
+        "Sairaj Patil",
+        "Atharva Ankolekar",
+        "Shardul Thakur",
+        "Tushar Deshpande"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Surya Kumar Yadav",
+      "squad": [
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Shreyas Iyer",
+        "Surya Kumar Yadav",
+        "Sarfaraz Khan",
+        "Shivam Dube",
+        "Suryansh Shedge",
+        "Sairaj Patil",
+        "Atharva Ankolekar",
+        "Shardul Thakur",
+        "Tushar Deshpande"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41994,
+    "url": "https://khelnow.com/live-cricket-score/rajasthan-vs-mumbai-syed-mushtaq-ali-trophy-elite-4th-december-2026-41994",
+    "auto": true,
+    "xis": false
+  }
+}

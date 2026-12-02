@@ -1,0 +1,112 @@
+{
+  "id": "sa-a-v-eng-l-odi-paarl-2026-12-04",
+  "title": "South Africa A v England Lions",
+  "date": "2026-12-04",
+  "start_time": "13:30",
+  "format": "OD",
+  "gender": "male",
+  "competition": "England Lions tour of South Africa · 2nd Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Boland Park, Paarl",
+  "venue_search": "boland park",
+  "city": "Paarl",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "South Africa A",
+      "short": "SA-A",
+      "players": [
+        "Rubin Hermann",
+        "Modiri Litheko",
+        "David Bedingham",
+        "Jason Smith",
+        "Connor Esterhuizen",
+        "Senuran Muthusamy",
+        "Donovan Ferreira",
+        "Prenelan Subrayen",
+        "Codi Yusuf",
+        "Bayanda Majola",
+        "Okuhle Cele"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Prenelan Subrayen",
+      "squad": [
+        "Rubin Hermann",
+        "Modiri Litheko",
+        "David Bedingham",
+        "Jason Smith",
+        "Connor Esterhuizen",
+        "Senuran Muthusamy",
+        "Donovan Ferreira",
+        "Prenelan Subrayen",
+        "Codi Yusuf",
+        "Bayanda Majola",
+        "Okuhle Cele"
+      ]
+    },
+    {
+      "name": "England Lions",
+      "short": "ENG-L",
+      "players": [
+        "Jack Haynes",
+        "Ben Mayes",
+        "Ollie Pope",
+        "James Rew",
+        "Ekansh Singh",
+        "Calvin Harrison",
+        "Brydon Carse",
+        "Mason Crane",
+        "Samuel Cook",
+        "Ollie Robinson",
+        "Charles Allison"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Ollie Pope",
+      "squad": [
+        "Jack Haynes",
+        "Ben Mayes",
+        "Ollie Pope",
+        "James Rew",
+        "Ekansh Singh",
+        "Calvin Harrison",
+        "Brydon Carse",
+        "Mason Crane",
+        "Samuel Cook",
+        "Ollie Robinson",
+        "Charles Allison"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42065,
+    "url": "https://khelnow.com/live-cricket-score/south-africa-a-vs-england-lions-england-lions-tour-of-south-africa-4th-december-2026-42065",
+    "auto": true,
+    "xis": false
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "id": "nam-v-uga-odi-kathmandu-2026-12-04",
+  "title": "Namibia v Uganda",
+  "date": "2026-12-04",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 2nd Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Namibia",
+      "short": "NAM",
+      "players": [
+        "Michael van Lingen",
+        "Louren Steenkamp",
+        "Jan Frylinck",
+        "Gerhard Erasmus",
+        "Malan Kruger",
+        "Zane Green",
+        "Ruben Trumpelmann",
+        "Jonathan Smit",
+        "Jack Brassell",
+        "Max Heingo",
+        "Willem Myburgh"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Gerhard Erasmus",
+      "squad": [
+        "Michael van Lingen",
+        "Louren Steenkamp",
+        "Jan Frylinck",
+        "Gerhard Erasmus",
+        "Malan Kruger",
+        "Zane Green",
+        "Ruben Trumpelmann",
+        "Jonathan Smit",
+        "Jack Brassell",
+        "Max Heingo",
+        "Willem Myburgh"
+      ]
+    },
+    {
+      "name": "Uganda",
+      "short": "UGA",
+      "players": [
+        "Alpesh Ramjani",
+        "Cyrus Kakuru",
+        "Enock Kasaija",
+        "Olipa Gerald ",
+        "Joseph Baguma",
+        "Juma Miyagi",
+        "Kenneth Waiswa",
+        "Raghav Dhawan",
+        "Riazat Ali Shah",
+        "Robinson Obuya",
+        "Sumeet Verma"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Riazat Ali Shah",
+      "squad": [
+        "Alpesh Ramjani",
+        "Cyrus Kakuru",
+        "Enock Kasaija",
+        "Olipa Gerald ",
+        "Joseph Baguma",
+        "Juma Miyagi",
+        "Kenneth Waiswa",
+        "Raghav Dhawan",
+        "Riazat Ali Shah",
+        "Robinson Obuya",
+        "Sumeet Verma"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42037,
+    "url": "https://khelnow.com/live-cricket-score/namibia-vs-uganda-icc-cricket-world-cup-qualifier-play-off-4th-december-2026-42037",
+    "auto": true,
+    "xis": false
+  }
+}

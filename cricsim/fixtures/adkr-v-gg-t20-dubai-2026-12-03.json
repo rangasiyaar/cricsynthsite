@@ -1,0 +1,112 @@
+{
+  "id": "adkr-v-gg-t20-dubai-2026-12-03",
+  "title": "Abu Dhabi Knight Riders v Gulf Giants",
+  "date": "2026-12-03",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 17th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Dubai International Cricket Stadium, Dubai",
+  "venue_search": "dubai international cricket stadium",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Abu Dhabi Knight Riders",
+      "short": "ADKR",
+      "players": [
+        "Andre Fletcher",
+        "Finn Allen",
+        "Colin Munro",
+        "Moeen Ali",
+        "Alishan Sharafu",
+        "Jason Holder",
+        "Gulbadin Naib",
+        "Andre Russell",
+        "Amshi de Silva",
+        "Muhammad Rohid Khan",
+        "Abdullah Tarakhail"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Jason Holder",
+      "squad": [
+        "Andre Fletcher",
+        "Finn Allen",
+        "Colin Munro",
+        "Moeen Ali",
+        "Alishan Sharafu",
+        "Jason Holder",
+        "Gulbadin Naib",
+        "Andre Russell",
+        "Amshi de Silva",
+        "Muhammad Rohid Khan",
+        "Abdullah Tarakhail"
+      ]
+    },
+    {
+      "name": "Gulf Giants",
+      "short": "GG",
+      "players": [
+        "Rahmanullah Gurbaz",
+        "Ibrahim Zadran",
+        "Heinrich Klaasen",
+        "David Miller",
+        "Sagar Kalyan",
+        "David Wiese",
+        "Liam Livingstone",
+        "Azmatullah Omarzai",
+        "Alzarri Joseph",
+        "Akeal Hosein",
+        "Haider Razzaq"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Heinrich Klaasen",
+      "squad": [
+        "Rahmanullah Gurbaz",
+        "Ibrahim Zadran",
+        "Heinrich Klaasen",
+        "David Miller",
+        "Sagar Kalyan",
+        "David Wiese",
+        "Liam Livingstone",
+        "Azmatullah Omarzai",
+        "Alzarri Joseph",
+        "Akeal Hosein",
+        "Haider Razzaq"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41735,
+    "url": "https://khelnow.com/live-cricket-score/abu-dhabi-knight-riders-vs-gulf-giants-international-league-t20-3rd-december-2026-41735",
+    "auto": true,
+    "xis": false
+  }
+}

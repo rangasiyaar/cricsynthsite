@@ -12,38 +12,38 @@
   "city": "Nagpur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Kerala won the toss and bat first.",
   "teams": [
     {
       "name": "Baroda",
       "short": "BAR",
       "players": [
-        "Jitesh Sharma",
-        "Deepak Hooda",
         "Shivalik Sharma",
+        "Vishnu Solanki",
         "Shashwat Rawat",
-        "Parikshit Patidar",
-        "Amit Passi",
+        "Deepak Hooda",
+        "Jitesh Sharma",
+        "Krunal Pandya",
         "Bhanu Pania",
-        "Safvan Patel",
+        "Atit Sheth",
         "Raj Limbani",
-        "Dhruv Patel",
-        "Chintal Gandhi"
+        "Safvan Patel",
+        "Rasikh Salam Dar"
       ],
       "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
         "WK",
-        "BAT",
         "AR",
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BOWL",
-        "BOWL",
         "AR",
+        "AR",
+        "BOWL",
         "BOWL"
       ],
-      "captain": "Jitesh Sharma",
+      "captain": "Krunal Pandya",
       "squad": [
         "Jitesh Sharma",
         "Deepak Hooda",
@@ -62,30 +62,30 @@
       "name": "Kerala",
       "short": "KER",
       "players": [
-        "Sanju Samson",
-        "Mohammed Azharuddeen",
-        "Vishnu Vinod",
-        "Rohan  Kunnummal",
-        "Salman Nizar",
-        "Karthik B Nair",
-        "Sharafuddeen",
         "Abdul Basith",
         "KM Asif",
+        "Karthik B Nair",
+        "Mohammed Azharuddeen",
         "MD Nidheesh",
-        "Vaisakh Chandran"
+        "Rohan  Kunnummal",
+        "Salman Nizar",
+        "Sanju Samson",
+        "Sharafuddeen",
+        "Vaisakh Chandran",
+        "Vishnu Vinod"
       ],
       "roles": [
+        "AR",
+        "BOWL",
         "BAT",
         "WK",
-        "BAT",
+        "BOWL",
         "BAT",
         "BAT",
         "BAT",
         "AR",
         "AR",
-        "BOWL",
-        "BOWL",
-        "AR"
+        "BAT"
       ],
       "captain": "Sanju Samson",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 41988,
     "url": "https://khelnow.com/live-cricket-score/baroda-vs-kerala-syed-mushtaq-ali-trophy-elite-2nd-december-2026-41988",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
