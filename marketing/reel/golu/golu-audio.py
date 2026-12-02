@@ -1,14 +1,16 @@
-"""Soundtrack for the "Golu" reel (40 s): the phone buzzing on Golu's chest (the rhythm of the open), a chat pop for
+"""Soundtrack for the "Golu" reel (49.4 s): the phone buzzing on Golu's chest (the rhythm of the open), a chat pop for
 every message, dead silence for "ruko.", a temp desi-trap loop (dholak, 808, claps, a plucked hook) that drops on the
 first Lab tap, a cheer under the chat explosion, the music ducked for Golu's line, one hit on the end card.
 Timings match golu.html. The music is a temp track: swap in a licensed one (e.g. Meta Sound Collection) for paid use.
 
-  python golu-audio.py out.wav [golu-line.wav]"""
+  python golu-audio.py out.wav [vo-open.wav vo-cta.wav]   (the two voiceover lines, ElevenLabs)"""
 import sys
 import numpy as np, soundfile as sf
 from scipy.signal import butter, sosfilt, fftconvolve
 
-SR, DUR = 48000, 39.0
+SR = 48000
+CTA_EXTRA = 6.4          # the end card holds 9.4 s for the voiceover
+DUR = 39.0 + CTA_EXTRA
 N = int(SR * DUR); t = np.arange(N) / SR
 rng = np.random.default_rng(5)
 sfx = np.zeros((N, 2)); mus = np.zeros((N, 2))
@@ -77,7 +79,7 @@ add(sfx, cheer(), 24.35, 0.16)                   # the chat explodes
 add(sfx, thud(1.2), 32.5, 0.7)                   # the CTA card
 def chime(f=660, d=3.5):  # the outro: a soft bell, long decay
     x = tt(d); return sum(a * np.sin(2 * np.pi * f * m * x) * np.exp(-x * k) for m, a, k in ((1, 1, 1.2), (2.01, .35, 2.2), (3.02, .15, 3.4), (4.1, .06, 5)))
-add(sfx, chime(587.3), 36.05, 0.09); add(sfx, chime(880), 36.12, 0.05)
+add(sfx, chime(587.3), 36.05 + CTA_EXTRA, 0.09); add(sfx, chime(880), 36.12 + CTA_EXTRA, 0.05)
 # ── temp music: desi trap, 120 BPM, D minor, drop on the first Lab tap ──────────────────────────────────────────────
 B = 0.5; START = 9.85
 def kick808(f=48, d=0.6):
@@ -119,7 +121,8 @@ mus *= (1 - 0.35 * env(27.4, 30.9, 0.15, 0.1))[:, None]     # under Golu's reply
 mus *= np.clip((END + 0.05 - t) / 0.05, 0, 1)[:, None]      # stops dead on the end card
 add(mus, kick808(NOTE(38), 1.4), END, 0.6)
 # a held chord under the CTA card that fades into the outro
-for f in (293.7, 349.2, 440.0): add(mus, np.sin(2 * np.pi * f * tt(4.0)) * np.minimum(1, tt(4.0) / 0.4) * np.exp(-tt(4.0) * 0.9) * 0.05, END + 0.1)
+HOLD = 3.6 + CTA_EXTRA
+for f in (293.7, 349.2, 440.0): add(mus, np.sin(2 * np.pi * f * tt(HOLD)) * np.minimum(1, tt(HOLD) / 0.4) * np.minimum(1, (HOLD - tt(HOLD)) / 1.2) * np.exp(-tt(HOLD) * 0.12) * 0.05, END + 0.1)
 
 # Golu's line under shot D (a recorded take, or the Indic Parler-TTS stand-in)
 if len(sys.argv) > 2:
@@ -134,9 +137,31 @@ if len(sys.argv) > 2:
     add(sfx, v, 17.75, 0.95)
 mix = sfx + mus * 0.9
 mix *= np.clip((DUR - t) / 0.3, 0, 1)[:, None]
-mix = np.tanh(mix * 1.1) / np.tanh(1.1); mix = mix / np.abs(mix).max() * 0.92
-# a longer open: one more second of the lock screen (its buzz) before the chat; everything after moves 1 s later
-OPEN_EXTRA = 1.0
-i0, i1 = int(1.6 * SR), int(2.6 * SR)
-mix = np.concatenate([mix[:i1], mix[i0:i1], mix[i1:]])[: int((DUR + OPEN_EXTRA) * SR)]
+mix = np.tanh(mix * 1.1) / np.tanh(1.1); pk = np.abs(mix).max(); mix = mix / pk * 0.92
+# a longer open (6.6 s): 4 s more of the lock screen, still buzzing and pinging, before the chat
+OPEN_EXTRA = 4.0
+ext = np.zeros((int(OPEN_EXTRA * SR), 2))
+def put(sig, at, g):
+    i = int(at * SR); j = min(len(ext), i + len(sig)); ext[i:j, 0] += sig[: j - i] * g; ext[i:j, 1] += sig[: j - i] * g
+for x in np.arange(0, OPEN_EXTRA, 1.0): put(buzz(0.2), x + 0.4, 0.55); put(buzz(0.12), x + 0.7, 0.45)
+for k, at in enumerate((0.3, 0.8, 1.3, 1.8, 2.3, 2.8, 3.3)): put(pop(1500 + 120 * (k % 2), 0.35), at, 1.0)
+rt = lp(rng.standard_normal(len(ext)), 250) * 0.008; ext[:, 0] += rt; ext[:, 1] += rt
+ext = np.tanh(ext * 1.1) / np.tanh(1.1) / pk * 0.92
+i1 = int(2.6 * SR)
+mix = np.concatenate([mix[:i1], ext, mix[i1:]])
+# the voiceover: the opening line over the lock screen, the call to action over the end card; the bed ducks under both
+if len(sys.argv) > 3:
+    from scipy.signal import resample_poly
+    T_ALL = np.arange(len(mix)) / SR
+    duck = np.zeros(len(mix)); vo = np.zeros(len(mix))
+    for f, at in ((sys.argv[2], 0.3), (sys.argv[3], 32.5 + OPEN_EXTRA + 0.3)):
+        v, vsr = sf.read(f); v = v.mean(1) if v.ndim > 1 else v
+        v = resample_poly(v, SR, vsr) if vsr != SR else v
+        idx = np.flatnonzero(np.abs(v) > 0.02 * np.abs(v).max()); v = v[max(0, idx[0] - 480): idx[-1] + 4800]
+        v = hp(v, 80); v = v / np.abs(v).max() * 0.85
+        i = int(at * SR); j = min(len(mix), i + len(v)); vo[i:j] += v[: j - i]
+        d0, d1 = at - 0.15, at + len(v) / SR + 0.1
+        duck = np.maximum(duck, np.clip((T_ALL - d0) / 0.2, 0, 1) * np.clip((d1 - T_ALL) / 0.35, 0, 1))
+    mix = mix * (1 - 0.55 * duck)[:, None] + vo[:, None] * 0.95
+    mix = mix / max(1.0, np.abs(mix).max() / 0.95)
 sf.write(sys.argv[1], mix.astype(np.float32), SR)

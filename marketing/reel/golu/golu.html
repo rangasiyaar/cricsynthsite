@@ -3,7 +3,7 @@
 <!-- "Golu" reel: the edit's graphics layer. Chat screens, end card, button, and a lock-screen open and Golu's
      replies in the chat (fully screen-native: no actors needed). Transparent during the Lab section, where the real
      app recording (labcut.mp4) shows through. Timeline set by window.seek(t); render with
-     render/frames.cjs golu.html <dir> 0 1200 --alpha --size 1080x1920. No real players: the Lab footage and the team card
+     render/frames.cjs golu.html <dir> 0 1482 --alpha --size 1080x1920. No real players: the Lab footage and the team card
      come from a demo match with made-up teams and players. -->
 <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=Barlow+Condensed:wght@600;700&family=Roboto:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
 <style>
@@ -90,8 +90,8 @@ body{font-family:Roboto,"Noto Color Emoji",sans-serif}
 
 <div class="scene end" id="end">
   <div class="line">Team banane se pehle,<br>match <em>khel ke dekh lo.</em></div>
-  <div class="prod">MatchSynth Lab on CricSynthesis Pro</div>
-  <div class="pill">Start your free trial now</div>
+  <div class="prod" id="eprod">MatchSynth Lab on CricSynthesis Pro</div>
+  <div class="pill" id="epill">Start your free trial now</div>
   <div class="fine">18+ · T&amp;C apply</div>
 </div>
 <div class="scene outro" id="outro">
@@ -104,31 +104,32 @@ body{font-family:Roboto,"Noto Color Emoji",sans-serif}
 <script>
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=(x)=>{x=cl(x);return 1-Math.pow(1-x,3)};
 // timeline (seconds)
-const T={A:[0,3.6],CHAT:[3.6,9.6],RUKO:[9.6,10.4],LAB:[10.4,24.4],EXP:[24.4,28.4],D:[28.4,31.9],BTN:[31.9,33.5],END:[33.5,36.5],OUT:[36.5,40.0]}, DUR=40.0;
+const T={A:[0,6.6],CHAT:[6.6,12.6],RUKO:[12.6,13.4],LAB:[13.4,27.4],EXP:[27.4,31.4],D:[31.4,34.9],BTN:[34.9,36.5],END:[36.5,45.9],OUT:[45.9,49.4]}, DUR=49.4;
 const WHO={bunty:['Bunty','#f5a524'],pinky:['Pinky','#f06aa8'],monty:['Monty','#4cc38a'],chacha:['Chacha ji','#6fb0ff']};
 const WAVE='<div class="vn"><div class="pl">▶</div><div class="wf">'+Array.from({length:30},(_,i)=>`<i style="height:${14+Math.round(40*Math.abs(Math.sin(i*1.7)*Math.cos(i*.6)))}px"></i>`).join('')+'</div><span style="font-size:30px;color:#9aa7b1">0:47</span></div>';
 // the thread: [time, from, html]
 const M=[
- [3.70,'bunty','golu aaj C kisko?'],[4.30,'pinky','golu dew padegi kya'],[4.90,'monty','golu meri team dekh 🙏'],
- [5.50,'chacha','Golu beta reply karo'],[6.05,'bunty',WAVE],[6.60,'pinky','seen karke ignore 💀'],
- [7.05,'bunty','GOLU'],[7.35,'bunty','GOLUUU'],[7.60,'monty','bhai'],[7.85,'pinky','😭😭'],[8.05,'chacha','??'],
- [8.25,'monty','toss ho gaya kya'],[8.45,'bunty','C?'],[8.60,'pinky','dew?'],[8.75,'monty','golu'],[8.90,'bunty','golu'],
- [9.05,'pinky','golu'],[9.20,'chacha','golu'],[9.35,'monty','GOLU'],[9.45,'bunty','🙏🙏'],[9.52,'pinky','golu'],
- [9.75,'golu','ruko.'],
- [24.50,'golu','<img src="assets/team.png">'],
- [25.40,'bunty','GOLU BHAI 🙏🙏'],[25.95,'pinky','bhai tu scientist hai kya'],[26.50,'chacha','Shabash beta 👍'],
- [27.00,'monty','legend 🙌'],[27.50,'monty','copy kar raha hu'],[27.90,'bunty','🙏🙏🙏'],[28.20,'pinky','🙌🙌'],
- [28.50,'golu','expert nahi hoon 😌'],[29.30,'golu','bas pehle khel ke dekh leta hoon'],[30.30,'bunty','😂😂😂'],[30.80,'chacha','👍👍'],[31.30,'pinky','golu for captain'],
- [32.10,'bunty','golu kal ka match?'],[32.90,'golu','ruko.'],
+ [6.70,'bunty','golu aaj C kisko?'],[7.30,'pinky','golu dew padegi kya'],[7.90,'monty','golu meri team dekh 🙏'],
+ [8.50,'chacha','Golu beta reply karo'],[9.05,'bunty',WAVE],[9.60,'pinky','seen karke ignore 💀'],
+ [10.05,'bunty','GOLU'],[10.35,'bunty','GOLUUU'],[10.60,'monty','bhai'],[10.85,'pinky','😭😭'],[11.05,'chacha','??'],
+ [11.25,'monty','toss ho gaya kya'],[11.45,'bunty','C?'],[11.60,'pinky','dew?'],[11.75,'monty','golu'],[11.90,'bunty','golu'],
+ [12.05,'pinky','golu'],[12.20,'chacha','golu'],[12.35,'monty','GOLU'],[12.45,'bunty','🙏🙏'],[12.52,'pinky','golu'],
+ [12.75,'golu','ruko.'],
+ [27.50,'golu','<img src="assets/team.png">'],
+ [28.40,'bunty','GOLU BHAI 🙏🙏'],[28.95,'pinky','bhai tu scientist hai kya'],[29.50,'chacha','Shabash beta 👍'],
+ [30.00,'monty','legend 🙌'],[30.50,'monty','copy kar raha hu'],[30.90,'bunty','🙏🙏🙏'],[31.20,'pinky','🙌🙌'],
+ [31.50,'golu','expert nahi hoon 😌'],[32.30,'golu','bas pehle khel ke dekh leta hoon'],[33.30,'bunty','😂😂😂'],[33.80,'chacha','👍👍'],[34.30,'pinky','golu for captain'],
+ [35.10,'bunty','golu kal ka match?'],[35.90,'golu','ruko.'],
 ];
 const NOTES=[[0.10,'Bunty','golu aaj C kisko?'],[0.50,'Pinky','golu dew padegi kya'],[0.88,'Monty','golu meri team dekh 🙏'],[1.22,'Chacha ji','Golu beta reply karo'],
- [1.52,'Bunty','🎤 Voice message (0:47)'],[1.78,'Pinky','golu??'],[2.00,'Bunty','GOLU'],[2.20,'Monty','golu'],[2.38,'Pinky','golu 😭']];
+ [1.52,'Bunty','🎤 Voice message (0:47)'],[1.78,'Pinky','golu??'],[2.00,'Bunty','GOLU'],[2.20,'Monty','golu'],[2.38,'Pinky','golu 😭'],
+ [2.90,'Bunty','reply kar na bhai'],[3.40,'Monty','toss se pehle bata de'],[3.90,'Chacha ji','Golu beta 🙏'],[4.40,'Pinky','dew???'],[4.90,'Bunty','captain kaun??'],[5.40,'Monty','GOLU'],[5.90,'Pinky','golu 😭😭']];
 const notes=document.getElementById('notes');
 const nEls=NOTES.map(([at,who,txt])=>{const d=document.createElement('div');d.className='nt';d.innerHTML=`<div class="ic">💬</div><div class="tx"><div class="hd">Sunday League 🏏 <span>now</span></div><div class="bd"><b>${who}:</b> ${txt}</div></div>`;d.style.display='none';return d});
 const more=document.createElement('div');more.className='more';
 const thread=document.getElementById('thread');
 const els=M.map(([at,who,html],i)=>{const d=document.createElement('div');const out=who==='golu';d.className='m '+(out?'out':'in');
-  const hh=String(22+Math.floor(at/30)).padStart(2,'0');
+  const hh=String(22+Math.floor(at/36)).padStart(2,'0');
   d.innerHTML=(out?'':`<div class="who" style="color:${WHO[who][1]}">${WHO[who][0]}</div>`)+html+`<div class="tm">7:${hh} pm${out?' ✓✓':''}</div>`;
   if(i===22){const r=document.createElement('div');r.className='react';r.id='react';r.textContent='🙏 🔥 😂 7';d.appendChild(r)}
   d.style.display='none';thread.appendChild(d);return d});
@@ -136,7 +137,7 @@ const show=(id,on)=>{document.getElementById(id).style.display=on?'block':'none'
 const inR=(t,[a,b])=>t>=a&&t<b;
 window.seek=function(t){
   t=cl(t,0,DUR-.001);
-  show('shotA',inR(t,T.A));document.getElementById('sup2').style.opacity=String(cl((t-1.3)/.35));show('end',inR(t,T.END)||inR(t,[T.OUT[0],T.OUT[0]+.6]));show('outro',inR(t,T.OUT));
+  show('shotA',inR(t,T.A));document.getElementById('sup2').style.opacity=String(cl((t-2.95)/.35));show('end',inR(t,T.END)||inR(t,[T.OUT[0],T.OUT[0]+.6]));show('outro',inR(t,T.OUT));
   const chatOn=inR(t,T.CHAT)||inR(t,T.RUKO)||inR(t,T.EXP)||inR(t,T.D)||inR(t,T.BTN);show('chat',chatOn);
   // lock screen: newest notification on top, at most five, the rest counted
   const vis=nEls.filter((d,i)=>t>=NOTES[i][0]);notes.innerHTML='';vis.slice().reverse().slice(0,4).forEach((d,i)=>{const a=t-NOTES[nEls.indexOf(d)][0];const p=eo(a/.18);
@@ -145,16 +146,18 @@ window.seek=function(t){
   document.getElementById('black').style.display='none';
   // CTA card: a quick fade in; the outro: CTA dissolves to black, then the logo, tagline and URL fade up (slow, Apple-like)
   const end=document.getElementById('end');end.style.opacity=String(inR(t,T.OUT)?1-cl((t-T.OUT[0])/.6):cl((t-T.END[0])/.25));end.style.zIndex=3;
+  const e0=t-T.END[0];document.getElementById('eprod').style.opacity=String(cl((e0-3.4)/.3));
+  const pp=cl((e0-6.8)/.22);document.getElementById('epill').style.opacity=String(pp);document.getElementById('epill').style.transform=`translateX(-50%) scale(${.85+.15*eo(pp)+.04*Math.sin(Math.PI*pp)})`;
   const o=t-T.OUT[0],ease=(x)=>{x=cl(x);return x*x*(3-2*x)};
   document.getElementById('olock').style.opacity=String(ease((o-.55)/.9));document.getElementById('olock').style.transform=`scale(${1.04-.04*ease((o-.55)/1.6)})`;
   document.getElementById('otag').style.opacity=String(ease((o-1.15)/.8));document.getElementById('ourl').style.opacity=String(ease((o-1.55)/.8));
   // the thread: messages up to now, the newest popping in
   els.forEach((d,i)=>{const a=t-M[i][0];if(a<0){d.style.display='none';return}d.style.display='block';const p=eo(a/.12);
     d.style.transform=`translateY(${(1-p)*24}px) scale(${.86+.14*p})`;d.style.opacity=String(Math.min(1,a/.08))});
-  const r=document.getElementById('react');if(r){const a=t-25.1;r.style.display=a>0?'block':'none';r.style.transform=`scale(${a>0?.6+.4*eo(a/.15):1})`}
-  const u=document.getElementById('unread');const ua=t-6.0;u.style.display=inR(t,T.CHAT)&&ua>0?'block':'none';u.textContent=`${Math.min(38,4+Math.floor(ua*10.3))} new ↓`;
-  const sub=document.getElementById('sub');const typing=(t>3.6&&t<9.4)||(t>25.2&&t<28.1)||(t>28.4&&t<29.2);sub.className='sub'+(typing?' typing':'');
-  sub.textContent=typing?(t>28.4&&t<29.2?'':(Math.floor(t*3)%2?'Bunty, Pinky typing…':'Monty typing…')):'Bunty, Pinky, Monty, Chacha ji, You';
+  const r=document.getElementById('react');if(r){const a=t-28.1;r.style.display=a>0?'block':'none';r.style.transform=`scale(${a>0?.6+.4*eo(a/.15):1})`}
+  const u=document.getElementById('unread');const ua=t-9.0;u.style.display=inR(t,T.CHAT)&&ua>0?'block':'none';u.textContent=`${Math.min(38,4+Math.floor(ua*10.3))} new ↓`;
+  const sub=document.getElementById('sub');const typing=(t>6.6&&t<12.4)||(t>28.2&&t<31.1)||(t>31.4&&t<32.2);sub.className='sub'+(typing?' typing':'');
+  sub.textContent=typing?(t>31.4&&t<32.2?'':(Math.floor(t*3)%2?'Bunty, Pinky typing…':'Monty typing…')):'Bunty, Pinky, Monty, Chacha ji, You';
 };
 document.fonts.ready.then(()=>Promise.all([...document.images].map((im)=>im.complete?1:new Promise((r)=>{im.onload=im.onerror=r})))).then(()=>{window.ready=true;seek(0)});
 </script>
