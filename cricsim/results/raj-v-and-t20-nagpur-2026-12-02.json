@@ -1,0 +1,307 @@
+{
+ "id": "raj-v-and-t20-nagpur-2026-12-02",
+ "innings": [
+  {
+   "team": "Rajasthan",
+   "runs": 165,
+   "wickets": 9,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Abhijeet Tomar",
+     "dismissal": "c K Sasikanth b KS Narasimha Raju",
+     "runs": 66,
+     "balls": 46,
+     "fours": 5,
+     "sixes": 3
+    },
+    {
+     "name": "Ramnivas Golada",
+     "dismissal": "c SDNV Prasad b PV Satyanarayana Raju",
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kunal Singh Rathore",
+     "dismissal": "c S Rasheed b PV Satyanarayana Raju",
+     "runs": 6,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Kartik Sharma",
+     "dismissal": "c RK Bhui b T Vijay",
+     "runs": 26,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Mahipal Lomror",
+     "dismissal": "c KS Narasimha Raju b T Vijay",
+     "runs": 13,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Mukul Choudhary",
+     "dismissal": "runout (S Rasheed / SDNV Prasad)",
+     "runs": 14,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Deepak Chahar",
+     "dismissal": "c T Vijay b PV Satyanarayana Raju",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kukna Ajay Singh",
+     "dismissal": "runout (S Rasheed / SDNV Prasad)",
+     "runs": 18,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Manav Suthar",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Arafat Khan",
+     "dismissal": "runout (MH Reddy / SDNV Prasad)",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "KS Narasimha Raju",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Satyanarayana Raju",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "KV Sasikanth",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 4
+    },
+    {
+     "name": "Bailapudi Yeswanth",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Tripurana Vijay",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ramnivas Golada",
+     "score": 9,
+     "over": "1.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kunal Singh Rathore",
+     "score": 25,
+     "over": "3.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kartik Sharma",
+     "score": 68,
+     "over": "7.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Mahipal Lomror",
+     "score": 117,
+     "over": "13.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Abhijeet Tomar",
+     "score": 131,
+     "over": "15.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Deepak Chahar",
+     "score": 136,
+     "over": "16.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Mukul Choudhary",
+     "score": 160,
+     "over": "19.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Kukna Ajay Singh",
+     "score": 161,
+     "over": "19.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Arafat Khan",
+     "score": 165,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 12,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 47
+  },
+  {
+   "team": "Andhra",
+   "runs": 166,
+   "wickets": 1,
+   "overs": "17.3",
+   "batting": [
+    {
+     "name": "Shaik Rasheed",
+     "dismissal": "not out",
+     "runs": 56,
+     "balls": 44,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Maramreddy Hemanth Reddy",
+     "dismissal": "c MK Lomror b A Khan",
+     "runs": 68,
+     "balls": 36,
+     "fours": 5,
+     "sixes": 5
+    },
+    {
+     "name": "SDNV Prasad",
+     "dismissal": "not out",
+     "runs": 38,
+     "balls": 25,
+     "fours": 5,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Deepak Chahar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Arafat Khan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Manav Suthar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kukna Ajay Singh",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nilesh Tank",
+     "overs": "2.3",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Mahipal Lomror",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Maramreddy Hemanth Reddy",
+     "score": 115,
+     "over": "11.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
