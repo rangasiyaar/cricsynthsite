@@ -1,0 +1,112 @@
+{
+  "id": "sw-v-dv-t20-sharjah-2026-12-04",
+  "title": "Sharjah Warriorz v Desert Vipers",
+  "date": "2026-12-04",
+  "start_time": "18:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 18th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Sharjah Cricket Stadium, Sharjah",
+  "venue_search": "sharjah cricket stadium",
+  "city": "Sharjah",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Sharjah Warriorz",
+      "short": "SW",
+      "players": [
+        "Tim Seifert",
+        "Paul Walter",
+        "James Vince",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Harshit Kaushik",
+        "Waqar Salamkheil",
+        "Logan van Beek",
+        "Farhan Khan",
+        "Adam Milne",
+        "Richard Gleeson"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sikandar Raza",
+      "squad": [
+        "Tim Seifert",
+        "Paul Walter",
+        "James Vince",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Harshit Kaushik",
+        "Waqar Salamkheil",
+        "Logan van Beek",
+        "Farhan Khan",
+        "Adam Milne",
+        "Richard Gleeson"
+      ]
+    },
+    {
+      "name": "Desert Vipers",
+      "short": "DV",
+      "players": [
+        "Babar Azam",
+        "Andries Gous",
+        "Joe Clarke",
+        "Hasan Nawaz",
+        "Shimron Hetmyer",
+        "Shadab Khan",
+        "Tom Curran",
+        "Sanjay Pahal",
+        "Nangeyalia kharote",
+        "Ethan Dsouza",
+        "Mujeeb Ur Rahman"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Shadab Khan",
+      "squad": [
+        "Babar Azam",
+        "Andries Gous",
+        "Joe Clarke",
+        "Hasan Nawaz",
+        "Shimron Hetmyer",
+        "Shadab Khan",
+        "Tom Curran",
+        "Sanjay Pahal",
+        "Nangeyalia kharote",
+        "Ethan Dsouza",
+        "Mujeeb Ur Rahman"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41736,
+    "url": "https://khelnow.com/live-cricket-score/sharjah-warriorz-vs-desert-vipers-international-league-t20-4th-december-2026-41736",
+    "auto": true,
+    "xis": false
+  }
+}
