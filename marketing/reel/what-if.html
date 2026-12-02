@@ -32,7 +32,7 @@ const blinkAt=(t,seed)=>{const p=(t+seed*1.37)%3.7;return p<.09?1:0};
 function rr(x,y,w,h,r){g.beginPath();g.roundRect(x,y,w,h,r)}
 function room(t){
   // wall: warm evening light from a lamp at the right
-  const wall=g.createLinearGradient(0,0,0,H);wall.addColorStop(0,'#33404d');wall.addColorStop(1,'#26303a');g.fillStyle=wall;g.fillRect(0,0,W,H);
+  const wall=g.createLinearGradient(0,0,0,H);wall.addColorStop(0,'#33404d');wall.addColorStop(1,'#26303a');g.fillStyle=wall;g.fillRect(-500,-300,W+1000,H+600);
   const lamp=g.createRadialGradient(1640,360,40,1640,360,900);lamp.addColorStop(0,'rgba(255,190,120,.30)');lamp.addColorStop(1,'rgba(255,190,120,0)');g.fillStyle=lamp;g.fillRect(0,0,W,H);
   // window, dusk city
   g.save();rr(150,150,430,380,10);g.clip();
@@ -51,9 +51,9 @@ function room(t){
   // floor lamp at the right
   g.fillStyle='#4a3a2e';g.fillRect(1700,420,10,520);g.fillStyle='#e9c99a';g.beginPath();g.moveTo(1640,330);g.lineTo(1770,330);g.lineTo(1740,430);g.lineTo(1670,430);g.closePath();g.fill();
   // floor
-  const fl=g.createLinearGradient(0,860,0,H);fl.addColorStop(0,'#3d2f25');fl.addColorStop(1,'#2a2019');g.fillStyle=fl;g.fillRect(0,860,W,H-860);
+  const fl=g.createLinearGradient(0,860,0,H);fl.addColorStop(0,'#3d2f25');fl.addColorStop(1,'#2a2019');g.fillStyle=fl;g.fillRect(-500,860,W+1000,H+300);
   // rug
-  g.fillStyle='#5a3b30';g.beginPath();g.ellipse(960,990,620,70,0,0,Math.PI*2);g.fill();
+  g.fillStyle='#5a3b30';g.beginPath();g.ellipse(960,1052,640,56,0,0,Math.PI*2);g.fill();
 }
 function tv(t){
   const x=790,y=150,w=560,h=315;
@@ -79,9 +79,10 @@ function tv(t){
 function fan(p,e){
   const x=p.x, br=Math.sin(NOW*1.7+p.x*.01)*2.5, y=640+br;
   g.save();g.translate(x,y);g.rotate((e.tilt||0)*.08);
+  legs(p,br);
   // body / jersey (generic blue, no marks)
-  g.fillStyle=p.shirt;rr(-110,40,220,250,70);g.fill();
-  const sh=g.createLinearGradient(-110,0,110,0);sh.addColorStop(0,'rgba(0,0,0,.18)');sh.addColorStop(.35,'rgba(255,255,255,.04)');sh.addColorStop(1,'rgba(0,0,0,.24)');g.fillStyle=sh;rr(-110,40,220,250,70);g.fill();
+  g.fillStyle=p.shirt;rr(-108,40,216,230,66);g.fill();
+  const sh=g.createLinearGradient(-110,0,110,0);sh.addColorStop(0,'rgba(0,0,0,.18)');sh.addColorStop(.35,'rgba(255,255,255,.04)');sh.addColorStop(1,'rgba(0,0,0,.24)');g.fillStyle=sh;rr(-108,40,216,230,66);g.fill();
   g.fillStyle=p.shirt2;g.beginPath();g.moveTo(-40,44);g.lineTo(0,96);g.lineTo(40,44);g.closePath();g.fill();
   g.fillStyle=p.skin;g.beginPath();g.moveTo(-26,44);g.lineTo(0,80);g.lineTo(26,44);g.closePath();g.fill();
   // neck
@@ -128,35 +129,49 @@ function face(p,e){
     g.fillStyle='#f4ece4';g.fillRect(-12-s*5,46-m*12,24+s*10,5);}
   else{g.strokeStyle='#5b2a2a';g.lineWidth=5;g.beginPath();g.moveTo(-20-s*6,50-s*4);g.quadraticCurveTo(0,52+s*14,20+s*6,50-s*4);g.stroke()}
 }
+function legs(p,br){ // seated, facing camera: thighs on the seat, shins down to the floor (they stay put as the body breathes)
+  g.save();g.translate(0,-br);
+  g.fillStyle=p.pants;rr(-100,226,92,72,30);g.fill();rr(8,226,92,72,30);g.fill();         // thighs (foreshortened)
+  rr(-82,272,56,128,24);g.fill();rr(26,272,56,128,24);g.fill();                          // shins
+  g.fillStyle='rgba(0,0,0,.18)';rr(-82,286,56,14,7);g.fill();rr(26,286,56,14,7);g.fill(); // knee crease
+  g.fillStyle='#ece8e1';g.beginPath();g.ellipse(-56,404,40,17,0,0,Math.PI*2);g.ellipse(56,404,40,17,0,0,Math.PI*2);g.fill(); // shoes
+  g.fillStyle='#b9b3aa';g.fillRect(-96,410,80,6);g.fillRect(16,410,80,6);
+  g.restore();
+}
 function arms(p,e){
-  g.fillStyle=p.shirt;
   const mode=e.arms||'down';
+  const fore=(x0,y0,x1,y1)=>{g.strokeStyle=p.skin;g.lineCap='round';g.lineWidth=40;g.beginPath();g.moveTo(x0,y0);g.lineTo(x1,y1);g.stroke()};
+  // upper arms, short sleeves
+  g.fillStyle=p.shirt;rr(-152,70,60,128,28);g.fill();rr(92,70,60,128,28);g.fill();
   if(mode==='fold'){ // arms crossed over the chest
-    g.save();g.fillStyle=p.shirt;rr(-112,120,224,64,32);g.fill();g.fillStyle=p.skin;g.beginPath();g.arc(-96,150,22,0,Math.PI*2);g.arc(96,150,22,0,Math.PI*2);g.fill();g.restore();return}
-  // upper arms at the sides
-  rr(-150,70,58,150,28);g.fill();rr(92,70,58,150,28);g.fill();
+    fore(-122,190,-40,150);fore(122,190,40,150);
+    g.fillStyle=p.shirt;rr(-118,130,236,52,26);g.fill();g.fillStyle=p.skin;g.beginPath();g.arc(-100,156,21,0,Math.PI*2);g.arc(100,156,21,0,Math.PI*2);g.fill();return}
   if(mode==='phone'||mode==='show'){ // forearms up, phone in both hands
     const up=e.phone||0,py=lerp(230,150,up);
-    g.fillStyle=p.shirt;rr(-128,py-10,60,90,28);g.fill();rr(68,py-10,60,90,28);g.fill();
+    fore(-122,192,-52,py+30);fore(122,192,52,py+30);
     g.save();g.translate(0,py);if(mode==='show')g.rotate(-.05);
     g.fillStyle='#16191d';rr(-46,-70,92,150,14);g.fill();g.fillStyle=mode==='show'?'#dfe8f1':'#9fb6cc';rr(-40,-62,80,132,9);g.fill();
-    g.fillStyle=p.skin;g.beginPath();g.arc(-52,30,20,0,Math.PI*2);g.arc(52,30,20,0,Math.PI*2);g.fill();g.restore();
-  }else{
-    g.fillStyle=p.skin;g.beginPath();g.arc(-121,232,22,0,Math.PI*2);g.arc(121,232,22,0,Math.PI*2);g.fill();
+    g.fillStyle=p.skin;g.beginPath();g.arc(-52,30,21,0,Math.PI*2);g.arc(52,30,21,0,Math.PI*2);g.fill();g.restore();
+  }else{ // hands resting on the knees
+    fore(-122,192,-62,266);fore(122,192,62,266);
+    g.fillStyle=p.skin;g.beginPath();g.arc(-60,272,22,0,Math.PI*2);g.arc(60,272,22,0,Math.PI*2);g.fill();
   }
 }
 function sofa(front){
-  if(!front){g.fillStyle='#7b4b3b';rr(330,520,1260,360,60);g.fill();g.fillStyle='#8c5848';rr(360,540,1200,170,50);g.fill();return}
-  g.fillStyle='#6d4234';rr(300,820,1320,120,40);g.fill();
-  g.fillStyle='#87503f';rr(360,780,380,110,30);g.fill();rr(770,780,380,110,30);g.fill();rr(1180,780,380,110,30);g.fill();
-  g.fillStyle='#5f3a2e';rr(260,640,120,300,50);g.fill();rr(1540,640,120,300,50);g.fill();
-  // coffee table with a snack bowl
-  g.fillStyle='#4b3428';rr(700,930,520,40,12);g.fill();g.fillStyle='#d8b26a';g.beginPath();g.ellipse(880,925,60,18,0,0,Math.PI*2);g.fill();
+  if(!front){ // back, back cushions, then the seat the fans sit on
+    g.fillStyle='#7b4b3b';rr(330,500,1260,420,60);g.fill();g.fillStyle='#8c5848';rr(360,530,1200,190,50);g.fill();
+    g.fillStyle='#87503f';rr(350,848,1220,64,26);g.fill();                 // seat cushions
+    g.fillStyle='rgba(0,0,0,.14)';g.fillRect(758,852,8,58);g.fillRect(1154,852,8,58);
+    g.fillStyle='#6d4234';rr(320,900,1280,96,30);g.fill();                 // seat front
+    g.fillStyle='#3a2a20';g.fillRect(370,994,22,22);g.fillRect(1528,994,22,22);
+    return}
+  g.fillStyle='#5f3a2e';rr(250,660,130,340,50);g.fill();rr(1540,660,130,340,50);g.fill();   // arms of the sofa
+  g.fillStyle='rgba(255,255,255,.05)';rr(262,670,106,40,20);g.fill();rr(1552,670,106,40,20);g.fill();
 }
 
-const F1={x:560,skin:'#c68a5e',shade:'#a96f48',hair:'#211a17',style:'short',shirt:'#3f6aa0',shirt2:'#f2b33d'};
-const F2={x:960,skin:'#b9774e',shade:'#99603c',hair:'#1a1412',style:'bun',shirt:'#3a5f8f',shirt2:'#f2b33d'};
-const F3={x:1360,skin:'#8f5a3a',shade:'#744629',hair:'#120e0c',style:'wave',shirt:'#4672a8',shirt2:'#f2b33d'};
+const F1={pants:'#2c3646',x:560,skin:'#c68a5e',shade:'#a96f48',hair:'#211a17',style:'short',shirt:'#3f6aa0',shirt2:'#f2b33d'};
+const F2={pants:'#3b3340',x:960,skin:'#b9774e',shade:'#99603c',hair:'#1a1412',style:'bun',shirt:'#3a5f8f',shirt2:'#f2b33d'};
+const F3={pants:'#2a2f38',x:1360,skin:'#8f5a3a',shade:'#744629',hair:'#120e0c',style:'wave',shirt:'#4672a8',shirt2:'#f2b33d'};
 
 function living(t,expr){room(t);sofa(false);fan(F1,expr.f1);fan(F2,expr.f2);fan(F3,expr.f3);sofa(true)}
 
@@ -288,13 +303,15 @@ function endCard(t){
   const glow=g.createRadialGradient(960,470,40,960,470,700);glow.addColorStop(0,'rgba(148,188,227,.14)');glow.addColorStop(1,'rgba(148,188,227,0)');g.fillStyle=glow;g.fillRect(0,0,W,H);
   const d=eo(k/.7),wm=sm((k-.35)/.6),u=sm((k-.8)/.6),f=sm((k-1.2)/.6);
   // the mark, drawn on
-  g.save();g.translate(780,400);const sc=110/48;g.scale(sc,sc);g.translate(-24,-24);g.strokeStyle=STEEL_L;g.lineWidth=4;
+  g.font='600 104px "Barlow Condensed"';g.letterSpacing='5px';const txt='CRICSYNTHESIS',tw=g.measureText(txt).width;
+  const MK=110,GAP=34,left=960-(MK*36/48+GAP+tw)/2-MK*4/48, x0=left+MK*40/48+GAP;   // the mark's ink runs 4..40 of its 48 box
+  g.save();g.translate(left+MK/2,400);const sc=MK/48;g.scale(sc,sc);g.translate(-24,-24);g.strokeStyle=STEEL_L;g.lineWidth=4;
   const segs=[[[4,15],[13,24],[4,33]],[[22,15],[22,40]],[[30,15],[30,40]],[[38,15],[38,40]],[[20,11],[29,11]],[[31,11],[40,11]]];
   segs.forEach((sg,i)=>{const p=cl(d*1.6-i*.12);if(p<=0)return;g.lineCap=i===0?'square':'butt';g.beginPath();
     if(sg.length===3){const L1=Math.hypot(9,9),len=p*L1*2;g.moveTo(...sg[0]);if(len<=L1)g.lineTo(lerp(4,13,len/L1),lerp(15,24,len/L1));else{g.lineTo(13,24);g.lineTo(lerp(13,4,(len-L1)/L1),lerp(24,33,(len-L1)/L1))}}
     else{g.moveTo(...sg[0]);g.lineTo(lerp(sg[0][0],sg[1][0],p),lerp(sg[0][1],sg[1][1],p))}g.stroke()});
   g.restore();
-  g.font='600 104px "Barlow Condensed"';g.letterSpacing='5px';g.textAlign='left';const txt='CRICSYNTHESIS',tw=g.measureText(txt).width,x0=880;
+  g.textAlign='left';
   g.save();g.beginPath();g.rect(x0-10,330,(tw+30)*wm,140);g.clip();g.fillStyle=PAPER;g.fillText('CRIC',x0,440);const cw=g.measureText('CRIC').width;g.fillStyle=STEEL_L;g.fillText('SYNTHESIS',x0+cw,440);g.restore();g.letterSpacing='0px';
   g.textAlign='center';
   g.fillStyle=`rgba(242,242,243,${u})`;g.font='500 52px Barlow';g.fillText('MatchSynth Lab. Replay any match your way.',960,610);
@@ -314,20 +331,20 @@ window.seek=function(t){
   t=cl(t,0,29.999);NOW=t;g.setTransform(1,0,0,1,0,0);g.filter='none';g.globalAlpha=1;
   if(t<9){
     const e=exprAt(t);
-    if(t<2.6) shot(lerp(1.0,1.06,t/2.6),960,560,()=>living(t,e));                       // wide, Fan 1
-    else if(t<4.8) shot(lerp(2.15,2.25,(t-2.6)/2.2),960,610,()=>living(t,e));           // Fan 2
-    else if(t<7) shot(lerp(2.15,2.25,(t-4.8)/2.2),1360,610,()=>living(t,e));            // Fan 3
-    else shot(lerp(1.06,1.12,(t-7)/2),960,560,()=>living(t,e));                          // all three at once
+    if(t<2.6) shot(lerp(1.0,1.05,t/2.6),960,590,()=>living(t,e));                       // wide, Fan 1
+    else if(t<4.8) shot(lerp(1.5,1.56,(t-2.6)/2.2),960,770,()=>living(t,e));           // Fan 2
+    else if(t<7) shot(lerp(1.5,1.56,(t-4.8)/2.2),1360,770,()=>living(t,e));            // Fan 3
+    else shot(lerp(1.03,1.07,(t-7)/2),960,590,()=>living(t,e));                          // all three at once
     if(t<.8){g.fillStyle=`rgba(0,0,0,${1-sm(t/.8)})`;g.fillRect(0,0,W,H)}
   }else if(t<13) phoneBeat(t,9,'Weather',1,.56,.46,F1);
   else if(t<17){
     if(t<15) phoneBeat(t,13,'Bowling',1,.46,.39,F2);
     else{ const e={f1:{look:.6,blink:blinkAt(t,1),arms:'down'},f2:{mouth:mouthOf('f2',t),brow:.6,smile:.5,look:0,blink:blinkAt(t,2),arms:'phone',phone:1},f3:{look:-.6,blink:blinkAt(t,3),arms:'down',smile:.2}};
-      shot(lerp(2.1,2.2,(t-15)/2),960,640,()=>living(t,e))}
+      shot(lerp(1.5,1.56,(t-15)/2),960,770,()=>living(t,e))}
   }else if(t<21){
     if(t<19.2) phoneBeat(t,17,'Toss',1,.39,.58,F3);
     else{ const e={f1:{look:.9,blink:blinkAt(t,1),arms:'down',brow:.4},f2:{look:.8,blink:blinkAt(t,2),arms:'fold',brow:-.2},f3:{mouth:mouthOf('f3',t),brow:1,smile:1,look:-.3,blink:0,arms:'show',phone:1,tilt:.3}};
-      shot(lerp(2.1,2.2,(t-19.2)/1.8),1340,630,()=>living(t,e))}
+      shot(lerp(1.5,1.56,(t-19.2)/1.8),1360,770,()=>living(t,e))}
   }else if(t<27) hero(t);
   else endCard(t);
   // cuts are hard; a short dip at the hero and at the end card
