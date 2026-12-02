@@ -1,0 +1,146 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><title>Golu (MatchSynth Lab reel, 1080x1920)</title>
+<!-- "Golu" reel: the edit's graphics layer. Chat screens, end card, button, and storyboard frames standing in for the four
+     live-action shots (A, B, C, D in SCRIPT.md) until they are filmed. Transparent during the Lab section, where the real
+     app recording (labcut.mp4) shows through. Timeline set by window.seek(t); render with
+     render/frames.cjs golu.html <dir> 0 762 --alpha --size 1080x1920. No real players: the Lab footage and the team card
+     come from a demo match with made-up teams and players. -->
+<link href="https://fonts.googleapis.com/css2?family=Barlow:wght@500;600;700&family=Barlow+Condensed:wght@600;700&family=Roboto:wght@400;500;700&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0f1a24;--steel:#416180;--steel-l:#94bce3;--paper:#f2f2f3;--amber:#f2b33d}
+*{box-sizing:border-box}html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:transparent}
+body{font-family:Roboto,"Noto Color Emoji",sans-serif}
+.scene{position:absolute;inset:0;display:none}
+/* storyboard frames for live shots */
+.board{background:#141619;color:#cfd3d8}
+.board .card{position:absolute;left:60px;right:60px;top:420px;bottom:520px;border:2px solid #2a2e33;border-radius:36px;background:linear-gradient(180deg,#1b1e22,#121417);padding:70px 64px}
+.board .tag{font:500 30px "JetBrains Mono",monospace;color:#f2b33d;letter-spacing:2px}
+.board .what{font:500 50px/1.32 Barlow,sans-serif;color:#e7e9ec;margin-top:34px}
+.board .how{font:500 32px/1.4 Barlow,sans-serif;color:#8d949c;margin-top:30px}
+.super{position:absolute;left:0;right:0;text-align:center;font:700 72px/1.15 Barlow,"Noto Color Emoji",sans-serif;color:#fff;text-shadow:0 4px 24px rgba(0,0,0,.6)}
+.super b{background:var(--amber);color:#1a1206;border-radius:14px;padding:0 16px}
+.cap{position:absolute;left:70px;right:70px;text-align:center;font:700 64px/1.2 Barlow,"Noto Color Emoji",sans-serif;color:#fff}
+.cap span{display:inline}
+/* chat */
+.chat{background:#0e1215;color:#e9edf0}
+.status{height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;font:500 34px Roboto;color:#e9edf0}
+.status .ic{display:flex;gap:16px;align-items:center}
+.bat{width:54px;height:26px;border:3px solid #e9edf0;border-radius:6px;position:relative}.bat:after{content:"";position:absolute;inset:3px;right:14px;background:#e9edf0;border-radius:2px}
+.sig{display:flex;gap:5px;align-items:flex-end}.sig i{width:7px;background:#e9edf0;border-radius:2px;display:block}
+.head{height:150px;display:flex;align-items:center;gap:26px;padding:0 30px;background:#161b20;border-bottom:1px solid #222a31}
+.back{font:400 64px Roboto;color:#cfd6dc;width:40px}
+.av{width:100px;height:100px;border-radius:50%;background:#2b3a48;display:flex;align-items:center;justify-content:center;font-size:52px}
+.ttl{font:700 44px Roboto,"Noto Color Emoji";line-height:1.15}.sub{font:400 30px Roboto;color:#8b98a3;margin-top:4px}.sub.typing{color:#5fc28a}
+.thread{position:absolute;left:0;right:0;top:234px;bottom:150px;display:flex;flex-direction:column;justify-content:flex-end;padding:0 34px 18px;overflow:hidden;gap:14px}
+.m{max-width:80%;padding:20px 28px 16px;border-radius:30px;font:400 44px/1.28 Roboto,"Noto Color Emoji";position:relative;transform-origin:bottom left}
+.m.in{align-self:flex-start;background:#1f262d;border-bottom-left-radius:10px}
+.m.out{align-self:flex-end;background:#2b5578;border-bottom-right-radius:10px;transform-origin:bottom right}
+.m .who{font:700 32px Roboto;margin-bottom:6px}
+.m .tm{font:400 24px Roboto;color:#8b98a3;text-align:right;margin-top:4px}
+.m.out .tm{color:#b8cde0}
+.m img{display:block;width:640px;border-radius:20px;margin-top:4px}
+.vn{display:flex;align-items:center;gap:18px}.vn .pl{width:64px;height:64px;border-radius:50%;background:#e9edf0;color:#1f262d;display:flex;align-items:center;justify-content:center;font-size:30px}
+.vn .wf{display:flex;gap:5px;align-items:center;height:60px}.vn .wf i{width:7px;background:#9aa7b1;border-radius:4px;display:block}
+.react{position:absolute;right:20px;bottom:-34px;background:#262e36;border:3px solid #0e1215;border-radius:30px;padding:4px 16px;font:500 32px Roboto,"Noto Color Emoji"}
+.comp{position:absolute;left:0;right:0;bottom:0;height:150px;display:flex;align-items:center;gap:20px;padding:0 30px;background:#0e1215}
+.comp .in{flex:1;height:96px;border-radius:48px;background:#1f262d;color:#7d8a95;font:400 40px Roboto;display:flex;align-items:center;padding:0 40px}
+.comp .mic{width:96px;height:96px;border-radius:50%;background:var(--steel);display:flex;align-items:center;justify-content:center;font-size:44px}
+.unread{position:absolute;right:40px;bottom:180px;background:var(--steel);color:#fff;font:700 34px Roboto;border-radius:40px;padding:14px 28px;box-shadow:0 8px 30px rgba(0,0,0,.5)}
+/* end card */
+.end{background:radial-gradient(1100px 700px at 50% 22%,rgba(242,179,61,.10),rgba(242,179,61,0) 70%),var(--navy);color:var(--paper);text-align:center}
+.end .line{position:absolute;left:60px;right:60px;top:560px;font:700 92px/1.12 Barlow,sans-serif}
+.end .line em{font-style:normal;color:var(--amber)}
+.end .lock{position:absolute;left:0;right:0;top:1000px;display:flex;align-items:center;justify-content:center;gap:26px}
+.end .lock span{font:600 76px "Barlow Condensed";letter-spacing:5px}.end .lock span i{font-style:normal;color:var(--steel-l)}
+.end .prod{position:absolute;left:0;right:0;top:1126px;font:500 40px Barlow;color:#a9b6c2}
+.end .pill{position:absolute;left:50%;top:1240px;transform:translateX(-50%);background:var(--amber);color:#1a1206;font:700 56px Barlow;border-radius:60px;padding:22px 64px;white-space:nowrap}
+.end .then{position:absolute;left:0;right:0;top:1390px;font:500 34px Barlow;color:#c7d0d8}
+.end .fine{position:absolute;left:0;right:0;top:1600px;font:500 26px Barlow;color:#7f8c98}
+#black{position:absolute;inset:0;background:#000;display:none}
+</style></head><body>
+
+<div class="scene board" id="shotA">
+  <div class="super" style="top:250px">Har group mein ek <b>Golu</b> hota hai.</div>
+  <div class="card"><div class="tag">SHOT A · LIVE · 0:00–0:02</div>
+    <div class="what">7:22 pm, dark room. Golu flat on the bed in a white vest, a steel plate of noodles on his belly. The phone on his chest buzzes non-stop and lights his face.</div>
+    <div class="how">He keeps eating. Doesn't look.</div></div>
+</div>
+
+<div class="scene board" id="shotB">
+  <div class="card"><div class="tag">SHOT B · LIVE · 0:06</div>
+    <div class="what">Tight on Golu, still chewing. One thumb, one word.</div>
+    <div class="how">All sound cuts out.</div></div>
+</div>
+
+<div class="scene board" id="shotD">
+  <div class="card" style="bottom:760px"><div class="tag">SHOT D · LIVE · TO CAMERA</div>
+    <div class="what">Golu looks into the lens, mouth half full, completely flat. Then a long noodle slurp.</div>
+    <div class="how">His line is recorded on set.</div></div>
+  <div class="cap" id="capD" style="top:1300px"></div>
+</div>
+
+<div class="scene chat" id="chat">
+  <div class="status"><span>7:22</span><span class="ic"><span class="sig"><i style="height:12px"></i><i style="height:18px"></i><i style="height:24px"></i><i style="height:30px"></i></span><span class="bat"></span></span></div>
+  <div class="head"><div class="back">‹</div><div class="av">🏏</div><div><div class="ttl">Sunday League 🏏</div><div class="sub" id="sub">Bunty, Pinky, Monty, Chacha ji, You</div></div></div>
+  <div class="thread" id="thread"></div>
+  <div class="unread" id="unread" style="display:none">38 new ↓</div>
+  <div class="comp"><div class="in">Message</div><div class="mic">🎙️</div></div>
+</div>
+
+<div class="scene end" id="end">
+  <div class="line">Team banane se pehle,<br>match <em>khel ke dekh lo.</em></div>
+  <div class="lock"><svg width="96" height="96" viewBox="0 0 48 48" fill="none" stroke="#94bce3" stroke-width="4"><path d="M4 15L13 24L4 33" stroke-linecap="square"/><path d="M22 15V40M30 15V40M38 15V40M20 11H29M31 11H40"/></svg><span>CRIC<i>SYNTHESIS</i></span></div>
+  <div class="prod">MatchSynth Lab · CricSynthesis Pro</div>
+  <div class="pill">Ek din free</div>
+  <div class="then">Uske baad ₹349 a month. Kabhi bhi cancel.</div>
+  <div class="fine">18+ only. Win chances are forecasts, not certainties.</div>
+</div>
+<div id="black"></div>
+
+<script>
+const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=(x)=>{x=cl(x);return 1-Math.pow(1-x,3)};
+// timeline (seconds)
+const T={A:[0,2],CHAT:[2,6],B:[6,6.6],RUKO:[6.6,7.0],LAB:[7.0,14.6],EXP:[14.6,17.4],D:[17.4,20.4],END:[20.4,23.4],BTN:[23.4,25.1]}, DUR=25.4;
+const WHO={bunty:['Bunty','#f5a524'],pinky:['Pinky','#f06aa8'],monty:['Monty','#4cc38a'],chacha:['Chacha ji','#6fb0ff']};
+const WAVE='<div class="vn"><div class="pl">▶</div><div class="wf">'+Array.from({length:30},(_,i)=>`<i style="height:${14+Math.round(40*Math.abs(Math.sin(i*1.7)*Math.cos(i*.6)))}px"></i>`).join('')+'</div><span style="font-size:30px;color:#9aa7b1">0:47</span></div>';
+// the thread: [time, from, html]
+const M=[
+ [2.05,'bunty','golu aaj C kisko?'],[2.50,'pinky','golu dew padegi kya'],[2.92,'monty','golu meri team dekh 🙏'],
+ [3.30,'chacha','Golu beta reply karo'],[3.62,'bunty',WAVE],[3.92,'pinky','seen karke ignore 💀'],
+ [4.18,'bunty','GOLU'],[4.36,'bunty','GOLUUU'],[4.52,'monty','bhai'],[4.66,'pinky','😭😭'],[4.80,'chacha','??'],
+ [4.92,'monty','toss ho gaya kya'],[5.04,'bunty','C?'],[5.14,'pinky','dew?'],[5.24,'monty','golu'],[5.33,'bunty','golu'],
+ [5.42,'pinky','golu'],[5.50,'chacha','golu'],[5.58,'monty','GOLU'],[5.66,'bunty','🙏🙏'],[5.74,'pinky','golu'],
+ [6.62,'golu','ruko.'],
+ [14.68,'golu','<img src="assets/team.jpg">'],
+ [15.25,'bunty','GOLU BHAI 🙏🙏'],[15.55,'pinky','bhai tu scientist hai kya'],[15.85,'chacha','Shabash beta 👍'],
+ [16.12,'monty','legend 🙌'],[16.36,'monty','copy kar raha hu'],[16.58,'bunty','🙏🙏🙏'],[16.78,'pinky','🙌🙌'],
+ [23.55,'bunty','golu kal ka match?'],[24.35,'golu','ruko.'],
+];
+const thread=document.getElementById('thread');
+const els=M.map(([at,who,html],i)=>{const d=document.createElement('div');const out=who==='golu';d.className='m '+(out?'out':'in');
+  const hh=String(22+Math.floor(at/20)).padStart(2,'0');
+  d.innerHTML=(out?'':`<div class="who" style="color:${WHO[who][1]}">${WHO[who][0]}</div>`)+html+`<div class="tm">7:${hh} pm${out?' ✓✓':''}</div>`;
+  if(i===22){const r=document.createElement('div');r.className='react';r.id='react';r.textContent='🙏 🔥 😂 7';d.appendChild(r)}
+  d.style.display='none';thread.appendChild(d);return d});
+const capWords='Expert nahi hoon. Bas pehle khel ke dekh leta hoon.'.split(' ');
+document.getElementById('capD').innerHTML=capWords.map((w)=>`<span>${w}</span>`).join(' ');
+const show=(id,on)=>{document.getElementById(id).style.display=on?'block':'none'};
+const inR=(t,[a,b])=>t>=a&&t<b;
+window.seek=function(t){
+  t=cl(t,0,DUR-.001);
+  show('shotA',inR(t,T.A));show('shotB',inR(t,T.B));show('shotD',inR(t,T.D));show('end',inR(t,T.END));
+  const chatOn=inR(t,T.CHAT)||inR(t,T.RUKO)||inR(t,T.EXP)||inR(t,T.BTN);show('chat',chatOn);
+  document.getElementById('black').style.display=t>=T.BTN[1]?'block':'none';
+  // the thread: messages up to now, the newest popping in
+  els.forEach((d,i)=>{const a=t-M[i][0];if(a<0){d.style.display='none';return}d.style.display='block';const p=eo(a/.16);
+    d.style.transform=`translateY(${(1-p)*24}px) scale(${.86+.14*p})`;d.style.opacity=String(Math.min(1,a/.08))});
+  const r=document.getElementById('react');if(r){const a=t-15.05;r.style.display=a>0?'block':'none';r.style.transform=`scale(${a>0?.6+.4*eo(a/.15):1})`}
+  const u=document.getElementById('unread');const ua=t-3.9;u.style.display=inR(t,T.CHAT)&&ua>0?'block':'none';u.textContent=`${Math.min(38,4+Math.floor(ua*18))} new ↓`;
+  const sub=document.getElementById('sub');const typing=(t>2&&t<5.9)||(t>15.1&&t<16.9);sub.className='sub'+(typing?' typing':'');
+  sub.textContent=typing?(Math.floor(t*3)%2?'Bunty, Pinky typing…':'Monty typing…'):'Bunty, Pinky, Monty, Chacha ji, You';
+  // Golu's line: words in time with the take (timing set to the recorded line in the final edit)
+  const c0=T.D[0]+.35,c1=T.D[0]+2.4;document.querySelectorAll('#capD span').forEach((s,i)=>{const at=c0+(c1-c0)*i/capWords.length;s.style.opacity=t>=at?'1':'0'});
+};
+document.fonts.ready.then(()=>Promise.all([...document.images].map((im)=>im.complete?1:new Promise((r)=>{im.onload=im.onerror=r})))).then(()=>{window.ready=true;seek(0)});
+</script>
+</body></html>

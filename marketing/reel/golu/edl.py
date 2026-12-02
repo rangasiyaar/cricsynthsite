@@ -1,0 +1,21 @@
+# Cut the Lab recording to the beat: taps at 2x (the app's animations were recorded at half speed), results at 1x
+import json, os, shutil
+d = json.load(open('lab/frames.json')); fr = d['frames']; t0 = fr[0][1]
+M = {m: t - t0 for m, t in d['marks']}; F = [(n, t - t0) for n, t in fr]
+def at(src):  # last frame captured at or before src
+    best = F[0][0]
+    for n, t in F:
+        if t <= src: best = n
+        else: break
+    return best
+SEG = []  # (src_start, out_duration, speed)
+for k in (1, 2, 3):
+    SEG.append((M[f'tap{k}'] - 0.5, 0.9, 1.0))   # 0.5 s before the tap, 0.4 s after
+    SEG.append((M[f'res{k}'] - 0.05, 1.1, 1.0))  # the win card with the change
+SEG.append((M['fantasy'] + 0.1, 1.6, 1.0))
+os.makedirs('labcut', exist_ok=True); [os.remove('labcut/' + f) for f in os.listdir('labcut')]
+k = 0
+for s0, dur, sp in SEG:
+    for i in range(round(dur * 30)):
+        shutil.copy('lab/' + at(s0 + i / 30 * sp), f'labcut/c{k:04d}.jpg'); k += 1
+print('lab cut frames', k, 'seconds', k / 30)
