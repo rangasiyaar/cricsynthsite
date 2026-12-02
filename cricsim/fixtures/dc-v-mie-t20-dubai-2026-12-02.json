@@ -12,23 +12,23 @@
   "city": "Dubai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. MI Emirates won the toss and bowl first.",
   "teams": [
     {
       "name": "Dubai Capitals",
       "short": "DC",
       "players": [
-        "Faf du Plessis",
         "Masood Gurbaz",
+        "Faf du Plessis",
         "Marcus Stoinis",
-        "Rovman Powell",
+        "Max Holden",
         "Sam Billings",
+        "Rovman Powell",
         "Karim Janat",
         "Hassan Khan",
-        "Noor Ahmad",
         "Muhammad Arfan",
-        "Dushmantha Chameera",
-        "Tymal Mills"
+        "Noor Ahmad",
+        "Dushmantha Chameera"
       ],
       "roles": [
         "BAT",
@@ -36,9 +36,9 @@
         "AR",
         "BAT",
         "WK",
+        "BAT",
         "AR",
         "AR",
-        "BOWL",
         "AR",
         "BOWL",
         "BOWL"
@@ -62,24 +62,24 @@
       "name": "MI Emirates",
       "short": "MIE",
       "players": [
-        "Kusal Perera",
-        "Sherfane Rutherford",
         "Muhammad Waseem",
-        "Kyle Mayers",
+        "Nicholas Pooran",
         "Tajinder Singh",
-        "Rashid Khan",
+        "Sherfane Rutherford",
         "Kieron Pollard",
+        "Romario Shepherd",
+        "Rashid Khan",
         "Chris Jordan",
         "Allah Mohammad Ghazanfar",
         "Fazalhaq Farooqi",
         "Zahoor Khan"
       ],
       "roles": [
+        "BAT",
         "WK",
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
+        "AR",
         "AR",
         "AR",
         "BOWL",
@@ -107,6 +107,7 @@
     "kn": 41734,
     "url": "https://khelnow.com/live-cricket-score/dubai-capitals-vs-mi-emirates-international-league-t20-2nd-december-2026-41734",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
