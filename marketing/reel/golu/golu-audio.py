@@ -124,17 +124,6 @@ add(mus, kick808(NOTE(38), 1.4), END, 0.6)
 HOLD = 3.6 + CTA_EXTRA
 for f in (293.7, 349.2, 440.0): add(mus, np.sin(2 * np.pi * f * tt(HOLD)) * np.minimum(1, tt(HOLD) / 0.4) * np.minimum(1, (HOLD - tt(HOLD)) / 1.2) * np.exp(-tt(HOLD) * 0.12) * 0.05, END + 0.1)
 
-# Golu's line under shot D (a recorded take, or the Indic Parler-TTS stand-in)
-if len(sys.argv) > 2:
-    from scipy.signal import resample_poly
-    v, vsr = sf.read(sys.argv[2]); v = v.mean(1) if v.ndim > 1 else v
-    v = resample_poly(v, SR, vsr) if vsr != SR else v
-    idx = np.flatnonzero(np.abs(v) > 0.02 * np.abs(v).max()); v = v[max(0, idx[0] - 480): idx[-1] + 2400]
-    v = hp(v / np.abs(v).max(), 90); e = np.sqrt(np.convolve(v * v, np.ones(480) / 480, 'same')) + 1e-9
-    v = v * np.where(e > 0.2, (0.2 + (e - 0.2) / 3) / e, 1.0)          # gentle compression
-    ir = rng.standard_normal(int(SR * 0.25)) * np.exp(-tt(0.25) * 18); ir[0] = 8; ir /= np.abs(ir).sum() / 4
-    v = 0.88 * v + 0.12 * fftconvolve(v, ir)[: len(v)]                  # a small bedroom
-    add(sfx, v, 17.75, 0.95)
 mix = sfx + mus * 0.9
 mix *= np.clip((DUR - t) / 0.3, 0, 1)[:, None]
 mix = np.tanh(mix * 1.1) / np.tanh(1.1); pk = np.abs(mix).max(); mix = mix / pk * 0.92
