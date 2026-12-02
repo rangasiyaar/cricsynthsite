@@ -61,7 +61,9 @@ while x < 6.0:
 MSG = [2.05, 2.50, 2.92, 3.30, 3.62, 3.92, 4.18, 4.36, 4.52, 4.66, 4.80, 4.92, 5.04, 5.14, 5.24, 5.33, 5.42, 5.50, 5.58, 5.66, 5.74,
        15.25, 15.55, 15.85, 16.12, 16.36, 16.58, 16.78, 23.55]
 for i, m in enumerate(MSG): add(sfx, pop(1000 + 160 * (i % 3), 0.5), m, pan=0.15 * ((i % 3) - 1))
-for m in (6.62, 14.68, 24.35): add(sfx, send(), m, 0.5)
+for m in (6.62, 14.68, 17.55, 18.25, 24.35): add(sfx, send(), m, 0.5)
+for i, m in enumerate((19.05, 19.45, 19.8)): add(sfx, pop(1000 + 160 * i, 0.5), m)
+for i, m in enumerate((0.06, 0.42, 0.74, 1.0, 1.22, 1.42, 1.58, 1.72, 1.84)): add(sfx, pop(1500 + 120 * (i % 2), 0.35), m)   # lock-screen pings
 # "ruko.": everything cuts out at 6.0 except a breath of room tone
 cut = np.ones(N); cut[int(6.0 * SR): int(7.0 * SR)] = 0.0
 sfx *= np.maximum(cut, 0.35)[:, None]
@@ -110,7 +112,7 @@ while tb < END - 0.01:
 # the half-beat of nothing before the explosion: music filtered right down, then back
 dip = 1 - 0.85 * env(14.6, 15.2, 0.03, 0.05)
 mus *= dip[:, None]
-mus *= (1 - 0.7 * env(17.4, 20.4, 0.15, 0.1))[:, None]      # under Golu's line (recorded on set)
+mus *= (1 - 0.35 * env(17.4, 20.4, 0.15, 0.1))[:, None]     # under Golu's reply (a voice note later)
 mus *= np.clip((END + 0.05 - t) / 0.05, 0, 1)[:, None]      # stops dead on the end card
 add(mus, kick808(NOTE(38), 1.4), END, 0.6)
 

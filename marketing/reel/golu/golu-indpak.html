@@ -1,7 +1,7 @@
 <!doctype html>
 <html><head><meta charset="utf-8"><title>Golu, India v Pakistan (INTERNAL DEMO)</title>
-<!-- "Golu" reel: the edit's graphics layer. Chat screens, end card, button, and storyboard frames standing in for the four
-     live-action shots (A, B, C, D in SCRIPT.md) until they are filmed. Transparent during the Lab section, where the real
+<!-- "Golu" reel: the edit's graphics layer. Chat screens, end card, button, and a lock-screen open and Golu's
+     replies in the chat (fully screen-native: no actors needed). Transparent during the Lab section, where the real
      app recording (labcut.mp4) shows through. Timeline set by window.seek(t); render with
      render/frames.cjs golu.html <dir> 0 762 --alpha --size 1080x1920. No real players: the Lab footage and the team card
      come from a demo match with made-up teams and players. -->
@@ -21,6 +21,15 @@ body{font-family:Roboto,"Noto Color Emoji",sans-serif}
 .super b{background:var(--amber);color:#1a1206;border-radius:14px;padding:0 16px}
 .cap{position:absolute;left:70px;right:70px;text-align:center;font:700 64px/1.2 Barlow,"Noto Color Emoji",sans-serif;color:#fff}
 .cap span{display:inline}
+.lock{background:radial-gradient(900px 900px at 30% 20%,#2b3f55,transparent 70%),radial-gradient(800px 700px at 80% 90%,#5a3a1c,transparent 70%),#0d141b;color:#fff}
+.lt{position:absolute;left:0;right:0;top:150px;text-align:center}.ld{font:500 40px Roboto;opacity:.9}.lh{font:300 230px/1 Roboto;letter-spacing:-6px;margin-top:6px}
+.ln{position:absolute;left:40px;right:40px;top:560px;display:flex;flex-direction:column;gap:16px}
+.nt{background:rgba(40,46,54,.72);border-radius:34px;padding:24px 28px;display:flex;gap:22px;align-items:flex-start;box-shadow:0 10px 30px rgba(0,0,0,.25)}
+.nt .ic{width:76px;height:76px;border-radius:20px;background:#3a8f5c;display:flex;align-items:center;justify-content:center;font-size:40px;flex:none}
+.nt .tx{flex:1;min-width:0}.nt .hd{display:flex;justify-content:space-between;font:700 32px Roboto;color:#fff}.nt .hd span{font:400 28px Roboto;color:#b8c2cc}
+.nt .bd{font:400 36px Roboto,"Noto Color Emoji";color:#e9edf0;margin-top:6px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.more{align-self:center;background:rgba(40,46,54,.6);border-radius:30px;padding:10px 26px;font:500 30px Roboto;color:#dfe5ea}
+.lb{position:absolute;left:90px;right:90px;bottom:120px;display:flex;justify-content:space-between}.lb span{width:110px;height:110px;border-radius:50%;background:rgba(40,46,54,.6);display:flex;align-items:center;justify-content:center;font-size:46px}
 /* chat */
 .chat{background:#0e1215;color:#e9edf0}
 .status{height:84px;display:flex;align-items:center;justify-content:space-between;padding:0 48px;font:500 34px Roboto;color:#e9edf0}
@@ -59,24 +68,11 @@ body{font-family:Roboto,"Noto Color Emoji",sans-serif}
 #black{position:absolute;inset:0;background:#000;display:none}
 </style></head><body>
 
-<div class="scene board" id="shotA">
-  <div class="super" style="top:250px">Har group mein ek <b>Golu</b> hota hai.</div>
-  <div class="card"><div class="tag">SHOT A · LIVE · 0:00–0:02</div>
-    <div class="what">7:22 pm, dark room. Golu flat on the bed in a white vest, a steel plate of noodles on his belly. The phone on his chest buzzes non-stop and lights his face.</div>
-    <div class="how">He keeps eating. Doesn't look.</div></div>
-</div>
-
-<div class="scene board" id="shotB">
-  <div class="card"><div class="tag">SHOT B · LIVE · 0:06</div>
-    <div class="what">Tight on Golu, still chewing. One thumb, one word.</div>
-    <div class="how">All sound cuts out.</div></div>
-</div>
-
-<div class="scene board" id="shotD">
-  <div class="card" style="bottom:760px"><div class="tag">SHOT D · LIVE · TO CAMERA</div>
-    <div class="what">Golu looks into the lens, mouth half full, completely flat. Then a long noodle slurp.</div>
-    <div class="how">His line: young-adult Hindi voice (Indic Parler-TTS) until it is recorded on set.</div></div>
-  <div class="cap" id="capD" style="top:1300px"></div>
+<div class="scene lock" id="shotA">
+  <div class="lt"><div class="ld">Saturday, 5 December</div><div class="lh">7:22</div></div>
+  <div class="ln" id="notes"></div>
+  <div class="super" style="top:1380px">Har group mein ek <b>Golu</b> hota hai.</div>
+  <div class="lb"><span>🔦</span><span>📷</span></div>
 </div>
 
 <div class="scene chat" id="chat">
@@ -101,7 +97,7 @@ body{font-family:Roboto,"Noto Color Emoji",sans-serif}
 <script>
 const cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)), eo=(x)=>{x=cl(x);return 1-Math.pow(1-x,3)};
 // timeline (seconds)
-const T={A:[0,2],CHAT:[2,6],B:[6,6.6],RUKO:[6.6,7.0],LAB:[7.0,14.6],EXP:[14.6,17.4],D:[17.4,20.4],END:[20.4,23.4],BTN:[23.4,25.1]}, DUR=25.4;
+const T={A:[0,2],CHAT:[2,6.6],RUKO:[6.6,7.0],LAB:[7.0,14.6],EXP:[14.6,17.4],D:[17.4,20.4],END:[20.4,23.4],BTN:[23.4,25.1]}, DUR=25.4;
 const WHO={bunty:['Bunty','#f5a524'],pinky:['Pinky','#f06aa8'],monty:['Monty','#4cc38a'],chacha:['Chacha ji','#6fb0ff']};
 const WAVE='<div class="vn"><div class="pl">▶</div><div class="wf">'+Array.from({length:30},(_,i)=>`<i style="height:${14+Math.round(40*Math.abs(Math.sin(i*1.7)*Math.cos(i*.6)))}px"></i>`).join('')+'</div><span style="font-size:30px;color:#9aa7b1">0:47</span></div>';
 // the thread: [time, from, html]
@@ -115,32 +111,38 @@ const M=[
  [14.68,'golu','<img src="assets/team_ind.jpg">'],
  [15.25,'bunty','GOLU BHAI 🙏🙏'],[15.55,'pinky','bhai tu scientist hai kya'],[15.85,'chacha','Shabash beta 👍'],
  [16.12,'monty','legend 🙌'],[16.36,'monty','copy kar raha hu'],[16.58,'bunty','🙏🙏🙏'],[16.78,'pinky','🙌🙌'],
+ [17.55,'golu','expert nahi hoon 😌'],[18.25,'golu','bas pehle khel ke dekh leta hoon'],[19.05,'bunty','😂😂😂'],[19.45,'chacha','👍👍'],[19.8,'pinky','golu for captain'],
  [23.55,'bunty','golu kal ka match?'],[24.35,'golu','ruko.'],
 ];
+const NOTES=[[0.06,'Bunty','golu aaj C kisko?'],[0.42,'Pinky','golu dew padegi kya'],[0.74,'Monty','golu meri team dekh 🙏'],[1.0,'Chacha ji','Golu beta reply karo'],
+ [1.22,'Bunty','🎤 Voice message (0:47)'],[1.42,'Pinky','golu??'],[1.58,'Bunty','GOLU'],[1.72,'Monty','golu'],[1.84,'Pinky','golu 😭']];
+const notes=document.getElementById('notes');
+const nEls=NOTES.map(([at,who,txt])=>{const d=document.createElement('div');d.className='nt';d.innerHTML=`<div class="ic">💬</div><div class="tx"><div class="hd">Sunday League 🏏 <span>now</span></div><div class="bd"><b>${who}:</b> ${txt}</div></div>`;d.style.display='none';return d});
+const more=document.createElement('div');more.className='more';
 const thread=document.getElementById('thread');
 const els=M.map(([at,who,html],i)=>{const d=document.createElement('div');const out=who==='golu';d.className='m '+(out?'out':'in');
   const hh=String(22+Math.floor(at/20)).padStart(2,'0');
   d.innerHTML=(out?'':`<div class="who" style="color:${WHO[who][1]}">${WHO[who][0]}</div>`)+html+`<div class="tm">7:${hh} pm${out?' ✓✓':''}</div>`;
   if(i===22){const r=document.createElement('div');r.className='react';r.id='react';r.textContent='🙏 🔥 😂 7';d.appendChild(r)}
   d.style.display='none';thread.appendChild(d);return d});
-const capWords='Expert nahi hoon. Bas pehle khel ke dekh leta hoon.'.split(' ');
-document.getElementById('capD').innerHTML=capWords.map((w)=>`<span>${w}</span>`).join(' ');
 const show=(id,on)=>{document.getElementById(id).style.display=on?'block':'none'};
 const inR=(t,[a,b])=>t>=a&&t<b;
 window.seek=function(t){
   t=cl(t,0,DUR-.001);
-  show('shotA',inR(t,T.A));show('shotB',inR(t,T.B));show('shotD',inR(t,T.D));show('end',inR(t,T.END));
-  const chatOn=inR(t,T.CHAT)||inR(t,T.RUKO)||inR(t,T.EXP)||inR(t,T.BTN);show('chat',chatOn);
+  show('shotA',inR(t,T.A));show('end',inR(t,T.END));
+  const chatOn=inR(t,T.CHAT)||inR(t,T.RUKO)||inR(t,T.EXP)||inR(t,T.D)||inR(t,T.BTN);show('chat',chatOn);
+  // lock screen: newest notification on top, at most five, the rest counted
+  const vis=nEls.filter((d,i)=>t>=NOTES[i][0]);notes.innerHTML='';vis.slice().reverse().slice(0,5).forEach((d,i)=>{const a=t-NOTES[nEls.indexOf(d)][0];const p=eo(a/.18);
+    d.style.display='flex';d.style.transform=i===0?`translateY(${(1-p)*-40}px) scale(${.92+.08*p})`:'none';d.style.opacity=i===0?String(Math.min(1,a/.08)):'1';notes.appendChild(d)});
+  if(vis.length>5){more.textContent=`+${vis.length-5} more from Sunday League`;notes.appendChild(more)}
   document.getElementById('black').style.display=t>=T.BTN[1]?'block':'none';
   // the thread: messages up to now, the newest popping in
   els.forEach((d,i)=>{const a=t-M[i][0];if(a<0){d.style.display='none';return}d.style.display='block';const p=eo(a/.16);
     d.style.transform=`translateY(${(1-p)*24}px) scale(${.86+.14*p})`;d.style.opacity=String(Math.min(1,a/.08))});
   const r=document.getElementById('react');if(r){const a=t-15.05;r.style.display=a>0?'block':'none';r.style.transform=`scale(${a>0?.6+.4*eo(a/.15):1})`}
   const u=document.getElementById('unread');const ua=t-3.9;u.style.display=inR(t,T.CHAT)&&ua>0?'block':'none';u.textContent=`${Math.min(38,4+Math.floor(ua*18))} new ↓`;
-  const sub=document.getElementById('sub');const typing=(t>2&&t<5.9)||(t>15.1&&t<16.9);sub.className='sub'+(typing?' typing':'');
-  sub.textContent=typing?(Math.floor(t*3)%2?'Bunty, Pinky typing…':'Monty typing…'):'Bunty, Pinky, Monty, Chacha ji, You';
-  // Golu's line: words in time with the take (timing set to the recorded line in the final edit)
-  const c0=T.D[0]+.35,c1=T.D[0]+.35+3.0;document.querySelectorAll('#capD span').forEach((s,i)=>{const at=c0+(c1-c0)*i/capWords.length;s.style.opacity=t>=at?'1':'0'});
+  const sub=document.getElementById('sub');const typing=(t>2&&t<5.9)||(t>15.1&&t<16.9)||(t>17.4&&t<18.2);sub.className='sub'+(typing?' typing':'');
+  sub.textContent=typing?(t>17.4&&t<18.2?'':(Math.floor(t*3)%2?'Bunty, Pinky typing…':'Monty typing…')):'Bunty, Pinky, Monty, Chacha ji, You';
 };
 document.fonts.ready.then(()=>Promise.all([...document.images].map((im)=>im.complete?1:new Promise((r)=>{im.onload=im.onerror=r})))).then(()=>{window.ready=true;seek(0)});
 </script>

@@ -67,11 +67,12 @@ a beat of silence before it starts, and leave the end card completely still. Lou
 
 ## Files
 
-- `golu-animatic.mp4`: the full edit with the real Lab footage, chat, end card, sound and a temp music track; the four
-  live shots are storyboard frames until they are filmed.
-- `golu.html`: graphics layer (chat, supers, end card, button), `window.seek(t)`, rendered with `--alpha`.
-- `golu-audio.py`: sound design and the temp music.
-- `record.cjs`, `edl.py`, `demodata.py`: the Lab recording (a local demo build with the account check off, a demo match
-  with made-up teams and players) and the beat-cut of it (`labcut.mp4`). Taps land on 7.5, 9.5 and 11.5 s.
-- Final assembly: black base, `labcut.mp4` at 7.0 s, the graphics layer over it, the live shots replacing the storyboard
-  frames (A 0–2 s, B 6.0–6.6 s, D 17.4–20.4 s; C is an optional cut-in during the Lab), Golu's recorded line under D.
+- `golu-reel.mp4`: the finished reel, fully screen-native (no actors): lock-screen open, chat flood, "ruko.", the real
+  Lab (demo match with made-up teams and players), the team card in the chat, Golu's reply in the chat, end card, button.
+  Temp music; swap in a licensed track for paid use.
+- `golu-reel-indpak-internal.mp4`: the same reel on India v Pakistan with real players' names. Internal demo only.
+- Golu's voice: when a human or ElevenLabs take is ready, it becomes a voice note from Golu in the chat at 17.55 s
+  (`golu-audio.py out.wav <take.wav>` places a take; the chat bubble switches to a voice-note waveform).
+- `golu.html` / `golu-indpak.html`: graphics layer, `window.seek(t)`, rendered with `--alpha` over `labcut.mp4` at 7.0 s.
+- `record.cjs`, `edl.py`, `demodata.py` (+ `_indpak`/`_ind` variants): the Lab recording from a local demo build and the
+  beat-cut (taps at 7.5, 9.5, 11.5 s). The live-action shot list above stays valid for a filmed version.
