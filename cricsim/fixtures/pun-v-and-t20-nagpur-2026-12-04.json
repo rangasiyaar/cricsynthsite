@@ -1,0 +1,112 @@
+{
+  "id": "pun-v-and-t20-nagpur-2026-12-04",
+  "title": "Punjab v Andhra",
+  "date": "2026-12-04",
+  "start_time": "09:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · 9st Match",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha C.A. Ground, Nagpur",
+  "venue_search": "vidarbha c.a. ground",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Prabhsimran Singh",
+        "Naman Dhir",
+        "Uday Saharan",
+        "Salil Arora",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Abhishek Sharma",
+        "Harpreet Brar",
+        "Krish Bhagat",
+        "Sukhdeep Singh Bajwa",
+        "Umesh Yadav"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Abhishek Sharma",
+      "squad": [
+        "Prabhsimran Singh",
+        "Naman Dhir",
+        "Uday Saharan",
+        "Salil Arora",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Abhishek Sharma",
+        "Harpreet Brar",
+        "Krish Bhagat",
+        "Sukhdeep Singh Bajwa",
+        "Umesh Yadav"
+      ]
+    },
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "Shaik Rasheed",
+        "Maramreddy Hemanth Reddy",
+        "Ricky Bhui",
+        "Seeram Rahul",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "KS Narasimha Raju",
+        "Satyanarayana Raju",
+        "Bailapudi Yeswanth",
+        "Cheepurapalli Stephen"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ricky Bhui",
+      "squad": [
+        "Shaik Rasheed",
+        "Maramreddy Hemanth Reddy",
+        "Ricky Bhui",
+        "Seeram Rahul",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "KS Narasimha Raju",
+        "Satyanarayana Raju",
+        "Bailapudi Yeswanth",
+        "Cheepurapalli Stephen"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41992,
+    "url": "https://khelnow.com/live-cricket-score/punjab-vs-andhra-syed-mushtaq-ali-trophy-elite-4th-december-2026-41992",
+    "auto": true,
+    "xis": false
+  }
+}
