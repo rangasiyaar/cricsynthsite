@@ -1,0 +1,112 @@
+{
+  "id": "kuw-v-can-odi-kathmandu-2026-12-05",
+  "title": "Kuwait v Canada",
+  "date": "2026-12-05",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 4th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Kuwait",
+      "short": "KUW",
+      "players": [
+        "Meet Bhavsar",
+        "Jude Saldanha",
+        "Clinto Anto",
+        "Bilal Tahir",
+        "Ali Zaheer",
+        "Yasin Patel",
+        "Nimish Lathif",
+        "Mohammed Aslam Nawfer",
+        "Shiraz Khan Shereef",
+        "Vishwa Teja",
+        "Muhammad Aqif Farooq"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Mohammed Aslam Nawfer",
+      "squad": [
+        "Meet Bhavsar",
+        "Jude Saldanha",
+        "Clinto Anto",
+        "Bilal Tahir",
+        "Ali Zaheer",
+        "Yasin Patel",
+        "Nimish Lathif",
+        "Mohammed Aslam Nawfer",
+        "Shiraz Khan Shereef",
+        "Vishwa Teja",
+        "Muhammad Aqif Farooq"
+      ]
+    },
+    {
+      "name": "Canada",
+      "short": "CAN",
+      "players": [
+        "Hamza Tariq",
+        "Aaron Johnson",
+        "Aaditya  Varadharajan",
+        "Akhil Kumar",
+        "Harsh Thaker",
+        "Kaleem Sana",
+        "Samit Gohel",
+        "Sheel Patel",
+        "Sukhjinder Singh",
+        "Yuvraj Samra",
+        "Zahid Shirzad"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Hamza Tariq",
+      "squad": [
+        "Hamza Tariq",
+        "Aaron Johnson",
+        "Aaditya  Varadharajan",
+        "Akhil Kumar",
+        "Harsh Thaker",
+        "Kaleem Sana",
+        "Samit Gohel",
+        "Sheel Patel",
+        "Sukhjinder Singh",
+        "Yuvraj Samra",
+        "Zahid Shirzad"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42039,
+    "url": "https://khelnow.com/live-cricket-score/kuwait-vs-canada-icc-cricket-world-cup-qualifier-play-off-5th-december-2026-42039",
+    "auto": true,
+    "xis": false
+  }
+}
