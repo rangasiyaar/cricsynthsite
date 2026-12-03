@@ -1,6 +1,7 @@
 // A written match preview (server-rendered): the blog article layout, filled from lib/preview.ts.
 import Link from "next/link";
 import { Byline } from "@/components/Byline";
+import CardLock from "@/components/CardLock";
 import FantasyPitch from "@/components/FantasyPitch";
 import { PREVIEW_AUTHOR, type Article, type Block } from "@/lib/preview";
 import { SITE } from "@/lib/seo";
@@ -16,7 +17,7 @@ function Rich({ text }: { text: string }) {
   })}</>;
 }
 
-function BlockView({ b }: { b: Block }) {
+function BlockView({ b, id, open }: { b: Block; id: string; open: boolean }) {
   if ("p" in b) return <p><Rich text={b.p} /></p>;
   if ("list" in b) return b.ordered ? <ol>{b.list.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ol>
     : <ul>{b.list.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>;
@@ -25,12 +26,14 @@ function BlockView({ b }: { b: Block }) {
       {b.table.head.some(Boolean) && <thead><tr>{b.table.head.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>}
       <tbody>{b.table.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}><Rich text={c} /></td>)}</tr>)}</tbody>
     </table></div>);
-  if ("pitch" in b) return (
-    <div style={{ margin: "18px 0" }}>
+  if ("pitch" in b) {
+    const card = (
       <FantasyPitch players={b.pitch.players} captain={b.pitch.captain} vice={b.pitch.vice} short={b.pitch.short} total={b.pitch.total} match={b.pitch.match}
                     note={b.pitch.xis ? "Projected points (C 2×, VC 1.5×) with the playing XIs." : "Projected points (C 2×, VC 1.5×) with probable XIs: check them at the toss."} />
-    </div>
-  );
+    );
+    // the team card is Pro until the match is played (the rest of the article stays open to everyone)
+    return <div style={{ margin: "18px 0" }}>{open ? card : <CardLock matchId={id}>{card}</CardLock>}</div>;
+  }
   if ("stats" in b) return <div className="post-stats">{b.stats.map((s) => <div key={s.label}><b>{s.big}</b><span>{s.label}</span></div>)}</div>;
   return <p className="pv-links">{b.links.map((l) => <Link key={l.href + l.label} href={l.href}>{l.label} →</Link>)}</p>;
 }
@@ -60,7 +63,7 @@ export default function PreviewArticle({ a, ld, home = ["Match previews", "/prev
           {a.sections.map((s) => (
             <section key={s.id}>
               <h2 id={s.id}>{s.heading}</h2>
-              {s.blocks.map((b, i) => <BlockView key={i} b={b} />)}
+              {s.blocks.map((b, i) => <BlockView key={i} b={b} id={a.id} open={!!a.played} />)}
             </section>
           ))}
           <h2 id="faq">Questions people ask</h2>

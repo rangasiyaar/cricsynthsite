@@ -862,6 +862,13 @@ body:has(.cs-consent) .app-promo { display: none; }
 .tl-go { width: 100%; max-width: 420px; margin: 0 auto; justify-content: center; display: inline-flex; }
 .tl-fine { font-size: .82rem; margin: 10px 0 14px !important; }
 .tl-links { display: flex; justify-content: space-between; gap: 12px; font-size: .92rem; flex-wrap: wrap; max-width: 420px; width: 100%; margin: 0 auto; }
+/* the fantasy team card in a written preview (components/CardLock.tsx): the card's own height, its top quarter clear and
+   faded out by halfway, the offer on the faded half; tall enough for the offer under a short card on a phone */
+.tl-cardlock { height: auto; min-height: 640px; margin-top: 0; }
+.tl-cardlock .tl-content { height: auto; min-height: 640px; }
+.tl-cardlock .tl-over { top: 42%; }
+.post-body .tl-cardlock a.tl-go { color: var(--cs-paper); }   /* not the article's link colour */
+@media (max-width: 640px) { .tl-cardlock, .tl-cardlock .tl-content { min-height: 600px; } .tl-cardlock .tl-over { top: 40%; } }
 .tl-ghost { display: grid; gap: 16px; }
 .tl-ghost .card { min-height: 220px; }
 @media (max-width: 640px) {

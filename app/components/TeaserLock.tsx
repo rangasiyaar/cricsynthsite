@@ -26,13 +26,7 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
   doc: MatchDoc; section: string; label: string; children: React.ReactNode | null;
   onBack?: () => void; backHref?: string; app?: boolean;
 }) {
-  const { user } = usePlan();
-  const b = useProBilling(user === undefined ? undefined : user?.uid ?? null);
-  const trial = trialAvailable(b), paid = hasPaidPro(b);
   useEffect(() => { track("paywall_view", { section, match_id: doc.match.id, where: app ? "app" : "web" }); }, [section, doc.match.id, app]);
-  const checkout = app ? "/m/checkout/?plan=monthly" : "/checkout/?plan=monthly";
-  const go = user ? checkout : app ? `/m/login/?next=${encodeURIComponent(checkout)}` : loginHref(checkout);
-  const btn = app ? "a-btn" : "btn";
   const box = useRef<HTMLDivElement>(null);
   // The screen below the tab bar: the top 25% clear (the teaser keeps the players that open each section real; in each
   // section only the figures in its first two rows stay, the rest become soft bars), fading out by halfway, with the
@@ -137,11 +131,29 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
         {children ?? <div className="tl-ghost"><div className="skeleton card" /><div className="skeleton card" /><div className="skeleton card" /></div>}
       </div>
       <div className="tl-over" role="region" aria-label={`Unlock ${label} with CricSynthesis Pro`}>
+        <TeaserOffer section={section} app={app} onBack={onBack} backHref={backHref} />
+      </div>
+    </div>
+  );
+}
+
+/** The offer on a locked Pro view: the same headline, description, button and small print everywhere (a match-centre
+ *  tab, the fantasy card in an article). Counts each tap on the button (pro_cta, source paywall). */
+export function TeaserOffer({ section, app = false, onBack, backHref, where }: {
+  section: string; app?: boolean; onBack?: () => void; backHref?: string; where?: string;
+}) {
+  const { user } = usePlan();
+  const b = useProBilling(user === undefined ? undefined : user?.uid ?? null);
+  const trial = trialAvailable(b), paid = hasPaidPro(b);
+  const checkout = app ? "/m/checkout/?plan=monthly" : "/checkout/?plan=monthly";
+  const go = user ? checkout : app ? `/m/login/?next=${encodeURIComponent(checkout)}` : loginHref(checkout);
+  const btn = app ? "a-btn" : "btn";
+  return (
         <div className="tl-card">
           <span className="tl-tag">CricSynthesis Pro</span>
           <h3>{HEAD}</h3>
           <p className="tl-line">{LINE}</p>
-          {!paid && <Link className={`${btn} tl-go`} href={go} onClick={() => track("pro_cta", { source: "paywall", section, billing: "monthly", trial, where: app ? "app" : "web" })}>
+          {!paid && <Link className={`${btn} tl-go`} href={go} onClick={() => track("pro_cta", { source: "paywall", section, billing: "monthly", trial, where: where ?? (app ? "app" : "web") })}>
             {trial ? `Unlock free for a day` : user === null ? "Sign in to unlock" : ctaLabel(false)}</Link>}
           <p className="tl-fine">{trial ? `Unlocks every Pro feature, including MatchSynth Lab. Then ${rupees(PRO.monthly)} a month; cancel any time.` : `Every Pro feature, including MatchSynth Lab, for ${rupees(PRO.monthly)} a month. Cancel any time.`}</p>
           <div className="tl-links">
@@ -150,7 +162,5 @@ export default function TeaserLock({ doc, section, label, children, onBack, back
               : backHref ? <Link href={backHref}>Back to Overview</Link> : null}
           </div>
         </div>
-      </div>
-    </div>
   );
 }
