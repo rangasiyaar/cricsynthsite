@@ -12,7 +12,7 @@
   "city": "Pune",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. England A Women won the toss and bowl first.",
   "teams": [
     {
       "name": "India A Women",
@@ -21,27 +21,27 @@
         "Vrinda Dinesh",
         "Tanisha Singh",
         "Anushka Sharma",
+        "Minnu Mani",
         "Nikki Prasad",
-        "Gunalan Kamalini",
         "Amanjot Kaur",
-        "Prema Rawat",
+        "Shipra Giri",
         "Shreyanka Patil",
+        "Prema Rawat",
         "Kashvee Gautam",
-        "Saima Thakor",
-        "Vaishnavi Sharma"
+        "Saima Thakor"
       ],
       "roles": [
         "BAT",
         "AR",
-        "AR",
         "BAT",
+        "AR",
+        "AR",
+        "AR",
         "WK",
-        "AR",
         "BOWL",
         "BOWL",
         "AR",
-        "BOWL",
-        "BOWL"
+        "AR"
       ],
       "captain": "Anushka Sharma",
       "squad": [
@@ -62,28 +62,28 @@
       "name": "England A Women",
       "short": "EN-A-W",
       "players": [
+        "Grace Ballinger",
         "Kira Chathli",
         "Tilly Corteen-Coleman",
         "Lauren Filer",
-        "Bess Heath",
         "Niamh Holland",
-        "Emma Jones",
         "Ryana Macdonald-Gay",
         "Charis Pavely",
-        "Grace Potts",
+        "Grace Scrivens",
+        "Eleanor Threlkeld",
         "Grace Thompson",
         "Mady Villiers"
       ],
       "roles": [
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
         "WK",
-        "BOWL",
-        "BOWL",
-        "BAT",
-        "AR",
-        "BAT",
-        "AR",
-        "AR",
-        "BOWL",
         "AR",
         "AR"
       ],
@@ -107,6 +107,7 @@
     "kn": 41428,
     "url": "https://khelnow.com/live-cricket-score/india-a-women-vs-england-a-women-england-a-women-tour-of-india-3rd-december-2026-41428",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
