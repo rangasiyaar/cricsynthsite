@@ -240,10 +240,20 @@ function signed(x: number) {
   return d === 0 ? "level" : `${d > 0 ? "+" : "−"}${Math.abs(d)}%`;
 }
 
+/** The article split for the sign-in lock: the first two sections and "Explore this match" stay open, everything in
+ *  between is locked for signed-out visitors until the match is played (components/ArticleLock.tsx). */
+export function lockedParts(a: Article) {
+  const head = a.sections.slice(0, 2), rest = a.sections.slice(2);
+  return { head, locked: rest.filter((s) => s.id !== "explore"), tail: rest.filter((s) => s.id === "explore") };
+}
+
 export function previewLd(a: Article, home: [string, string] = ["Match previews", "/previews/"]) {
   const url = `${SITE}${a.path}`;
+  // the locked middle is gated content (sign-in): marked so search engines know it is not hidden to mislead
+  const gated = !a.played && lockedParts(a).locked.length > 0
+    ? { isAccessibleForFree: false, hasPart: { "@type": "WebPageElement", isAccessibleForFree: false, cssSelector: ".cs-locked" } } : {};
   return [
-    { "@context": "https://schema.org", "@type": "Article", headline: a.title.slice(0, 110), description: a.description,
+    { "@context": "https://schema.org", "@type": "Article", headline: a.title.slice(0, 110), description: a.description, ...gated,
       datePublished: a.date, dateModified: a.updated, mainEntityOfPage: url, image: `${SITE}/og-logo.png?v=2`,
       about: { "@id": `${SITE}${matchPath(a.id)}#event` },   // the match's event lives on its match page
       author: { "@type": "Organization", name: PREVIEW_AUTHOR.name, url: SITE },

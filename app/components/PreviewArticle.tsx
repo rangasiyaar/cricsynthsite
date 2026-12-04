@@ -1,9 +1,10 @@
 // A written match preview (server-rendered): the blog article layout, filled from lib/preview.ts.
 import Link from "next/link";
 import { Byline } from "@/components/Byline";
+import ArticleLock from "@/components/ArticleLock";
 import CardLock from "@/components/CardLock";
 import FantasyPitch from "@/components/FantasyPitch";
-import { PREVIEW_AUTHOR, type Article, type Block } from "@/lib/preview";
+import { PREVIEW_AUTHOR, lockedParts, type Article, type Block } from "@/lib/preview";
 import { SITE } from "@/lib/seo";
 import { ldJson } from "@/lib/ld";
 
@@ -40,6 +41,15 @@ function BlockView({ b, id, open }: { b: Block; id: string; open: boolean }) {
 
 export default function PreviewArticle({ a, ld, home = ["Match previews", "/previews/"] }: { a: Article; ld: object[]; home?: [string, string] }) {
   const updated = new Date(a.updated);
+  // open: the first two sections, "Explore this match" and the FAQ; locked for signed-out visitors until the match is
+  // played: everything in between (lockedParts in lib/preview.ts, which the structured data marks as gated)
+  const { head, locked, tail } = lockedParts(a);
+  const section = (s: Article["sections"][number]) => (
+    <section key={s.id}>
+      <h2 id={s.id}>{s.heading}</h2>
+      {s.blocks.map((b, i) => <BlockView key={i} b={b} id={a.id} open={!!a.played} />)}
+    </section>
+  );
   return (
     <article className="page-head blog post wide">
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(ld) }} />
@@ -60,12 +70,10 @@ export default function PreviewArticle({ a, ld, home = ["Match previews", "/prev
       <div className="post-layout">
         <div className="post-body">
           <div className="keypoints"><h2>Key points</h2><ul>{a.keypoints.map((k) => <li key={k}>{k}</li>)}</ul></div>
-          {a.sections.map((s) => (
-            <section key={s.id}>
-              <h2 id={s.id}>{s.heading}</h2>
-              {s.blocks.map((b, i) => <BlockView key={i} b={b} id={a.id} open={!!a.played} />)}
-            </section>
-          ))}
+          {head.map(section)}
+          {locked.length > 0 && (a.played ? locked.map(section)
+            : <ArticleLock matchId={a.id} fantasy={a.path.startsWith("/fantasy/")}>{locked.map(section)}</ArticleLock>)}
+          {tail.map(section)}
           <h2 id="faq">Questions people ask</h2>
           {a.faq.map((f) => <div key={f.q} className="post-faq"><h3>{f.q}</h3><p>{f.a}</p></div>)}
           <div className="post-author">

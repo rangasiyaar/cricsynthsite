@@ -868,6 +868,12 @@ body:has(.cs-consent) .app-promo { display: none; }
 .tl-cardlock .tl-content { height: auto; min-height: 640px; }
 .tl-cardlock .tl-over { top: 42%; }
 .post-body .tl-cardlock a.tl-go { color: var(--cs-paper); }   /* not the article's link colour */
+/* the locked middle of a written preview (components/ArticleLock.tsx): a screenful, top quarter clear, faded by halfway */
+.tl-article { height: auto; margin-top: 8px; }
+.tl-article .tl-content { height: 680px; }
+.tl-article .tl-over { top: 40%; }
+.post-body .tl-article a.tl-go { color: var(--cs-paper); }
+@media (max-width: 640px) { .tl-article .tl-content { height: 620px; } .tl-article .tl-over { top: 38%; } }
 @media (max-width: 640px) { .tl-cardlock, .tl-cardlock .tl-content { min-height: 600px; } .tl-cardlock .tl-over { top: 40%; } }
 .tl-ghost { display: grid; gap: 16px; }
 .tl-ghost .card { min-height: 220px; }
