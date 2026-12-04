@@ -1,0 +1,112 @@
+{
+  "id": "mie-v-sw-t20-abu-dhabi-2026-12-06",
+  "title": "MI Emirates v Sharjah Warriorz",
+  "date": "2026-12-06",
+  "start_time": "15:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 20th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+  "venue_search": "sheikh zayed stadium",
+  "city": "Abu Dhabi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "MI Emirates",
+      "short": "MIE",
+      "players": [
+        "Muhammad Waseem",
+        "Nicholas Pooran",
+        "Tajinder Singh",
+        "Sherfane Rutherford",
+        "Kieron Pollard",
+        "Romario Shepherd",
+        "Rashid Khan",
+        "Chris Jordan",
+        "Allah Mohammad Ghazanfar",
+        "Fazalhaq Farooqi",
+        "Zahoor Khan"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kieron Pollard",
+      "squad": [
+        "Muhammad Waseem",
+        "Nicholas Pooran",
+        "Tajinder Singh",
+        "Sherfane Rutherford",
+        "Kieron Pollard",
+        "Romario Shepherd",
+        "Rashid Khan",
+        "Chris Jordan",
+        "Allah Mohammad Ghazanfar",
+        "Fazalhaq Farooqi",
+        "Zahoor Khan"
+      ]
+    },
+    {
+      "name": "Sharjah Warriorz",
+      "short": "SW",
+      "players": [
+        "Tim Seifert",
+        "Paul Walter",
+        "James Vince",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Harshit Kaushik",
+        "Waqar Salamkheil",
+        "Logan van Beek",
+        "Farhan Khan",
+        "Adam Milne",
+        "Richard Gleeson"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sikandar Raza",
+      "squad": [
+        "Tim Seifert",
+        "Paul Walter",
+        "James Vince",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Harshit Kaushik",
+        "Waqar Salamkheil",
+        "Logan van Beek",
+        "Farhan Khan",
+        "Adam Milne",
+        "Richard Gleeson"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41738,
+    "url": "https://khelnow.com/live-cricket-score/mi-emirates-vs-sharjah-warriorz-international-league-t20-6th-december-2026-41738",
+    "auto": true,
+    "xis": false
+  }
+}
