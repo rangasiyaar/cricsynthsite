@@ -1,0 +1,391 @@
+{
+ "id": "sa-a-v-eng-l-odi-paarl-2026-12-04",
+ "innings": [
+  {
+   "team": "England Lions",
+   "runs": 251,
+   "wickets": 10,
+   "overs": "49.4",
+   "batting": [
+    {
+     "name": "Jack Haynes",
+     "dismissal": "c C Esterhuizen b P Subrayen",
+     "runs": 28,
+     "balls": 38,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Ben Mayes",
+     "dismissal": "b JJ Basson",
+     "runs": 11,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ollie Pope",
+     "dismissal": "b Nqabayomzi Peter",
+     "runs": 27,
+     "balls": 37,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "James Rew",
+     "dismissal": "b P Subrayen",
+     "runs": 14,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Charles Allison",
+     "dismissal": "c P Subrayen b A Simelane",
+     "runs": 98,
+     "balls": 106,
+     "fours": 4,
+     "sixes": 4
+    },
+    {
+     "name": "George Hill",
+     "dismissal": "c D Ferreira b A Simelane",
+     "runs": 10,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Calvin Harrison",
+     "dismissal": "c Nqabayomzi Peter b JJ Basson",
+     "runs": 6,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Brydon Carse",
+     "dismissal": "c M Van Buuren b JJ Basson",
+     "runs": 17,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Matthew Fisher",
+     "dismissal": "lbw b S Muthusamy",
+     "runs": 6,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Mason Crane",
+     "dismissal": "c M Van Buuren b A Simelane",
+     "runs": 20,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Naavya Sharma",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Senuran Muthusamy",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jacob Basson",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 49,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 3
+    },
+    {
+     "name": "Prenelan Subrayen",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Nqabayomzi Peter",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Andile Simelane",
+     "overs": "9.4",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ben Mayes",
+     "score": 28,
+     "over": "5.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Jack Haynes",
+     "score": 69,
+     "over": "14.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ollie Pope",
+     "score": 73,
+     "over": "15.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "James Rew",
+     "score": 97,
+     "over": "20.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "George Hill",
+     "score": 117,
+     "over": "28.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Calvin Harrison",
+     "score": 130,
+     "over": "33.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Brydon Carse",
+     "score": 202,
+     "over": "41.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Matthew Fisher",
+     "score": 209,
+     "over": "42.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Charles Allison",
+     "score": 235,
+     "over": "47.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Mason Crane",
+     "score": 251,
+     "over": "49.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 9,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 45
+  },
+  {
+   "team": "South Africa A",
+   "runs": 252,
+   "wickets": 6,
+   "overs": "40",
+   "batting": [
+    {
+     "name": "David Bedingham",
+     "dismissal": "c J Rew b N Sharma",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Modiri Litheko",
+     "dismissal": "b G Hill",
+     "runs": 12,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Connor Esterhuizen",
+     "dismissal": "lbw b N Sharma",
+     "runs": 106,
+     "balls": 74,
+     "fours": 9,
+     "sixes": 7
+    },
+    {
+     "name": "Jason Smith",
+     "dismissal": "c CW Allison b G Hill",
+     "runs": 25,
+     "balls": 35,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Mitchell Van Buuren",
+     "dismissal": "c CW Allison b MS Crane",
+     "runs": 54,
+     "balls": 63,
+     "fours": 5,
+     "sixes": 2
+    },
+    {
+     "name": "Senuran Muthusamy",
+     "dismissal": "not out",
+     "runs": 35,
+     "balls": 34,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Donovan Ferreira",
+     "dismissal": "c B Carse b MS Crane",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Andile Simelane",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Naavya Sharma",
+     "overs": "8",
+     "maidens": 2,
+     "runs": 27,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Matthew Fisher",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "George Hill",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 2,
+     "no_balls": 2,
+     "wides": 1
+    },
+    {
+     "name": "Brydon Carse",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Mason Crane",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Calvin Harrison",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "David Bedingham",
+     "score": 4,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Modiri Litheko",
+     "score": 44,
+     "over": "7.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jason Smith",
+     "score": 136,
+     "over": "18.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Connor Esterhuizen",
+     "score": 157,
+     "over": "22.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mitchell Van Buuren",
+     "score": 242,
+     "over": "36.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Donovan Ferreira",
+     "score": 242,
+     "over": "36.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 4,
+    "nb": 3,
+    "p": 0
+   }
+  }
+ ]
+}
