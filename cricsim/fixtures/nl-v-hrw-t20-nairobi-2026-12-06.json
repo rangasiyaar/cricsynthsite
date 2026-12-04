@@ -1,0 +1,112 @@
+{
+  "id": "nl-v-hrw-t20-nairobi-2026-12-06",
+  "title": "Nairobi Lions v Haryana Warriors",
+  "date": "2026-12-06",
+  "start_time": "16:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 7th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nairobi Lions",
+      "short": "NL",
+      "players": [
+        "Samit Patel",
+        "Richard Levi",
+        "Katene Dalton Clarke",
+        "Jonathan Wells",
+        "Anureet Singh",
+        "Naman Sharma",
+        "Shehan Jayasuriya",
+        "Tillakaratne Sampath",
+        "Asela Gunaratne",
+        "Zia ur Rehman Akbar",
+        "Shahil Halai"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Samit Patel",
+      "squad": [
+        "Samit Patel",
+        "Richard Levi",
+        "Katene Dalton Clarke",
+        "Jonathan Wells",
+        "Anureet Singh",
+        "Naman Sharma",
+        "Shehan Jayasuriya",
+        "Tillakaratne Sampath",
+        "Asela Gunaratne",
+        "Zia ur Rehman Akbar",
+        "Shahil Halai"
+      ]
+    },
+    {
+      "name": "Haryana Warriors",
+      "short": "HRW",
+      "players": [
+        "Phil Mustard",
+        "Bhanuka Rajapaksa",
+        "Rishi Dhawan",
+        "Pawan Negi",
+        "Wayne Parnell",
+        "Peter Trego",
+        "Shakeeb Ahmed",
+        "Brad Evans",
+        "Pawan Suyal",
+        "Amila Aponso",
+        "Asad Pathan"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Pawan Negi",
+      "squad": [
+        "Phil Mustard",
+        "Bhanuka Rajapaksa",
+        "Rishi Dhawan",
+        "Pawan Negi",
+        "Wayne Parnell",
+        "Peter Trego",
+        "Shakeeb Ahmed",
+        "Brad Evans",
+        "Pawan Suyal",
+        "Amila Aponso",
+        "Asad Pathan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42106,
+    "url": "https://khelnow.com/live-cricket-score/nairobi-lions-vs-haryana-warriors-super-90-league-6th-december-2026-42106",
+    "auto": true,
+    "xis": false
+  }
+}
