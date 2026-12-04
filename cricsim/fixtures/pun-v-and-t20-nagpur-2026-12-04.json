@@ -12,35 +12,35 @@
   "city": "Nagpur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Andhra won the toss and bowl first.",
   "teams": [
     {
       "name": "Punjab",
       "short": "PUN",
       "players": [
+        "Abhishek Sharma",
         "Prabhsimran Singh",
         "Naman Dhir",
+        "Anmolpreet Singh",
         "Uday Saharan",
-        "Salil Arora",
         "Ramandeep Singh",
-        "Sanvir Singh",
-        "Abhishek Sharma",
-        "Harpreet Brar",
-        "Krish Bhagat",
+        "Salil Arora",
         "Sukhdeep Singh Bajwa",
-        "Umesh Yadav"
+        "Umesh Yadav",
+        "Emanjot Singh Chahal",
+        "Raghu Sharma"
       ],
       "roles": [
+        "BAT",
         "WK",
         "BAT",
         "BAT",
         "BAT",
         "AR",
-        "AR",
         "BAT",
+        "AR",
         "BOWL",
-        "AR",
-        "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Abhishek Sharma",
@@ -62,28 +62,28 @@
       "name": "Andhra",
       "short": "AND",
       "players": [
-        "Shaik Rasheed",
         "Maramreddy Hemanth Reddy",
-        "Ricky Bhui",
+        "Shaik Rasheed",
         "Seeram Rahul",
+        "Ricky Bhui",
         "Ashwin Hebbar",
         "SDNV Prasad",
         "KV Sasikanth",
-        "KS Narasimha Raju",
+        "Nitish Kumar Reddy",
+        "Tripurana Vijay",
         "Satyanarayana Raju",
-        "Bailapudi Yeswanth",
-        "Cheepurapalli Stephen"
+        "Bailapudi Yeswanth"
       ],
       "roles": [
-        "BAT",
         "AR",
         "BAT",
         "AR",
+        "BAT",
         "BAT",
         "WK",
         "BOWL",
-        "BAT",
-        "BOWL",
+        "AR",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -107,6 +107,7 @@
     "kn": 41992,
     "url": "https://khelnow.com/live-cricket-score/punjab-vs-andhra-syed-mushtaq-ali-trophy-elite-4th-december-2026-41992",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }

@@ -12,36 +12,36 @@
   "city": "Nagpur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Baroda won the toss and bowl first.",
   "teams": [
     {
       "name": "Baroda",
       "short": "BAR",
       "players": [
-        "Shivalik Sharma",
-        "Vishnu Solanki",
-        "Shashwat Rawat",
-        "Deepak Hooda",
-        "Jitesh Sharma",
         "Krunal Pandya",
-        "Bhanu Pania",
         "Atit Sheth",
+        "Jitesh Sharma",
+        "Vishnu Solanki",
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Bhanu Pania",
         "Raj Limbani",
         "Safvan Patel",
-        "Rasikh Salam Dar"
+        "Rasikh Salam Dar",
+        "Parikshit Patidar"
       ],
       "roles": [
         "AR",
-        "BAT",
-        "BAT",
-        "BAT",
+        "AR",
         "WK",
-        "AR",
         "BAT",
         "AR",
+        "BAT",
+        "BAT",
         "AR",
         "BOWL",
-        "BOWL"
+        "BOWL",
+        "AR"
       ],
       "captain": "Krunal Pandya",
       "squad": [
@@ -65,27 +65,27 @@
         "Atharva Taide",
         "Danish Malewar",
         "Shubham Dubey",
-        "Ravikumar Samarth",
-        "Vedant Jajoo",
+        "Adhyayan Daga",
         "Varun Bisht",
         "Yash Kadam",
+        "Vedant Jajoo",
         "Yash Thakur",
+        "Harsh Dubey",
         "Nachiket Bhute",
-        "Saurabh Dubey",
-        "Harsh Dubey"
+        "Saurabh Dubey"
       ],
       "roles": [
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
+        "AR",
+        "AR",
+        "AR",
         "WK",
         "AR",
         "AR",
         "AR",
-        "AR",
-        "BOWL",
-        "AR"
+        "BOWL"
       ],
       "captain": "Atharva Taide",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 41993,
     "url": "https://khelnow.com/live-cricket-score/baroda-vs-vidarbha-syed-mushtaq-ali-trophy-elite-4th-december-2026-41993",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
