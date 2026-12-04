@@ -1,7 +1,7 @@
 # CricSynthesis — Project Guide
 
 Cricket simulation & analytics platform. Fans get each match's Overview free (Pro adds
-the other match-centre tabs and the full Scenario Lab; `isProSection` in `components/MatchCentre.tsx`; the fantasy team card in written previews is Pro until the match is played, the rest of the article open: `components/CardLock.tsx`); businesses get one analytics / simulation / graphics API.
+the other match-centre tabs and the full Scenario Lab; `isProSection` in `components/MatchCentre.tsx`; the fantasy team card in written previews is Pro until the match is played (signed out: a sign-in prompt on the card; signed in: the Pro trial offer), the rest of the article open: `components/CardLock.tsx`); businesses get one analytics / simulation / graphics API.
 We sell analytics and projections, never live scores or raw data.
 **Zero-spend policy:** everything must fit Google Cloud / Firebase free tiers —
 read `infra/COSTS.md` before adding any cloud resource.
