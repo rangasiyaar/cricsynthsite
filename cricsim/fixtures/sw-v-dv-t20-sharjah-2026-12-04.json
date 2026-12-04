@@ -12,7 +12,7 @@
   "city": "Sharjah",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sharjah Warriorz won the toss and bowl first.",
   "teams": [
     {
       "name": "Sharjah Warriorz",
@@ -20,15 +20,15 @@
       "players": [
         "Tim Seifert",
         "Paul Walter",
-        "James Vince",
+        "Tom Banton",
         "Sikandar Raza",
         "Mohammad Nabi",
-        "Harshit Kaushik",
         "Waqar Salamkheil",
         "Logan van Beek",
         "Farhan Khan",
+        "Harshit Kaushik",
         "Adam Milne",
-        "Richard Gleeson"
+        "Adil Rashid"
       ],
       "roles": [
         "WK",
@@ -36,10 +36,10 @@
         "BAT",
         "AR",
         "AR",
-        "AR",
         "BOWL",
         "AR",
         "BOWL",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -62,11 +62,11 @@
       "name": "Desert Vipers",
       "short": "DV",
       "players": [
-        "Babar Azam",
         "Andries Gous",
+        "Babar Azam",
         "Joe Clarke",
-        "Hasan Nawaz",
         "Shimron Hetmyer",
+        "Hasan Nawaz",
         "Shadab Khan",
         "Tom Curran",
         "Sanjay Pahal",
@@ -75,8 +75,8 @@
         "Mujeeb Ur Rahman"
       ],
       "roles": [
-        "BAT",
         "WK",
+        "BAT",
         "BAT",
         "BAT",
         "BAT",
@@ -107,6 +107,7 @@
     "kn": 41736,
     "url": "https://khelnow.com/live-cricket-score/sharjah-warriorz-vs-desert-vipers-international-league-t20-4th-december-2026-41736",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
