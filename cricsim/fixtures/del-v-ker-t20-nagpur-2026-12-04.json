@@ -12,7 +12,7 @@
   "city": "Nagpur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Delhi won the toss and bowl first.",
   "teams": [
     {
       "name": "Delhi",
@@ -21,12 +21,12 @@
         "Ayush Badoni",
         "Priyansh Arya",
         "Yash Dhull",
-        "Nitish Rana",
+        "Ayush Doseja",
         "Himmat Singh",
         "Tejasvi Dahiya",
         "Prince Yadav",
         "Harshit Rana",
-        "Simarjeet Singh",
+        "Keshav Dabas",
         "Digvesh Singh Rathi",
         "Suyash Sharma"
       ],
@@ -34,12 +34,12 @@
         "BAT",
         "BAT",
         "BAT",
-        "AR",
+        "BAT",
         "BAT",
         "WK",
         "BOWL",
         "BOWL",
-        "BOWL",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -62,15 +62,15 @@
       "name": "Kerala",
       "short": "KER",
       "players": [
-        "Rohan  Kunnummal",
-        "Mohammed Azharuddeen",
         "Vishnu Vinod",
+        "Mohammed Azharuddeen",
+        "Krishna Devan",
         "Sanju Samson",
         "Abdul Basith",
         "Salman Nizar",
         "Karthik B Nair",
         "Vaisakh Chandran",
-        "Sharafuddeen",
+        "Akhil Scaria",
         "MD Nidheesh",
         "KM Asif"
       ],
@@ -83,7 +83,7 @@
         "BAT",
         "BAT",
         "AR",
-        "AR",
+        "BAT",
         "BOWL",
         "BOWL"
       ],
@@ -107,6 +107,7 @@
     "kn": 41995,
     "url": "https://khelnow.com/live-cricket-score/delhi-vs-kerala-syed-mushtaq-ali-trophy-elite-4th-december-2026-41995",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
