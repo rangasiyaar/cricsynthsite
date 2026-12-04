@@ -1,0 +1,111 @@
+{
+  "id": "nep-a-v-thi-t20i-gelephu-2026-12-05",
+  "title": "Nepal A v Thailand",
+  "date": "2026-12-05",
+  "start_time": "13:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Gelephu Men's T20I Series · 4th Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nepal A",
+      "short": "NEP-A",
+      "players": [
+        "Abhisekh Tiwari",
+        "Arjun Gharti",
+        "Bibek Kumar Yadav",
+        "Bishal Sushling",
+        "Deepak Dumre",
+        "Dipesh Kandel",
+        "Pratis GC",
+        "Rupesh Singh",
+        "Santosh Yadav",
+        "Yuvraj Khatri",
+        "Deepak Bohara"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Santosh Yadav",
+      "squad": [
+        "Abhisekh Tiwari",
+        "Arjun Gharti",
+        "Bibek Kumar Yadav",
+        "Bishal Sushling",
+        "Deepak Dumre",
+        "Dipesh Kandel",
+        "Pratis GC",
+        "Rupesh Singh",
+        "Santosh Yadav",
+        "Yuvraj Khatri",
+        "Deepak Bohara"
+      ]
+    },
+    {
+      "name": "Thailand",
+      "short": "THI",
+      "players": [
+        "Akshay Yadav",
+        "Austin Lazarus",
+        "Chaloemwong Chatphaisan",
+        "Chanchai Pengkumta",
+        "Kamron Senamontree",
+        "Mukesh Thakur",
+        "Nopphon Senamontree",
+        "Pattarapol Jirapatananukul",
+        "Phanuphong Thongsa",
+        "Phiriyapong Suanchuai",
+        "Sarawut Maliwan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL"
+      ],
+      "squad": [
+        "Akshay Yadav",
+        "Austin Lazarus",
+        "Chaloemwong Chatphaisan",
+        "Chanchai Pengkumta",
+        "Kamron Senamontree",
+        "Mukesh Thakur",
+        "Nopphon Senamontree",
+        "Pattarapol Jirapatananukul",
+        "Phanuphong Thongsa",
+        "Phiriyapong Suanchuai",
+        "Sarawut Maliwan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42127,
+    "url": "https://khelnow.com/live-cricket-score/nepal-a-vs-thailand-gelephu-men's-t20i-series-5th-december-2026-42127",
+    "auto": true,
+    "xis": false
+  }
+}
