@@ -1,0 +1,112 @@
+{
+  "id": "bar-v-and-t20-nagpur-2026-12-06",
+  "title": "Baroda v Andhra",
+  "date": "2026-12-06",
+  "start_time": "16:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Syed Mushtaq Ali Trophy Elite · Final",
+  "comp_key": "syed-mushtaq-ali-trophy-elite",
+  "venue": "Vidarbha Cricket Association Stadium, Jamtha, Nagpur",
+  "venue_search": "vidarbha cricket association stadium, jamtha",
+  "city": "Nagpur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Baroda",
+      "short": "BAR",
+      "players": [
+        "Krunal Pandya",
+        "Atit Sheth",
+        "Jitesh Sharma",
+        "Vishnu Solanki",
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Bhanu Pania",
+        "Raj Limbani",
+        "Safvan Patel",
+        "Rasikh Salam Dar",
+        "Parikshit Patidar"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Krunal Pandya",
+      "squad": [
+        "Krunal Pandya",
+        "Atit Sheth",
+        "Jitesh Sharma",
+        "Vishnu Solanki",
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Bhanu Pania",
+        "Raj Limbani",
+        "Safvan Patel",
+        "Rasikh Salam Dar",
+        "Parikshit Patidar"
+      ]
+    },
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "Maramreddy Hemanth Reddy",
+        "Shaik Rasheed",
+        "Seeram Rahul",
+        "Ricky Bhui",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "Nitish Kumar Reddy",
+        "Tripurana Vijay",
+        "Satyanarayana Raju",
+        "Bailapudi Yeswanth"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ricky Bhui",
+      "squad": [
+        "Maramreddy Hemanth Reddy",
+        "Shaik Rasheed",
+        "Seeram Rahul",
+        "Ricky Bhui",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "Nitish Kumar Reddy",
+        "Tripurana Vijay",
+        "Satyanarayana Raju",
+        "Bailapudi Yeswanth"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41996,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-syed-mushtaq-ali-trophy-elite-6th-december-2026-41996",
+    "auto": true,
+    "xis": false
+  }
+}
