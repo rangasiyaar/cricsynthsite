@@ -18,7 +18,7 @@ function Rich({ text }: { text: string }) {
   })}</>;
 }
 
-function BlockView({ b, id, open }: { b: Block; id: string; open: boolean }) {
+function BlockView({ b, id, open, with: next }: { b: Block; id: string; open: boolean; with?: Block }) {
   if ("p" in b) return <p><Rich text={b.p} /></p>;
   if ("list" in b) return b.ordered ? <ol>{b.list.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ol>
     : <ul>{b.list.map((x, i) => <li key={i}><Rich text={x} /></li>)}</ul>;
@@ -32,8 +32,10 @@ function BlockView({ b, id, open }: { b: Block; id: string; open: boolean }) {
       <FantasyPitch players={b.pitch.players} captain={b.pitch.captain} vice={b.pitch.vice} short={b.pitch.short} total={b.pitch.total} match={b.pitch.match}
                     note={b.pitch.xis ? "Projected points (C 2×, VC 1.5×) with the playing XIs." : "Projected points (C 2×, VC 1.5×) with probable XIs: check them at the toss."} />
     );
-    // the team card is Pro until the match is played (the rest of the article stays open to everyone)
-    return <div style={{ margin: "18px 0" }}>{open ? card : <CardLock matchId={id}>{card}</CardLock>}</div>;
+    // the team card is Pro until the match is played (the rest of the article stays open to everyone); the team's table
+    // right after it is the same team in rows, so it sits under the same lock
+    const team = <>{card}{next && <BlockView b={next} id={id} open={open} />}</>;
+    return <div style={{ margin: "18px 0" }}>{open ? team : <CardLock matchId={id}>{team}</CardLock>}</div>;
   }
   if ("stats" in b) return <div className="post-stats">{b.stats.map((s) => <div key={s.label}><b>{s.big}</b><span>{s.label}</span></div>)}</div>;
   return <p className="pv-links">{b.links.map((l) => <Link key={l.href + l.label} href={l.href}>{l.label} →</Link>)}</p>;
@@ -47,7 +49,11 @@ export default function PreviewArticle({ a, ld, home = ["Match previews", "/prev
   const section = (s: Article["sections"][number]) => (
     <section key={s.id}>
       <h2 id={s.id}>{s.heading}</h2>
-      {s.blocks.map((b, i) => <BlockView key={i} b={b} id={a.id} open={!!a.played} />)}
+      {s.blocks.map((b, i) => {
+        const prev = s.blocks[i - 1], next = s.blocks[i + 1];
+        if ("table" in b && prev && "pitch" in prev) return null;   // drawn with the team card, under its lock
+        return <BlockView key={i} b={b} id={a.id} open={!!a.played} with={"pitch" in b && next && "table" in next ? next : undefined} />;
+      })}
     </section>
   );
   return (
