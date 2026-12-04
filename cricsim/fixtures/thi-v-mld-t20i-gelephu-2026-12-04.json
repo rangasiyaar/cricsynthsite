@@ -1,0 +1,112 @@
+{
+  "id": "thi-v-mld-t20i-gelephu-2026-12-04",
+  "title": "Thailand v Maldives",
+  "date": "2026-12-04",
+  "start_time": "13:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Gelephu Men's T20I Series · 2nd Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Thailand",
+      "short": "THI",
+      "players": [
+        "Akshay Yadav",
+        "Austin Lazarus",
+        "Chaloemwong Chatphaisan",
+        "Chanchai Pengkumta",
+        "Kamron Senamontree",
+        "Mukesh Thakur",
+        "Nopphon Senamontree",
+        "Pattarapol Jirapatananukul",
+        "Phanuphong Thongsa",
+        "Phiriyapong Suanchuai",
+        "Sarawut Maliwan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL"
+      ],
+      "captain": "Austin Lazarus",
+      "squad": [
+        "Akshay Yadav",
+        "Austin Lazarus",
+        "Chaloemwong Chatphaisan",
+        "Chanchai Pengkumta",
+        "Kamron Senamontree",
+        "Mukesh Thakur",
+        "Nopphon Senamontree",
+        "Pattarapol Jirapatananukul",
+        "Phanuphong Thongsa",
+        "Phiriyapong Suanchuai",
+        "Sarawut Maliwan"
+      ]
+    },
+    {
+      "name": "Maldives",
+      "short": "MLD",
+      "players": [
+        "Adam Nasif Umar",
+        "Harsha Amarasinghe",
+        "Hassan Haziq Rasheed",
+        "Ibrahim Rizan",
+        "Ismail Ali",
+        "Nazwan Ismail",
+        "Mohamed Rishwan",
+        "Shafraz Jaleel",
+        "Iqbal Sheraz",
+        "Jayamal Yapa",
+        "Yoosuf Azyan Farhath"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Hassan Haziq Rasheed",
+      "squad": [
+        "Adam Nasif Umar",
+        "Harsha Amarasinghe",
+        "Hassan Haziq Rasheed",
+        "Ibrahim Rizan",
+        "Ismail Ali",
+        "Nazwan Ismail",
+        "Mohamed Rishwan",
+        "Shafraz Jaleel",
+        "Iqbal Sheraz",
+        "Jayamal Yapa",
+        "Yoosuf Azyan Farhath"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42125,
+    "url": "https://khelnow.com/live-cricket-score/thailand-vs-maldives-gelephu-men's-t20i-series-4th-december-2026-42125",
+    "auto": true,
+    "xis": false
+  }
+}
