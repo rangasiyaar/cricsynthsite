@@ -1,0 +1,338 @@
+{
+ "id": "adkr-v-gg-t20-dubai-2026-12-03",
+ "innings": [
+  {
+   "team": "Gulf Giants",
+   "runs": 154,
+   "wickets": 5,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Rahmanullah Gurbaz",
+     "dismissal": "c A Russell b J Holder",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ibrahim Zadran",
+     "dismissal": "b A Russell",
+     "runs": 26,
+     "balls": 24,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Sagar Kalyan",
+     "dismissal": "b J Holder",
+     "runs": 27,
+     "balls": 21,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Heinrich Klaasen",
+     "dismissal": "not out",
+     "runs": 67,
+     "balls": 45,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "David Miller",
+     "dismissal": "c A Russell b U Tariq",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Liam Livingstone",
+     "dismissal": "c G Naib b J Holder",
+     "runs": 23,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "David Wiese",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jason Holder",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tahir Zaman",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Andre Russell",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sunil Narine",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Abdullah Tarakhail",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Usman Tariq",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rahmanullah Gurbaz",
+     "score": 0,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ibrahim Zadran",
+     "score": 43,
+     "over": "6.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sagar Kalyan",
+     "score": 74,
+     "over": "10.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "David Miller",
+     "score": 79,
+     "over": "11.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Liam Livingstone",
+     "score": 138,
+     "over": "18.4"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 4,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 42
+  },
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": 156,
+   "wickets": 6,
+   "overs": "19.2",
+   "batting": [
+    {
+     "name": "Andre Fletcher",
+     "dismissal": "runout (R Gurbaz)",
+     "runs": 10,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Finn Allen",
+     "dismissal": "b T Shamsi",
+     "runs": 29,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Matthew Tromp",
+     "dismissal": "c R Gurbaz b A Joseph",
+     "runs": 8,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Alishan Sharafu",
+     "dismissal": "c R Gurbaz b A Joseph",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Moeen Ali",
+     "dismissal": "c I Zadran b AJ Hosein",
+     "runs": 43,
+     "balls": 43,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Gulbadin Naib",
+     "dismissal": "lbw b B Muzarabani",
+     "runs": 16,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Andre Russell",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 17,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Jason Holder",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Alzarri Joseph",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Blessing Muzarabani",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Akeal Hosein",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "David Wiese",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tabraiz Shamsi",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Liam Livingstone",
+     "overs": "2.2",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Andre Fletcher",
+     "score": 17,
+     "over": "2.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Matthew Tromp",
+     "score": 35,
+     "over": "4.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Alishan Sharafu",
+     "score": 35,
+     "over": "4.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Finn Allen",
+     "score": 67,
+     "over": "9.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Gulbadin Naib",
+     "score": 101,
+     "over": "14.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Moeen Ali",
+     "score": 135,
+     "over": "18.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
