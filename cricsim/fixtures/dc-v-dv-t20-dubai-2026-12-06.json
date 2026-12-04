@@ -1,0 +1,112 @@
+{
+  "id": "dc-v-dv-t20-dubai-2026-12-06",
+  "title": "Dubai Capitals v Desert Vipers",
+  "date": "2026-12-06",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 21st Match",
+  "comp_key": "international-league-t20",
+  "venue": "Dubai International Cricket Stadium, Dubai",
+  "venue_search": "dubai international cricket stadium",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Dubai Capitals",
+      "short": "DC",
+      "players": [
+        "Masood Gurbaz",
+        "Faf du Plessis",
+        "Marcus Stoinis",
+        "Max Holden",
+        "Sam Billings",
+        "Rovman Powell",
+        "Karim Janat",
+        "Hassan Khan",
+        "Muhammad Arfan",
+        "Noor Ahmad",
+        "Dushmantha Chameera"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sam Billings",
+      "squad": [
+        "Masood Gurbaz",
+        "Faf du Plessis",
+        "Marcus Stoinis",
+        "Max Holden",
+        "Sam Billings",
+        "Rovman Powell",
+        "Karim Janat",
+        "Hassan Khan",
+        "Muhammad Arfan",
+        "Noor Ahmad",
+        "Dushmantha Chameera"
+      ]
+    },
+    {
+      "name": "Desert Vipers",
+      "short": "DV",
+      "players": [
+        "Andries Gous",
+        "Babar Azam",
+        "Joe Clarke",
+        "Shimron Hetmyer",
+        "Hasan Nawaz",
+        "Shadab Khan",
+        "Tom Curran",
+        "Sanjay Pahal",
+        "Nangeyalia kharote",
+        "Ethan Dsouza",
+        "Mujeeb Ur Rahman"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Shadab Khan",
+      "squad": [
+        "Andries Gous",
+        "Babar Azam",
+        "Joe Clarke",
+        "Shimron Hetmyer",
+        "Hasan Nawaz",
+        "Shadab Khan",
+        "Tom Curran",
+        "Sanjay Pahal",
+        "Nangeyalia kharote",
+        "Ethan Dsouza",
+        "Mujeeb Ur Rahman"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41739,
+    "url": "https://khelnow.com/live-cricket-score/dubai-capitals-vs-desert-vipers-international-league-t20-6th-december-2026-41739",
+    "auto": true,
+    "xis": false
+  }
+}
