@@ -1,0 +1,112 @@
+{
+  "id": "can-v-uae-odi-kathmandu-2026-12-07",
+  "title": "Canada v United Arab Emirates",
+  "date": "2026-12-07",
+  "start_time": "09:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 8th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Canada",
+      "short": "CAN",
+      "players": [
+        "Toby Albert",
+        "Yuvraj Samra",
+        "Samit Gohel",
+        "Aaditya  Varadharajan",
+        "Ali Nadeem Abbasi",
+        "Harsh Thaker",
+        "Hamza Tariq",
+        "Akhil Kumar",
+        "Kaleem Sana",
+        "Sukhjinder Singh",
+        "Zahid Shirzad"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Hamza Tariq",
+      "squad": [
+        "Toby Albert",
+        "Yuvraj Samra",
+        "Samit Gohel",
+        "Aaditya  Varadharajan",
+        "Ali Nadeem Abbasi",
+        "Harsh Thaker",
+        "Hamza Tariq",
+        "Akhil Kumar",
+        "Kaleem Sana",
+        "Sukhjinder Singh",
+        "Zahid Shirzad"
+      ]
+    },
+    {
+      "name": "United Arab Emirates",
+      "short": "UAE",
+      "players": [
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
+        "Harpreet Singh Bhatia",
+        "Akshdeep Nath",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
+        "Muhammad Shahdad",
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Khuzaima Bin Tanvir"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Rahul Chopra",
+      "squad": [
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
+        "Harpreet Singh Bhatia",
+        "Akshdeep Nath",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
+        "Muhammad Shahdad",
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Khuzaima Bin Tanvir"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42043,
+    "url": "https://khelnow.com/live-cricket-score/canada-vs-united-arab-emirates-icc-cricket-world-cup-qualifier-play-off-7th-december-2026-42043",
+    "auto": true,
+    "xis": false
+  }
+}
