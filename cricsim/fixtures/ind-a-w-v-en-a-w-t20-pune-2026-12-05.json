@@ -12,7 +12,7 @@
   "city": "Pune",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. England A Women won the toss and bat first.",
   "teams": [
     {
       "name": "India A Women",
@@ -24,24 +24,24 @@
         "Nikki Prasad",
         "Gunalan Kamalini",
         "Amanjot Kaur",
+        "Minnu Mani",
         "Prema Rawat",
         "Shreyanka Patil",
         "Kashvee Gautam",
-        "Saima Thakor",
-        "Vaishnavi Sharma"
+        "Saima Thakor"
       ],
       "roles": [
         "BAT",
         "AR",
-        "AR",
         "BAT",
+        "AR",
         "WK",
         "AR",
+        "AR",
         "BOWL",
         "BOWL",
         "AR",
-        "BOWL",
-        "BOWL"
+        "AR"
       ],
       "captain": "Anushka Sharma",
       "squad": [
@@ -62,28 +62,28 @@
       "name": "England A Women",
       "short": "EN-A-W",
       "players": [
+        "Hannah Baker",
         "Kira Chathli",
         "Tilly Corteen-Coleman",
-        "Lauren Filer",
-        "Bess Heath",
         "Niamh Holland",
         "Emma Jones",
         "Ryana Macdonald-Gay",
         "Charis Pavely",
         "Grace Potts",
+        "Grace Scrivens",
         "Grace Thompson",
         "Mady Villiers"
       ],
       "roles": [
+        "BOWL",
         "WK",
         "BOWL",
-        "BOWL",
-        "BAT",
         "AR",
         "BAT",
         "AR",
         "AR",
         "BOWL",
+        "BAT",
         "AR",
         "AR"
       ],
@@ -107,6 +107,7 @@
     "kn": 41429,
     "url": "https://khelnow.com/live-cricket-score/india-a-women-vs-england-a-women-england-a-women-tour-of-india-5th-december-2026-41429",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
