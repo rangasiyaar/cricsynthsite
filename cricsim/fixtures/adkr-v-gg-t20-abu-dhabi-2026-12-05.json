@@ -12,28 +12,27 @@
   "city": "Abu Dhabi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Gulf Giants won the toss and bowl first.",
   "teams": [
     {
       "name": "Abu Dhabi Knight Riders",
       "short": "ADKR",
       "players": [
         "Andre Fletcher",
+        "Finn Allen",
         "Colin Munro",
         "Moeen Ali",
-        "Alishan Sharafu",
-        "Jason Holder",
-        "Sunil Narine",
-        "Gulbadin Naib",
-        "Qais Ahmad",
         "Andre Russell",
+        "Jason Holder",
+        "Qais Ahmad",
+        "Gulbadin Naib",
         "Amshi de Silva",
+        "Alishan Sharafu",
         "Tahir Zaman"
       ],
       "roles": [
         "WK",
         "BAT",
-        "AR",
         "BAT",
         "AR",
         "AR",
@@ -41,6 +40,7 @@
         "BOWL",
         "AR",
         "AR",
+        "BAT",
         "BOWL"
       ],
       "captain": "Jason Holder",
@@ -63,25 +63,25 @@
       "short": "GG",
       "players": [
         "Rahmanullah Gurbaz",
-        "Ibrahim Zadran",
-        "Liam Livingstone",
         "Azmatullah Omarzai",
-        "Sagar Kalyan",
+        "Liam Livingstone",
         "Heinrich Klaasen",
         "David Miller",
+        "Sagar Kalyan",
+        "Matiullah Khan",
         "David Wiese",
         "Akeal Hosein",
         "Alzarri Joseph",
-        "Haider Razzaq"
+        "Tabraiz Shamsi"
       ],
       "roles": [
         "WK",
-        "BAT",
         "AR",
         "AR",
         "BAT",
         "BAT",
         "BAT",
+        "BOWL",
         "AR",
         "BOWL",
         "BOWL",
@@ -107,6 +107,7 @@
     "kn": 41737,
     "url": "https://khelnow.com/live-cricket-score/abu-dhabi-knight-riders-vs-gulf-giants-international-league-t20-5th-december-2026-41737",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
