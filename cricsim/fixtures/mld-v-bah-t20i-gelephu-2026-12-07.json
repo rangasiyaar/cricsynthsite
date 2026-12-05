@@ -1,0 +1,112 @@
+{
+  "id": "mld-v-bah-t20i-gelephu-2026-12-07",
+  "title": "Maldives v Bahrain",
+  "date": "2026-12-07",
+  "start_time": "09:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Gelephu Men's T20I Series · 5th Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Maldives",
+      "short": "MLD",
+      "players": [
+        "Adam Nasif Umar",
+        "Ameel Mauroof",
+        "Ibrahim Rizan",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Janaka Malinda",
+        "Oshen Theekshana",
+        "Prageeth Gunathilake",
+        "Sampath Dinesh"
+      ],
+      "roles": [
+        "AR",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Adam Nasif Umar",
+      "squad": [
+        "Adam Nasif Umar",
+        "Ameel Mauroof",
+        "Ibrahim Rizan",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Janaka Malinda",
+        "Oshen Theekshana",
+        "Prageeth Gunathilake",
+        "Sampath Dinesh"
+      ]
+    },
+    {
+      "name": "Bahrain",
+      "short": "BAH",
+      "players": [
+        "Abdul Majid",
+        "Ahmer Bin Nasir",
+        "Ali Dawood",
+        "Asif Ali",
+        "Asif Javed Basher Ahmed",
+        "Fiaz Ahmed",
+        "Imran Javed Anwar",
+        "Imran Khan",
+        "Junaid Aziz",
+        "Prashanth Kurup",
+        "Shujaat Rasool"
+      ],
+      "roles": [
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "WK",
+        "AR"
+      ],
+      "captain": "Asif Ali",
+      "squad": [
+        "Abdul Majid",
+        "Ahmer Bin Nasir",
+        "Ali Dawood",
+        "Asif Ali",
+        "Asif Javed Basher Ahmed",
+        "Fiaz Ahmed",
+        "Imran Javed Anwar",
+        "Imran Khan",
+        "Junaid Aziz",
+        "Prashanth Kurup",
+        "Shujaat Rasool"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42128,
+    "url": "https://khelnow.com/live-cricket-score/maldives-vs-bahrain-gelephu-men's-t20i-series-7th-december-2026-42128",
+    "auto": true,
+    "xis": false
+  }
+}
