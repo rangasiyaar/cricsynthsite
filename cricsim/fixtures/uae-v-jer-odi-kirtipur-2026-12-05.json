@@ -12,38 +12,38 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. United Arab Emirates won the toss and bowl first.",
   "teams": [
     {
       "name": "United Arab Emirates",
       "short": "UAE",
       "players": [
-        "Aryansh Sharma",
-        "Ansh Tandon",
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
         "Harpreet Singh Bhatia",
+        "Akshdeep Nath",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
         "Muhammad Shahdad",
-        "Aftab Alam Shah",
-        "Basil Hameed",
-        "Ethan Dsouza",
-        "Uddish Suri",
-        "Ibrar Ahmad",
-        "Simranjeet Singh",
-        "Zahid Ali"
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Khuzaima Bin Tanvir"
       ],
       "roles": [
         "BAT",
-        "BAT",
-        "BAT",
-        "AR",
         "WK",
-        "AR",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
         "BOWL",
-        "BOWL",
+        "AR",
+        "AR",
         "BOWL",
         "BOWL"
       ],
-      "captain": "Basil Hameed",
+      "captain": "Rahul Chopra",
       "squad": [
         "Aryansh Sharma",
         "Ansh Tandon",
@@ -62,30 +62,30 @@
       "name": "Jersey",
       "short": "JER",
       "players": [
-        "Benjamin Ward",
-        "Charles Perchard",
-        "Charlie Brennan",
-        "Harrison Carlyon",
         "Jake Dunford",
+        "Patrick Gouge",
+        "Charlie Brennan",
+        "Zak Tribe",
         "Jonty Jenner",
         "Josh Lawrenson",
+        "Benjamin Ward",
         "Julius Sumerauer",
-        "Scott van Breda",
-        "Toby britton",
-        "Zak Tribe"
+        "Harrison Carlyon",
+        "Charles Perchard",
+        "George Richardson"
       ],
       "roles": [
-        "AR",
-        "BOWL",
-        "BAT",
-        "AR",
         "WK",
         "BAT",
         "BAT",
-        "AR",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
         "BOWL",
-        "BAT"
+        "BOWL"
       ],
       "captain": "Charles Perchard",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 42038,
     "url": "https://khelnow.com/live-cricket-score/united-arab-emirates-vs-jersey-icc-cricket-world-cup-qualifier-play-off-5th-december-2026-42038",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
