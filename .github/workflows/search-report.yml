@@ -1,0 +1,27 @@
+name: Search Console report
+
+# Read-only: pulls Search Console performance, sitemaps and an index check of sample pages for an SEO audit
+# (scripts/search-report.ts) and keeps the JSON as a 14-day artifact. Changes nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/cricsynthesis-platform]
+    paths: [".github/workflows/search-report.yml", "scripts/search-report.ts"]
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Pull
+        env:
+          GOOGLE_SA: ${{ secrets.FIRESTORE_SA_KEY }}
+        run: node --experimental-strip-types --no-warnings scripts/search-report.ts | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with: { name: search-report, path: search-report.json, retention-days: 14 }
