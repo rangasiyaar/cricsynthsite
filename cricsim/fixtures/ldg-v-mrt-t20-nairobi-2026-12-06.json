@@ -1,0 +1,112 @@
+{
+  "id": "ldg-v-mrt-t20-nairobi-2026-12-06",
+  "title": "London Giants v Meru Thunders",
+  "date": "2026-12-06",
+  "start_time": "13:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 6th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "London Giants",
+      "short": "LDG",
+      "players": [
+        "Mayank Choudhary",
+        "Rony Talukdar",
+        "Chamara Kapugedera",
+        "Shakib Al Hasan",
+        "Anamul Haque Bijoy",
+        "Collins Obuya",
+        "Mosaddek Hossain Saikat",
+        "Mark Deyal",
+        "Rayad Emrit",
+        "Zahid Ali",
+        "Kesrick Williams"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Anamul Haque Bijoy",
+      "squad": [
+        "Mayank Choudhary",
+        "Rony Talukdar",
+        "Chamara Kapugedera",
+        "Shakib Al Hasan",
+        "Anamul Haque Bijoy",
+        "Collins Obuya",
+        "Mosaddek Hossain Saikat",
+        "Mark Deyal",
+        "Rayad Emrit",
+        "Zahid Ali",
+        "Kesrick Williams"
+      ]
+    },
+    {
+      "name": "Meru Thunders",
+      "short": "MRT",
+      "players": [
+        "Chadwick Walton",
+        "Jermaine Blackwood",
+        "Yash Gohil ",
+        "Robert Frylinck",
+        "Jeevan Mendis",
+        "Miguel Cummins",
+        "Akalanka Ganegama",
+        "Chirag Gandhi",
+        "Ryan Burl",
+        "Saeed Ajmal",
+        "Saurin Thakar"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Jermaine Blackwood",
+      "squad": [
+        "Chadwick Walton",
+        "Jermaine Blackwood",
+        "Yash Gohil ",
+        "Robert Frylinck",
+        "Jeevan Mendis",
+        "Miguel Cummins",
+        "Akalanka Ganegama",
+        "Chirag Gandhi",
+        "Ryan Burl",
+        "Saeed Ajmal",
+        "Saurin Thakar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42105,
+    "url": "https://khelnow.com/live-cricket-score/london-giants-vs-meru-thunders-super-90-league-6th-december-2026-42105",
+    "auto": true,
+    "xis": false
+  }
+}
