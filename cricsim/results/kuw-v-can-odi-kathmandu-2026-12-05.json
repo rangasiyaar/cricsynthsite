@@ -1,0 +1,442 @@
+{
+ "id": "kuw-v-can-odi-kathmandu-2026-12-05",
+ "innings": [
+  {
+   "team": "Canada",
+   "runs": 173,
+   "wickets": 10,
+   "overs": "48",
+   "batting": [
+    {
+     "name": "Yuvraj Samra",
+     "dismissal": "c Clinto Anto b M Shafeeq",
+     "runs": 6,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Toby Albert",
+     "dismissal": "c SK Shereef b M Shafeeq",
+     "runs": 18,
+     "balls": 27,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Samit Gohel",
+     "dismissal": "c R Sandaruwan b M Shafeeq",
+     "runs": 3,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aaditya  Varadharajan",
+     "dismissal": "c Bilal Tahir b Y Patel",
+     "runs": 12,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Harsh Thaker",
+     "dismissal": "c Clinto Anto b SK Shereef",
+     "runs": 58,
+     "balls": 98,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Ali Nadeem Abbasi",
+     "dismissal": "lbw b Y Patel",
+     "runs": 4,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Hamza Tariq",
+     "dismissal": "c Muhammad Aqif Farooq b A Nazzar",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Akhil Kumar",
+     "dismissal": "c Clinto Anto b A Nazzar",
+     "runs": 1,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kaleem Sana",
+     "dismissal": "c Y Patel b A Nazzar",
+     "runs": 3,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sukhjinder Singh",
+     "dismissal": "not out",
+     "runs": 39,
+     "balls": 68,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Zahid Shirzad",
+     "dismissal": "b M Bhavsar",
+     "runs": 4,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohamed Shafeeq",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 50,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 7
+    },
+    {
+     "name": "Ali Zaheer",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Muhammad Aqif Farooq",
+     "overs": "5",
+     "maidens": 2,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Yasin Patel",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ansal Nazzar",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 28,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Mohammed Aslam Nawfer",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Meet Bhavsar",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 18,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shiraz Khan Shereef",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Yuvraj Samra",
+     "score": 19,
+     "over": "2.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Toby Albert",
+     "score": 30,
+     "over": "8.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Samit Gohel",
+     "score": 32,
+     "over": "8.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Aaditya  Varadharajan",
+     "score": 56,
+     "over": "16.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ali Nadeem Abbasi",
+     "score": 70,
+     "over": "20.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Hamza Tariq",
+     "score": 71,
+     "over": "21.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Akhil Kumar",
+     "score": 80,
+     "over": "23.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Kaleem Sana",
+     "score": 86,
+     "over": "25.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Harsh Thaker",
+     "score": 154,
+     "over": "43.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Zahid Shirzad",
+     "score": 173,
+     "over": "47.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 22,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 36
+  },
+  {
+   "team": "Kuwait",
+   "runs": 177,
+   "wickets": 7,
+   "overs": "40.1",
+   "batting": [
+    {
+     "name": "Ravija Sandaruwan",
+     "dismissal": "c Hamza Tariq b K Sana",
+     "runs": 36,
+     "balls": 30,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Clinto Anto",
+     "dismissal": "c AN Abbasi b Z Shirzad",
+     "runs": 2,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Meet Bhavsar",
+     "dismissal": "c AN Abbasi b A Kumar",
+     "runs": 68,
+     "balls": 82,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Mohammed Aslam Nawfer",
+     "dismissal": "Retired hurt",
+     "runs": 9,
+     "balls": 31,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shiraz Khan Shereef",
+     "dismissal": "b S Singh",
+     "runs": 27,
+     "balls": 49,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ali Zaheer",
+     "dismissal": "c & b Z Shirzad",
+     "runs": 1,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Yasin Patel",
+     "dismissal": "c SB Gohel b Z Shirzad",
+     "runs": 11,
+     "balls": 22,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Bilal Tahir",
+     "dismissal": "c T Albert b K Sana",
+     "runs": 5,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ansal Nazzar",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Mohamed Shafeeq",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kaleem Sana",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Zahid Shirzad",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Sukhjinder Singh",
+     "overs": "8.1",
+     "maidens": 1,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akhil Kumar",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Harsh Thaker",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Yuvraj Samra",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Clinto Anto",
+     "score": 24,
+     "over": "3.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ravija Sandaruwan",
+     "score": 47,
+     "over": "8.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Meet Bhavsar",
+     "score": 153,
+     "over": "32.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Shiraz Khan Shereef",
+     "score": 153,
+     "over": "33.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ali Zaheer",
+     "score": 161,
+     "over": "36.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Yasin Patel",
+     "score": 168,
+     "over": "38.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Bilal Tahir",
+     "score": 173,
+     "over": "39.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 10,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Kuwait won",
+ "winner": "Kuwait"
+}
