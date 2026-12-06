@@ -1,0 +1,112 @@
+{
+  "id": "mld-v-bhu-t20i-gelephu-2026-12-08",
+  "title": "Maldives v Bhutan",
+  "date": "2026-12-08",
+  "start_time": "13:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Gelephu Men's T20I Series · 8th Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Maldives",
+      "short": "MLD",
+      "players": [
+        "Adam Nasif Umar",
+        "Ameel Mauroof",
+        "Ibrahim Rizan",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Janaka Malinda",
+        "Oshen Theekshana",
+        "Prageeth Gunathilake",
+        "Sampath Dinesh"
+      ],
+      "roles": [
+        "AR",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Adam Nasif Umar",
+      "squad": [
+        "Adam Nasif Umar",
+        "Ameel Mauroof",
+        "Ibrahim Rizan",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Janaka Malinda",
+        "Oshen Theekshana",
+        "Prageeth Gunathilake",
+        "Sampath Dinesh"
+      ]
+    },
+    {
+      "name": "Bhutan",
+      "short": "BHU",
+      "players": [
+        "Namgay Thinley",
+        "Tenjin Rabgey",
+        "Karma Dorji",
+        "Gakul Ghalley",
+        "Namgang Chojay",
+        "Ranjung Mikyo Dorji",
+        "Sonam Chophel",
+        "Sonam Yeshey",
+        "Tashi Dorji",
+        "Tashi Phuntsho",
+        "Thinley Jamtsho"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Ranjung Mikyo Dorji",
+      "squad": [
+        "Namgay Thinley",
+        "Tenjin Rabgey",
+        "Karma Dorji",
+        "Gakul Ghalley",
+        "Namgang Chojay",
+        "Ranjung Mikyo Dorji",
+        "Sonam Chophel",
+        "Sonam Yeshey",
+        "Tashi Dorji",
+        "Tashi Phuntsho",
+        "Thinley Jamtsho"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42131,
+    "url": "https://khelnow.com/live-cricket-score/maldives-vs-bhutan-gelephu-men's-t20i-series-8th-december-2026-42131",
+    "auto": true,
+    "xis": false
+  }
+}
