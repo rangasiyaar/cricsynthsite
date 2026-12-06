@@ -1,4 +1,5 @@
-"""Smoke test of the live static site: pages, app data (with CORS), redirects, headers, the MCP install index.
+"""Smoke test of the live static site: pages, app data (with CORS), redirects (incl. retired match pages and www to the bare
+domain, a warning until that Cloudflare rule exists), headers, the MCP install index.
 
     python3 infra/site_check.py https://cricsynthesis.in
 Exits non-zero if any check fails.
@@ -65,7 +66,26 @@ check("MCP install index /pypi/simple/", s == 200 and b"cricsynthesis" in b.lowe
 s, h, _ = get("/")
 check("security headers", "max-age" in h.get("Strict-Transport-Security", "") and h.get("X-Frame-Options") == "DENY",
       f"HSTS={h.get('Strict-Transport-Security')}, XFO={h.get('X-Frame-Options')}")
+s, h, _ = get("/previews/eme-v-db-t10-abu-dhabi-2026-11-15/", follow=False)   # a match retired before the forecast archive
+check("retired match page redirects to its hub", s in (301, 308) and h.get("Location", "").rstrip("/").endswith("/previews"),
+      f"{s} {h.get('Location')}")
+warns = []
+if BASE == "https://cricsynthesis.in":            # one address for search: www must send everything to the bare domain
+    try:
+        r = raw.open(urllib.request.Request("https://www.cricsynthesis.in/previews/?x=1", headers=UA), timeout=30)
+        s, loc = r.status, r.headers.get("Location", "")
+    except urllib.error.HTTPError as e:
+        s, loc = e.code, e.headers.get("Location", "")
+    except OSError as e:
+        s, loc = 0, str(e)[:80]
+    if s in (301, 308):
+        check("www redirects to the bare domain", loc == "https://cricsynthesis.in/previews/?x=1", f"{s} {loc}")
+    else:   # no redirect rule yet: a warning, not a failure (Cloudflare: Rules > Redirect Rules > "Redirect from WWW to root")
+        warns.append(f"www.cricsynthesis.in answers {s} instead of a 301 to cricsynthesis.in: add the WWW-to-root redirect rule")
+        print("WARN www redirects to the bare domain  (" + warns[-1] + ")")
 s, _, _ = get("/no-such-page-here/")
 check("missing page gives 404", s == 404, f"{s}")
 print(f"\n{len(fails)} failed" if fails else "\nall checks passed")
+for w in warns:
+    print(f"::warning::{w}")
 sys.exit(1 if fails else 0)
