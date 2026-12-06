@@ -1,0 +1,352 @@
+{
+ "id": "sa-a-v-eng-l-odi-paarl-2026-12-06",
+ "innings": [
+  {
+   "team": "South Africa A",
+   "runs": 319,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Rubin Hermann",
+     "dismissal": "c B Mayes b AW Finch",
+     "runs": 29,
+     "balls": 28,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Modiri Litheko",
+     "dismissal": "c CW Allison b AW Finch",
+     "runs": 76,
+     "balls": 81,
+     "fours": 7,
+     "sixes": 3
+    },
+    {
+     "name": "Connor Esterhuizen",
+     "dismissal": "c J Rew b MS Crane",
+     "runs": 109,
+     "balls": 92,
+     "fours": 12,
+     "sixes": 4
+    },
+    {
+     "name": "Jason Smith",
+     "dismissal": "b Calvin Harrison",
+     "runs": 17,
+     "balls": 38,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mitchell Van Buuren",
+     "dismissal": "c Calvin Harrison b AW Finch",
+     "runs": 43,
+     "balls": 35,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Senuran Muthusamy",
+     "dismissal": "c O Pope b N Sharma",
+     "runs": 14,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Donovan Ferreira",
+     "dismissal": "b AW Finch",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Andile Simelane",
+     "dismissal": "c J Haynes b AW Finch",
+     "runs": 10,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Prenelan Subrayen",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nqabayomzi Peter",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Naavya Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "George Hill",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Adam Finch",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 62,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "James Coles",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mason Crane",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Calvin Harrison",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rubin Hermann",
+     "score": 46,
+     "over": "7.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Modiri Litheko",
+     "score": 192,
+     "over": "27.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jason Smith",
+     "score": 233,
+     "over": "38.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Connor Esterhuizen",
+     "score": 249,
+     "over": "41.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Senuran Muthusamy",
+     "score": 279,
+     "over": "45.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Donovan Ferreira",
+     "score": 290,
+     "over": "47.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Mitchell Van Buuren",
+     "score": 318,
+     "over": "49.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Andile Simelane",
+     "score": 319,
+     "over": "49.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 6,
+    "w": 11,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 56
+  },
+  {
+   "team": "England Lions",
+   "runs": 320,
+   "wickets": 4,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Jack Haynes",
+     "dismissal": "c RA Herman b Nqabayomzi Peter",
+     "runs": 58,
+     "balls": 53,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Ben Mayes",
+     "dismissal": "c Nqabayomzi Peter b P Subrayen",
+     "runs": 175,
+     "balls": 158,
+     "fours": 14,
+     "sixes": 5
+    },
+    {
+     "name": "Ollie Pope",
+     "dismissal": "b P Subrayen",
+     "runs": 53,
+     "balls": 59,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "James Rew",
+     "dismissal": "b P Subrayen",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Charles Allison",
+     "dismissal": "not out",
+     "runs": 28,
+     "balls": 28,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "James Coles",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jacob Basson",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 62,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Senuran Muthusamy",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Prenelan Subrayen",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Andile Simelane",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nqabayomzi Peter",
+     "overs": "11",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Donovan Ferreira",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jack Haynes",
+     "score": 121,
+     "over": "18.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ollie Pope",
+     "score": 266,
+     "over": "41.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "James Rew",
+     "score": 266,
+     "over": "41.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ben Mayes",
+     "score": 318,
+     "over": "49.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 3,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}

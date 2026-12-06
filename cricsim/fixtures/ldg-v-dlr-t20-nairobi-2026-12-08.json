@@ -1,0 +1,112 @@
+{
+  "id": "ldg-v-dlr-t20-nairobi-2026-12-08",
+  "title": "London Giants v Delhi Royals",
+  "date": "2026-12-08",
+  "start_time": "16:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 11th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "London Giants",
+      "short": "LDG",
+      "players": [
+        "Mayank Choudhary",
+        "Shakib Al Hasan",
+        "Mark Deyal",
+        "Leo Fransisco",
+        "Collins Obuya",
+        "Chamara Kapugedera",
+        "Rayad Emrit",
+        "Zahid Ali",
+        "Kesrick Williams",
+        "Malinda Pushpakumara",
+        "Dominic Wesonga"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Shakib Al Hasan",
+      "squad": [
+        "Mayank Choudhary",
+        "Shakib Al Hasan",
+        "Mark Deyal",
+        "Leo Fransisco",
+        "Collins Obuya",
+        "Chamara Kapugedera",
+        "Rayad Emrit",
+        "Zahid Ali",
+        "Kesrick Williams",
+        "Malinda Pushpakumara",
+        "Dominic Wesonga"
+      ]
+    },
+    {
+      "name": "Delhi Royals",
+      "short": "DLR",
+      "players": [
+        "Brendan Taylor",
+        "Priyank Panchal",
+        "Angelo Perera",
+        "Bipul Sharma",
+        "Mohit Kalyan",
+        "Abhimanyu Mithun",
+        "Yasir Kaleem",
+        "Imran Tahir",
+        "Kristopher Ramsaran",
+        "David Mumbo",
+        "Farmanullah Ghari"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Bipul Sharma",
+      "squad": [
+        "Brendan Taylor",
+        "Priyank Panchal",
+        "Angelo Perera",
+        "Bipul Sharma",
+        "Mohit Kalyan",
+        "Abhimanyu Mithun",
+        "Yasir Kaleem",
+        "Imran Tahir",
+        "Kristopher Ramsaran",
+        "David Mumbo",
+        "Farmanullah Ghari"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42110,
+    "url": "https://khelnow.com/live-cricket-score/london-giants-vs-delhi-royals-super-90-league-8th-december-2026-42110",
+    "auto": true,
+    "xis": false
+  }
+}

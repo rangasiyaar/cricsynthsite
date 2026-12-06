@@ -1,0 +1,112 @@
+{
+  "id": "dc-v-sw-t20-dubai-2026-12-08",
+  "title": "Dubai Capitals v Sharjah Warriorz",
+  "date": "2026-12-08",
+  "start_time": "18:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 23rd Match",
+  "comp_key": "international-league-t20",
+  "venue": "Dubai International Cricket Stadium, Dubai",
+  "venue_search": "dubai international cricket stadium",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Dubai Capitals",
+      "short": "DC",
+      "players": [
+        "Masood Gurbaz",
+        "Faf du Plessis",
+        "Marcus Stoinis",
+        "Max Holden",
+        "Sam Billings",
+        "Rovman Powell",
+        "Karim Janat",
+        "Hassan Khan",
+        "Muhammad Arfan",
+        "Noor Ahmad",
+        "Dushmantha Chameera"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sam Billings",
+      "squad": [
+        "Masood Gurbaz",
+        "Faf du Plessis",
+        "Marcus Stoinis",
+        "Max Holden",
+        "Sam Billings",
+        "Rovman Powell",
+        "Karim Janat",
+        "Hassan Khan",
+        "Muhammad Arfan",
+        "Noor Ahmad",
+        "Dushmantha Chameera"
+      ]
+    },
+    {
+      "name": "Sharjah Warriorz",
+      "short": "SW",
+      "players": [
+        "Tim Seifert",
+        "James Vince",
+        "Paul Walter",
+        "Tom Banton",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Logan van Beek",
+        "Farhan Khan",
+        "Waqar Salamkheil",
+        "Adil Rashid",
+        "Luqman Faisal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sikandar Raza",
+      "squad": [
+        "Tim Seifert",
+        "James Vince",
+        "Paul Walter",
+        "Tom Banton",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Logan van Beek",
+        "Farhan Khan",
+        "Waqar Salamkheil",
+        "Adil Rashid",
+        "Luqman Faisal"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41741,
+    "url": "https://khelnow.com/live-cricket-score/dubai-capitals-vs-sharjah-warriorz-international-league-t20-8th-december-2026-41741",
+    "auto": true,
+    "xis": false
+  }
+}

@@ -12,33 +12,33 @@
   "city": "Nairobi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Nairobi Lions won the toss and bowl first.",
   "teams": [
     {
       "name": "Nairobi Lions",
       "short": "NL",
       "players": [
-        "Samit Patel",
         "Richard Levi",
         "Katene Dalton Clarke",
         "Jonathan Wells",
-        "Anureet Singh",
-        "Naman Sharma",
         "Shehan Jayasuriya",
-        "Tillakaratne Sampath",
+        "Samit Patel",
+        "Naman Sharma",
         "Asela Gunaratne",
-        "Zia ur Rehman Akbar",
-        "Shahil Halai"
+        "Ravi Shah",
+        "Tillakaratne Sampath",
+        "Nathan Coulter Nile",
+        "Anureet Singh"
       ],
       "roles": [
-        "AR",
         "WK",
         "BAT",
         "BAT",
-        "BOWL",
-        "BAT",
         "BAT",
         "AR",
+        "BAT",
+        "AR",
+        "BAT",
         "AR",
         "BOWL",
         "BOWL"
@@ -63,29 +63,29 @@
       "short": "HRW",
       "players": [
         "Phil Mustard",
-        "Bhanuka Rajapaksa",
         "Rishi Dhawan",
+        "Peter Trego",
+        "Bhanuka Rajapaksa",
+        "Asad Pathan",
+        "Brad Evans",
         "Pawan Negi",
         "Wayne Parnell",
-        "Peter Trego",
-        "Shakeeb Ahmed",
-        "Brad Evans",
-        "Pawan Suyal",
+        "Kalim Khan",
         "Amila Aponso",
-        "Asad Pathan"
+        "Pawan Suyal"
       ],
       "roles": [
         "WK",
-        "BAT",
-        "AR",
         "AR",
         "AR",
         "BAT",
-        "AR",
+        "BAT",
         "AR",
         "BOWL",
         "BOWL",
-        "BAT"
+        "BOWL",
+        "BOWL",
+        "BOWL"
       ],
       "captain": "Pawan Negi",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 42106,
     "url": "https://khelnow.com/live-cricket-score/nairobi-lions-vs-haryana-warriors-super-90-league-6th-december-2026-42106",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }

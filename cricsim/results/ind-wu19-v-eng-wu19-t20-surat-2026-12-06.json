@@ -1,0 +1,369 @@
+{
+ "id": "ind-wu19-v-eng-wu19-t20-surat-2026-12-06",
+ "innings": [
+  {
+   "team": "England Women Under-19s",
+   "runs": 119,
+   "wickets": 10,
+   "overs": "18.3",
+   "batting": [
+    {
+     "name": "Bryony Gillgrass",
+     "dismissal": "c Purva Siwach b M Maniar",
+     "runs": 20,
+     "balls": 14,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Amelie Bishop",
+     "dismissal": "c K Palak b P singh",
+     "runs": 13,
+     "balls": 8,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Shristi Patil",
+     "dismissal": "c I Jadhav b AD Tagde",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Genevieve Jeer",
+     "dismissal": "st S Chavan b M Maniar",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Flora Davies",
+     "dismissal": "c I Awasare b U Kashvi",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Amelia Oliver",
+     "dismissal": "c AD Tagde b U Kashvi",
+     "runs": 29,
+     "balls": 29,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Skye Thomas",
+     "dismissal": "runout (K Palak)",
+     "runs": 4,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Clara Thaker",
+     "dismissal": "c I Jadhav b K Palak",
+     "runs": 34,
+     "balls": 36,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Phoebe Brett",
+     "dismissal": "c U Kashvi b K Palak",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lucy Kate Randle",
+     "dismissal": "b U Kashvi",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Venus Weerappuli",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anaadi Tagde",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Palak Singh",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Maitri Maniar",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Uma Kashvi",
+     "overs": "2.3",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kumari Palak",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Mahak Narwase",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Purva Siwach",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Amelie Bishop",
+     "score": 17,
+     "over": "1.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Shristi Patil",
+     "score": 23,
+     "over": "2.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Bryony Gillgrass",
+     "score": 38,
+     "over": "4.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Genevieve Jeer",
+     "score": 41,
+     "over": "4.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Flora Davies",
+     "score": 41,
+     "over": "5.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Skye Thomas",
+     "score": 48,
+     "over": "6.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Amelia Oliver",
+     "score": 104,
+     "over": "14.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Clara Thaker",
+     "score": 116,
+     "over": "17.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Phoebe Brett",
+     "score": 117,
+     "over": "17.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Lucy Kate Randle",
+     "score": 119,
+     "over": "18.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 5,
+    "w": 2,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 44
+  },
+  {
+   "team": "India Women Under-19s",
+   "runs": 123,
+   "wickets": 3,
+   "overs": "16.3",
+   "batting": [
+    {
+     "name": "Ishawari Awasare",
+     "dismissal": "c A Bishop b B Gillgrass",
+     "runs": 13,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ira Jadhav",
+     "dismissal": "runout (AC Oliver)",
+     "runs": 34,
+     "balls": 28,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Shreya Chavan",
+     "dismissal": "b C Thaker",
+     "runs": 39,
+     "balls": 35,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Samaira Raghav",
+     "dismissal": "not out",
+     "runs": 22,
+     "balls": 15,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Kumari Palak",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Phoebe Brett",
+     "overs": "3.3",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Clara Thaker",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Lucy Kate Randle",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Bryony Gillgrass",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Venus Weerappuli",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Genevieve Jeer",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ishawari Awasare",
+     "score": 39,
+     "over": "5.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ira Jadhav",
+     "score": 59,
+     "over": "9.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Shreya Chavan",
+     "score": 109,
+     "over": "15.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 9,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "India Women Under-19s won",
+ "winner": "India Women Under-19s"
+}
