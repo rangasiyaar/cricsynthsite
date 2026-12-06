@@ -1,0 +1,438 @@
+{
+ "id": "ss-w-v-ps-w-t20-sydney-2026-12-05",
+ "innings": [
+  {
+   "team": "Perth Scorchers Women",
+   "runs": 123,
+   "wickets": 9,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Beth Mooney",
+     "dismissal": "c SIR Dunkley b L Cheatle",
+     "runs": 11,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Ines Mckeon",
+     "dismissal": "c C Sippel b A Gardner",
+     "runs": 17,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Chloe Piparo",
+     "dismissal": "b L Cheatle",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sophie Devine",
+     "dismissal": "c C Sippel b A Gardner",
+     "runs": 16,
+     "balls": 14,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Mikayla Hinkley",
+     "dismissal": "c & b A Gardner",
+     "runs": 7,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Freya Kemp",
+     "dismissal": "st A Capsey b F Nicklin",
+     "runs": 7,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chloe Ainsworth",
+     "dismissal": "c SIR Dunkley b AC Kerr",
+     "runs": 18,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Alana King",
+     "dismissal": "c C Sippel b F Nicklin",
+     "runs": 29,
+     "balls": 30,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Lilly Mills",
+     "dismissal": "lbw b SJ Coyte",
+     "runs": 4,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ruby Strange",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Amy Edgar",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Lauren Cheatle",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Caoimhe Bray",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Amelia Kerr",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Frankie Nicklin",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sarah Coyte",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Beth Mooney",
+     "score": 24,
+     "over": "2.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Chloe Piparo",
+     "score": 24,
+     "over": "2.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ines Mckeon",
+     "score": 48,
+     "over": "5.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sophie Devine",
+     "score": 59,
+     "over": "7.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mikayla Hinkley",
+     "score": 60,
+     "over": "7.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Freya Kemp",
+     "score": 67,
+     "over": "9.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Chloe Ainsworth",
+     "score": 99,
+     "over": "14.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Lilly Mills",
+     "score": 111,
+     "over": "18.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Alana King",
+     "score": 119,
+     "over": "19.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 50
+  },
+  {
+   "team": "Sydney Sixers Women",
+   "runs": 124,
+   "wickets": 9,
+   "overs": "19.5",
+   "batting": [
+    {
+     "name": "Ellyse Perry",
+     "dismissal": "c A King b C Ainsworth",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sophia Dunkley",
+     "dismissal": "st B Mooney b A King",
+     "runs": 17,
+     "balls": 10,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Amelia Kerr",
+     "dismissal": "c SFM Devine b L Mills",
+     "runs": 19,
+     "balls": 15,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Ashleigh Gardner",
+     "dismissal": "c A King b C Ainsworth",
+     "runs": 40,
+     "balls": 34,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Alice Capsey",
+     "dismissal": "c A King b A Edgar",
+     "runs": 5,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Erin Burns",
+     "dismissal": "c M Hinkley b L Mills",
+     "runs": 8,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sarah Coyte",
+     "dismissal": "c C Ainsworth b L Mills",
+     "runs": 18,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Courtney Sippel",
+     "dismissal": "runout (C Ainsworth / SFM Devine)",
+     "runs": 7,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Caoimhe Bray",
+     "dismissal": "b A Edgar",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lauren Cheatle",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Frankie Nicklin",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sophie Devine",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Chloe Ainsworth",
+     "overs": "3.5",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Alana King",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lilly Mills",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Amy Edgar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ruby Strange",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ellyse Perry",
+     "score": 9,
+     "over": "1.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sophia Dunkley",
+     "score": 37,
+     "over": "4.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Amelia Kerr",
+     "score": 41,
+     "over": "5.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Alice Capsey",
+     "score": 51,
+     "over": "7.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Erin Burns",
+     "score": 75,
+     "over": "11.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ashleigh Gardner",
+     "score": 102,
+     "over": "15.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sarah Coyte",
+     "score": 113,
+     "over": "17.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Caoimhe Bray",
+     "score": 116,
+     "over": "18.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Courtney Sippel",
+     "score": 123,
+     "over": "19.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Sydney Sixers Women won by 1 wicket",
+ "winner": "Sydney Sixers Women"
+}

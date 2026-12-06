@@ -1,0 +1,112 @@
+{
+  "id": "gg-v-mie-t20-abu-dhabi-2026-12-07",
+  "title": "Gulf Giants v MI Emirates",
+  "date": "2026-12-07",
+  "start_time": "18:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 22nd Match",
+  "comp_key": "international-league-t20",
+  "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+  "venue_search": "sheikh zayed stadium",
+  "city": "Abu Dhabi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Gulf Giants",
+      "short": "GG",
+      "players": [
+        "Rahmanullah Gurbaz",
+        "Ibrahim Zadran",
+        "Liam Livingstone",
+        "Sagar Kalyan",
+        "Heinrich Klaasen",
+        "David Miller",
+        "David Wiese",
+        "Akeal Hosein",
+        "Alzarri Joseph",
+        "Haider Razzaq",
+        "Tabraiz Shamsi"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Heinrich Klaasen",
+      "squad": [
+        "Rahmanullah Gurbaz",
+        "Ibrahim Zadran",
+        "Liam Livingstone",
+        "Sagar Kalyan",
+        "Heinrich Klaasen",
+        "David Miller",
+        "David Wiese",
+        "Akeal Hosein",
+        "Alzarri Joseph",
+        "Haider Razzaq",
+        "Tabraiz Shamsi"
+      ]
+    },
+    {
+      "name": "MI Emirates",
+      "short": "MIE",
+      "players": [
+        "Muhammad Waseem",
+        "Nicholas Pooran",
+        "Tajinder Singh",
+        "Sherfane Rutherford",
+        "Kieron Pollard",
+        "Romario Shepherd",
+        "Rashid Khan",
+        "Chris Jordan",
+        "Allah Mohammad Ghazanfar",
+        "Fazalhaq Farooqi",
+        "Zahoor Khan"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kieron Pollard",
+      "squad": [
+        "Muhammad Waseem",
+        "Nicholas Pooran",
+        "Tajinder Singh",
+        "Sherfane Rutherford",
+        "Kieron Pollard",
+        "Romario Shepherd",
+        "Rashid Khan",
+        "Chris Jordan",
+        "Allah Mohammad Ghazanfar",
+        "Fazalhaq Farooqi",
+        "Zahoor Khan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41740,
+    "url": "https://khelnow.com/live-cricket-score/gulf-giants-vs-mi-emirates-international-league-t20-7th-december-2026-41740",
+    "auto": true,
+    "xis": false
+  }
+}
