@@ -4,7 +4,7 @@
 import type { Metadata } from "next";
 import LiveMatch from "@/components/LiveMatch";
 import { readMatch } from "@/lib/build";
-import { description, facts, faq, jsonLd, matchPath, type Kind } from "@/lib/matchText";
+import { facts, faq, jsonLd, matchPath, teamWords, type Kind } from "@/lib/matchText";
 import { seo } from "@/lib/seo";
 import { ldJson } from "@/lib/ld";
 
@@ -14,10 +14,12 @@ export function matchMetadata(id: string, kind: Kind): Metadata {
   const doc = readMatch(id);
   if (!doc) return seo(matchPath(id, kind), "Match | CricSynthesis", "Cricket match forecast.", { noindex: true });
   const x = facts(doc);
-  const label = [x.no, x.shortWhen].filter(Boolean).join(", ");
   // One canonical page per match (the tab pages point at it), titled as the match centre so it doesn't compete with the posts.
-  return seo(matchPath(id), `${x.A} vs ${x.B} Match Centre${label ? `, ${label}` : ""}: Win Probability, Projections & Player Stats | CricSynthesis`,
-             description(x, "prediction"));
+  // the forecast hub: codes first like the articles, then what only this page has (the posts own "prediction")
+  const [codes, names] = teamWords(x.A, x.B, x.short);
+  return seo(matchPath(id), `${codes} Match Centre: ${names ? `${names} ` : ""}Forecast, Player Projections & Match-ups${x.shortWhen ? `, ${x.shortWhen}` : ""}`,
+             `${x.A} vs ${x.B}${x.no ? `, ${x.no}` : ""}: win probability, projected scores over by over, every player's projection, `
+             + `the key match-ups and the ground analysis. ${x.fav} start as favourites at ${Math.round(100 * x.pFav)}%.`);
 }
 
 export default function MatchSeoPage({ id, kind }: { id: string; kind: Kind }) {

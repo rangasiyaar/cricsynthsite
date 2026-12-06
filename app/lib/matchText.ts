@@ -59,6 +59,12 @@ export function facts(doc: MatchDoc) {
 export type Facts = ReturnType<typeof facts>;
 
 const vs = (x: Facts) => `${x.A} vs ${x.B}`;
+/** Titles lead with the team codes people search with ("BAR vs DEL"), then the full names ("Baroda vs Delhi") unless
+ *  they are the same words (India vs Pakistan). `[codes, names]`, names "" when there is nothing to add. */
+export function teamWords(A: string, B: string, short: [string, string] | string[]): [string, string] {
+  const sa = short[0] || A, sb = short[1] || B, codes = `${sa} vs ${sb}`, names = `${A} vs ${B}`;
+  return [codes, codes.toLowerCase() === names.toLowerCase() ? "" : names];
+}
 const label = (x: Facts) => [x.no, x.shortWhen].filter(Boolean).join(", ");
 
 export function title(x: Facts, kind: Kind) {

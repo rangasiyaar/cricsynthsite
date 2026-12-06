@@ -3,7 +3,7 @@
 // wording changes with the situation (close or one-sided, batting or bowling ground, toss matters or not), so no two
 // previews read alike. Analytics language only: projections and chances, never betting terms.
 import { SITE } from "./seo.ts";
-import { matchPath } from "./matchText.ts";
+import { matchPath, teamWords } from "./matchText.ts";
 import type { MatchDoc, PlayerRow, ResultIndex, VenueIntel } from "./types.ts";
 
 export const PREVIEW_AUTHOR = { name: "CricSynthesis Staff", role: "Match analysis" };
@@ -232,15 +232,16 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
   ];
 
   const words = JSON.stringify(sections).split(/\s+/).length + keypoints.join(" ").split(/\s+/).length;
-  const label = [no, shortDate(m.date)].filter(Boolean).join(", ");
+  const [codes, fullNames] = teamWords(A, B, short), day = shortDate(m.date);   // titles carry the date; the match number is in the description
   const standfirst = `${st.tone === "close" ? `${A} and ${B} look evenly matched` : `${fav} start as ${st.adj} favourites against ${dog}`}${no ? ` in the ${no}` : ""}${series ? ` of ${series}` : ""}${groundShort ? ` at ${groundShort}` : ""}`
     + `${when ? ` on ${when}` : ""}. We simulated it ball by ball with the ${xisWord} XIs: here is what decides it.`;
   return {
     id, path: previewPath(id), teams: [A, B], venue: ground, series, no, xis: !!m.xis,
     start: m.date ? (m.start_time ? `${m.date}T${m.start_time}:00+05:30` : m.date) : undefined,
-    title: `${A} vs ${B} Preview & Prediction${label ? `, ${label}` : ""}: Pitch Report, Playing XI, Who Will Win`,
-    h1: `${A} vs ${B}: preview and prediction`,
-    description: `${A} vs ${B}${no ? ` ${no}` : ""} preview: ${fav} win ${pc(pFav)} of our simulations. Pitch report${groundShort ? ` for ${groundShort}` : ""}, ${xisWord} playing XIs, key players, score prediction and toss.`,
+    // codes first ("BAR vs DEL", how people search), then the full names; this page owns "prediction" and "who will win"
+    title: `${codes} Prediction${fullNames ? `: ${fullNames} Preview` : " & Preview"}${day ? `, ${day}` : ""} | Who Will Win, Pitch Report`,
+    h1: fullNames ? `${codes} prediction: ${fullNames} preview` : `${codes} prediction and preview`,
+    description: `${codes}${fullNames ? ` (${fullNames})` : ""}${no ? ` ${no}` : ""} prediction: ${fav} win ${pc(pFav)} of our simulations. Pitch report${groundShort ? ` for ${groundShort}` : ""}, ${xisWord} playing XIs, key players, score prediction and toss.`,
     standfirst, keypoints, sections, faq,
     date: (doc.generated_at ?? now.toISOString()).slice(0, 10), updated: doc.generated_at ?? now.toISOString(),
     minutes: Math.max(3, Math.round(words / 220)),
@@ -470,14 +471,15 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
     { q: `Are these the confirmed playing XIs?`, a: m.xis ? "Yes, the picks use the XIs named at the toss." : "Not yet: the picks use probable XIs and update once the teams are named at the toss." },
   ];
   const words = JSON.stringify(sections).split(/\s+/).length;
-  const label = [no, shortDate(m.date)].filter(Boolean).join(", ");
+  const [codes, fullNames] = teamWords(A, B, short), day = shortDate(m.date);   // titles carry the date; the match number is in the description
   return {
     id, path: fantasyPath(id), teams: [A, B], venue: ground, series, no, xis: !!m.xis,
     start: m.date ? (m.start_time ? `${m.date}T${m.start_time}:00+05:30` : m.date) : undefined,
-    title: `${short[0]} vs ${short[1]} Fantasy Prediction${label ? `, ${label}` : ""}: Captain, Vice-Captain & Best XI`,
-    h1: `${A} vs ${B}: fantasy prediction`,
-    description: played ? `${A} vs ${B} fantasy team from our match simulations: ${cap.name} captain, ${vc.name} vice-captain, safe picks, differentials and ${f.teams.length} teams for multiple entries.`
-      : `${A} vs ${B} fantasy team from our match simulations: captain and vice-captain picks, safe picks, differentials and ${f.teams.length} teams for multiple entries.`,
+    // this page owns "fantasy team" and the captain picks
+    title: `${codes} Fantasy Team: ${fullNames ? `${fullNames} ` : ""}Captain & Vice-Captain Picks${day ? `, ${day}` : ""}`,
+    h1: fullNames ? `${codes} fantasy team: ${fullNames} captain and vice-captain picks` : `${codes} fantasy team: captain and vice-captain picks`,
+    description: played ? `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy team from our match simulations: ${cap.name} captain, ${vc.name} vice-captain, safe picks, differentials and ${f.teams.length} teams for multiple entries.`
+      : `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy team from our match simulations: captain and vice-captain picks, safe picks, differentials and ${f.teams.length} teams for multiple entries.`,
     standfirst: `Our fantasy team for ${A} vs ${B}${no ? `, ${no}` : ""}${groundShort ? ` at ${groundShort}` : ""}${when ? ` on ${when}` : ""}: captain, vice-captain, safe picks, differentials and punts, from our match simulations with the ${xisWord} XIs.`,
     keypoints, sections, faq,
     date: (doc.generated_at ?? now.toISOString()).slice(0, 10), updated: doc.generated_at ?? now.toISOString(),

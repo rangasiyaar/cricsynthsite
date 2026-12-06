@@ -22,7 +22,7 @@ function article(id: string) {
 export async function generateMetadata({ params }: P): Promise<Metadata> {
   const id = (await params).id, a = article(id);
   if (!a) return seo(previewPath(id), "Match preview | CricSynthesis", "Match preview.", { noindex: true });
-  const base = seo(a.path, `${a.title} | CricSynthesis`, a.description, { noindex: !PREVIEWS_LIVE || a.played });
+  const base = seo(a.path, a.title, a.description, { noindex: !PREVIEWS_LIVE || a.played });
   return { ...base, openGraph: { ...base.openGraph, type: "article", publishedTime: a.date, modifiedTime: a.updated } };
 }
 
