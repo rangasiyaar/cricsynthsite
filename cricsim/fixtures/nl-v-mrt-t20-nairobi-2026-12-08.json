@@ -1,0 +1,112 @@
+{
+  "id": "nl-v-mrt-t20-nairobi-2026-12-08",
+  "title": "Nairobi Lions v Meru Thunders",
+  "date": "2026-12-08",
+  "start_time": "13:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 10th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nairobi Lions",
+      "short": "NL",
+      "players": [
+        "Samit Patel",
+        "Richard Levi",
+        "Katene Dalton Clarke",
+        "Jonathan Wells",
+        "Anureet Singh",
+        "Naman Sharma",
+        "Shehan Jayasuriya",
+        "Tillakaratne Sampath",
+        "Asela Gunaratne",
+        "Zia ur Rehman Akbar",
+        "Shahil Halai"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Samit Patel",
+      "squad": [
+        "Samit Patel",
+        "Richard Levi",
+        "Katene Dalton Clarke",
+        "Jonathan Wells",
+        "Anureet Singh",
+        "Naman Sharma",
+        "Shehan Jayasuriya",
+        "Tillakaratne Sampath",
+        "Asela Gunaratne",
+        "Zia ur Rehman Akbar",
+        "Shahil Halai"
+      ]
+    },
+    {
+      "name": "Meru Thunders",
+      "short": "MRT",
+      "players": [
+        "Chadwick Walton",
+        "Jermaine Blackwood",
+        "Yash Gohil ",
+        "Robert Frylinck",
+        "Jeevan Mendis",
+        "Miguel Cummins",
+        "Akalanka Ganegama",
+        "Chirag Gandhi",
+        "Ryan Burl",
+        "Saeed Ajmal",
+        "Saurin Thakar"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Jermaine Blackwood",
+      "squad": [
+        "Chadwick Walton",
+        "Jermaine Blackwood",
+        "Yash Gohil ",
+        "Robert Frylinck",
+        "Jeevan Mendis",
+        "Miguel Cummins",
+        "Akalanka Ganegama",
+        "Chirag Gandhi",
+        "Ryan Burl",
+        "Saeed Ajmal",
+        "Saurin Thakar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42109,
+    "url": "https://khelnow.com/live-cricket-score/nairobi-lions-vs-meru-thunders-super-90-league-8th-december-2026-42109",
+    "auto": true,
+    "xis": false
+  }
+}
