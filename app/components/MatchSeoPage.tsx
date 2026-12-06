@@ -3,7 +3,9 @@
 // match pages present themselves as the match centre and the tab pages point search at the main one.
 import type { Metadata } from "next";
 import LiveMatch from "@/components/LiveMatch";
-import { readMatch } from "@/lib/build";
+import Link from "next/link";
+import { isUpcoming, readMatch } from "@/lib/build";
+import { PREVIEWS_LIVE, fantasyPath, previewPath } from "@/lib/preview";
 import { facts, faq, jsonLd, matchPath, teamWords, type Kind } from "@/lib/matchText";
 import { seo } from "@/lib/seo";
 import { ldJson } from "@/lib/ld";
@@ -27,9 +29,16 @@ export default function MatchSeoPage({ id, kind }: { id: string; kind: Kind }) {
   if (!doc) return <LiveMatch id={id} tab={TAB[kind]} />;      // no text to write (placeholder or an odd document): the match centre alone
   const x = facts(doc);
   const qa = faq(x, kind);
+  const [codes] = teamWords(x.A, x.B, x.short);
   return (
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd(x, kind, id, qa)) }} />
+      {/* in the built page (the match centre itself draws in the browser): the match's articles, in words people search */}
+      {PREVIEWS_LIVE && <nav className="pv-links mc-siblings" aria-label="Articles for this match">
+        <span className="muted">{isUpcoming(doc) ? "Read before the match:" : "Our pre-match articles:"}</span>
+        <Link href={previewPath(id)}>{codes} prediction, who will win and pitch report →</Link>
+        {doc.fantasy && <Link href={fantasyPath(id)}>{codes} fantasy prediction →</Link>}
+      </nav>}
       <LiveMatch id={id} tab={TAB[kind]} />
 
     </>

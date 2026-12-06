@@ -76,6 +76,8 @@ export default function PreviewArticle({ a, ld, home = ["Match previews", "/prev
       <div className="post-layout">
         <div className="post-body">
           <div className="keypoints"><h2>Key points</h2><ul>{a.keypoints.map((k) => <li key={k}>{k}</li>)}</ul></div>
+          {a.siblings?.length ? <p className="pv-links pv-siblings"><span className="muted">Also for this match:</span>
+            {a.siblings.map((l) => <Link key={l.href} href={l.href}>{l.label} →</Link>)}</p> : null}
           {head.map(section)}
           {locked.length > 0 && (a.played ? locked.map(section)
             : <ArticleLock matchId={a.id} fantasy={a.path.startsWith("/fantasy/")}>{locked.map(section)}</ArticleLock>)}

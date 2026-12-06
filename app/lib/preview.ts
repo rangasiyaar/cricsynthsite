@@ -24,6 +24,7 @@ export type Article = {
   id: string; path: string; title: string; h1: string; description: string; standfirst: string; keypoints: string[];
   sections: Section[]; faq: { q: string; a: string }[]; date: string; updated: string; minutes: number;
   teams: [string, string]; venue?: string; series: string; no: string; start?: string; xis: boolean;
+  siblings?: { href: string; label: string }[];   // the match's other pages, linked near the top with words people search
   played?: boolean; result?: boolean;            // set by the page: the match is over (and whether its result is in)
 };
 
@@ -193,9 +194,9 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
     ] } as Section] : []),
     { id: "explore", heading: "Explore this match", blocks: [
       { p: "Every number in this preview comes from the match centre, where you can dig into each one:" },
-      { links: [{ href: matchPath(id), label: "Match centre" }, { href: tab(id, "Venue intelligence"), label: "Ground analysis" },
+      { links: [{ href: matchPath(id), label: `${short[0]} vs ${short[1]} match centre` }, { href: tab(id, "Venue intelligence"), label: "Ground analysis" },
         { href: tab(id, "Players"), label: "Player projections" }, { href: tab(id, "Matchups"), label: "Match-ups" },
-        ...(doc.fantasy ? [{ href: fantasyPath(id), label: "Fantasy prediction" }, { href: tab(id, "Fantasy"), label: "Fantasy tab" }] : []),
+        ...(doc.fantasy ? [{ href: fantasyPath(id), label: `${short[0]} vs ${short[1]} fantasy prediction` }, { href: tab(id, "Fantasy"), label: "Fantasy tab" }] : []),
         { href: `/lab/?id=${encodeURIComponent(id)}`, label: "Try your own scenario in MatchSynth Lab" }] },
     ] },
   ];
@@ -243,6 +244,7 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
     h1: fullNames ? `${codes} prediction: ${fullNames} win chances and pitch report` : `${codes} prediction: win chances and pitch report`,
     description: `${codes}${fullNames ? ` (${fullNames})` : ""}${no ? ` ${no}` : ""} prediction: ${fav} win ${pc(pFav)} of our simulations. Pitch report${groundShort ? ` for ${groundShort}` : ""}, ${xisWord} playing XIs, key players, score prediction and toss.`,
     standfirst, keypoints, sections, faq,
+    siblings: [...(doc.fantasy ? [{ href: fantasyPath(id), label: `${codes} fantasy prediction` }] : []), { href: matchPath(id), label: `${codes} match centre` }],
     date: (doc.generated_at ?? now.toISOString()).slice(0, 10), updated: doc.generated_at ?? now.toISOString(),
     minutes: Math.max(3, Math.round(words / 220)),
   };
@@ -439,7 +441,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
       { links: [{ href: "/matches/", label: "Recent results, pick by pick" }] },
     ] } as Section] : []),
     { id: "explore", heading: "Explore this match", blocks: [
-      { links: [{ href: previewPath(id), label: "Match preview" }, { href: matchPath(id), label: "Match centre" },
+      { links: [{ href: previewPath(id), label: `${short[0]} vs ${short[1]} prediction and pitch report` }, { href: matchPath(id), label: `${short[0]} vs ${short[1]} match centre` },
         { href: tab(id, "Players"), label: "Player projections" }, { href: tab(id, "MVP"), label: "Most valuable player" },
         { href: `/lab/?id=${encodeURIComponent(id)}`, label: "MatchSynth Lab" }] },
     ] },
@@ -482,6 +484,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
       : `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy prediction from our match simulations: projected points for every player, captaincy options, safe picks, differentials and ${f.teams.length} teams for multiple entries.`,
     standfirst: `Our fantasy team for ${A} vs ${B}${no ? `, ${no}` : ""}${groundShort ? ` at ${groundShort}` : ""}${when ? ` on ${when}` : ""}: captain, vice-captain, safe picks, differentials and punts, from our match simulations with the ${xisWord} XIs.`,
     keypoints, sections, faq,
+    siblings: [{ href: previewPath(id), label: `${codes} prediction and pitch report` }, { href: matchPath(id), label: `${codes} match centre` }],
     date: (doc.generated_at ?? now.toISOString()).slice(0, 10), updated: doc.generated_at ?? now.toISOString(),
     minutes: Math.max(3, Math.round(words / 220)),
   };
