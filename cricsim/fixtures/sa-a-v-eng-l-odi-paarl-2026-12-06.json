@@ -12,38 +12,38 @@
   "city": "Paarl",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. South Africa A won the toss and bat first.",
   "teams": [
     {
       "name": "South Africa A",
       "short": "SA-A",
       "players": [
-        "David Bedingham",
-        "Modiri Litheko",
+        "Donovan Ferreira",
+        "Rubin Hermann",
         "Connor Esterhuizen",
         "Jason Smith",
-        "Mitchell Van Buuren",
+        "Modiri Litheko",
         "Senuran Muthusamy",
-        "Donovan Ferreira",
-        "Andile Simelane",
+        "Mitchell Van Buuren",
         "Prenelan Subrayen",
-        "Nqabayomzi Peter",
-        "Jacob Basson"
+        "Andile Simelane",
+        "Jacob Basson",
+        "Nqabayomzi Peter"
       ],
       "roles": [
         "BAT",
         "BAT",
+        "BAT",
         "WK",
         "BAT",
-        "BAT",
         "AR",
         "BAT",
-        "BOWL",
         "AR",
         "BOWL",
-        "AR"
+        "AR",
+        "BOWL"
       ],
-      "captain": "Prenelan Subrayen",
+      "captain": "Senuran Muthusamy",
       "squad": [
         "David Bedingham",
         "Modiri Litheko",
@@ -65,27 +65,27 @@
         "Jack Haynes",
         "Ben Mayes",
         "Ollie Pope",
+        "James Coles",
         "James Rew",
-        "Charles Allison",
         "George Hill",
         "Calvin Harrison",
-        "Brydon Carse",
-        "Matthew Fisher",
         "Mason Crane",
-        "Naavya Sharma"
+        "Adam Finch",
+        "Naavya Sharma",
+        "Charles Allison"
       ],
       "roles": [
         "BAT",
         "WK",
         "BAT",
-        "BAT",
+        "AR",
         "BAT",
         "AR",
         "AR",
         "BOWL",
         "BOWL",
         "BOWL",
-        "BOWL"
+        "BAT"
       ],
       "captain": "Ollie Pope",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 42066,
     "url": "https://khelnow.com/live-cricket-score/south-africa-a-vs-england-lions-england-lions-tour-of-south-africa-6th-december-2026-42066",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
