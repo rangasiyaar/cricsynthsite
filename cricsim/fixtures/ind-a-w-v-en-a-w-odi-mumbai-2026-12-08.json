@@ -1,0 +1,112 @@
+{
+  "id": "ind-a-w-v-en-a-w-odi-mumbai-2026-12-08",
+  "title": "India A Women v England A Women",
+  "date": "2026-12-08",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "female",
+  "competition": "England A Women tour of India · 1st Match",
+  "comp_key": "england-a-women-tour-of-india",
+  "venue": "Dr DY Patil Sports Academy, Mumbai",
+  "venue_search": "dr dy patil sports academy",
+  "city": "Mumbai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "India A Women",
+      "short": "IND-A-W",
+      "players": [
+        "Vrinda Dinesh",
+        "Tanisha Singh",
+        "Anushka Sharma",
+        "Nikki Prasad",
+        "Gunalan Kamalini",
+        "Amanjot Kaur",
+        "Minnu Mani",
+        "Prema Rawat",
+        "Shreyanka Patil",
+        "Kashvee Gautam",
+        "Saima Thakor"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "AR"
+      ],
+      "captain": "Anushka Sharma",
+      "squad": [
+        "Vrinda Dinesh",
+        "Tanisha Singh",
+        "Anushka Sharma",
+        "Nikki Prasad",
+        "Gunalan Kamalini",
+        "Amanjot Kaur",
+        "Minnu Mani",
+        "Prema Rawat",
+        "Shreyanka Patil",
+        "Kashvee Gautam",
+        "Saima Thakor"
+      ]
+    },
+    {
+      "name": "England A Women",
+      "short": "EN-A-W",
+      "players": [
+        "Hannah Baker",
+        "Kira Chathli",
+        "Tilly Corteen-Coleman",
+        "Niamh Holland",
+        "Emma Jones",
+        "Ryana Macdonald-Gay",
+        "Charis Pavely",
+        "Grace Potts",
+        "Grace Scrivens",
+        "Grace Thompson",
+        "Mady Villiers"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR"
+      ],
+      "captain": "Ryana Macdonald-Gay",
+      "squad": [
+        "Hannah Baker",
+        "Kira Chathli",
+        "Tilly Corteen-Coleman",
+        "Niamh Holland",
+        "Emma Jones",
+        "Ryana Macdonald-Gay",
+        "Charis Pavely",
+        "Grace Potts",
+        "Grace Scrivens",
+        "Grace Thompson",
+        "Mady Villiers"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41430,
+    "url": "https://khelnow.com/live-cricket-score/india-a-women-vs-england-a-women-england-a-women-tour-of-india-8th-december-2026-41430",
+    "auto": true,
+    "xis": false
+  }
+}
