@@ -1,6 +1,6 @@
 """Cloudflare Pages settings for the static site, generated from firebase.json so the two hosts behave the same.
 
-Writes <out>/_redirects and <out>/_headers (Pages reads them from the deployed folder) and checks the folder against
+Writes <out>/_redirects (plus a 301 to the hub for each match page no longer in the build) and <out>/_headers (Pages reads them from the deployed folder) and checks the folder against
 the Pages free-plan limits (20,000 files per deployment, 25 MiB per file).
 
     python3 infra/cf_pages.py --firebase firebase.json --out app/out
@@ -19,6 +19,12 @@ import sys
 from pathlib import Path
 
 MAX_FILES, WARN_FILES, MAX_BYTES = 20_000, 18_000, 25 * 1024 * 1024
+MAX_STATIC_REDIRECTS = 2_000          # Pages: static rules per project (dynamic ones, with splats, have their own 100)
+
+# A match's pages that this build no longer has (its forecast was never archived) send old links to the hub instead of a
+# 404. Pages follows a redirect even when a file matches, so a rule is only written for a page that is not in the build.
+GONE = [("/previews/{}/", "/previews/"), ("/fantasy/{}/", "/fantasy/"), ("/match/{}/", "/matches/"),
+        ("/match/{}/fantasy/", "/matches/"), ("/match/{}/playing-xi/", "/matches/"), ("/results/{}/", "/matches/")]
 
 
 def glob_to_splat(src: str) -> str:
@@ -37,6 +43,28 @@ def redirects(site: dict) -> list[str]:
             continue
         out.append(f"{glob_to_splat(r['source'])} {dest} {code}")
     return out
+
+
+def match_ids(dirs: list[Path]) -> list[str]:
+    """Every match we have ever had a fixture or a scorecard for, newest first (ids end in the match date)."""
+    ids = {p.stem for d in dirs if d.is_dir() for p in d.glob("*.json")}
+    return sorted(ids, key=lambda i: (i[-10:], i), reverse=True)
+
+
+def gone(out: Path, ids: list[str], budget: int) -> list[str]:
+    """301s for the pages of matches retired from this build (no match centre page), newest first, within `budget`."""
+    lines = []
+    for mid in ids:
+        if (out / "match" / mid / "index.html").exists():
+            continue                           # a match still in the build: its other pages come and go with it
+        for src, dest in GONE:
+            path = src.format(mid)
+            if not (out / path.strip("/") / "index.html").exists():
+                lines.append(f"{path} {dest} 301")
+    if len(lines) > budget:
+        print(f"::warning::{len(lines)} retired match pages but room for {budget} redirects: the oldest go without one")
+        lines = lines[:budget]
+    return lines
 
 
 def headers(site: dict) -> list[str]:
@@ -83,10 +111,15 @@ def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("--firebase", type=Path, default=Path("firebase.json"))
     ap.add_argument("--out", type=Path, default=Path("app/out"))
+    ap.add_argument("--matches", type=Path, nargs="*", default=[Path("cricsim/fixtures"), Path("cricsim/results")],
+                    help="Folders of match files (fixtures, scorecards): every match that ever had pages")
     a = ap.parse_args()
     hosting = json.loads(a.firebase.read_text())["hosting"]
     site = next(h for h in (hosting if isinstance(hosting, list) else [hosting]) if h.get("public") == "app/out")
     r, h = redirects(site), headers(site)
+    g = gone(a.out, match_ids(a.matches), MAX_STATIC_REDIRECTS - len(r) - 50)
+    r = g + r                                  # exact rules first, the site's splat rules after
+    print(f"cf_pages: {len(g)} redirects for retired match pages")
     (a.out / "_redirects").write_text("\n".join(r) + "\n")
     (a.out / "_headers").write_text("\n".join(h) + "\n")
     print(f"cf_pages: {len(r)} redirects, {sum(1 for x in h if not x.startswith(' '))} header rules")
