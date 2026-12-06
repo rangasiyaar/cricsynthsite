@@ -12,35 +12,35 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Uganda won the toss and bowl first.",
   "teams": [
     {
       "name": "Nepal",
       "short": "NEP",
       "players": [
         "Aasif Sheikh",
-        "Arjun Kumal",
-        "Dev Khanal",
-        "Rohit Paudel",
-        "Ishan Pandey",
         "Kushal Bhurtel",
-        "Gulshan Jha",
+        "Rashid Khan",
+        "Abhishek Gautam",
+        "Arjun Kumal",
         "KC Karan",
+        "Gulshan Jha",
+        "Rohit Paudel",
         "Sandeep Lamichhane",
-        "Nandan Yadav",
-        "Lalit Rajbanshi"
+        "Lalit Rajbanshi",
+        "Basir Ahamad"
       ],
       "roles": [
         "WK",
         "BAT",
         "BAT",
+        "BAT",
+        "BAT",
         "AR",
-        "BAT",
-        "BAT",
         "AR",
         "AR",
         "BOWL",
-        "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Sandeep Lamichhane",
@@ -62,29 +62,29 @@
       "name": "Uganda",
       "short": "UGA",
       "players": [
+        "Charles Musemeza",
+        "Sumeet Verma",
+        "Alpesh Ramjani",
         "Riazat Ali Shah",
+        "Kenneth Waiswa",
+        "Raghav Dhawan",
         "Dinesh Nakrani",
         "Bilal Hassan",
-        "Alpesh Ramjani",
-        "Juma Miyagi",
-        "Charles Musemeza",
-        "Robinson Obuya",
-        "Raghav Dhawan",
         "Olipa Gerald ",
-        "Sumeet Verma",
+        "Juma Miyagi",
         "Joseph Baguma"
       ],
       "roles": [
-        "AR",
-        "AR",
-        "BOWL",
-        "AR",
-        "BOWL",
         "WK",
         "BAT",
         "AR",
         "AR",
-        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Riazat Ali Shah",
@@ -107,6 +107,7 @@
     "kn": 42040,
     "url": "https://khelnow.com/live-cricket-score/nepal-vs-uganda-icc-cricket-world-cup-qualifier-play-off-6th-december-2026-42040",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
