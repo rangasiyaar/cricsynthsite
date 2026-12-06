@@ -239,7 +239,7 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
     id, path: previewPath(id), teams: [A, B], venue: ground, series, no, xis: !!m.xis,
     start: m.date ? (m.start_time ? `${m.date}T${m.start_time}:00+05:30` : m.date) : undefined,
     // codes first ("BAR vs DEL", how people search), then the full names; this page owns "prediction" and "who will win"
-    title: `${codes} Prediction, Who Will Win & Pitch Report${fullNames ? `: ${fullNames}` : ""}${day ? `, ${day}` : ""}`,
+    title: `${codes} Prediction, Who Will Win: ${fullNames ? `${fullNames} ` : ""}Win Chances, Pitch Report & ${m.xis ? "Playing" : "Probable"} XIs${day ? `, ${day}` : ""}`,
     h1: fullNames ? `${codes} prediction: ${fullNames} win chances and pitch report` : `${codes} prediction: win chances and pitch report`,
     description: `${codes}${fullNames ? ` (${fullNames})` : ""}${no ? ` ${no}` : ""} prediction: ${fav} win ${pc(pFav)} of our simulations. Pitch report${groundShort ? ` for ${groundShort}` : ""}, ${xisWord} playing XIs, key players, score prediction and toss.`,
     standfirst, keypoints, sections, faq,
