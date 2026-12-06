@@ -136,6 +136,8 @@ export function sportsEvent(x: Facts, id: string) {
     eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     location: { "@type": "Place", name: x.venue, address: x.venue },
     competitor: teams, performer: teams,
+    // the competition stands in for the organiser (the closest thing in our data); left out rather than guessed
+    ...(x.series ? { organizer: { "@type": "Organization", name: x.series } } : {}),
   };
 }
 
