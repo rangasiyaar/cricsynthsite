@@ -14,8 +14,9 @@ function article(id: string) {
   const d = readMatch(id);
   if (!d) return null;
   try {
-    const a = buildFantasy(d, readVenue(id), readResults());
-    return a && { ...a, played: !isUpcoming(d), result: resultIds().includes(id) };
+    const played = !isUpcoming(d);
+    const a = buildFantasy(d, readVenue(id), readResults(), new Date(), played);
+    return a && { ...a, played, result: resultIds().includes(id) };
   } catch { return null; }   // an odd document never breaks the build
 }
 

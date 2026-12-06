@@ -57,7 +57,7 @@ test("must-haves rank the XI by how often they have a decent game", () => {
 
 test("in form lists only clear risers, latest innings first; suits ground names similar grounds and the fit", () => {
   const d = doc();
-  const a = buildFantasy(d, venue(d), null)!;
+  const a = buildFantasy(d, venue(d), null, new Date(), true)!;   // played: the key points name the picks
   const form = a.sections.find((x) => x.id === "form")!;
   const items = (form.blocks[1] as { list: string[] }).list;
   assert.equal(items.length, 1);
@@ -72,4 +72,18 @@ test("in form lists only clear risers, latest innings first; suits ground names 
 test("no fantasy reads: the article keeps its old shape", () => {
   const a = buildFantasy(doc(), null, null)!;
   assert.ok(!a.sections.some((x) => x.id === "form" || x.id === "ground"));
+});
+
+test("until the match is played, the parts anyone can read never name the picks", () => {
+  const d = doc();
+  const f = d.fantasy!, names = (ids: string[]) => ids.map((id) => id.toUpperCase());
+  const picks = names([f.single.captain, f.single.vice_captain, ...f.single.players]);
+  const open = (a: NonNullable<ReturnType<typeof buildFantasy>>) => [a.description, ...a.keypoints, ...a.faq.map((x) => x.a),
+    ...a.sections.find((x) => x.id === "team")!.blocks.filter((b) => "p" in b).map((b) => (b as { p: string }).p)].join(" ");
+  const upcoming = buildFantasy(d, venue(d), null)!;
+  for (const n of picks) assert.ok(!new RegExp(`\\b${n}\\b`).test(open(upcoming)), `${n} named in the open text`);
+  assert.equal(upcoming.faq.length, 5);   // same questions, so the FAQ markup still matches the page
+  const played = buildFantasy(d, venue(d), null, new Date(), true)!;
+  assert.match(open(played), new RegExp(`\\b${picks[0]}\\b`));
+  assert.deepEqual(upcoming.faq.map((x) => x.q), played.faq.map((x) => x.q));
 });

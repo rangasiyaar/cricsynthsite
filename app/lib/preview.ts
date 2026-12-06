@@ -55,7 +55,9 @@ function bowlers(t: { players: PlayerRow[] }, n = 3) {
     .sort((a, b) => b.bowling!.p_best_bowler - a.bowling!.p_best_bowler).slice(0, n);
 }
 
-export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: ResultIndex | null, now = new Date()): Article {
+/** `played`: the match is over, so the whole article is open and can name everything; until then the parts anyone can
+ *  read (key points, FAQ, description) point to the locked sections instead of repeating them. */
+export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: ResultIndex | null, now = new Date(), played = false): Article {
   const { match: m, summary: s } = doc;
   const id = m.id;
   const [ta, tb] = s.teams;
@@ -202,20 +204,30 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
   const topBowl = [...keyBowl[0], ...keyBowl[1]].sort((a, b) => b.bowling!.p_best_bowler - a.bowling!.p_best_bowler)[0];
   const keypoints = [
     `${fav} win ${pc(pFav)} of our simulations${st.tone === "close" ? ": a close one" : ""}.`,
-    `Projected scores: ${A} ${r0(med[0])}, ${B} ${r0(med[1])}.`,
-    ...(venue?.model ? [`${groundShort} plays ${venue.model.character}${h?.first_innings.median != null ? `; median first innings ${r0(h.first_innings.median)}` : ""}.`] : []),
     ...(edge != null && Math.abs(edge) >= 0.02 ? [`${edge > 0 ? "Batting first" : "Chasing"} is worth about ${Math.round(100 * Math.abs(edge))} points of win probability.`] : []),
-    ...(topBat ? [`Likeliest top scorer: ${topBat.name} (${pc(topBat.batting!.p_top_scorer)}).`] : []),
-    ...(topBowl ? [`Likeliest leading wicket-taker: ${topBowl.name} (${pc(topBowl.bowling!.p_best_bowler)}).`] : []),
+    ...(played ? [
+      `Projected scores: ${A} ${r0(med[0])}, ${B} ${r0(med[1])}.`,
+      ...(venue?.model ? [`${groundShort} plays ${venue.model.character}${h?.first_innings.median != null ? `; median first innings ${r0(h.first_innings.median)}` : ""}.`] : []),
+      ...(topBat ? [`Likeliest top scorer: ${topBat.name} (${pc(topBat.batting!.p_top_scorer)}).`] : []),
+      ...(topBowl ? [`Likeliest leading wicket-taker: ${topBowl.name} (${pc(topBowl.bowling!.p_best_bowler)}).`] : []),
+    ] : [`Below: the pitch report, ${xisWord} XIs, key players, projected scores and the likeliest top scorer and leading wicket-taker.`]),
   ];
 
   const faq = [
     { q: `Who will win ${A} vs ${B}?`, a: `${fav} are favourites, winning ${pc(pFav)} of our simulations; ${dog} win ${pc(1 - pFav - s.result.tie)}.` },
-    { q: `What is the score prediction for ${A} vs ${B}?`, a: `${A} around ${r0(med[0])} (likely ${r0(ta.batting.score.q["25"])}–${r0(ta.batting.score.q["75"])}), ${B} around ${r0(med[1])} (likely ${r0(tb.batting.score.q["25"])}–${r0(tb.batting.score.q["75"])}).` },
-    ...(h?.first_innings.median != null ? [{ q: `What is the pitch report for ${groundShort}?`, a: `${venue?.model ? `It plays ${venue.model.character}. ` : ""}The median first-innings score is ${r0(h.first_innings.median)}${h.bat_first_won != null ? ` and teams batting first have won ${pc(h.bat_first_won)} of decided matches` : ""}.` }] : []),
-    { q: `What are the ${xisWord} playing XIs?`, a: `${A}: ${ta.players.map((p) => p.name).join(", ")}. ${B}: ${tb.players.map((p) => p.name).join(", ")}.` },
+    { q: `What is the score prediction for ${A} vs ${B}?`, a: played
+      ? `${A} around ${r0(med[0])} (likely ${r0(ta.batting.score.q["25"])}–${r0(ta.batting.score.q["75"])}), ${B} around ${r0(med[1])} (likely ${r0(tb.batting.score.q["25"])}–${r0(tb.batting.score.q["75"])}).`
+      : `We project each side's total from our ball-by-ball simulations of the match, with a likely range for both. It is in the Score prediction section, free when you sign in.` },
+    ...(h?.first_innings.median != null ? [{ q: `What is the pitch report for ${groundShort}?`, a: played
+      ? `${venue?.model ? `It plays ${venue.model.character}. ` : ""}The median first-innings score is ${r0(h.first_innings.median)}${h.bat_first_won != null ? ` and teams batting first have won ${pc(h.bat_first_won)} of decided matches` : ""}.`
+      : `How ${groundShort} plays for batters and bowlers once the quality of the teams that played there is allowed for, its usual first-innings score and how often chasing sides win. It is in the Pitch report section, free when you sign in.` }] : []),
+    { q: `What are the ${xisWord} playing XIs?`, a: played
+      ? `${A}: ${ta.players.map((p) => p.name).join(", ")}. ${B}: ${tb.players.map((p) => p.name).join(", ")}.`
+      : `${m.xis ? "Both teams have named their XIs and our forecast uses them." : "We list the XIs we expect from recent selections; the forecast reruns once the teams are named at the toss."} Both line-ups are in the Playing XIs section, free when you sign in.` },
     ...(tossLine ? [{ q: `Should the toss winner bat or bowl?`, a: tossLine }] : []),
-    ...(topBat ? [{ q: `Who will be the top scorer?`, a: `${list([...keyBat[0].slice(0, 1), ...keyBat[1].slice(0, 1)].map((p) => `${p.name} (${pc(p.batting!.p_top_scorer)})`))} lead their sides.` }] : []),
+    ...(topBat ? [{ q: `Who will be the top scorer?`, a: played
+      ? `${list([...keyBat[0].slice(0, 1), ...keyBat[1].slice(0, 1)].map((p) => `${p.name} (${pc(p.batting!.p_top_scorer)})`))} lead their sides.`
+      : `We rank every batter by how often they top-score in our simulations. The leading names for both sides are in the Key players section, free when you sign in.` }] : []),
     ...(m.start_time || ground ? [{ q: `When and where is ${A} vs ${B}?`, a: `${when}${m.start_time ? `, ${m.start_time} IST` : ""}${ground ? `, at ${ground}` : ""}.` }] : []),
   ];
 
@@ -270,7 +282,7 @@ export function previewLd(a: Article, home: [string, string] = ["Match previews"
 export const fantasyPath = (id: string) => `/fantasy/${encodeURIComponent(id)}/`;
 const ROLE: Record<string, string> = { WK: "Wicketkeeper", BAT: "Batter", AR: "All-rounder", BOWL: "Bowler" };
 
-export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: ResultIndex | null, now = new Date()): Article | null {
+export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: ResultIndex | null, now = new Date(), played = false): Article | null {
   const f = doc.fantasy;
   if (!f) return null;
   const { match: m, summary: s } = doc;
@@ -357,7 +369,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
       (heavy < 0 ? "" : heavy === favK ? `, the side more likely to win: winners' players tend to score the most points.` : `, even though they are the outsiders: their players have more points in them here.`) +
       ` It has ${list(roles.map(([r, n]) => `${n} ${(ROLE[r] ?? r).toLowerCase()}${n === 1 ? "" : "s"}`))}` +
       (nRole("AR") >= 5 ? `; all-rounders can score with both bat and ball, which is why so many make it.` : nRole("BOWL") >= 4 ? `; with wickets likely to decide it, the bowlers carry real value.` : nRole("BAT") >= 4 ? `; with runs expected, the top order is where the points are.` : "."),
-    `**${cap.name}** captains and **${vc.name}** is vice-captain (more below). ${m.xis ? "Picked with the confirmed XIs." : "Picked with probable XIs; it updates when the teams are named at the toss."}`,
+    `${played ? `**${cap.name}** captained and **${vc.name}** was vice-captain. ` : "The captain and vice-captain are below. "}${m.xis ? "Picked with the confirmed XIs." : "Picked with probable XIs; it updates when the teams are named at the toss."}`,
   ].filter(Boolean);
 
   const rec = results?.fantasy;
@@ -432,7 +444,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
     ] },
   ];
 
-  const keypoints = [
+  const keypoints = played ? [
     `Captain ${cap.name}, vice-captain ${vc.name}.`,
     `Team split ${short[0]} ${split[0]} – ${split[1]} ${short[1]}; ${f.single.expected.toFixed(0)} expected points.`,
     ...(safe[0] ? [`${hasSolid ? "Must-have" : "Safest pick"}: ${safe[0].name}.`] : []),
@@ -441,11 +453,19 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
     ...(diffs[0] ? [`Differential: ${diffs[0].name}.`] : []),
     ...(punts[0] ? [`High-ceiling punt: ${punts[0].name} (${pc(upside(punts[0]))} chance of a big haul).`] : []),
     ...(venue?.model ? [`${groundShort} plays ${venue.model.character}.`] : []),
+  ] : [   // the picks themselves stay in the locked sections until the match is played
+    `Team split ${short[0]} ${split[0]} – ${split[1]} ${short[1]}; ${f.single.expected.toFixed(0)} expected points.`,
+    `Captain, vice-captain, ${hasSolid ? "must-haves" : "safe picks"}${diffs.length ? ", differentials" : ""}${punts.length ? " and a high-ceiling punt" : ""}: all picked below.`,
+    ...(venue?.model ? [`${groundShort} plays ${venue.model.character}.`] : []),
   ];
   const faq = [
-    { q: `Who should be captain for ${A} vs ${B}?`, a: `${cap.name}, with ${cap.expected.toFixed(0)} expected points; ${vc.name} as vice-captain.` },
-    { q: `What is the best fantasy team for ${A} vs ${B}?`, a: `${xi.map((p) => p.name).join(", ")}.` },
-    { q: `Which players are good differentials?`, a: diffs.length ? `${list(diffs.map((p) => p.name))}: close to the best XI on expected points but less obvious picks.` : "Our XI already includes every player close to the top on expected points." },
+    { q: `Who should be captain for ${A} vs ${B}?`, a: played ? `${cap.name}, with ${cap.expected.toFixed(0)} expected points; ${vc.name} as vice-captain.`
+      : `Our captain and vice-captain come from simulating the match ball by ball with the ${xisWord} XIs, ranked on expected fantasy points and the chance of a big haul. They are in the Captain and vice-captain section, free when you sign in.` },
+    { q: `What is the best fantasy team for ${A} vs ${B}?`, a: played ? `${xi.map((p) => p.name).join(", ")}.`
+      : `Our small league team is the XI with the most expected points that fits the usual team rules, split ${split[0]}–${split[1]} between ${short[0]} and ${short[1]}. The full team, with every player's projected points, is on the team card.` },
+    { q: `Which players are good differentials?`, a: !diffs.length ? "Our XI already includes every player close to the top on expected points."
+      : played ? `${list(diffs.map((p) => p.name))}: close to the best XI on expected points but less obvious picks.`
+      : `Players close to the best XI on expected points who are less obvious picks. They are listed in the Differentials section, free when you sign in.` },
     { q: `How are these fantasy picks made?`, a: `From our ball-by-ball simulations of the match with the ${xisWord} XIs; the team fits the usual team rules.` },
     { q: `Are these the confirmed playing XIs?`, a: m.xis ? "Yes, the picks use the XIs named at the toss." : "Not yet: the picks use probable XIs and update once the teams are named at the toss." },
   ];
@@ -456,7 +476,8 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
     start: m.date ? (m.start_time ? `${m.date}T${m.start_time}:00+05:30` : m.date) : undefined,
     title: `${short[0]} vs ${short[1]} Fantasy Prediction${label ? `, ${label}` : ""}: Captain, Vice-Captain & Best XI`,
     h1: `${A} vs ${B}: fantasy prediction`,
-    description: `${A} vs ${B} fantasy team from our match simulations: ${cap.name} captain, ${vc.name} vice-captain, safe picks, differentials and ${f.teams.length} teams for multiple entries.`,
+    description: played ? `${A} vs ${B} fantasy team from our match simulations: ${cap.name} captain, ${vc.name} vice-captain, safe picks, differentials and ${f.teams.length} teams for multiple entries.`
+      : `${A} vs ${B} fantasy team from our match simulations: captain and vice-captain picks, safe picks, differentials and ${f.teams.length} teams for multiple entries.`,
     standfirst: `Our fantasy team for ${A} vs ${B}${no ? `, ${no}` : ""}${groundShort ? ` at ${groundShort}` : ""}${when ? ` on ${when}` : ""}: captain, vice-captain, safe picks, differentials and punts, from our match simulations with the ${xisWord} XIs.`,
     keypoints, sections, faq,
     date: (doc.generated_at ?? now.toISOString()).slice(0, 10), updated: doc.generated_at ?? now.toISOString(),
