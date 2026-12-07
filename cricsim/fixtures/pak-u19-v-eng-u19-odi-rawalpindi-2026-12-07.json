@@ -12,36 +12,36 @@
   "city": "Rawalpindi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Pakistan Under-19s won the toss and bat first.",
   "teams": [
     {
       "name": "Pakistan Under-19s",
       "short": "PAK-U19",
       "players": [
-        "Usman Khan",
-        "Hayam Khan",
-        "Abdul Qadir",
-        "Ahmed Hussain",
-        "Ali Raza",
         "Hamza Zahoor",
-        "Hasnain Abbas Dar",
-        "Mohammad Sayyam",
+        "Abdul Qadir",
+        "Usman Khan",
         "Farhan Yousaf",
+        "Huzaifa Ahsan",
+        "Hammad Aziz",
+        "Hayam Khan",
+        "Rizwanullah",
         "Niqab Shafiq",
-        "Rizwanullah"
+        "Mohammad Sayyam",
+        "Hasnain Abbas Dar"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "BOWL",
         "WK",
-        "AR",
-        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "BAT",
         "AR",
-        "AR"
+        "AR",
+        "BOWL",
+        "BOWL"
       ],
       "captain": "Farhan Yousaf",
       "squad": [
@@ -62,30 +62,30 @@
       "name": "England Under-19s",
       "short": "ENG-U19",
       "players": [
-        "Isaac Mohammed",
-        "Leo Selvey-Clinton",
-        "Bertie Michael",
-        "Ralphie Albert",
-        "Joe Moores",
-        "Jack Nelson",
-        "Farhan Ahmed",
-        "Subhaan Ali",
         "Robbie Bowman",
+        "Marley Simpson",
         "Jeet Varaich",
-        "Marley Simpson"
+        "Bertie Michael",
+        "Isaac Mohammed",
+        "Ralphie Albert",
+        "Jack Nelson",
+        "Leo Selvey-Clinton",
+        "Farhan Ahmed",
+        "Luke Hands",
+        "Tom Edwards"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "BAT",
-        "AR",
-        "BOWL",
-        "AR",
         "WK",
         "BAT",
-        "BAT"
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
       ],
       "squad": [
         "Isaac Mohammed",
@@ -99,13 +99,15 @@
         "Robbie Bowman",
         "Jeet Varaich",
         "Marley Simpson"
-      ]
+      ],
+      "captain": "Ralphie Albert"
     }
   ],
   "live": {
     "kn": 42172,
     "url": "https://khelnow.com/live-cricket-score/pakistan-under-19s-vs-england-under-19s-england-under-19s-tour-of-pakistan-7th-december-2026-42172",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }

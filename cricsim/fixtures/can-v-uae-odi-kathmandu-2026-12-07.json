@@ -12,32 +12,32 @@
   "city": "Kathmandu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Canada won the toss and bowl first.",
   "teams": [
     {
       "name": "Canada",
       "short": "CAN",
       "players": [
+        "Hamza Tariq",
+        "Ali Nadeem Abbasi",
         "Toby Albert",
         "Yuvraj Samra",
         "Samit Gohel",
-        "Aaditya  Varadharajan",
-        "Ali Nadeem Abbasi",
         "Harsh Thaker",
-        "Hamza Tariq",
-        "Akhil Kumar",
-        "Kaleem Sana",
+        "Nicholas Kirton",
         "Sukhjinder Singh",
-        "Zahid Shirzad"
+        "Kaleem Sana",
+        "Zahid Shirzad",
+        "Sheel Patel"
       ],
       "roles": [
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "WK",
-        "AR",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
         "AR",
         "BOWL",
         "BOWL",
@@ -68,9 +68,9 @@
         "Harpreet Singh Bhatia",
         "Akshdeep Nath",
         "Ali Naseer",
+        "Basil Hameed",
         "Aayan Afzal Khan",
         "Muhammad Shahdad",
-        "Awais Ali Shah",
         "Muhammad Rohid Khan",
         "Khuzaima Bin Tanvir"
       ],
@@ -81,8 +81,8 @@
         "BAT",
         "BAT",
         "AR",
-        "BOWL",
         "AR",
+        "BOWL",
         "AR",
         "BOWL",
         "BOWL"
@@ -107,6 +107,7 @@
     "kn": 42043,
     "url": "https://khelnow.com/live-cricket-score/canada-vs-united-arab-emirates-icc-cricket-world-cup-qualifier-play-off-7th-december-2026-42043",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }

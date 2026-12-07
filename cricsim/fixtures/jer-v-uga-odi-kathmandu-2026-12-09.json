@@ -1,0 +1,112 @@
+{
+  "id": "jer-v-uga-odi-kathmandu-2026-12-09",
+  "title": "Jersey v Uganda",
+  "date": "2026-12-09",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 10th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Jersey",
+      "short": "JER",
+      "players": [
+        "Julius Sumerauer",
+        "Patrick Gouge",
+        "Josh Lawrenson",
+        "Zak Tribe",
+        "Harrison Carlyon",
+        "Jonty Jenner",
+        "Charlie Brennan",
+        "Benjamin Ward",
+        "Jake Dunford",
+        "Charles Perchard",
+        "George Richardson"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Charles Perchard",
+      "squad": [
+        "Julius Sumerauer",
+        "Patrick Gouge",
+        "Josh Lawrenson",
+        "Zak Tribe",
+        "Harrison Carlyon",
+        "Jonty Jenner",
+        "Charlie Brennan",
+        "Benjamin Ward",
+        "Jake Dunford",
+        "Charles Perchard",
+        "George Richardson"
+      ]
+    },
+    {
+      "name": "Uganda",
+      "short": "UGA",
+      "players": [
+        "Charles Musemeza",
+        "Sumeet Verma",
+        "Alpesh Ramjani",
+        "Riazat Ali Shah",
+        "Kenneth Waiswa",
+        "Raghav Dhawan",
+        "Dinesh Nakrani",
+        "Bilal Hassan",
+        "Olipa Gerald",
+        "Juma Miyagi",
+        "Joseph Baguma"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Riazat Ali Shah",
+      "squad": [
+        "Charles Musemeza",
+        "Sumeet Verma",
+        "Alpesh Ramjani",
+        "Riazat Ali Shah",
+        "Kenneth Waiswa",
+        "Raghav Dhawan",
+        "Dinesh Nakrani",
+        "Bilal Hassan",
+        "Olipa Gerald",
+        "Juma Miyagi",
+        "Joseph Baguma"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42045,
+    "url": "https://khelnow.com/live-cricket-score/jersey-vs-uganda-icc-cricket-world-cup-qualifier-play-off-9th-december-2026-42045",
+    "auto": true,
+    "xis": false
+  }
+}
