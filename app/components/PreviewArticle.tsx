@@ -3,6 +3,7 @@ import Link from "next/link";
 import { Byline } from "@/components/Byline";
 import ArticleLock from "@/components/ArticleLock";
 import CardLock from "@/components/CardLock";
+import ProFantasyTeam from "@/components/ProFantasyTeam";
 import FantasyPitch from "@/components/FantasyPitch";
 import { PREVIEW_AUTHOR, lockedParts, type Article, type Block } from "@/lib/preview";
 import { SITE } from "@/lib/seo";
@@ -27,6 +28,10 @@ function BlockView({ b, id, open, with: next }: { b: Block; id: string; open: bo
       {b.table.head.some(Boolean) && <thead><tr>{b.table.head.map((h, i) => <th key={i}>{h}</th>)}</tr></thead>}
       <tbody>{b.table.rows.map((r, i) => <tr key={i}>{r.map((c, j) => <td key={j}><Rich text={c} /></td>)}</tr>)}</tbody>
     </table></div>);
+  if ("pitch" in b && b.pitch.masked) {
+    // before the match: the built page has only the masked team; Pro accounts load the real one in the browser
+    return <div style={{ margin: "18px 0" }}><ProFantasyTeam matchId={id} masked={{ pitch: b, table: next && "table" in next ? next : null }} /></div>;
+  }
   if ("pitch" in b) {
     const card = (
       <FantasyPitch players={b.pitch.players} captain={b.pitch.captain} vice={b.pitch.vice} short={b.pitch.short} total={b.pitch.total} match={b.pitch.match}

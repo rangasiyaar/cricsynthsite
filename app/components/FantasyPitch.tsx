@@ -4,7 +4,7 @@ import s from "./FantasyPitch.module.css";
 
 export type PitchPlayer = { id: string; name: string; team: number; role?: string | null; expected: number };
 type Props = { players: PitchPlayer[]; captain: string; vice: string; short: [string, string] | string[]; total: number;
-               note?: string; label?: string;
+               note?: string; label?: string; masked?: boolean;
                match?: { title?: string; competition?: string; date?: string; start_time?: string } };
 
 /** "2026-11-22" + "15:30" → "22 Nov, 3:30 PM IST". */
@@ -46,7 +46,7 @@ const Mark = () => (
     <path d="M4 15L13 24L4 33" strokeLinecap="square" /><path d="M22 15V40M30 15V40M38 15V40M20 11H29M31 11H40" /></svg>
 );
 
-export default function FantasyPitch({ players, captain, vice, short, total, note, label = "Projected points", match }: Props) {
+export default function FantasyPitch({ players, captain, vice, short, total, note, label = "Projected points", match, masked = false }: Props) {
   const series = (match?.competition ?? "").split(" · ")[0].replace(/^(ACC|ICC) /, "").replace(/^Men's /, "");
   const sub = [series, when(match?.date, match?.start_time)].filter(Boolean).join(" · ");
   const nA = players.filter((p) => p.team === 0).length;
@@ -55,7 +55,7 @@ export default function FantasyPitch({ players, captain, vice, short, total, not
   const rows = ROWS.map(([r, one, many]) => [one, many, players.filter((p) => (r === "BAT" ? p.role === r || !known.has(p.role ?? "") : p.role === r))] as const)
     .filter(([, , ps]) => ps.length);
   return (
-    <figure className={s.wrap} aria-label={`Fantasy XI: ${players.map((p) => p.name).join(", ")}`} style={{ marginBlock: 0 }}>
+    <figure className={s.wrap} aria-label={masked ? "Fantasy XI (locked)" : `Fantasy XI: ${players.map((p) => p.name).join(", ")}`} style={{ marginBlock: 0 }}>
       <div className={s.top}>
         <div><div className={s.lab}>Players</div><div className={s.big}>{players.length}<small>/11</small></div></div>
         <div className={s.score}>
@@ -74,11 +74,11 @@ export default function FantasyPitch({ players, captain, vice, short, total, not
             <div className={`${s.row} ${ps.length >= 6 ? s.six : ""}`}>{ps.map((p) => {
               const m = mult(p.id);
               return (
-                <div key={p.id} className={`${s.p} ${p.team === 0 ? s.A : s.B}`} title={`${p.name} (${short[p.team]})`}>
+                <div key={p.id} className={`${s.p} ${p.team === 0 ? s.A : s.B}`} title={masked ? undefined : `${p.name} (${short[p.team]})`}>
                   {m > 1 && <span className={`${s.cv} ${m === 2 ? s.c : s.v}`}>{m === 2 ? "C" : "VC"}</span>}
                   <div className={s.av}><Figure team={p.team} /></div>
-                  <div className={s.tag}>{shortName(p.name)}</div>
-                  <div className={s.pts}><b>{Math.round(p.expected * m)}</b> pts</div>
+                  <div className={s.tag}>{masked ? "••••••" : shortName(p.name)}</div>
+                  <div className={s.pts}>{masked ? <b>–</b> : <b>{Math.round(p.expected * m)}</b>} pts</div>
                 </div>
               );
             })}</div>

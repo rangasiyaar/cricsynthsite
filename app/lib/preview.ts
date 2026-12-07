@@ -18,6 +18,7 @@ export type Block =
   | { links: { href: string; label: string }[] }
   | { pitch: { players: { id: string; name: string; team: number; role?: string | null; expected: number }[];
                captain: string; vice: string; short: [string, string]; total: number; xis: boolean;
+               masked?: boolean;                                  // the built page's stand-in: shape only, no names, points or C/VC
                match?: { title?: string; competition?: string; date?: string; start_time?: string } } };
 export type Section = { id: string; heading: string; blocks: Block[] };
 export type Article = {
@@ -288,6 +289,41 @@ export function previewLd(a: Article, home: [string, string] = ["Match previews"
 export const fantasyPath = (id: string) => `/fantasy/${encodeURIComponent(id)}/`;
 const ROLE: Record<string, string> = { WK: "Wicketkeeper", BAT: "Batter", AR: "All-rounder", BOWL: "Bowler" };
 
+type PitchBlock = Extract<Block, { pitch: unknown }>; type TableBlock = Extract<Block, { table: unknown }>;
+/** The small league team as the card and its table, from a full match document (build time, or in the browser once a
+ *  Pro account has unlocked the file). Null when the match has no fantasy picks. */
+export function fantasyTeam(doc: MatchDoc): { pitch: PitchBlock; table: TableBlock } | null {
+  const f = doc.fantasy;
+  if (!f?.single?.players?.length || !f.players) return null;
+  const { match: m, summary: s } = doc;
+  const [A, B] = s.teams.map((t) => t.name);
+  const short = [m.teams[0]?.short ?? A, m.teams[1]?.short ?? B] as [string, string];
+  const rows = new Map<string, PlayerRow>();
+  s.teams.forEach((t) => t.players.forEach((p) => rows.set(p.id, p)));
+  const P = (pid: string) => ({ id: pid, name: f.players[pid]?.name ?? rows.get(pid)?.name ?? pid, team: f.players[pid]?.team ?? 0,
+                                role: f.players[pid]?.role ?? null, expected: f.players[pid]?.expected ?? 0 });
+  const xi = f.single.players.map(P).sort((a, b) => b.expected - a.expected);
+  const mult = (id: string) => (id === f.single.captain ? 2 : id === f.single.vice_captain ? 1.5 : 1);
+  return {
+    pitch: { pitch: { players: f.single.players.map(P), captain: f.single.captain, vice: f.single.vice_captain, short, total: f.single.expected,
+                      xis: !!m.xis, match: { title: `${A} v ${B}`, competition: m.competition, date: m.date, start_time: m.start_time } } },
+    table: { table: { head: ["Player", "Team", "Role", "Expected points"], rows: [
+      ...xi.map((p) => [`${p.name}${mult(p.id) === 2 ? " (C)" : mult(p.id) === 1.5 ? " (VC)" : ""}`, short[p.team] ?? "", ROLE[p.role ?? ""] ?? "—",
+                        (p.expected * mult(p.id)).toFixed(0)]),
+      ["**Team total**", "", "", f.single.expected.toFixed(0)]] } },
+  };
+}
+/** What the built page carries before the match: the team's shape (sides, roles, total) with no names, ids, points or
+ *  captaincy, so the Pro card never reaches the HTML. Pro accounts swap in the real team in the browser. */
+export function maskTeam(t: { pitch: PitchBlock; table: TableBlock }): { pitch: PitchBlock; table: TableBlock } {
+  const ps = t.pitch.pitch.players.map((p, i) => ({ id: `p${i}`, name: "Locked", team: p.team, role: p.role ?? null, expected: 0 }));
+  return {
+    pitch: { pitch: { ...t.pitch.pitch, players: ps, captain: "", vice: "", masked: true } },
+    table: { table: { head: t.table.table.head, rows: [...ps.map((p) => ["Locked", t.pitch.pitch.short[p.team] ?? "", ROLE[p.role ?? ""] ?? "—", "–"]),
+      ["**Team total**", "", "", t.table.table.rows[t.table.table.rows.length - 1][3]]] } },
+  };
+}
+
 export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: ResultIndex | null, now = new Date(), played = false): Article | null {
   const f = doc.fantasy;
   if (!f) return null;
@@ -379,10 +415,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
   ].filter(Boolean);
 
   const rec = results?.fantasy;
-  const table = (players: ReturnType<typeof P>[]) => ({ table: { head: ["Player", "Team", "Role", "Expected points"], rows: [
-    ...players.map((p) => [`${p.name}${p.id === f.single.captain ? " (C)" : p.id === f.single.vice_captain ? " (VC)" : ""}`, short[p.team] ?? "",
-      ROLE[p.role ?? ""] ?? "—", (p.expected * (p.id === f.single.captain ? 2 : p.id === f.single.vice_captain ? 1.5 : 1)).toFixed(0)]),
-    ["**Team total**", "", "", f.single.expected.toFixed(0)]] } }) as Block;
+  const team = fantasyTeam(doc)!, shown = played ? team : maskTeam(team);
 
   const sections: Section[] = [
     { id: "details", heading: "Match details", blocks: [{ table: { head: ["", ""], rows: [
@@ -391,10 +424,8 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
       ["Line-ups", m.xis ? "Confirmed XIs" : "Probable XIs (updates at the toss)"]] } }] },
     { id: "team", heading: "Small league team", blocks: [
       ...intro.map((t) => ({ p: t }) as Block),
-      { pitch: { players: f.single.players.map((pid) => { const r = f.players[pid]; return { id: pid, name: r?.name ?? pid, team: r?.team ?? 0, role: r?.role ?? null, expected: r?.expected ?? 0 }; }),
-                 captain: f.single.captain, vice: f.single.vice_captain, short: [short[0], short[1]], total: f.single.expected, xis: !!m.xis,
-                 match: { title: `${A} v ${B}`, competition: m.competition, date: m.date, start_time: m.start_time } } } as Block,
-      table(xi),
+      shown.pitch,
+      shown.table,
       { links: [{ href: tab(id, "Fantasy"), label: "Open the Fantasy tab" }] },
     ] },
     { id: "captain", heading: "Captain and vice-captain", blocks: [
