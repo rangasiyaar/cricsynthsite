@@ -49,28 +49,25 @@ h2.sec { margin: 28px 0 10px; font-size: 18px; }
 .btn.danger { background: var(--surface); color: var(--bad); border-color: var(--line-2); }
 .btn.danger:hover { background: var(--bad-bg); border-color: var(--bad); opacity: 1; }
 
-/* the original brand lockup: mark + CRIC SYNTHESIS (Barlow Condensed 600, uppercase, .04em) + the CONSOLE badge */
-.lockup { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: var(--ink); white-space: nowrap; }
-.lockup:hover { text-decoration: none; }
-.lockup svg { width: 24px; height: 24px; color: var(--accent); flex: none; }
-.lockup .word { font: 600 18px/1 var(--brand); letter-spacing: .04em; text-transform: uppercase; }
-.lockup .word b { font-weight: 600; color: var(--accent); }
-.lockup .tag { font: 600 9.5px/1 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
-               border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 4px; padding: 3px 5px 2px; margin-left: 2px; }
+/* the site's logo, as in app/app/site.css .cs-brand: 30px mark in steel, CRIC SYNTHESIS in Barlow Condensed 600 at 22px */
+.lockup { --brand-steel: #416180; display: inline-flex; align-items: center; gap: 10px; text-decoration: none; color: var(--ink); white-space: nowrap; }
+.lockup:hover { text-decoration: none; color: var(--ink); }
+.lockup svg { width: 30px; height: 30px; color: var(--brand-steel); flex: none; }
+.lockup .word { font: 600 22px/1 var(--brand); letter-spacing: .04em; text-transform: uppercase; }
+.lockup .word b { font-weight: 600; color: var(--brand-steel); }
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) .lockup { --brand-steel: #8fb3d9; } }
 
 /* sign-in */
 body.out { background: var(--bg); }
 .login { max-width: 360px; margin: 16vh auto; padding: 32px 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
 .login .lockup { margin-bottom: 22px; }
-.login .lockup svg { width: 30px; height: 30px; }
-.login .lockup .word { font-size: 23px; }
 .login h1 { font-size: 18px; margin: 0 0 4px; }
 .login p { color: var(--ink-3); margin: 0 0 20px; }
 .login .btn { width: 100%; justify-content: center; height: 38px; }
 .login .err { margin: 14px 0 0; }
 
 /* shell */
-body:not(.out) #app { display: grid; grid-template-columns: 296px minmax(0, 1fr); min-height: 100vh; }
+body:not(.out) #app { display: grid; grid-template-columns: 256px minmax(0, 1fr); min-height: 100vh; }
 .side { background: var(--side); border-right: 1px solid var(--line); position: sticky; top: 0; height: 100vh; overflow-y: auto; display: flex; flex-direction: column; padding: 14px 10px 10px; }
 .side > .lockup { padding: 6px 6px 18px; }
 .nav-g { margin-bottom: 14px; }
