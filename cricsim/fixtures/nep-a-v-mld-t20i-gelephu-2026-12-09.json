@@ -1,0 +1,112 @@
+{
+  "id": "nep-a-v-mld-t20i-gelephu-2026-12-09",
+  "title": "Nepal A v Maldives",
+  "date": "2026-12-09",
+  "start_time": "13:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Gelephu Men's T20I Series · 10th Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nepal A",
+      "short": "NEP-A",
+      "players": [
+        "Abhisekh Tiwari",
+        "Arjun Gharti",
+        "Bibek Kumar Yadav",
+        "Bishal Sushling",
+        "Deepak Bohara",
+        "Deepak Dumre",
+        "Dipesh Kandel",
+        "Pratis GC",
+        "Rupesh Singh",
+        "Santosh Yadav",
+        "Yuvraj Khatri"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Santosh Yadav",
+      "squad": [
+        "Abhisekh Tiwari",
+        "Arjun Gharti",
+        "Bibek Kumar Yadav",
+        "Bishal Sushling",
+        "Deepak Bohara",
+        "Deepak Dumre",
+        "Dipesh Kandel",
+        "Pratis GC",
+        "Rupesh Singh",
+        "Santosh Yadav",
+        "Yuvraj Khatri"
+      ]
+    },
+    {
+      "name": "Maldives",
+      "short": "MLD",
+      "players": [
+        "Sampath Dinesh",
+        "Ibrahim Hassan Shaof",
+        "Abdulla Ibrahim Mabsar",
+        "Oshen Theekshana",
+        "Adam Nasif Umar",
+        "Janaka Malinda",
+        "Ibrahim Rizan",
+        "Leem Shafeeq",
+        "Ameel Mauroof",
+        "Nifraz Nazme",
+        "Prageeth Gunathilake"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Adam Nasif Umar",
+      "squad": [
+        "Sampath Dinesh",
+        "Ibrahim Hassan Shaof",
+        "Abdulla Ibrahim Mabsar",
+        "Oshen Theekshana",
+        "Adam Nasif Umar",
+        "Janaka Malinda",
+        "Ibrahim Rizan",
+        "Leem Shafeeq",
+        "Ameel Mauroof",
+        "Nifraz Nazme",
+        "Prageeth Gunathilake"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42133,
+    "url": "https://khelnow.com/live-cricket-score/nepal-a-vs-maldives-gelephu-men's-t20i-series-9th-december-2026-42133",
+    "auto": true,
+    "xis": false
+  }
+}
