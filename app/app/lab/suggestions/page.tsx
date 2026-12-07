@@ -16,8 +16,8 @@ const ROWS: [string, string, string][] = [
    "Openers fire, Top order fails, Middle order wobbles, Finishers fire, Whole line-up in form"],
   ["Bowling", "Each bowler's last 5 matches against the 25 before, for seam and spin separately. If the side's leading wicket-taker in our forecast missed both of its last 2 matches and the XIs aren't confirmed, that's suggested first.",
    "Seamers on song, Spin controls the middle, Attack off its lengths, Without their lead bowler"],
-  ["Match scripts", "Each side's last 5 innings against its own earlier innings: losing 3 or more wickets in the powerplay, a fast powerplay without a wicket, or five down early.",
-   "Powerplay collapse, Fast powerplay, Five down early"],
+  ["Match scripts", "Each side's last 5 innings, and the ground's last 8 matches, against their own earlier ones: how the powerplay went, wickets at each stage, the size of first-innings totals, and how chases went.",
+   "Fast powerplay, Powerplay collapse, Five down early, Middle-overs squeeze, Platform for the death, Tail-end recovery, Big chase, Small total to defend, Chase in trouble, Final over"],
 ];
 
 export default function Suggestions() {

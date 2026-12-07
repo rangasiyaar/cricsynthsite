@@ -13,8 +13,8 @@ samples are shrunk towards no change and must clear a threshold; below the minim
     Toss      the usual call at the ground, marked on both sides' matching presets (who wins the toss stays open)
     Batting   per side: batters' last 5 innings v their previous 25, by part of the order (the pack's batting order)
     Bowling   per side: bowlers' last 5 matches v their previous 25, seam and spin; the lead bowler sat out 2 games
-    Scripts   the side's last 5 innings: an event (powerplay collapse, fast start, five down early) far above its
-              usual rate in the format
+    Scripts   each side's last 5 innings and the ground's last 8 matches: a match script (powerplay collapse, big
+              first-innings total, chase into the last over, ...) far more often than its usual rate
 Preset ids match app/lib/lab.ts buildPresets.
 """
 from __future__ import annotations
@@ -46,7 +46,7 @@ SIDE_OVERLAP = 6         # a past match is this side's when at least 6 of today'
 # 1% one-sided chance each). Checked on a synthetic world where nothing changes (tests/test_suggest.py null test).
 Z = 2.5
 Z_PLAYER = 2.6           # players' innings and spells are heavier-tailed than a normal spread: a stricter bar
-SCRIPT_P = 0.01          # a match-script event's repeat: binomial tail chance against the side's usual rate
+SCRIPT_P = 0.03          # a match-script event's repeat: binomial tail chance against the usual rate (10 scripts)
 PITCH_B, PITCH_W, PITCH_S = 0.10, 0.12, 0.12      # boundary rate ±10%, wicket rate ±12%, spin share of wickets ±12 pts
 DEW_RR = 0.3             # the second innings scoring 0.3 an over faster (against the first) than it usually does
 TOSS_SHARE, TOSS_MIN = 0.7, 6
@@ -234,15 +234,28 @@ def bowling_pick(k: int, team: str, attack: list[tuple[str, str]], form: dict[st
     return {**item, "score": round(z, 2)}
 
 
-SCRIPTS = {"ppcollapse": "lost 3 or more wickets in the powerplay", "flyer": "got through the powerplay without losing "
-           "a wicket and scoring fast", "fivedown": "were five down early"}
+# Match scripts: (phrase, which innings it is about: 0 either, 1 batting first, 2 chasing). Ids as in lab.ts.
+SCRIPTS = {
+    "flyer": ("got through the powerplay without losing a wicket, scoring fast", 0),
+    "ppcollapse": ("lost 3 or more wickets in the powerplay", 0),
+    "fivedown": ("were five down inside the first third of the innings", 0),
+    "squeeze": ("had wickets in hand but scored slowly through the middle overs", 1),
+    "launch": ("were two down or better with a quarter of the innings left", 1),
+    "rescue": ("were seven down with a third of the innings left", 1),
+    "bigtarget": ("made a big first-innings total", 1),
+    "lowtotal": ("made a small first-innings total", 1),
+    "trouble": ("were five down by halfway in the chase", 2),
+    "lastover": ("took the chase into the final over", 2),
+}
+ROLE = {0: "innings", 1: "innings batting first", 2: "chases"}
 
 
-def script_pick(sides: list[tuple[str, dict[str, tuple[list[bool], list[bool]]]]], base: dict[str, float]) -> dict | None:
-    """sides: (team, event → (its last ≤5 innings, the ones before), True when it happened). base: the format's rate.
-    The side's usual rate is its own earlier innings, pulled towards the format's rate by 10 innings."""
+def script_pick(sources: list[tuple[str, dict[str, tuple[list[bool], list[bool]]]]], base: dict[str, float]) -> dict | None:
+    """sources: (who, event → (recent innings, the ones before), True when it happened). who is a side's name, or ""
+    for the ground's recent matches. The usual rate is the source's own earlier innings, pulled towards the format's
+    rate by 10 innings; the event most unlikely to be chance wins, if it clears SCRIPT_P."""
     best = None
-    for team, ev in sides:
+    for who, ev in sources:
         for e, (xs, before) in ev.items():
             pf, n, c = base.get(e), len(xs), sum(xs)
             if not pf or n < 4 or c < 3:
@@ -250,8 +263,14 @@ def script_pick(sides: list[tuple[str, dict[str, tuple[list[bool], list[bool]]]]
             p = (sum(before) + 10 * pf) / (len(before) + 10)
             t = tail(c, n, p)
             if t <= SCRIPT_P and (best is None or t < best[0]):
-                best = (t, {"group": "Match scripts", "id": e, "score": round(-math.log10(t), 2),
-                            "why": f"{team} {SCRIPTS[e]} in {c} of their last {n} innings (usually about 1 in {max(2, round(1 / p))})."})
+                phrase, role = SCRIPTS[e]
+                usual = f"usually about 1 in {max(2, round(1 / p))}"
+                if who:
+                    why = f"{who} {phrase} in {c} of their last {n} {ROLE[role]} ({usual})."
+                else:
+                    side = {0: "sides", 1: "sides batting first", 2: "chasing sides"}[role]
+                    why = f"In {c} of the last {n} {'innings' if role == 0 else 'matches'} at this ground, {side} {phrase} ({usual})."
+                best = (t, {"group": "Match scripts", "id": e, "score": round(-math.log10(t), 2), "why": why})
     return best and best[1]
 
 
@@ -358,7 +377,7 @@ class SuggestData:
         out = []
         for mid, day, balls, b4, wk, pw, sw, r1, b1, r2, b2 in rows:
             toss, winner, method, first = meta.get(mid, (None, None, None, None))
-            out.append({"day": day, "balls": int(balls), "boundaries": int(b4), "wickets": int(wk), "pace_wk": int(pw),
+            out.append({"match": mid, "day": day, "balls": int(balls), "boundaries": int(b4), "wickets": int(wk), "pace_wk": int(pw),
                         "spin_wk": int(sw), "toss": toss,
                         "chase": None if method or not winner or not b1 or not b2 or b2 < 30
                         else (winner != first, 6 * r2 / b2 - 6 * r1 / b1)})
@@ -370,45 +389,64 @@ class SuggestData:
         """Compare the innings over the overs most chases still reach (first 70%), so a short chase doesn't skew it."""
         return round(PHASES.get(fmt, PHASES["T20"])[2] * 6 * 0.7)
 
-    def innings_events(self, fmt: str, match_ids: list[str] | None = None, since: date | None = None,
-                       until: date | None = None, gender: str = "male") -> list[tuple[str, str, dict[str, bool]]]:
-        """Per batting innings (match, team, event → happened)."""
-        pp, _, last = PHASES.get(fmt, PHASES["T20"])
-        early = max(1, round(last * 0.35))
-        where = (f"d.match_id IN ({', '.join(repr(m) for m in match_ids)})" if match_ids is not None
-                 else f"d.format = '{fmt}' AND d.gender = '{gender}' AND d.match_date >= DATE '{since}' AND d.match_date < DATE '{until}'")
+    def innings_stats(self, fmt: str, match_ids: list[str] | None = None, since: date | None = None,
+                      until: date | None = None, gender: str = "male") -> list[tuple]:
+        """Per batting innings: (match, team, innings no, powerplay runs, powerplay wickets, wickets by a third of the
+        overs, runs and wickets by 60%, wickets by 65%, wickets by 75%, wickets by halfway, total, last over reached,
+        runs before the final over, target)."""
         if match_ids is not None and not match_ids:
             return []
+        pp, _, last = PHASES.get(fmt, PHASES["T20"])
+        cut = lambda share: max(1, round(last * share))
+        wk = f"d.is_wicket AND coalesce(d.wicket_kind, '') NOT IN {NOT_OUT}"
+        w_by = lambda o: f'sum(CASE WHEN d."over" < {o} AND {wk} THEN 1 ELSE 0 END)'
+        where = (f"d.match_id IN ({', '.join(repr(m) for m in match_ids)})" if match_ids is not None
+                 else f"d.format = '{fmt}' AND d.gender = '{gender}' AND d.match_date >= DATE '{since}' AND d.match_date < DATE '{until}'")
         rows = self.con.execute(f"""
-            SELECT d.match_id, i.team,
-                   sum(CASE WHEN d."over" < {pp} THEN d.runs_total ELSE 0 END),
-                   sum(CASE WHEN d."over" < {pp} AND d.is_wicket AND coalesce(d.wicket_kind, '') NOT IN {NOT_OUT} THEN 1 ELSE 0 END),
-                   sum(CASE WHEN d."over" < {early} AND d.is_wicket AND coalesce(d.wicket_kind, '') NOT IN {NOT_OUT} THEN 1 ELSE 0 END),
-                   max(d."over")
+            SELECT d.match_id, i.team, d.innings_no,
+                   sum(CASE WHEN d."over" < {pp} THEN d.runs_total ELSE 0 END), {w_by(pp)}, {w_by(cut(0.35))},
+                   sum(CASE WHEN d."over" < {cut(0.6)} THEN d.runs_total ELSE 0 END), {w_by(cut(0.6))},
+                   {w_by(cut(0.65))}, {w_by(cut(0.75))}, {w_by(cut(0.5))},
+                   any_value(i.runs), max(d."over"),
+                   sum(CASE WHEN d."over" < {last - 1} THEN d.runs_total ELSE 0 END), any_value(i.target_runs)
             FROM {_tbl(self.p, 'deliveries')} d JOIN {_tbl(self.p, 'innings')} i
               ON i.match_id = d.match_id AND i.innings_no = d.innings_no AND NOT i.is_super_over
             WHERE {where} AND NOT d.is_super_over AND d.innings_no <= 2
             GROUP BY d.match_id, d.innings_no, i.team""").fetchall()
-        rows = [r for r in rows if r[5] is not None and r[5] >= pp - 1]       # the innings lasted the powerplay
-        fast = self._fast_pp(fmt, gender)
-        return [(m, t, {"ppcollapse": w >= 3, "flyer": w == 0 and runs >= fast, "fivedown": e >= 5})
-                for m, t, runs, w, e, _ in rows]
+        return [r for r in rows if r[12] is not None and r[12] >= pp - 1]       # the innings lasted the powerplay
 
-    def _fast_pp(self, fmt: str, gender: str) -> float:
-        return self._base.get(("fast", fmt, gender), 10 ** 9)
+    def events(self, fmt: str, gender: str, row: tuple) -> dict[str, bool]:
+        """Which match scripts one innings matches (only the scripts about its innings: batting first or chasing)."""
+        th = self._base.get(("th", fmt, gender))
+        if not th:
+            return {}
+        last = PHASES.get(fmt, PHASES["T20"])[2]
+        _, _, inn, ppr, ppw, w35, r60, w60, w65, w75, w50, total, top, before_last, target = row
+        out = {"flyer": ppw == 0 and ppr >= th["fast"], "ppcollapse": ppw >= 3, "fivedown": w35 >= 5}
+        if inn == 1:
+            out |= {"squeeze": w60 <= 3 and r60 <= th["slow"] and top >= round(last * 0.6) - 1, "launch": w75 <= 2 and top >= round(last * 0.75) - 1,
+                    "rescue": w65 >= 7, "bigtarget": total is not None and total >= th["big"],
+                    "lowtotal": total is not None and total <= th["low"]}
+        else:
+            need = (target or 0) - before_last
+            out |= {"trouble": w50 >= 5, "lastover": bool(target) and top >= last - 1 and 1 <= need <= (10 if last >= 40 else 12)}
+        return out
 
     def base_rates(self, fmt: str, gender: str, today: date) -> dict[str, float]:
+        """Each script's rate in the format over the last 2 years (and the thresholds for fast, slow, big, small)."""
         key = (fmt, gender)
         if key not in self._base:
-            since = today - timedelta(days=730)
-            pp = PHASES.get(fmt, PHASES["T20"])[0]
-            runs = [r[0] for r in self.con.execute(f"""
-                SELECT sum(runs_total) FROM {_tbl(self.p, 'deliveries')}
-                WHERE format = '{fmt}' AND gender = '{gender}' AND match_date >= DATE '{since}' AND NOT is_super_over
-                  AND innings_no <= 2 AND "over" < {pp} GROUP BY match_id, innings_no""").fetchall()]
-            self._base[("fast", fmt, gender)] = float(np.percentile(runs, 75)) if len(runs) >= 30 else 10 ** 9
-            ev = self.innings_events(fmt, since=since, until=today, gender=gender)
-            self._base[key] = ({e: float(np.mean([x[2][e] for x in ev])) for e in SCRIPTS} if len(ev) >= 100 else {})
+            rows = self.innings_stats(fmt, since=today - timedelta(days=730), until=today, gender=gender)
+            self._base[key] = {}
+            first = [r for r in rows if r[2] == 1 and r[11] is not None]
+            held = [r[6] for r in first if r[7] <= 3]
+            if len(rows) >= 100 and len(first) >= 50 and len(held) >= 30:
+                self._base[("th", fmt, gender)] = {"fast": float(np.percentile([r[3] for r in rows], 75)),
+                                                   "slow": float(np.percentile(held, 25)),
+                                                   "big": float(np.percentile([r[11] for r in first], 80)),
+                                                   "low": float(np.percentile([r[11] for r in first], 20))}
+                evs = [self.events(fmt, gender, r) for r in rows]
+                self._base[key] = {e: float(np.mean([x[e] for x in evs if e in x])) for e in SCRIPTS}
         return self._base[key]
 
 
@@ -431,9 +469,11 @@ def suggest(sd: SuggestData, doc: dict, pack: dict | None, today: date | None = 
 
     # ground: pitch, dew, toss
     pitch = weather = None
+    gm_ids: list[str] = []
     if vid:
         gm = sd.ground(vid, fmt, gender, day - timedelta(days=round(365.25 * YEARS)), day)
         basis["ground_matches"] = len(gm)
+        gm_ids = [x["match"] for x in gm[:RECENT_MATCHES + USUAL]]
         if gm:
             pitch = pitch_pick(gm[:RECENT_MATCHES], gm[RECENT_MATCHES:])
             chases = [x["chase"] for x in gm if x["chase"]]
@@ -472,13 +512,24 @@ def suggest(sd: SuggestData, doc: dict, pack: dict | None, today: date | None = 
             items.append(bw)
         same = sd.side_matches(order, (fmt,), day, LAST + USUAL)
         if same and base:
-            ev = {(mm, t): e for mm, t, e in sd.innings_events(fmt, [mid for mid, _ in same])}
-            hist = [ev[x] for x in same if x in ev]           # newest first
-            sides.append((team, {e: ([h[e] for h in hist[:LAST]], [h[e] for h in hist[LAST:]]) for e in SCRIPTS}))
+            rows = {(r[0], r[1]): r for r in sd.innings_stats(fmt, [mid for mid, _ in same])}
+            hist = [sd.events(fmt, gender, rows[x]) for x in same if x in rows]          # newest first
+            sides.append((team, _split(hist, LAST)))
+    if gm_ids and base:                                       # the ground's recent matches: either side
+        rows = sd.innings_stats(fmt, gm_ids)
+        order_of = {mid: i for i, mid in enumerate(gm_ids)}
+        hist = [sd.events(fmt, gender, r) for r in sorted(rows, key=lambda r: (order_of[r[0]], r[2]))]
+        recent = sum(1 for r in rows if order_of[r[0]] < RECENT_MATCHES)
+        sides.append(("", _split(hist, recent)))
     s = script_pick(sides, base)
     if s:
         items.append(s)
     return {"items": items, "basis": basis, "as_of": str(day)}
+
+
+def _split(hist: list[dict[str, bool]], k: int) -> dict[str, tuple[list[bool], list[bool]]]:
+    """event → (its first k innings, the rest), counting only the innings each script is about."""
+    return {e: ([h[e] for h in hist[:k] if e in h], [h[e] for h in hist[k:] if e in h]) for e in SCRIPTS}
 
 
 def _lead_bowlers(doc: dict) -> dict[int, str]:

@@ -96,10 +96,12 @@ def test_scripts_against_the_sides_own_usual_rate():
     calm = [False] * 20
     s = S.script_pick([("A", {"fivedown": ([True, True, True, False, False], calm)})], base)
     assert s["id"] == "fivedown" and "3 of their last 5" in s["why"]
-    usual = [True, False, False, False, False, False, False] * 3                          # their own rate: 1 in 7
+    usual = [True, False, False, False] * 5                                               # their own rate: 1 in 4
     assert S.script_pick([("A", {"ppcollapse": ([True] * 3 + [False] * 2, usual)})], base) is None  # 3 of 5: chance
     assert S.script_pick([("A", {"fivedown": ([True] * 3 + [False] * 2, [True, False] * 10)})], base) is None  # their usual
     assert S.script_pick([("A", {"flyer": ([True] * 4, [])})], {}) is None
+    g = S.script_pick([("", {"lastover": ([True] * 4 + [False] * 4, [False] * 20)})], {"lastover": 0.1})
+    assert g["id"] == "lastover" and g["why"].startswith("In 4 of the last 8 matches at this ground, chasing sides took the chase into the final over")
 
 
 @pytest.fixture(scope="module")
@@ -133,7 +135,7 @@ def test_suggest_end_to_end_on_the_synthetic_world(world):
     assert sd.side_matches([p.pid for p in xis[0]], ("T20",), date(2025, 1, 10), 5)
     assert sd.batter(xis[0][0].pid, "T20", date(2025, 1, 10))[1] == 5
     base = sd.base_rates("T20", "male", date(2025, 1, 10))
-    assert set(base) == set(S.SCRIPTS) and 0 < base["ppcollapse"] < 0.6
+    assert set(base) == set(S.SCRIPTS) and 0 < base["ppcollapse"] < 0.6 and 0.1 < base["bigtarget"] < 0.3
     out = S.suggest(sd, doc, pack, today=date(2025, 1, 10))
     assert out["basis"]["ground_matches"] > 5 and out["as_of"] == "2025-01-10"
     groups = {"Pitch", "Weather", "Toss", "Batting", "Bowling", "Match scripts"}
