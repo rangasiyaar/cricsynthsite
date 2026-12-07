@@ -1,0 +1,242 @@
+{
+ "id": "pbt-v-hrw-t20-nairobi-2026-12-07",
+ "innings": [
+  {
+   "team": "Haryana Warriors",
+   "runs": 80,
+   "wickets": 3,
+   "overs": "7",
+   "batting": [
+    {
+     "name": "Asad Pathan",
+     "dismissal": "c & b I Udana",
+     "runs": 16,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Peter Trego",
+     "dismissal": "c M Bhanuka b N Doshi",
+     "runs": 14,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Brad Evans",
+     "dismissal": "not out",
+     "runs": 31,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 4
+    },
+    {
+     "name": "Pawan Negi",
+     "dismissal": "runout (N Doshi)",
+     "runs": 9,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Abu Nechim",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shadab Jakati",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Isuru Udana",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Neel Doshi",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ankit Rajpoot",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Peter Trego",
+     "score": 35,
+     "over": "3.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Asad Pathan",
+     "score": 47,
+     "over": "4.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Pawan Negi",
+     "score": 80,
+     "over": "6.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 9,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 62
+  },
+  {
+   "team": "Punjab Titans",
+   "runs": 75,
+   "wickets": 3,
+   "overs": "7",
+   "batting": [
+    {
+     "name": "Tillakaratne Dilshan",
+     "dismissal": "b EMDY Munaweera",
+     "runs": 12,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Sarel Erwee",
+     "dismissal": "c (sub Shakeeb Ahmed) b W Parnell",
+     "runs": 37,
+     "balls": 17,
+     "fours": 1,
+     "sixes": 5
+    },
+    {
+     "name": "Tavleen Singh",
+     "dismissal": "c PD Trego b W Parnell",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Minod Bhanuka",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Shadab Jakati",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Brad Evans",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Dilshan Munaweera",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Pawan Negi",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Wayne Parnell",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Pawan Suyal",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Tillakaratne Dilshan",
+     "score": 16,
+     "over": "1.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sarel Erwee",
+     "score": 52,
+     "over": "4.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tavleen Singh",
+     "score": 57,
+     "over": "4.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 1,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
