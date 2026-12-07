@@ -91,6 +91,9 @@ export function useLab(doc: MatchDoc) {
   const [savedList, setSavedList] = useState<Saved[]>([]);
   const [why, setWhy] = useState<{ label: string; d: number }[] | null>(null);
   const [suggest, setSuggest] = useState<LabSuggestions | null>(null);   // from recent real matches (venue file)
+  const [fresh, setFresh] = useState(false);          // nothing saved on this device and no shared link: suggestions go on
+  const [auto, setAuto] = useState<string[] | null>(null);    // the suggested presets switched on when the Lab opened
+  const autoDone = useRef(false);
 
   useEffect(() => {
     setSuggest(null);
@@ -133,6 +136,7 @@ export function useLab(doc: MatchDoc) {
     const shared = typeof window !== "undefined" ? new URLSearchParams(window.location.hash.slice(1)).get("s") : null;
     const fromLink = shared ? decodeLevers(shared, pack) : null;
     const saved = fromLink ?? loadLevers(doc.match.id, pack);
+    setFresh(!saved);
     if (saved) setLevers(saved);
     if (fromLink) track("lab_shared_open", { match_id: doc.match.id });
     setSavedList(loadSaved(doc.match.id));
@@ -183,13 +187,26 @@ export function useLab(doc: MatchDoc) {
   const ready = !!(pack && base && cur && labDoc);
   const presets = useMemo(() => (pack ? buildPresets(pack, base) : []), [pack, base]);
   const suggested = useMemo(() => (suggest ? suggestionsFor(presets, suggest) : null), [presets, suggest]);
+  // the suggested presets start switched on (all but the toss, which stays open), once, for a fresh Lab; untouched
+  // levers only, so nothing the user already set is overwritten. Reset goes back to the published forecast.
+  useEffect(() => {
+    if (autoDone.current || !restored || !fresh || !base || !suggested || changed(levers)) return;
+    autoDone.current = true;
+    const list = presets.filter((p) => suggested.has(p.id) && !suggested.get(p.id)!.toss);
+    if (!list.length) return;
+    let l = levers, on: Preset[] = [];
+    for (const p of list) ({ levers: l, on } = togglePreset(l, on, p));
+    setLevers(l);
+    setAuto(on.map((p) => p.id));
+    track("lab_suggest_auto", { n: on.length });
+  }, [restored, fresh, base, suggested, presets, levers]);
   const save = (name: string) => {
     const list = [{ name, levers }, ...savedList.filter((x) => x.name !== name)].slice(0, 12);
     setSavedList(list); storeSaved(doc.match.id, list);
   };
   const unsave = (name: string) => { const list = savedList.filter((x) => x.name !== name); setSavedList(list); storeSaved(doc.match.id, list); };
   return { err, ready, pack, base, cur, labDoc, busy, levers, set, setLevers, reset: () => setLevers(DEFAULT), changed: changed(levers), rare: rare && levers.useSituation,
-           changes: countChanges(levers), teams: pack ? pack.teams.map((t) => t.name) : [], presets, suggested, why,
+           changes: countChanges(levers), teams: pack ? pack.teams.map((t) => t.name) : [], presets, suggested, auto, why,
            saved: savedList, save, unsave, matchId: doc.match.id };
 }
 export type Lab = ReturnType<typeof useLab>;
@@ -271,6 +288,7 @@ export function LabPresets({ lab }: { lab: Lab }) {
   const [group, setGroup] = useState<PresetGroup>("Pitch");
   const [chosen, setChosen] = useState<string[]>(() => lab.presets.filter((p) => lab.changed && presetOn(lab.levers, p)).map((p) => p.id));
   useEffect(() => { if (!lab.changed) setChosen([]); }, [lab.changed]);      // reset or a cleared scenario
+  useEffect(() => { if (lab.auto) setChosen(lab.auto); }, [lab.auto]);       // suggestions switched on as the Lab opened
   const byId = (id: string) => lab.presets.find((p) => p.id === id);
   const toggle = (p: Preset) => {
     const was = chosen.map(byId).filter((q): q is Preset => !!q);
@@ -304,8 +322,8 @@ export function LabPresets({ lab }: { lab: Lab }) {
             matches at this ground. Not from our simulations. <Link href="/lab/suggestions/">How suggestions work</Link>
           </p>
           {toApply.length > 0 && (
-            <button type="button" className="btn ghost lab-suggest-all" disabled={allOn} onClick={applyAll}>
-              {allOn ? "Suggestions applied" : `Apply all suggestions (${toApply.length})`}</button>
+            allOn ? <p className="small muted" style={{ margin: 0 }}>Suggestions are switched on. Switch any off below, or use Reset to go back to the published forecast.</p>
+              : <button type="button" className="btn ghost lab-suggest-all" onClick={applyAll}>Apply all suggestions ({toApply.length})</button>
           )}
         </div>
       )}

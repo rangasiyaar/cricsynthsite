@@ -53,8 +53,9 @@ export default function Suggestions() {
         </div>
         <h2 style={{ fontSize: 20, margin: "12px 0 0", color: "var(--cs-ink)" }}>Using them</h2>
         <p style={{ margin: 0 }}>
-          <b>Apply all suggestions</b> switches on every suggested preset except the toss. You can still switch any preset on or off
-          afterwards, and combine them with your own settings. Short and long boundaries aren&apos;t suggested: a ground&apos;s size
+          When you open a match in the Lab, the suggested presets (all but the toss) start switched on, so the first result you see
+          already includes them. Switch any off to leave it out, or use <b>Reset</b> to go back to the published forecast. A
+          scenario you saved or opened from a shared link is kept as it is. Short and long boundaries aren&apos;t suggested: a ground&apos;s size
           doesn&apos;t change, and the forecast already allows for it.
         </p>
         <p style={{ margin: 0 }}><Link href="/lab/">Open MatchSynth Lab</Link></p>
