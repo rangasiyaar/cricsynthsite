@@ -2,6 +2,7 @@
 // The Android app's own interface (screens under /m/): the website's colours, type and team colours, laid out as a
 // phone app — a top bar with a real back action, large titles, grouped menus that open one screen per section.
 // Section content (charts, tables) comes from the match centre and Lab components.
+import { badgeScale } from "@/lib/format";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
 import { useCallback, useEffect, useRef, useState } from "react";
@@ -398,7 +399,7 @@ export const initials = (name: string) =>
 export const TEAM = ["var(--team-a)", "var(--team-b)"];
 
 export function Badge({ short, k, size = 36 }: { short: string; k: number; size?: number }) {
-  return <span className="a-badge" style={{ background: TEAM[k], width: size, height: size, fontSize: Math.round(size * 0.34) }}>{short}</span>;
+  return <span className="a-badge" style={{ background: TEAM[k], width: size, height: size, fontSize: Math.round(size * 0.34 * badgeScale(short)) }}>{short}</span>;
 }
 
 /** Two-colour pill: each side's share of the win chances. */

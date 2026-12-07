@@ -18,3 +18,9 @@ export function signed(d: number, digits = 0, unit = "") {
   const v = Number(d.toFixed(digits));
   return `${v > 0 ? "+" : ""}${v.toFixed(digits)}${unit}`;
 }
+
+/** How much to shrink a team code so it fits a round badge on one line: 3 letters at full size, "IND-A-W" at about half. */
+export const badgeScale = (code: string): number => {
+  const n = (code || "").length;
+  return n <= 3 ? 1 : n === 4 ? 0.82 : n === 5 ? 0.7 : n <= 7 ? 0.56 : 0.48;
+};

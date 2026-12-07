@@ -1,5 +1,6 @@
 // The broadcast-style scoreboard used on the home page and at the top of the match centre: team | context | team,
 // then the win bar.
+import { badgeScale } from "@/lib/format";
 import type { ReactNode } from "react";
 import { Pct, WinBar } from "@/components/charts";
 import { FORMAT } from "@/lib/format";
@@ -22,7 +23,8 @@ export default function Scoreboard({ doc, mid, foot, slim = false }: { doc: Matc
   const when = kickoff(match.date, match.start_time);
   const team = (k: 0 | 1) => (
     <div className={`sb-team${k ? " right" : ""}`}>
-      <span className="sb-badge" style={{ background: k ? "var(--team-b)" : "var(--team-a)" }}>{short[k]}</span>
+      <span className="sb-badge" style={{ background: k ? "var(--team-b)" : "var(--team-a)" }}>
+        <span className="sb-code" style={{ fontSize: `${badgeScale(short[k])}em` }}>{short[k]}</span></span>
       <div>
         <div className="sb-name">{k ? b : a}</div>
         <div className="sb-pct" style={{ color: k ? "var(--team-b)" : "var(--team-a)" }}><Pct p={s.result.win[k ? b : a]} /></div>
