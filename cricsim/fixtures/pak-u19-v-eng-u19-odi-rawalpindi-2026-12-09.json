@@ -1,0 +1,111 @@
+{
+  "id": "pak-u19-v-eng-u19-odi-rawalpindi-2026-12-09",
+  "title": "Pakistan Under-19s v England Under-19s",
+  "date": "2026-12-09",
+  "start_time": "09:30",
+  "format": "OD",
+  "gender": "male",
+  "competition": "England Under-19s tour of Pakistan · 3rd Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Rawalpindi Cricket Stadium, Rawalpindi",
+  "venue_search": "rawalpindi cricket stadium",
+  "city": "Rawalpindi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Pakistan Under-19s",
+      "short": "PAK-U19",
+      "players": [
+        "Usman Khan",
+        "Hayam Khan",
+        "Abdul Qadir",
+        "Ahmed Hussain",
+        "Ali Raza",
+        "Hamza Zahoor",
+        "Hasnain Abbas Dar",
+        "Mohammad Sayyam",
+        "Farhan Yousaf",
+        "Niqab Shafiq",
+        "Rizwanullah"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR"
+      ],
+      "captain": "Farhan Yousaf",
+      "squad": [
+        "Usman Khan",
+        "Hayam Khan",
+        "Abdul Qadir",
+        "Ahmed Hussain",
+        "Ali Raza",
+        "Hamza Zahoor",
+        "Hasnain Abbas Dar",
+        "Mohammad Sayyam",
+        "Farhan Yousaf",
+        "Niqab Shafiq",
+        "Rizwanullah"
+      ]
+    },
+    {
+      "name": "England Under-19s",
+      "short": "ENG-U19",
+      "players": [
+        "Isaac Mohammed",
+        "Leo Selvey-Clinton",
+        "Bertie Michael",
+        "Ralphie Albert",
+        "Joe Moores",
+        "Jack Nelson",
+        "Farhan Ahmed",
+        "Subhaan Ali",
+        "Robbie Bowman",
+        "Jeet Varaich",
+        "Marley Simpson"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "WK",
+        "BAT",
+        "BAT"
+      ],
+      "squad": [
+        "Isaac Mohammed",
+        "Leo Selvey-Clinton",
+        "Bertie Michael",
+        "Ralphie Albert",
+        "Joe Moores",
+        "Jack Nelson",
+        "Farhan Ahmed",
+        "Subhaan Ali",
+        "Robbie Bowman",
+        "Jeet Varaich",
+        "Marley Simpson"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42173,
+    "url": "https://khelnow.com/live-cricket-score/pakistan-under-19s-vs-england-under-19s-england-under-19s-tour-of-pakistan-9th-december-2026-42173",
+    "auto": true,
+    "xis": false
+  }
+}
