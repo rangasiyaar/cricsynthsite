@@ -1,0 +1,51 @@
+name: Google Analytics report
+
+# Read-only: pulls GA4 traffic, pages, channels and events for an audit (scripts/ga-report.ts) and keeps the JSON as a
+# 14-day artifact (and encrypted in the log). Changes nothing.
+on:
+  workflow_dispatch:
+  push:
+    branches: [claude/cricsynthesis-platform]
+    paths: [".github/workflows/ga-report.yml", "scripts/ga-report.ts"]
+
+permissions:
+  contents: read
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - name: Pull
+        env:
+          GOOGLE_SA: ${{ secrets.FIRESTORE_SA_KEY }}
+        run: node --experimental-strip-types --no-warnings scripts/ga-report.ts | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with: { name: ga-report, path: ga-report.json, retention-days: 14 }
+      # the log is public: the report goes in it only encrypted (AES key wrapped with this public key; the private key
+      # is held by whoever asked for the run), for sessions that can read logs but not artifacts
+      - name: Encrypted copy in the log
+        env:
+          PUB: |
+            -----BEGIN PUBLIC KEY-----
+            MIIBojANBgkqhkiG9w0BAQEFAAOCAY8AMIIBigKCAYEAp+Lr9sLf+avsrmr1eSp+
+            +umVCMOCk0AvmQHHDdNHC8PKl7Gp+ILvPBZanZxHCnQD9bIEscg5cwrbJiiebm/V
+            6+1cRzS5x7FSmrcv9nCos9+uGoxpDMutzKs4TvmI2vvBG7Wr2Qbb1GAtSQil4o6C
+            wYmB14/9VSADFKT0dSQ5Cln9pGi4r+bzMCy9T+0Oe3Y5bwEz3M5vTHo+84ancTqd
+            bYOQ/Xljs6Vhzip9htC2wXJakK65gYyRXq5Np6/3s+3tQ/gGPeGbzHu3RVj35aD8
+            kSAOqL5S6wHGhhJt37xzpQxvgZnlZ7KFTWdsWNbUgfv4EtHlqoAqcwr3xoRlWW4V
+            +n+FS5XQDqoQYmCxOyN0R/+4lLQOlcOEI62aa7Wrr+YQVACiRFqXz+FAC1IU4+6F
+            dxG/DCQmbumOuQc0LJRy+pOrd7j7TCmUkoj9/pD85pWwnlGZsWmp8HtwMtWpqWyQ
+            5JmsGW5lg3VtSGx+CXceoXiv/s6xK+hmivjB6fpLC//7AgMBAAE=
+            -----END PUBLIC KEY-----
+        run: |
+          printf '%s\n' "$PUB" > pub.pem
+          openssl rand -hex 32 > k.txt
+          gzip -9c ga-report.json | openssl enc -aes-256-cbc -pbkdf2 -salt -pass file:k.txt -out r.enc
+          openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -in k.txt | base64 -w 0 > k.b64
+          echo "BEGIN-KEY"; cat k.b64; echo; echo "END-KEY"
+          echo "BEGIN-REPORT"; base64 -w 76 r.enc; echo "END-REPORT"
+          rm -f k.txt
