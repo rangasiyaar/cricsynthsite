@@ -60,6 +60,11 @@ html body .legend i { border-radius: 3px; }
   .sb-team, .sb-team.right { flex-direction: column; align-items: flex-start; text-align: left; gap: 10px; }
   .sb-team.right { align-items: flex-end; text-align: right; }
   .sb-badge { width: 48px; height: 48px; font-size: 17px; }
+  /* both columns as tall as the taller one: badges on one line at the top, percentages on one line at the bottom,
+     however the team names wrap */
+  .sb-main { align-items: stretch; }
+  .sb-team > div { display: flex; flex-direction: column; flex: 1; }
+  .sb-team .sb-pct { margin-top: auto; padding-top: 4px; }
   .sb-bar { padding: 0 20px 20px; }
 }
 
