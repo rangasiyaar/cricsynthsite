@@ -58,6 +58,4 @@ try {
 } catch (e) { errors.push(`metadata: ${String((e as Error).message).slice(0, 200)}`); }
 out.errors = errors;
 writeFileSync("ga-report.json", JSON.stringify(out, null, 1));
-const t = out.totals?.[0]?.mets, b = out.totalsBefore?.[0]?.mets;
-console.log(`GA4 ${P}: last 28 days users ${t?.[0] ?? "?"}, sessions ${t?.[2] ?? "?"}, views ${t?.[6] ?? "?"}, key events ${t?.[8] ?? "?"}; 28 days before users ${b?.[0] ?? "?"}, sessions ${b?.[2] ?? "?"}`);
-if (errors.length) console.log(`Errors (${errors.length}):\n- ${errors.join("\n- ")}`);
+console.log(`Report written; ${errors.length} part(s) failed`);   // figures stay out of the public log (they go in encrypted)

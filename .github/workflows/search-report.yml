@@ -1,7 +1,7 @@
 name: Search Console report
 
 # Read-only: pulls Search Console performance, sitemaps and an index check of sample pages for an SEO audit
-# (scripts/search-report.ts) and keeps the JSON as a 14-day artifact (and encrypted in the log). Changes nothing.
+# (scripts/search-report.ts) and prints it to the log only encrypted (the repository is public, so no plain copy is kept). Changes nothing.
 on:
   workflow_dispatch:
   push:
@@ -22,11 +22,9 @@ jobs:
       - name: Pull
         env:
           GOOGLE_SA: ${{ secrets.FIRESTORE_SA_KEY }}
-        run: node --experimental-strip-types --no-warnings scripts/search-report.ts | tee -a "$GITHUB_STEP_SUMMARY"
-      - uses: actions/upload-artifact@v4
-        with: { name: search-report, path: search-report.json, retention-days: 14 }
+        run: node --experimental-strip-types --no-warnings scripts/search-report.ts
       # the log is public: the report goes in it only encrypted (AES key wrapped with this public key; the private key
-      # is held by whoever asked for the run), for sessions that can read logs but not artifacts
+      # is held by whoever asked for the run)
       - name: Encrypted copy in the log
         env:
           PUB: |
@@ -48,4 +46,4 @@ jobs:
           openssl pkeyutl -encrypt -pubin -inkey pub.pem -pkeyopt rsa_padding_mode:oaep -in k.txt | base64 -w 0 > k.b64
           echo "BEGIN-KEY"; cat k.b64; echo; echo "END-KEY"
           echo "BEGIN-REPORT"; base64 -w 76 r.enc; echo "END-REPORT"
-          rm -f k.txt
+          rm -f k.txt r.enc k.b64 pub.pem search-report.json

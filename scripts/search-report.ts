@@ -60,8 +60,4 @@ for (const u of [...urls].slice(0, 80)) {
 }
 out.errors = errors;
 writeFileSync("search-report.json", JSON.stringify(out, null, 1));
-const sum = (rows: any[]) => rows.reduce((a, r) => ({ c: a.c + r.clicks, i: a.i + r.impressions }), { c: 0, i: 0 });
-const a = sum(out.queries), b = sum(out.queriesBefore);
-console.log(`Site ${SITE}: last 90 days ${a.c} clicks / ${a.i} impressions (top queries); 90 days before ${b.c} / ${b.i}`);
-console.log(`Days of data: ${out.daily.length}; pages ${out.pages.length}; queries ${out.queries.length}; sitemap URLs ${locs.length}; inspected ${out.inspect.length}`);
-if (errors.length) console.log(`Errors:\n- ${errors.join("\n- ")}`);
+console.log(`Report written; ${errors.length} part(s) failed`);   // figures stay out of the public log (they go in encrypted)
