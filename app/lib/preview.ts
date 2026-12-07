@@ -241,7 +241,8 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
     start: m.date ? (m.start_time ? `${m.date}T${m.start_time}:00+05:30` : m.date) : undefined,
     // codes first ("BAR vs DEL", how people search), then the full names; this page owns "prediction" and "who will win"
     title: `${codes} Prediction, Who Will Win: ${fullNames ? `${fullNames} ` : ""}Win Chances, Pitch Report & ${m.xis ? "Playing" : "Probable"} XIs${day ? `, ${day}` : ""}`,
-    h1: fullNames ? `${codes} prediction: ${fullNames} win chances and pitch report` : `${codes} prediction: win chances and pitch report`,
+    // the headline reads like an editor wrote it (the codes are for the search title); the match number tells a series apart
+    h1: `${A} vs ${B}${no ? `, ${no}` : ""} prediction: who will win, and how the pitch will play`,
     description: `${codes}${fullNames ? ` (${fullNames})` : ""}${no ? ` ${no}` : ""} prediction: ${fav} win ${pc(pFav)} of our simulations. Pitch report${groundShort ? ` for ${groundShort}` : ""}, ${xisWord} playing XIs, key players, score prediction and toss.`,
     standfirst, keypoints, sections, faq,
     siblings: [...(doc.fantasy ? [{ href: fantasyPath(id), label: `${codes} fantasy prediction` }] : []), { href: matchPath(id), label: `${codes} match centre` }],
@@ -479,7 +480,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
     start: m.date ? (m.start_time ? `${m.date}T${m.start_time}:00+05:30` : m.date) : undefined,
     // this page owns "fantasy team" and the captain picks
     title: `${codes} Fantasy Prediction: ${fullNames ? `${fullNames} ` : ""}Projected Points & Captaincy Options${day ? `, ${day}` : ""}`,
-    h1: fullNames ? `${codes} fantasy prediction: ${fullNames} projected points` : `${codes} fantasy prediction: projected points`,
+    h1: `${A} vs ${B}${no ? `, ${no}` : ""} fantasy prediction: projected points and the captaincy call`,
     description: played ? `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy team from our match simulations: ${cap.name} captain, ${vc.name} vice-captain, safe picks, differentials and ${f.teams.length} teams for multiple entries.`
       : `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy prediction from our match simulations: projected points for every player, captaincy options, safe picks, differentials and ${f.teams.length} teams for multiple entries.`,
     standfirst: `Our fantasy team for ${A} vs ${B}${no ? `, ${no}` : ""}${groundShort ? ` at ${groundShort}` : ""}${when ? ` on ${when}` : ""}: captain, vice-captain, safe picks, differentials and punts, from our match simulations with the ${xisWord} XIs.`,
