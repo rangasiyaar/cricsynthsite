@@ -75,10 +75,9 @@ jobs:
         if: always()
         with:
           name: engine
+          # the backtest report only: the repository is public, so the trained model, the published data (with the
+          # private analytics kit) and the built site never go in an artifact
           path: |
             data/backtest/
-            data/models/latest/
-            data/publish/
-            app/out/
           if-no-files-found: ignore
           retention-days: 14
