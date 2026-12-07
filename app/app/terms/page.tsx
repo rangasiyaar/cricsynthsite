@@ -6,7 +6,7 @@ export const metadata: Metadata = seo("/terms/", "Terms of service | CricSynthes
 
 export default function Terms() {
   return (
-    <Legal title="Terms of Service" subtitle="Effective 17 November 2026">
+    <Legal title="Terms of Service" subtitle="Effective 8 December 2026">
       <h2>1. Acceptance</h2>
       <p>These terms apply when you use the CricSynthesis website, the CricSynthesis app, an account, the API or the CricSynthesis
         tools for AI assistants (together, "the service"). CricSynthesis is currently operated by an individual based in India;
@@ -18,7 +18,8 @@ export default function Terms() {
         the Android app&apos;s signed-in features. When you first sign in we ask for your date of birth to confirm this; if you
         are under 18 we won&apos;t open an account and we delete the sign-in straight away. By signing in you confirm that the
         date of birth you give is true. We may close an account, and revoke its API keys, if we learn its holder is under 18.
-        Public match pages can be read without an account.</p>
+        Match pages and the open parts of previews and fantasy articles can be read without an account; the rest of a preview
+        or fantasy article needs a free sign-in until the match is played.</p>
 
       <h2>3. What we provide</h2>
       <p>CricSynthesis provides probabilities, projections, analytics, match previews, fantasy team suggestions and graphics
@@ -41,8 +42,8 @@ export default function Terms() {
 
       <h3 id="pro">CricSynthesis Pro</h3>
       <ul>
-        <li><b>What it is.</b> A subscription that opens every match-centre tab for every match we cover, and MatchSynth Lab, on the
-          website and in the app. Each match&apos;s Overview stays free.</li>
+        <li><b>What it is.</b> A subscription that opens every match-centre tab for every match we cover, MatchSynth Lab, and the
+          fantasy team card in fantasy previews before the match, on the website and in the app. Each match&apos;s Overview stays free.</li>
         <li><b>Price.</b> ₹349 a month or ₹3,769 a year, in Indian rupees. The price shown at checkout is the price you pay.</li>
         <li><b>Free day.</b> New accounts can try Pro free for one day, once per account. You add a payment method to start; to set
           up autopay, our payment partner takes ₹5 to check it and refunds it straight away. The first charge is taken when the free day ends
