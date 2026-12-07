@@ -1,10 +1,12 @@
 "use client";
-// Account dashboard sections: overview, usage, API keys, subscription (plan, upgrades, billing), profile (app/account).
+// Account dashboard sections: overview, usage, API keys, subscription (plan, upgrades, billing), security (sign-ins and
+// connected apps, components/SecuritySection.tsx), profile (app/account).
 import { signOut, type User } from "firebase/auth";
 import Link from "next/link";
 import { useCallback, useEffect, useState } from "react";
 import { ChartFrame, type Column } from "@/components/charts";
 import { proLine } from "@/components/ProOffer";
+import SecuritySection from "@/components/SecuritySection";
 import { track } from "@/lib/analytics";
 import { canPause, cancelPro, hasPaidPro, needsAttention, pausePro, resumePro, useProBilling } from "@/lib/billing";
 import { auth, usePlan } from "@/lib/firebase";
@@ -16,7 +18,7 @@ import {
   type ApiKey, type Notify, type Upgrade, type UpgradeRequest, type UsageDay,
 } from "@/lib/keys";
 
-const SECTIONS = ["Overview", "Usage", "API keys", "Subscription", "Profile"] as const;
+const SECTIONS = ["Overview", "Usage", "API keys", "Subscription", "Security", "Profile"] as const;
 export type Section = (typeof SECTIONS)[number];
 const ico = (d: string) => (
   <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" strokeLinejoin="round"><path d={d} /></svg>
@@ -26,9 +28,10 @@ const ICONS: Record<string, React.ReactNode> = {
   Usage: ico("M4 20V10M10 20V4M16 20v-7M22 20H2"),
   Subscription: ico("M3 7h18v10H3zM3 11h18M7 15h3"),
   "API keys": ico("M14 7a4 4 0 1 1-3.9 5H3v3h3v2h3v-2h1.1A4 4 0 0 1 14 7zm1.5 2.5h.01"),
+  Security: ico("M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6zM9 12l2 2 4-4"),
   Profile: ico("M12 12a4 4 0 1 0 0-8 4 4 0 0 0 0 8zM4 20a8 8 0 0 1 16 0"),
 };
-const SHORT: Record<string, string> = { Overview: "Overview", Usage: "Usage", Subscription: "Plan", "API keys": "Keys", Profile: "Profile" };
+const SHORT: Record<string, string> = { Overview: "Overview", Usage: "Usage", Subscription: "Plan", "API keys": "Keys", Security: "Security", Profile: "Profile" };
 const API = process.env.NEXT_PUBLIC_API_URL || "https://api.cricsynthesis.in";
 
 const fmtDate = (d: Date | null) => (d ? d.toLocaleDateString("en-IN", { day: "numeric", month: "short", year: "numeric" }) : "—");
@@ -135,6 +138,7 @@ function DashboardFor({ user, plan, source }: { user: User; plan: string; source
           {section === "Subscription" && <Subscription uid={u.uid} plan={plan} source={source} apiPlan={apiPlan} requests={requests}
                                                        refresh={refreshRequests} setErr={setErr} user={u} />}
           {section === "API keys" && <Keys uid={u.uid} keys={keys} usage={usage} refresh={refresh} setErr={setErr} />}
+          {section === "Security" && <SecuritySection user={u} setErr={setErr} />}
           {section === "Profile" && <ProfileSection user={u} setErr={setErr} />}
         </div>
       </div>

@@ -625,3 +625,10 @@ html body .lab-main .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .mc-row-go { color: var(--cs-ink-3); font-size: 22px; line-height: 1; }
 .mc-back { flex-direction: column; align-items: flex-start; gap: 6px; margin: 4px 0 16px; }
 .mc-back h2 { margin: 0; font-size: 28px; }
+
+/* Account → Security (components/SecuritySection.tsx) */
+.dash-grid.sec { display: grid; gap: 16px; }
+.sec-this { margin-left: 8px; font-size: 12px; }
+.sec-host { display: block; }
+.sec-foot { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.sec-foot p { margin: 0; }

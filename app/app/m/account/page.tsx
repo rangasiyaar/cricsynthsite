@@ -17,6 +17,7 @@ function svgPath(d: string) {
 }
 const KEY = svgPath("M15 7a4 4 0 1 1-3.9 4.9L4 19v2h3v-2h2v-2h2l1.1-1.1A4 4 0 0 1 15 7z");
 const MAIL = svgPath("M3 6h18v12H3zM3 7l9 6 9-6");
+const SHIELD = svgPath("M12 3l7 3v5c0 4.5-3 8.3-7 10-4-1.7-7-5.5-7-10V6zM9 12l2 2 4-4");
 const BIN = svgPath("M4 7h16M10 11v6M14 11v6M6 7l1 13h10l1-13M9 7V4h6v3");
 
 function Account() {
@@ -35,6 +36,7 @@ function Account() {
       <MenuGroup label="On the website">
         <MenuRow icon={KEY} title="API keys and usage" href={`${SITE}/account/`} />
         <MenuRow icon={MAIL} title="Email preferences" href={`${SITE}/account/`} />
+        <MenuRow icon={SHIELD} title="Sign-ins and connected apps" href={`${SITE}/account/#security`} />
         <MenuRow icon={BIN} title="Delete your account" href={`${SITE}/contact/`} />
       </MenuGroup>
       <button type="button" className="a-btn soft" onClick={logOut}>Log out</button>

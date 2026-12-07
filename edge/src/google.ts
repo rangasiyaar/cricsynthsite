@@ -115,6 +115,31 @@ export class Firestore {
     return names.length;
   }
 
+  /** The documents of one collection (up to 100), each with its id. */
+  async listDocs(path: string): Promise<(Record<string, unknown> & { _id: string })[]> {
+    const r = await fetch(`${this.root}/${path}?pageSize=100`, { headers: { Authorization: `Bearer ${await accessToken(this.sa)}` } });
+    if (r.status === 404) return [];
+    if (!r.ok) throw new Error(`firestore ${r.status}`);
+    const d: any = await r.json();
+    return (d.documents || []).map((x: any) => ({ _id: String(x.name).split("/").pop()!,
+      ...Object.fromEntries(Object.entries(x.fields || {}).map(([k, v]) => [k, fromValue(v)])) }));
+  }
+
+  async deleteDoc(path: string): Promise<void> {
+    const r = await fetch(`${this.root}/${path}`, { method: "DELETE", headers: { Authorization: `Bearer ${await accessToken(this.sa)}` } });
+    if (!r.ok && r.status !== 404) throw new Error(`firestore ${r.status}`);
+  }
+
+  /** Sign the account out everywhere: Firebase refuses refresh tokens issued before now (each device's sign-in ends
+   *  when its current hour-long token runs out). Needs the Firebase Authentication Admin role. */
+  async revokeSessions(uid: string): Promise<boolean> {
+    const r = await fetch(`https://identitytoolkit.googleapis.com/v1/projects/${this.project}/accounts:update`, {
+      method: "POST", body: JSON.stringify({ localId: uid, validSince: String(Math.floor(Date.now() / 1000)) }),
+      headers: { Authorization: `Bearer ${await accessToken(this.sa, "https://www.googleapis.com/auth/cloud-platform")}`, "Content-Type": "application/json" },
+    });
+    return r.ok;
+  }
+
   /** Delete the Firebase sign-in (needs the Firebase Authentication Admin role; false when it isn't granted). */
   async deleteAuthUser(uid: string): Promise<boolean> {
     const r = await fetch(`https://identitytoolkit.googleapis.com/v1/projects/${this.project}/accounts:delete`, {

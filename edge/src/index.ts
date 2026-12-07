@@ -14,6 +14,7 @@ import * as F from "./forms.ts";
 import { human, NOT_HUMAN, tokenOf } from "./turnstile.ts";
 import { Firestore } from "./google.ts";
 import * as OA from "./oauth.ts";
+import * as SE from "./sessions.ts";
 import { AssetSource, EdgeSource } from "./source.ts";
 
 export { Usage };
@@ -185,6 +186,44 @@ async function accountSeen(req: Request, env: Env): Promise<Response> {
     return json(req, env, await A.seen({ get: (p) => fs.getDoc(p), set: (p, f) => fs.setFields(p, f) }, user.uid, body,
       { ua: req.headers.get("User-Agent"), cf: (req as any).cf ?? null, now: Date.now() }));
   } catch (e) { console.error("seen", (e as Error).message); return json(req, env, { ok: false }); }
+}
+
+/** The signed-in account behind a dashboard request, or a ready error response. */
+async function dashboardUser(req: Request, env: Env): Promise<{ uid: string; fs: Firestore } | Response> {
+  if (!env.GOOGLE_SA) return fail(req, env, 503, "Not available right now");
+  const token = (req.headers.get("Authorization") || "").replace(/^Bearer\s+/i, "");
+  const user = token ? await OA.firebaseUser(env, token).catch(() => null) : null;
+  if (!user) return fail(req, env, 401, "Sign in first");
+  return { uid: user.uid, fs: new Firestore(env.GOOGLE_SA, env.FIRESTORE_PROJECT) };
+}
+
+/** Account → Security: where the account is signed in and which apps are connected (sessions.ts). */
+async function security(req: Request, env: Env): Promise<Response> {
+  const u = await dashboardUser(req, env);
+  if (u instanceof Response) return u;
+  const where = new URL(req.url).searchParams.get("where") === "app" ? "app" : "web";
+  const [activity, conns] = await Promise.all([u.fs.getDoc(`users/${u.uid}/activity/recent`).catch(() => null),
+                                               u.fs.listDocs(`users/${u.uid}/connections`).catch(() => [])]);
+  const me = { ...A.agentOf(req.headers.get("User-Agent"), where), where };
+  return json(req, env, { devices: SE.devicesFrom(activity, me), connections: SE.connectionsFrom(conns) });
+}
+
+async function disconnect(req: Request, env: Env): Promise<Response> {
+  const u = await dashboardUser(req, env);
+  if (u instanceof Response) return u;
+  const body: any = await req.json().catch(() => null);
+  const ids = body?.all === true ? (await u.fs.listDocs(`users/${u.uid}/connections`)).map((d) => d._id)
+    : SE.CONNECTION_ID.test(String(body?.id || "")) ? [String(body.id)] : [];
+  if (!ids.length && body?.all !== true) return fail(req, env, 422, "Which connection?");
+  await Promise.all(ids.map((id) => u.fs.deleteDoc(`users/${u.uid}/connections/${id}`)));
+  return json(req, env, { ok: true, removed: ids.length });
+}
+
+async function revokeSessions(req: Request, env: Env): Promise<Response> {
+  const u = await dashboardUser(req, env);
+  if (u instanceof Response) return u;
+  if (!(await u.fs.revokeSessions(u.uid).catch(() => false))) return fail(req, env, 502, "Couldn't sign out other devices. Try again in a minute.");
+  return json(req, env, { ok: true });
 }
 
 /** The website's contact form (contact.ts): stored for the admin console, acknowledged by email. */
@@ -381,6 +420,9 @@ export default {
     if (path === "/account/key-created" && req.method === "POST") return keyCreated(req, env);
     if (path === "/account/delete" && req.method === "POST") return deleteAccount(req, env);
     if (path === "/account/seen" && req.method === "POST") return accountSeen(req, env);
+    if (path === "/account/security" && req.method === "GET") return security(req, env);
+    if (path === "/account/connections/disconnect" && req.method === "POST") return disconnect(req, env);
+    if (path === "/account/sessions/revoke" && req.method === "POST") return revokeSessions(req, env);
     if (path === "/pro/key" && req.method === "GET") return proKey(req, env, url);
     if (path === "/contact" && req.method === "POST") return contact(req, env);
     if (["/welcome", "/api-access", "/apply", "/account/upgrade-requested"].includes(path) && req.method === "POST") return form(req, env, path);

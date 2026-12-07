@@ -8,6 +8,7 @@ const KEEP: [string, string][] = [
   ["Your account (details, profile, preferences, plan)", "While your account is open; deleted within 30 days of a deletion request"],
   ["Daily usage counts (API and AI-assistant calls)", "Up to 13 months"],
   ["Where and how you sign in", "In detail for 3 days; after that only the latest device, app version and approximate location, while your account is open"],
+  ["Connected apps", "Until you disconnect the app or delete your account"],
   ["Pro plan and subscription records", "While your account is open, and longer only where the law requires a record of payments"],
   ["Payment problems", "12 months"],
   ["Contact form messages", "Up to 24 months"],
@@ -29,7 +30,7 @@ const STORAGE: [string, string, string, string, string][] = [
 
 export default function Privacy() {
   return (
-    <Legal title="Privacy Policy" subtitle="Effective 26 November 2026">
+    <Legal title="Privacy Policy" subtitle="Effective 8 December 2026">
       <h2>1. Who we are</h2>
       <p>CricSynthesis runs a cricket match centre and Android app for fans, and an analytics, simulation and graphics API for
         businesses. CricSynthesis is currently operated by an individual based in India, who is the data fiduciary for the
@@ -64,7 +65,12 @@ export default function Privacy() {
           app we record when, whether it was the website or the app, your device type, operating system, browser or app version,
           and an approximate location (city, region and country) worked out from your network address. We don&apos;t store the
           network address itself. This is part of running and securing your account, so it applies to every signed-in account and
-          isn&apos;t covered by the cookie choice or the app&apos;s analytics switch. Visitors who aren&apos;t signed in are not recorded.</li>
+          isn&apos;t covered by the cookie choice or the app&apos;s analytics switch. Visitors who aren&apos;t signed in are not recorded.
+          You can see this under Account → Security, and sign out on every device from there.</li>
+        <li id="connected-apps"><b>Connected apps.</b> When you connect an AI assistant (such as Claude or ChatGPT) to your account,
+          we keep the name the app gives itself, the web address it returns you to, when you connected it and when it last
+          renewed its access. You can see and disconnect these under Account → Security; a disconnected app stops working with
+          your account straight away.</li>
       </ul>
 
       <h3>Payments</h3>

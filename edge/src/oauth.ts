@@ -1,9 +1,12 @@
 // Sign-in for the remote MCP server: OAuth 2.1 as the MCP authorization spec describes (protected-resource and
 // authorization-server metadata, dynamic client registration, authorization code with PKCE, refresh tokens).
 // Users sign in on the website (cricsynthesis.in/connect, Firebase Auth) and approve the client; this Worker checks
-// the Firebase ID token itself. Everything it hands out (client ids, codes, tokens) is HMAC-signed and self-contained,
-// so nothing is stored. Codes live 5 minutes and are bound to the client's PKCE verifier.
+// the Firebase ID token itself. Everything it hands out (client ids, codes, tokens) is HMAC-signed and self-contained.
+// Codes live 5 minutes and are bound to the client's PKCE verifier. Each approval is also kept as a connection
+// (users/{uid}/connections/{id}: app name, its redirect host, when connected and last used) so the account holder can
+// see and remove it (sessions.ts); the tokens carry its id, and a removed connection's tokens are refused.
 import { Firestore } from "./google.ts";
+import { newConnectionId } from "./sessions.ts";
 
 type Row = Record<string, any>;
 
@@ -176,14 +179,42 @@ export async function complete(env: OAuthEnv, body: Row): Promise<string> {
   if (env.GOOGLE_SA && !(await new Firestore(env.GOOGLE_SA, env.FIRESTORE_PROJECT).isAdult(user.uid).catch(() => false))) {
     throw new OAuthError("access_denied", "Confirm your age on CricSynthesis first: accounts are for people aged 18 and over.", 403);
   }
-  u.searchParams.set("code", await sign(env, { typ: "code", uid: user.uid, cid: r.cid, ru: r.ru, cc: r.cc, aud: r.aud,
+  const g = await connect(env, user.uid, r.cid, r.ru);
+  u.searchParams.set("code", await sign(env, { typ: "code", uid: user.uid, cid: r.cid, ru: r.ru, cc: r.cc, aud: r.aud, g,
                                                exp: now() + CODE_TTL }));
   return u.toString();
 }
 
-async function tokens(env: OAuthEnv, uid: string, cid: string, aud: string): Promise<Row> {
-  return { access_token: await sign(env, { typ: "at", uid, cid, aud, exp: now() + ACCESS_TTL }), token_type: "Bearer",
-           expires_in: ACCESS_TTL, refresh_token: await sign(env, { typ: "rt", uid, cid, aud, exp: now() + REFRESH_TTL }), scope: SCOPE };
+// ── connections (users/{uid}/connections/{g}) ──
+const store = (env: OAuthEnv) => (env.GOOGLE_SA ? new Firestore(env.GOOGLE_SA, env.FIRESTORE_PROJECT) : null);
+const iso = () => new Date().toISOString();
+/** Record an approved app; returns its connection id (undefined when the server has no database, as in tests). */
+async function connect(env: OAuthEnv, uid: string, cid: string, ru: string): Promise<string | undefined> {
+  const fs = store(env);
+  if (!fs) return undefined;
+  const c = await verify(env, cid, "client").catch(() => null);
+  let host: string | null = null;
+  try { host = new URL(ru).host.slice(0, 80); } catch { /* kept null */ }
+  const g = newConnectionId(), at = iso();
+  await fs.setFields(`users/${uid}/connections/${g}`, { client: String(c?.n || "An AI assistant").slice(0, 80), host, created: at, lastUsed: at });
+  return g;
+}
+// a removed connection stops within a minute on every Worker instance (checked on each connector request)
+const seen = new Map<string, { ok: boolean; until: number }>();
+async function connected(env: OAuthEnv, uid: string, g: string): Promise<boolean> {
+  const fs = store(env);
+  if (!fs) return true;
+  const k = `${uid}/${g}`, c = seen.get(k);
+  if (c && c.until > Date.now()) return c.ok;
+  const ok = !!(await fs.getDoc(`users/${uid}/connections/${g}`).catch(() => ({})));   // a read error doesn't cut people off
+  seen.set(k, { ok, until: Date.now() + 60_000 });
+  if (seen.size > 5000) seen.clear();
+  return ok;
+}
+
+async function tokens(env: OAuthEnv, uid: string, cid: string, aud: string, g?: string): Promise<Row> {
+  return { access_token: await sign(env, { typ: "at", uid, cid, aud, g, exp: now() + ACCESS_TTL }), token_type: "Bearer",
+           expires_in: ACCESS_TTL, refresh_token: await sign(env, { typ: "rt", uid, cid, aud, g, exp: now() + REFRESH_TTL }), scope: SCOPE };
 }
 
 /** POST /token: authorization_code (with PKCE) or refresh_token. */
@@ -199,12 +230,19 @@ export async function token(env: OAuthEnv, origin: string, f: URLSearchParams): 
     if (verifier.length < 43 || verifier.length > 128 || (await sha256b64url(verifier)) !== code.cc) {
       throw new OAuthError("invalid_grant", "PKCE check failed");
     }
-    return tokens(env, code.uid, code.cid, code.aud);
+    return tokens(env, code.uid, code.cid, code.aud, code.g);
   }
   if (grant === "refresh_token") {
     const rt = await verify(env, f.get("refresh_token"), "rt");
     if (!rt || rt.aud !== origin || (cid && cid !== rt.cid)) throw new OAuthError("invalid_grant", "The refresh token is invalid or has expired");
-    return tokens(env, rt.uid, rt.cid, rt.aud);
+    let g: string | undefined = rt.g;
+    if (g) {
+      if (!(await connected(env, rt.uid, g))) throw new OAuthError("invalid_grant", "This app was disconnected from your CricSynthesis account. Connect it again.");
+      await store(env)?.setFields(`users/${rt.uid}/connections/${g}`, { lastUsed: iso() }).catch(() => {});
+    } else {
+      g = await connect(env, rt.uid, rt.cid, "").catch(() => undefined);   // connected before connections were kept
+    }
+    return tokens(env, rt.uid, rt.cid, rt.aud, g);
   }
   throw new OAuthError("unsupported_grant_type", "Use authorization_code or refresh_token");
 }
@@ -212,5 +250,6 @@ export async function token(env: OAuthEnv, origin: string, f: URLSearchParams): 
 /** The user behind an access token for this server, or null. */
 export async function accessUser(env: OAuthEnv, origin: string, bearer: string | null): Promise<string | null> {
   const t = await verify(env, bearer, "at");
-  return t && t.aud === origin ? t.uid : null;
+  if (!t || t.aud !== origin) return null;
+  return !t.g || (await connected(env, t.uid, t.g)) ? t.uid : null;
 }
