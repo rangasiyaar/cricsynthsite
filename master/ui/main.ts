@@ -150,8 +150,8 @@ function shell() {
     <nav class="side" aria-label="Console">${LOCKUP()}
       ${NAV.map(([g, items]) => `<div class="nav-g">${g ? `<span>${g}</span>` : ""}${items.map(([k, l]) =>
         `<a href="#/${k}" data-k="${k}" class="nv">${ICON[k] || ""}<span>${l}</span>${k === "requests" ? `<em class="cnt" id="cnt-req" hidden></em>` : ""}</a>`).join("")}</div>`).join("")}
-      <div class="side-foot"><span class="me">${esc(me!.email[0].toUpperCase())}</span><span class="who">${esc(me!.email)}<small>Admin · actions are logged</small></span>
-        <button id="out" type="button">Sign out</button></div></nav>
+      <div class="side-foot"><span class="me">${esc(me!.email[0].toUpperCase())}</span><span class="who" title="${esc(me!.email)}">${esc(me!.email)}<small>Admin, actions are logged</small></span>
+        <button id="out" type="button" title="Sign out" aria-label="Sign out"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h11"/></svg></button></div></nav>
     <main id="main"></main>`;
   $("#out")!.addEventListener("click", async () => { await api("/api/session", { method: "DELETE" }).catch(() => {}); me = null; renderLogin(); });
   $(".menu")!.addEventListener("click", () => document.body.classList.toggle("nav-open"));
@@ -188,8 +188,9 @@ async function snapshot(force = false): Promise<Row> {
 const head = (title: string, s?: Row, extra = "") => {
   const view = location.hash.replace(/^#\/?/, "").split("/")[0];
   const stale = s ? Date.now() - Date.parse(s.built) > 7 * 3600_000 : false;
-  return `<div class="head"><div><div class="crumb">${esc(GROUP_OF[view === "user" ? "users" : view] || "Dashboard")}</div><h1>${esc(title)}</h1></div>
-    ${s ? `<span class="built"><i class="dot${stale ? " stale" : ""}"></i>Data as of ${ago(s.built)}
+  const group = GROUP_OF[view === "user" ? "users" : view] || "Dashboard";
+  return `<div class="head"><div><nav class="crumb" aria-label="Breadcrumb"><span>${esc(group)}</span><span aria-hidden="true">/</span><span>${esc(title)}</span></nav><h1>${esc(title)}</h1></div>
+    ${s ? `<span class="built"><i class="dot${stale ? " stale" : ""}"></i>Updated ${ago(s.built)}
       <button class="btn ghost sm" id="refresh">${ICON.refresh.replace("<svg", '<svg width="14" height="14"')}Refresh</button></span>` : ""}${extra}</div>
   ${s?.errors?.length ? `<div class="warn"><b>Some data is missing:</b><ul>${s.errors.map((e: string) => `<li>${esc(e)}</li>`).join("")}</ul></div>` : ""}`;
 };
@@ -251,12 +252,12 @@ async function overview() {
   const wow: [string, number, number][] = [["Sign-ups", sign7, signPrev], ["Accounts active (daily average)", Math.round(act7), Math.round(actPrev)],
     ["API calls", wk("api", -7, ser.length), wk("api", -14, -7)], ["AI connector calls", wk("mcp", -7, ser.length), wk("mcp", -14, -7)]];
   const stat = (k: string, label: string, v: number, sub: string, href: string, alert = false) =>
-    `<a class="stat${alert && v ? " alert" : ""}" href="${href}"><span class="k-ico">${ICON[k]}</span><span><b>${n(v)}</b><span>${label}${sub ? ` · ${sub}` : ""}</span></span></a>`;
+    `<a class="stat${alert && v ? " alert" : ""}${v ? "" : " zero"}" href="${href}"><b>${n(v)}</b><span>${label}${sub ? `<small>${sub}</small>` : ""}</span></a>`;
   main().innerHTML = head("Overview", s) + `
   <div class="kpis">
     ${kpi({ label: "Users", icon: ICON.users, value: n(t.users), delta: delta(t.users, t.users - sign7), note: `+${n(t.signups.d7)} this week`, spark: spark(ser.map((r, i) => sumKey(ser.slice(0, i + 1), "signups")), S1), href: "#/users" })}
     ${kpi({ label: "Active accounts", icon: ICON.active, value: n(t.active.d7), delta: delta(act7, actPrev), note: "in the last 7 days", spark: spark(ser.map((r) => Number(r.active || 0)), S1) })}
-    ${kpi({ label: "API calls · 7 days", icon: ICON.calls, value: n(calls7), delta: delta(calls7, callsPrev), note: `${n(t.calls.today)} today`, spark: spark(ser.map((r) => Number(r.calls || 0)), S2), href: "#/usage" })}
+    ${kpi({ label: "API calls, 7 days", icon: ICON.calls, value: n(calls7), delta: delta(calls7, callsPrev), note: `${n(t.calls.today)} today`, spark: spark(ser.map((r) => Number(r.calls || 0)), S2), href: "#/usage" })}
     ${kpi({ label: "Paid plans", icon: ICON.paid, value: n(t.plans.paid), note: paidNote || "CricSynthesis Pro and API", href: "#/users" })}
   </div>
   <div class="stats">

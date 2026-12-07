@@ -168,15 +168,15 @@ export function mountCharts(root: HTMLElement) {
 export const wireTips = mountCharts;
 
 /** A small trend line for a KPI card (no axes); the last point is marked. */
-export function spark(values: number[], color = "var(--s1)"): string {
+export function spark(all: number[], color = "var(--s1)"): string {
+  const first = all.findIndex((v) => v > 0), values = first > 0 && all.length - first >= 2 ? all.slice(first) : all;   // no flat run-in before the data began
   if (values.length < 2) return "";
   const W = 120, H = 36, max = Math.max(1, ...values), min = 0;
   const pts = values.map((v, i) => [(i / (values.length - 1)) * W, 3 + (H - 6) * (1 - (v - min) / (max - min))] as [number, number]);
   const line = smooth(pts), id = `sp${++seq}`, [lx, ly] = pts[pts.length - 1];
   return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
-    <defs><linearGradient id="${id}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" style="stop-color:${color};stop-opacity:.25"/><stop offset="1" style="stop-color:${color};stop-opacity:0"/></linearGradient></defs>
-    <path d="${line}L${W},${H}L0,${H}Z" fill="url(#${id})"/><path d="${line}" fill="none" style="stroke:${color}" stroke-width="1.8" vector-effect="non-scaling-stroke"/>
-    <circle cx="${lx}" cy="${ly}" r="2.4" style="fill:${color}" vector-effect="non-scaling-stroke"/></svg>`;
+    <path d="${line}" fill="none" style="stroke:${color}" stroke-width="1.5" vector-effect="non-scaling-stroke" data-id="${id}"/>
+    <circle cx="${lx}" cy="${ly}" r="2" style="fill:${color}" vector-effect="non-scaling-stroke"/></svg>`;
 }
 
 /** A donut with the total in the middle and a legend with counts and shares. */
