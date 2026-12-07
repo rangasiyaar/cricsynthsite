@@ -1,5 +1,14 @@
 [
  {
+  "version": "0.3.40",
+  "date": "2026-12-07",
+  "notes": [
+   "MatchSynth Lab suggests a preset in each tab from the last 5 matches, with the numbers behind it, and switches them on when you open a match",
+   "Account: a new Security section shows where you're signed in and which apps are connected, with sign out everywhere",
+   "Team badges fit long team codes, and both teams line up on the scoreboard"
+  ]
+ },
+ {
   "version": "0.3.39",
   "date": "2026-12-01",
   "notes": [
