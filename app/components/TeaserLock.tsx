@@ -153,7 +153,7 @@ export function TeaserOffer({ section, app = false, onBack, backHref, where }: {
           <span className="tl-tag">CricSynthesis Pro</span>
           <h3>{HEAD}</h3>
           <p className="tl-line">{LINE}</p>
-          {!paid && <Link className={`${btn} tl-go`} href={go} onClick={() => track("pro_cta", { source: "paywall", section, billing: "monthly", trial, where: where ?? (app ? "app" : "web") })}>
+          {!paid && <Link className={`${btn} tl-go`} href={go} onClick={() => track("pro_cta", { cta_source: "paywall", section, billing: "monthly", trial, where: where ?? (app ? "app" : "web") })}>
             {trial ? `Unlock free for a day` : user === null ? "Sign in to unlock" : ctaLabel(false)}</Link>}
           <p className="tl-fine">{trial ? `Unlocks every Pro feature, including MatchSynth Lab. Then ${rupees(PRO.monthly)} a month; cancel any time.` : `Every Pro feature, including MatchSynth Lab, for ${rupees(PRO.monthly)} a month. Cancel any time.`}</p>
           <div className="tl-links">

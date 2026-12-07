@@ -27,7 +27,7 @@ export default function ArticleLock({ matchId, fantasy, children }: { matchId: s
           <p className="tl-line">{fantasy
             ? "Captain and vice-captain picks, must-haves, differentials, players who suit the ground and the Mega League teams, free with an account."
             : "The pitch report, playing XIs, key players and battles, powerplay and death overs, and the score prediction, free with an account."}</p>
-          <Link className="btn tl-go" href={loginHref()} onClick={() => track("pro_cta", { source: "article_signin", section: fantasy ? "Fantasy article" : "Preview article", where: "article" })}>
+          <Link className="btn tl-go" href={loginHref()} onClick={() => track("pro_cta", { cta_source: "article_signin", section: fantasy ? "Fantasy article" : "Preview article", where: "article" })}>
             Sign in to keep reading</Link>
           <p className="tl-fine">Free to sign in. It takes a few seconds.</p>
         </div>

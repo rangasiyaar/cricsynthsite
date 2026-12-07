@@ -67,7 +67,12 @@ export function initAnalytics() {
 
 /** A product event: GA4 on the website (after cookie consent), Firebase Analytics in the Android app (after the
  *  privacy policy is accepted, unless switched off in Settings). Keep params free of personal data. */
-export function track(name: string, params: Record<string, string | number | boolean | undefined> = {}) {
+// GA4 reads these event parameter names as the visit's traffic source and overwrites where it came from ("paywall"
+// showed up as a source), so they never go out under these names: `source` becomes `cta_source`, the rest get "cs_".
+const RESERVED: Record<string, string> = { source: "cta_source", medium: "cs_medium", campaign: "cs_campaign", term: "cs_term", content: "cs_content" };
+
+export function track(name: string, raw: Record<string, string | number | boolean | undefined> = {}) {
+  const params = Object.fromEntries(Object.entries(raw).map(([k, v]) => [RESERVED[k] ?? k, v]));
   if (typeof window !== "undefined" && isNative()) {
     if (appAnalyticsAllowed()) void appEvent(name, params);
     return;
