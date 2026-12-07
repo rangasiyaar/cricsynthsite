@@ -1,0 +1,335 @@
+{
+ "id": "gg-v-mie-t20-abu-dhabi-2026-12-07",
+ "innings": [
+  {
+   "team": "MI Emirates",
+   "runs": 152,
+   "wickets": 10,
+   "overs": "19.5",
+   "batting": [
+    {
+     "name": "Muhammad Waseem",
+     "dismissal": "c H Klaasen b W Zadran",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kusal Perera",
+     "dismissal": "lbw b W Zadran",
+     "runs": 21,
+     "balls": 16,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Nicholas Pooran",
+     "dismissal": "c W Zadran b Haider Razzaq",
+     "runs": 53,
+     "balls": 50,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Tajinder Singh",
+     "dismissal": "c S Kalyan b W Zadran",
+     "runs": 5,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sherfane Rutherford",
+     "dismissal": "lbw b T Shamsi",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rashid Khan",
+     "dismissal": "c A Joseph b Haider Razzaq",
+     "runs": 3,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kieron Pollard",
+     "dismissal": "c S Kalyan b A Joseph",
+     "runs": 6,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Romario Shepherd",
+     "dismissal": "b A Omarzai",
+     "runs": 16,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Jordan Thompson",
+     "dismissal": "c & b A Joseph",
+     "runs": 39,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 5
+    },
+    {
+     "name": "Gudakesh Motie",
+     "dismissal": "b A Joseph",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Fazalhaq Farooqi",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Wahidullah Zadran",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Alzarri Joseph",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 31,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Azmatullah Omarzai",
+     "overs": "3.5",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Tabraiz Shamsi",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Haider Razzaq",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Muhammad Waseem",
+     "score": 2,
+     "over": "0.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kusal Perera",
+     "score": 27,
+     "over": "5.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tajinder Singh",
+     "score": 39,
+     "over": "7.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sherfane Rutherford",
+     "score": 42,
+     "over": "8.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rashid Khan",
+     "score": 59,
+     "over": "11.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Kieron Pollard",
+     "score": 82,
+     "over": "14.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Nicholas Pooran",
+     "score": 98,
+     "over": "15.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Jordan Thompson",
+     "score": 140,
+     "over": "18.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Gudakesh Motie",
+     "score": 140,
+     "over": "18.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Romario Shepherd",
+     "score": 152,
+     "over": "19.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 30
+  },
+  {
+   "team": "Gulf Giants",
+   "runs": 155,
+   "wickets": 2,
+   "overs": "15.1",
+   "batting": [
+    {
+     "name": "Imran Mir",
+     "dismissal": "not out",
+     "runs": 75,
+     "balls": 44,
+     "fours": 8,
+     "sixes": 4
+    },
+    {
+     "name": "Ibrahim Zadran",
+     "dismissal": "runout (JA Thompson / W Akram)",
+     "runs": 8,
+     "balls": 5,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Sagar Kalyan",
+     "dismissal": "c Tajinder Singh b R Khan",
+     "runs": 8,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Heinrich Klaasen",
+     "dismissal": "not out",
+     "runs": 57,
+     "balls": 31,
+     "fours": 3,
+     "sixes": 4
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jordan Thompson",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Wasim Akram",
+     "overs": "1.1",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Fazalhaq Farooqi",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Rashid Khan",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gudakesh Motie",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Romario Shepherd",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ibrahim Zadran",
+     "score": 20,
+     "over": "1.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sagar Kalyan",
+     "score": 66,
+     "over": "7.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 5,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}
