@@ -12,34 +12,34 @@
   "city": "Nairobi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Punjab Titans won the toss and bowl first.",
   "teams": [
     {
       "name": "Punjab Titans",
       "short": "PBT",
       "players": [
         "Tillakaratne Dilshan",
-        "Cameron Delport",
-        "Minod Bhanuka",
+        "Khizer Ahmed",
         "Tavleen Singh",
+        "Sarel Erwee",
+        "Minod Bhanuka",
         "Shadab Jakati",
+        "Blake Simpson",
         "Isuru Udana",
         "Ankit Rajpoot",
-        "Anthony Ndungu",
-        "Khizer Ahmed",
-        "Blake Simpson",
-        "Neel Doshi "
+        "Neel Doshi",
+        "Abu Nechim"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "WK",
-        "AR",
-        "BOWL",
-        "BOWL",
-        "BOWL",
         "AR",
         "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
         "AR",
         "BOWL"
       ],
@@ -62,27 +62,27 @@
       "name": "Haryana Warriors",
       "short": "HRW",
       "players": [
-        "Phil Mustard",
-        "Bhanuka Rajapaksa",
         "Rishi Dhawan",
-        "Pawan Negi",
-        "Wayne Parnell",
+        "Phil Mustard",
+        "Asad Pathan",
         "Peter Trego",
-        "Shakeeb Ahmed",
+        "Pawan Negi",
+        "Bhanuka Rajapaksa",
         "Brad Evans",
-        "Pawan Suyal",
+        "Wayne Parnell",
         "Amila Aponso",
-        "Asad Pathan"
+        "Pawan Suyal",
+        "Dilshan Munaweera"
       ],
       "roles": [
+        "AR",
         "WK",
         "BAT",
         "AR",
-        "AR",
-        "AR",
+        "BOWL",
         "BAT",
         "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL",
         "BAT"
@@ -107,6 +107,7 @@
     "kn": 42108,
     "url": "https://khelnow.com/live-cricket-score/punjab-titans-vs-haryana-warriors-super-90-league-7th-december-2026-42108",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
