@@ -318,8 +318,8 @@ export function LabPresets({ lab }: { lab: Lab }) {
       {sug && (
         <div className="lab-suggest">
           <p className="small" style={{ margin: 0 }}>
-            <b>Suggested</b> presets come from both sides&apos; recent matches, their players&apos; last 5 innings and spells, and recent
-            matches at this ground. Not from our simulations. <Link href="/lab/suggestions/">How suggestions work</Link>
+            <b>Suggested</b> presets come from the last 5 matches: at this ground, for both sides, and for each player. Not from our
+            simulations. <Link href="/lab/suggestions/">How suggestions work</Link>
           </p>
           {toApply.length > 0 && (
             allOn ? <p className="small muted" style={{ margin: 0 }}>Suggestions are switched on. Switch any off below, or use Reset to go back to the published forecast.</p>
@@ -335,7 +335,7 @@ export function LabPresets({ lab }: { lab: Lab }) {
             {g}{has && <i className="lab-suggest-dot" title="Has a suggestion" />}{n > 0 && <i className="lab-preset-n">{n}</i>}</button>;
         })}
       </div>
-      {sug && !list.some(isSug) && <p className="small muted" style={{ margin: 0 }}>Nothing stands out in recent matches for this group: expect it to play as usual.</p>}
+      {sug && !list.some(isSug) && <p className="small muted" style={{ margin: 0 }}>No suggestion here for this match.</p>}
       <div className="lab-preset-list">
         {list.map((p) => {
           const on = chosen.includes(p.id), sg = sug?.get(p.id);

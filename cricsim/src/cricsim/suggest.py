@@ -4,17 +4,17 @@ Written into the match's venue file (venue_intel.py → data/publish/venue/<id>.
     "suggest": {"items": [{"group", "id", "why", ...}], "basis": {...}}
 and read by the Lab (app/lib/lab.ts suggestions()), which marks those presets "Suggested".
 
-Every rule compares RECENT matches with the same ground's / player's / side's OWN usual level, never raw levels: the
-forecast already knows how a ground or a player usually plays, so only a recent departure from it is new. Small
-samples are shrunk towards no change and must clear a threshold; below the minimum data a tab suggests nothing.
+Each tab reads the last 5: the ground's last 5 matches (Pitch, Weather, Toss), each player's last 5 innings or matches
+against their usual level (Batting, Bowling), and both sides' and the ground's last 5 (Match scripts), and suggests the
+preset closest to what happened. Only a lack of data leaves a tab without a suggestion.
 
-    Pitch     the ground's last RECENT matches v its earlier ones: boundary rate, wickets per ball, spin share of wickets
-    Weather   (no forecast feed) the ground's recent chases v its usual: chase wins and second-innings scoring rate
-    Toss      the usual call at the ground, marked on both sides' matching presets (who wins the toss stays open)
-    Batting   per side: batters' last 5 innings v their previous 25, by part of the order (the pack's batting order)
-    Bowling   per side: bowlers' last 5 matches v their previous 25, seam and spin; the lead bowler sat out 2 games
-    Scripts   each side's last 5 innings and the ground's last 8 matches: a match script (powerplay collapse, big
-              first-innings total, chase into the last over, ...) far more often than its usual rate
+    Pitch     boundaries, wickets and spin's share of wickets in the ground's last 5 v the average ground
+    Weather   (no forecast feed) how much faster the side batting second scored, and chase wins: dew / light dew
+    Toss      the call most toss winners made in the last 5 here, marked on both sides' presets
+    Batting   per side: the part of the order furthest from its usual level over the last 5 innings
+    Bowling   per side: seam or spin, whichever outdid its usual level more; else the attack off its lengths; the
+              lead bowler first when he sat out both of the side's last 2 matches
+    Scripts   the script that happened most often (at least twice) against its usual rate in the format
 Preset ids match app/lib/lab.ts buildPresets.
 """
 from __future__ import annotations
@@ -35,203 +35,143 @@ FAMILIES = {"T20": ("T20", "T10", "HUNDRED"), "OD": ("OD",)}
 SPIN = {"off_spin", "leg_spin", "left_arm_orthodox", "left_arm_wrist", "slow"}
 PACE = {"pace_right", "pace_left"}
 
-RECENT_MATCHES = 8       # the ground's recent matches
-MIN_RECENT, MIN_USUAL = 3, 6
-LAST = 5                 # a player's / side's recent innings or matches
-USUAL = 25               # and the ones before, for their usual level
+RECENT_MATCHES = 5       # the ground's last matches read for Pitch, Weather and Toss
+LAST = 5                 # a player's / side's last innings or matches
+USUAL = 25               # and the ones before, for a player's usual level
 MIN_USUAL_PLAYER = 5
 SIDE_OVERLAP = 6         # a past match is this side's when at least 6 of today's XI played in it together
-
-# A suggestion needs BOTH a big enough change and one unlikely to be chance: |z| ≥ Z against the usual spread (under
-# 1% one-sided chance each). Checked on a synthetic world where nothing changes (tests/test_suggest.py null test).
-Z = 2.5
-Z_PLAYER = 2.6           # players' innings and spells are heavier-tailed than a normal spread: a stricter bar
-SCRIPT_P = 0.03          # a match-script event's repeat: binomial tail chance against the usual rate (10 scripts)
-PITCH_B, PITCH_W, PITCH_S = 0.10, 0.12, 0.12      # boundary rate ±10%, wicket rate ±12%, spin share of wickets ±12 pts
-DEW_RR = 0.3             # the second innings scoring 0.3 an over faster (against the first) than it usually does
-TOSS_SHARE, TOSS_MIN = 0.7, 6
-BAT_UP, BAT_DOWN, BAT_DEEP = 1.3, 0.7, 1.2
-BOWL_UP, BOWL_HIT_ECON, BOWL_HIT_WKT = 1.3, 1.12, 0.9
 
 
 def pct(x: float) -> str:
     return f"{'+' if x >= 0 else '−'}{abs(round(100 * x))}%"
 
 
-def zdiff(recent: list[float], usual: list[float]) -> tuple[float, float, float]:
-    """Recent mean, usual mean, and how many standard errors apart (spread taken from the usual matches)."""
-    r, u = float(np.mean(recent)), float(np.mean(usual))
-    sd = max(float(np.std(usual, ddof=1)) if len(usual) > 1 else 0.0, 1e-9)
-    return r, u, (r - u) / (sd * math.sqrt(1 / len(recent) + 1 / len(usual)))
+# ── pure rules: the last 5 in, the closest preset and its evidence out (unit-tested on their own) ────────────────────
+
+# each pitch preset's direction: (boundary rate, wicket rate, spin share of wickets), as in lab.ts
+PITCH_SHAPES = {"flat": (0.25, -0.15, 0), "slow": (-0.18, 0.05, 0), "twopaced": (-0.1, 0.15, 0),
+                "green": (-0.08, 0.15, -0.15), "turner": (-0.12, 0.1, 0.2), "grip": (-0.1, 0, 0.12),
+                "sporting": (0, 0.12, 0), "bounce": (0.1, 0, -0.12)}
 
 
-def tail(c: int, n: int, p: float) -> float:
-    """Chance of c or more in n at rate p."""
-    return sum(math.comb(n, i) * p ** i * (1 - p) ** (n - i) for i in range(c, n + 1))
-
-
-# ── pure rules (numbers in, a preset id and its evidence out); unit-tested on their own ───────────────────────────────
-
-def pitch_pick(recent: list[dict], usual: list[dict]) -> dict | None:
-    """Per match (newest first): {"balls", "boundaries", "wickets", "spin_wk", "pace_wk"}."""
-    recent, usual = [m for m in recent if m["balls"] >= 60], [m for m in usual if m["balls"] >= 60]
-    if len(recent) < MIN_RECENT or len(usual) < MIN_USUAL:
+def pitch_pick(last: list[dict], norm: dict) -> dict | None:
+    """The ground's last matches ({"balls", "boundaries", "wickets", "spin_wk", "pace_wk"}) against the format's
+    norm ({"b", "w", "s"}: boundary and wicket rate per ball, spin share of wickets): the preset closest in shape."""
+    last = [m for m in last if m["balls"] >= 60]
+    if len(last) < 3 or not norm:
         return None
-    rb, ub, zb = zdiff([m["boundaries"] / m["balls"] for m in recent], [m["boundaries"] / m["balls"] for m in usual])
-    rw, uw, zw = zdiff([m["wickets"] / m["balls"] for m in recent], [m["wickets"] / m["balls"] for m in usual])
-    if not ub or not uw:
+    balls = sum(m["balls"] for m in last)
+    b = sum(m["boundaries"] for m in last) / balls / norm["b"] - 1
+    w = sum(m["wickets"] for m in last) / balls / norm["w"] - 1
+    kw = sum(m["spin_wk"] + m["pace_wk"] for m in last)
+    sp = sum(m["spin_wk"] for m in last) / kw if kw else norm["s"]
+    x = (b, w, sp - norm["s"])
+    pid = min(PITCH_SHAPES, key=lambda k: sum((x[i] - PITCH_SHAPES[k][i]) ** 2 for i in range(3)))
+    return {"group": "Pitch", "id": pid,
+            "why": f"Last {len(last)} matches here: boundaries {pct(b)}, wickets {pct(w)} against the average ground; "
+                   f"spin took {round(100 * sp)}% of the wickets (usually {round(100 * norm['s'])}%)."}
+
+
+def dew_pick(last: list[tuple[bool, float]]) -> dict | None:
+    """The ground's last chases: (chasing side won, second-innings minus first-innings runs per over)."""
+    if len(last) < 3:
         return None
-    db, dw = rb / ub - 1, rw / uw - 1
-    share = lambda ms: [m["spin_wk"] / (m["spin_wk"] + m["pace_wk"]) for m in ms if m["spin_wk"] + m["pace_wk"] >= 4]
-    sr, su = share(recent), share(usual)
-    rs, us, zs = zdiff(sr, su) if len(sr) >= MIN_RECENT and len(su) >= MIN_USUAL else (0.0, 0.0, 0.0)
-    up_b, down_b = db >= PITCH_B and zb >= Z, db <= -PITCH_B and zb <= -Z
-    up_w = dw >= PITCH_W and zw >= Z
-    spin_up, spin_down = rs - us >= PITCH_S and zs >= Z, us - rs >= PITCH_S and zs <= -Z
-    if spin_up:
-        pid = "turner" if up_w else "grip"
-    elif spin_down:
-        pid = "bounce" if up_b else "green"
-    elif up_b:
-        pid = "bounce" if up_w else "flat"
-    elif down_b:
-        pid = "twopaced" if up_w else "slow"
-    elif up_w:
-        pid = "sporting"
+    rr = sum(d for _, d in last) / len(last)
+    won = sum(c for c, _ in last)
+    if rr >= 0.8 or (rr >= 0.4 and won / len(last) >= 0.6):
+        pid = "dew"
+    elif rr >= 0.2 or won / len(last) >= 0.6:
+        pid = "dewlight"
     else:
         return None
-    bits = [f"boundaries {pct(db)}", f"wickets {pct(dw)}"]
-    if spin_up or spin_down:
-        bits.append(f"spin took {round(100 * rs)}% of the wickets (usually {round(100 * us)}%)")
-    return {"group": "Pitch", "id": pid, "score": round(max(abs(zb), abs(zw), abs(zs)), 2),
-            "why": f"Last {len(recent)} matches here: {', '.join(bits)} against this ground's usual."}
-
-
-def dew_pick(recent: list[tuple[bool, float]], usual: list[tuple[bool, float]]) -> dict | None:
-    """Each match: (chasing side won, second-innings minus first-innings runs per over, over the overs both reached).
-    Easier batting second, beyond the ground's usual, is what dew does; chase wins back it up."""
-    n = len(recent)
-    if n < 5 or len(usual) < MIN_USUAL:
-        return None
-    rr, ur, z = zdiff([d for _, d in recent], [d for _, d in usual])
-    if rr - ur < DEW_RR or z < Z:
-        return None
-    won = sum(c for c, _ in recent)
-    p0 = (sum(c for c, _ in usual) + 5) / (len(usual) + 10)
-    pid = "dew" if won / n >= 0.65 and tail(won, n, p0) <= 0.1 else "dewlight"
-    gap = lambda x: f"{abs(x):.1f} an over {'faster' if x >= 0 else 'slower'}"
-    return {"group": "Weather", "id": pid, "score": round(z, 2),
-            "why": f"In the last {n} matches here the side batting second scored {gap(rr)} than the side batting first "
-                   f"(usually {gap(ur)}), and chasing sides won {won} of {n}."}
+    gap = f"{abs(rr):.1f} an over {'faster' if rr >= 0 else 'slower'}"
+    return {"group": "Weather", "id": pid,
+            "why": f"Last {len(last)} matches here: the side batting second scored {gap} than the side batting first, "
+                   f"and chasing sides won {won} of {len(last)}."}
 
 
 def toss_pick(decisions: list[str], weather: str | None, pitch: str | None) -> list[dict]:
-    """The usual call at the ground (recent toss decisions, "bat" / "field"). Marked for both sides."""
+    """The call most toss winners made in the ground's last matches ("bat" / "field"). Marked for both sides."""
     n = len(decisions)
-    if n < TOSS_MIN:
+    if n < 3:
         return []
     bat = sum(d == "bat" for d in decisions)
-    if (n - bat) / n >= TOSS_SHARE and weather in ("dew", "dewlight"):
-        ids, call = ("chasedew0", "chasedew1"), f"chose to bowl first {n - bat} times in the last {n} here, and chasing has been easier"
-    elif bat / n >= TOSS_SHARE:
-        ids = ("defturn0", "defturn1") if pitch in ("turner", "grip") else ("bat0", "bat1")
-        call = f"chose to bat first {bat} times in the last {n} here" + (", and spin has been taking more wickets" if pitch in ("turner", "grip") else "")
+    if bat * 2 < n:
+        ids, call = ("chasedew0", "chasedew1"), f"chose to bowl first {n - bat} times in the last {n} here"
+    elif pitch in ("turner", "grip"):
+        ids, call = ("defturn0", "defturn1"), f"chose to bat first {bat} times in the last {n} here, and spin has been taking wickets"
     else:
-        return []
+        ids, call = ("bat0", "bat1"), f"chose to bat first {bat} times in the last {n} here"
     return [{"group": "Toss", "id": i, "toss": True, "why": f"Toss winners {call}. Who wins the toss is open."} for i in ids]
 
 
-def group_change(rows: list[tuple[float, int, float, float]]) -> tuple[float, float, float, float] | None:
-    """rows: (recent total, recent count, usual per unit, usual sd per unit). The group's recent total against what its
-    usual rates expect: (ratio, z, recent per unit, usual per unit)."""
-    rows = [r for r in rows if r[1] > 0]
-    if not rows:
-        return None
-    got, cnt = sum(r[0] for r in rows), sum(r[1] for r in rows)
-    exp, var = sum(r[1] * r[2] for r in rows), sum(r[1] * r[3] ** 2 for r in rows)
-    if exp <= 0 or var <= 0:
-        return None
-    return got / exp, (got - exp) / math.sqrt(var), got / cnt, exp / cnt
-
-
-SEGMENTS = [  # (preset prefix, slice of the batting order, direction, threshold, words)
-    ("open", slice(0, 2), 1, BAT_UP, "Openers"),
-    ("collapse", slice(0, 3), -1, BAT_DOWN, "Nos. 1 to 3"),
-    ("middle", slice(3, 6), -1, BAT_DOWN, "Nos. 4 to 6"),
-    ("finish", slice(4, 7), 1, BAT_UP, "Nos. 5 to 7"),
-    ("deep", slice(0, 7), 1, BAT_DEEP, "The top 7"),
+SEGMENTS = [  # (preset prefix, slice of the batting order, direction, words)
+    ("open", slice(0, 2), 1, "Openers"),
+    ("collapse", slice(0, 3), -1, "Nos. 1 to 3"),
+    ("middle", slice(3, 6), -1, "Nos. 4 to 6"),
+    ("finish", slice(4, 7), 1, "Nos. 5 to 7"),
+    ("deep", slice(0, 7), 1, "The top 7"),
 ]
 
 
-def batting_pick(k: int, team: str, order: list[str], form: dict[str, tuple[float, int, float, float]],
+def batting_pick(k: int, team: str, order: list[str], form: dict[str, tuple[float, int, float]],
                  names: dict[str, str]) -> dict | None:
-    """form: id → (runs in the last ≤5 innings, innings, usual runs an innings, their spread). The part of the order
-    furthest from its usual, past both thresholds."""
+    """form: id → (runs in the last ≤5 innings, innings, usual runs an innings). The part of the order that has moved
+    furthest from its usual level, in the direction its preset goes (in form for "openers fire", out of form for
+    "top order fails")."""
     best = None
-    for pre, sl, sign, thr, words in SEGMENTS:
+    for pre, sl, sign, words in SEGMENTS:
         ids = order[sl]
-        if len(ids) < (2 if pre == "open" else 3):
-            continue
         have = [i for i in ids if i in form and form[i][1] >= 3]
-        if len(have) < (len(ids) if len(ids) <= 2 else len(ids) - 1):
+        if len(ids) < (2 if pre == "open" else 3) or len(have) < max(2, len(ids) - 1):
             continue
-        r = group_change([form[i] for i in have])
-        if not r:
+        got, cnt = sum(form[i][0] for i in have), sum(form[i][1] for i in have)
+        exp = sum(form[i][1] * form[i][2] for i in have)
+        if exp <= 0 or got <= 0:
             continue
-        ratio, z, now, usual = r
-        if sign * (ratio - thr) < 0 or sign * z < Z_PLAYER:
-            continue
-        if pre == "deep" and sum(form[i][0] / form[i][1] > form[i][2] for i in have) < 5:
-            continue
-        if best is None or abs(z) > best[0]:
+        move = sign * math.log(got / exp) * (0.8 if pre == "deep" else 1)       # the whole order: a slightly smaller step
+        if move > 0 and (best is None or move > best[0]):
             who = " and ".join(names.get(i, "?") for i in have) if len(have) <= 2 else words.lower() if pre == "deep" else words
-            best = (abs(z), {"group": "Batting", "id": f"{pre}{k}", "team": k, "score": round(abs(z), 2),
-                             "why": f"{team}: {who} {'have' if len(have) > 1 else 'has'} made {now:.0f} runs an innings over "
-                                    f"their last 5, usually {usual:.0f}."})
+            best = (move, {"group": "Batting", "id": f"{pre}{k}", "team": k,
+                           "why": f"{team}: {who} {'have' if len(have) > 1 else 'has'} made {got / cnt:.0f} runs an innings over "
+                                  f"their last 5, usually {exp / cnt:.0f}."})
     return best and best[1]
 
 
 def bowling_pick(k: int, team: str, attack: list[tuple[str, str]], form: dict[str, dict], lead: str | None,
                  lead_missed: int) -> dict | None:
-    """attack: (id, kind). form: id → {"n", "balls", "runs", "wkts", "u_rpb", "u_wpb", "sd_r", "sd_w"}: the last ≤5
-    matches, the usual rates per ball and the usual spread per match. lead_missed: of the side's last 2 matches, how
-    many the lead bowler sat out."""
+    """attack: (id, kind). form: id → {"balls", "runs", "wkts", "u_rpb", "u_wpb"} (last ≤5 matches, usual rates per
+    ball). Seam or spin, whichever has outdone its usual level more; the attack off its lengths when neither has; the
+    lead bowler first when he sat out both of the side's last 2 matches."""
     if lead and lead_missed >= 2:
-        return {"group": "Bowling", "id": f"injured{k}", "team": k, "player": lead, "score": 9.0,
+        return {"group": "Bowling", "id": f"injured{k}", "team": k, "player": lead,
                 "why": f"{team}: their leading wicket-taker in our forecast didn't play in either of their last 2 matches."}
 
-    def change(ids):
-        rows = [form[i] for i in ids if i in form and form[i]["n"] >= 3]
-        if not rows or len(rows) < len(ids) - 1:
+    def tot(ids):
+        rows = [form[i] for i in ids if i in form]
+        if not rows:
             return None
-        per = lambda r, key, rate, sd: (r[key], r["n"], r["balls"] / r["n"] * r[rate], r[sd])
-        w = group_change([per(r, "wkts", "u_wpb", "sd_w") for r in rows])
-        e = group_change([per(r, "runs", "u_rpb", "sd_r") for r in rows])
         balls = sum(r["balls"] for r in rows)
-        return w and e and (w, e, sum(r["wkts"] for r in rows), balls, sum(r["runs"] for r in rows),
-                            sum(r["balls"] * r["u_rpb"] for r in rows), sum(r["balls"] * r["u_wpb"] for r in rows))
+        return {"balls": balls, "runs": sum(r["runs"] for r in rows), "wkts": sum(r["wkts"] for r in rows),
+                "u_runs": sum(r["balls"] * r["u_rpb"] for r in rows), "u_wkts": sum(r["balls"] * r["u_wpb"] for r in rows)}
 
-    cands = []
+    best = None
     for pre, kinds, words in (("pacefire", PACE, "seamers"), ("spinfire", SPIN, "spinners")):
-        ids = [i for i, kd in attack if kd in kinds]
-        r = change(ids) if ids else None
-        if r:
-            (wr, wz, _, _), (er, _, _, _), wk, balls, runs, u_runs, u_wk = r
-            if wr >= BOWL_UP and wz >= Z_PLAYER and er <= 1.0:
-                cands.append((wz, {"group": "Bowling", "id": f"{pre}{k}", "team": k,
-                              "why": f"{team}: their {words} took {wk} wickets at {6 * runs / balls:.1f} an over in their last 5 "
-                                     f"matches; at their usual rates that would be {u_wk:.0f} wickets at {6 * u_runs / balls:.1f}."}))
-    r = change([i for i, _ in attack]) if attack else None
-    if r:
-        (wr, _, _, _), (er, ez, _, _), wk, balls, runs, u_runs, u_wk = r
-        if er >= BOWL_HIT_ECON and ez >= Z_PLAYER and wr <= BOWL_HIT_WKT:
-            cands.append((ez, {"group": "Bowling", "id": f"hit{k}", "team": k,
-                          "why": f"{team}: the attack went at {6 * runs / balls:.1f} an over with {wk} wickets in its last 5 matches; "
-                                 f"its usual rates give {6 * u_runs / balls:.1f} and {u_wk:.0f}."}))
-    if not cands:
+        t = tot([i for i, kd in attack if kd in kinds])
+        if t and t["balls"] >= 60 and t["u_wkts"] > 0:
+            score = math.log(max(t["wkts"], 0.5) / t["u_wkts"]) - math.log(t["runs"] / t["u_runs"])
+            if best is None or score > best[0]:
+                best = (score, {"group": "Bowling", "id": f"{pre}{k}", "team": k,
+                                "why": f"{team}: their {words} took {t['wkts']} wickets at {6 * t['runs'] / t['balls']:.1f} an over in "
+                                       f"their last 5 matches; their usual rates give {t['u_wkts']:.0f} at {6 * t['u_runs'] / t['balls']:.1f}."})
+    if best and best[0] > 0:
+        return best[1]
+    t = tot([i for i, _ in attack])
+    if not t or t["balls"] < 60:
         return None
-    z, item = max(cands, key=lambda c: c[0])
-    return {**item, "score": round(z, 2)}
+    return {"group": "Bowling", "id": f"hit{k}", "team": k,
+            "why": f"{team}: the attack went at {6 * t['runs'] / t['balls']:.1f} an over with {t['wkts']} wickets in its last 5 "
+                   f"matches; its usual rates give {6 * t['u_runs'] / t['balls']:.1f} and {t['u_wkts']:.0f}."}
 
 
 # Match scripts: (phrase, which innings it is about: 0 either, 1 batting first, 2 chasing). Ids as in lab.ts.
@@ -250,19 +190,17 @@ SCRIPTS = {
 ROLE = {0: "innings", 1: "innings batting first", 2: "chases"}
 
 
-def script_pick(sources: list[tuple[str, dict[str, tuple[list[bool], list[bool]]]]], base: dict[str, float]) -> dict | None:
-    """sources: (who, event → (recent innings, the ones before), True when it happened). who is a side's name, or ""
-    for the ground's recent matches. The usual rate is the source's own earlier innings, pulled towards the format's
-    rate by 10 innings; the event most unlikely to be chance wins, if it clears SCRIPT_P."""
+def script_pick(sources: list[tuple[str, dict[str, list[bool]]]], base: dict[str, float]) -> dict | None:
+    """sources: (who, event → its last innings, True when it happened); who is a side's name, or "" for the ground's
+    last matches. The script that happened most often against how often it happens in the format (at least twice)."""
     best = None
     for who, ev in sources:
-        for e, (xs, before) in ev.items():
-            pf, n, c = base.get(e), len(xs), sum(xs)
-            if not pf or n < 4 or c < 3:
+        for e, xs in ev.items():
+            p, n, c = base.get(e), len(xs), sum(xs)
+            if not p or n < 3 or c < 2:
                 continue
-            p = (sum(before) + 10 * pf) / (len(before) + 10)
-            t = tail(c, n, p)
-            if t <= SCRIPT_P and (best is None or t < best[0]):
+            lift = c / n / p
+            if best is None or lift > best[0]:
                 phrase, role = SCRIPTS[e]
                 usual = f"usually about 1 in {max(2, round(1 / p))}"
                 if who:
@@ -270,7 +208,7 @@ def script_pick(sources: list[tuple[str, dict[str, tuple[list[bool], list[bool]]
                 else:
                     side = {0: "sides", 1: "sides batting first", 2: "chasing sides"}[role]
                     why = f"In {c} of the last {n} {'innings' if role == 0 else 'matches'} at this ground, {side} {phrase} ({usual})."
-                best = (t, {"group": "Match scripts", "id": e, "score": round(-math.log10(t), 2), "why": why})
+                best = (lift, {"group": "Match scripts", "id": e, "why": why})
     return best and best[1]
 
 
@@ -347,7 +285,7 @@ class SuggestData:
         hits = sorted((k for k, c in count.items() if c >= SIDE_OVERLAP), key=lambda k: when[k[0]], reverse=True)
         return hits[:n]
 
-    def ground(self, vid: str, fmt: str, gender: str, since: date, until: date) -> list[dict]:
+    def ground(self, vid: str | None, fmt: str, gender: str, since: date, until: date) -> list[dict]:
         """The ground's matches, newest first: per match the pitch counts, the toss, and how the chase went."""
         d, a = _tbl(self.p, "deliveries"), self.g.attrs
         pp, _, _ = PHASES.get(fmt, PHASES["T20"])
@@ -365,15 +303,15 @@ class SuggestData:
                    sum(CASE WHEN d.innings_no = 2 AND d.legal_balls_before < $cap THEN d.runs_total ELSE 0 END),
                    sum(CASE WHEN d.innings_no = 2 AND d.legal_balls_before < $cap AND d.is_legal THEN 1 ELSE 0 END)
             FROM {_tbl(self.p, 'deliveries')} d {kind[0]}
-            WHERE d.format = '{fmt}' AND d.gender = '{gender}' AND d.venue_id = $v AND d.match_date >= DATE '{since}'
+            WHERE d.format = '{fmt}' AND d.gender = '{gender}' {"AND d.venue_id = $v" if vid else ""} AND d.match_date >= DATE '{since}'
               AND d.match_date < DATE '{until}' AND NOT d.is_super_over AND d.innings_no <= 2
-            GROUP BY d.match_id""", {"v": vid, "cap": self._chase_cap(fmt)}).fetchall()
+            GROUP BY d.match_id""", {"cap": self._chase_cap(fmt), **({"v": vid} if vid else {})}).fetchall()
         meta = {r[0]: r[1:] for r in self.con.execute(f"""
             SELECT m.match_id, m.toss_decision, m.winner, m.method, i1.team
             FROM {_tbl(self.p, 'matches')} m JOIN {_tbl(self.p, 'innings')} i1
               ON i1.match_id = m.match_id AND i1.innings_no = 1 AND NOT i1.is_super_over
-            WHERE m.venue_id = $v AND m.format = '{fmt}' AND m.gender = '{gender}' AND m.match_date >= DATE '{since}'
-              AND m.match_date < DATE '{until}'""", {"v": vid}).fetchall()}
+            WHERE {"m.venue_id = $v AND" if vid else ""} m.format = '{fmt}' AND m.gender = '{gender}' AND m.match_date >= DATE '{since}'
+              AND m.match_date < DATE '{until}'""", {"v": vid} if vid else {}).fetchall()}
         out = []
         for mid, day, balls, b4, wk, pw, sw, r1, b1, r2, b2 in rows:
             toss, winner, method, first = meta.get(mid, (None, None, None, None))
@@ -383,6 +321,16 @@ class SuggestData:
                         else (winner != first, 6 * r2 / b2 - 6 * r1 / b1)})
         out.sort(key=lambda m: m["day"], reverse=True)
         return out
+
+    def norm(self, fmt: str, gender: str, today: date) -> dict:
+        """The format's average ground over the last 2 years: boundary and wicket rate per ball, spin share of wickets."""
+        key = ("norm", fmt, gender)
+        if key not in self._base:
+            ms = self.ground(None, fmt, gender, today - timedelta(days=730), today)
+            balls, kw = sum(m["balls"] for m in ms), sum(m["spin_wk"] + m["pace_wk"] for m in ms)
+            self._base[key] = ({"b": sum(m["boundaries"] for m in ms) / balls, "w": sum(m["wickets"] for m in ms) / balls,
+                                "s": sum(m["spin_wk"] for m in ms) / kw if kw else 0.35} if balls > 5000 else {})
+        return self._base[key]
 
     @staticmethod
     def _chase_cap(fmt: str) -> int:
@@ -473,13 +421,12 @@ def suggest(sd: SuggestData, doc: dict, pack: dict | None, today: date | None = 
     if vid:
         gm = sd.ground(vid, fmt, gender, day - timedelta(days=round(365.25 * YEARS)), day)
         basis["ground_matches"] = len(gm)
-        gm_ids = [x["match"] for x in gm[:RECENT_MATCHES + USUAL]]
+        gm_ids = [x["match"] for x in gm[:RECENT_MATCHES]]
         if gm:
-            pitch = pitch_pick(gm[:RECENT_MATCHES], gm[RECENT_MATCHES:])
-            chases = [x["chase"] for x in gm if x["chase"]]
-            weather = dew_pick(chases[:RECENT_MATCHES], chases[RECENT_MATCHES:])
+            pitch = pitch_pick(gm[:RECENT_MATCHES], sd.norm(fmt, gender, today))
+            weather = dew_pick([x["chase"] for x in gm if x["chase"]][:RECENT_MATCHES])
             items += [x for x in (pitch, weather) if x]
-            items += toss_pick([x["toss"] for x in gm[:10] if x["toss"] in ("bat", "field")],
+            items += toss_pick([x["toss"] for x in gm[:RECENT_MATCHES] if x["toss"] in ("bat", "field")],
                                weather and weather["id"], pitch and pitch["id"])
 
     # sides: batting by part of the order, bowling by type, match scripts
@@ -510,26 +457,21 @@ def suggest(sd: SuggestData, doc: dict, pack: dict | None, today: date | None = 
         bw = bowling_pick(k, team, attack, bform, ld, missed)
         if bw:
             items.append(bw)
-        same = sd.side_matches(order, (fmt,), day, LAST + USUAL)
+        same = sd.side_matches(order, (fmt,), day, LAST)
         if same and base:
             rows = {(r[0], r[1]): r for r in sd.innings_stats(fmt, [mid for mid, _ in same])}
-            hist = [sd.events(fmt, gender, rows[x]) for x in same if x in rows]          # newest first
-            sides.append((team, _split(hist, LAST)))
-    if gm_ids and base:                                       # the ground's recent matches: either side
-        rows = sd.innings_stats(fmt, gm_ids)
-        order_of = {mid: i for i, mid in enumerate(gm_ids)}
-        hist = [sd.events(fmt, gender, r) for r in sorted(rows, key=lambda r: (order_of[r[0]], r[2]))]
-        recent = sum(1 for r in rows if order_of[r[0]] < RECENT_MATCHES)
-        sides.append(("", _split(hist, recent)))
+            sides.append((team, _events([sd.events(fmt, gender, rows[x]) for x in same if x in rows])))
+    if gm_ids and base:                                       # the ground's last matches: either side
+        sides.append(("", _events([sd.events(fmt, gender, r) for r in sd.innings_stats(fmt, gm_ids)])))
     s = script_pick(sides, base)
     if s:
         items.append(s)
     return {"items": items, "basis": basis, "as_of": str(day)}
 
 
-def _split(hist: list[dict[str, bool]], k: int) -> dict[str, tuple[list[bool], list[bool]]]:
-    """event → (its first k innings, the rest), counting only the innings each script is about."""
-    return {e: ([h[e] for h in hist[:k] if e in h], [h[e] for h in hist[k:] if e in h]) for e in SCRIPTS}
+def _events(hist: list[dict[str, bool]]) -> dict[str, list[bool]]:
+    """event → whether it happened, over the innings each script is about."""
+    return {e: [h[e] for h in hist if e in h] for e in SCRIPTS}
 
 
 def _lead_bowlers(doc: dict) -> dict[int, str]:

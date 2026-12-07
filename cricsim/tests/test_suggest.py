@@ -22,86 +22,68 @@ def match(rng, b=0.15, w=0.05, spin=0.4, balls=230):
     return {"balls": balls, "boundaries": bd, "wickets": wk, "spin_wk": sp, "pace_wk": wk - sp}
 
 
-def test_pitch_needs_a_real_departure_and_enough_matches():
+NORM = {"b": 0.15, "w": 0.05, "s": 0.4}
+
+
+def test_pitch_suggests_the_closest_preset_from_the_last_5():
     rng = np.random.default_rng(1)
-    usual = [match(rng) for _ in range(30)]
-    assert S.pitch_pick([match(rng) for _ in range(8)], usual) is None                      # plays as usual
-    flat = S.pitch_pick([match(rng, b=0.2, w=0.04) for _ in range(8)], usual)
-    assert flat["id"] == "flat" and flat["why"].startswith("Last 8 matches here: boundaries +")
-    assert S.pitch_pick([match(rng, b=0.2) for _ in range(2)], usual) is None               # too few recent matches
-    assert S.pitch_pick([match(rng, b=0.2) for _ in range(8)], usual[:4]) is None           # too little usual history
-    turn = S.pitch_pick([match(rng, spin=0.8, w=0.065) for _ in range(8)], usual)
-    assert turn["id"] == "turner" and "spin took" in turn["why"]
-    assert S.pitch_pick([match(rng, b=0.11, w=0.065) for _ in range(8)], usual)["id"] == "twopaced"
-    assert S.pitch_pick([match(rng, b=0.11) for _ in range(8)], usual)["id"] == "slow"
+    flat = S.pitch_pick([match(rng, b=0.2, w=0.04) for _ in range(5)], NORM)
+    assert flat["id"] == "flat" and flat["why"].startswith("Last 5 matches here: boundaries +")
+    assert S.pitch_pick([match(rng, spin=0.75, w=0.06, b=0.13) for _ in range(5)], NORM)["id"] == "turner"
+    assert S.pitch_pick([match(rng, spin=0.15, w=0.06, b=0.14) for _ in range(5)], NORM)["id"] == "green"
+    assert S.pitch_pick([match(rng, b=0.12, w=0.05) for _ in range(5)], NORM)["id"] == "slow"
+    assert S.pitch_pick([match(rng) for _ in range(5)], NORM) is not None                   # always a suggestion
+    assert S.pitch_pick([match(rng) for _ in range(2)], NORM) is None                       # unless too few matches
 
 
-def test_pitch_rarely_fires_on_noise():
-    rng = np.random.default_rng(2)
-    fired = sum(S.pitch_pick([match(rng) for _ in range(8)], [match(rng) for _ in range(30)]) is not None for _ in range(400))
-    assert fired / 400 < 0.06
-
-
-def test_dew_needs_easier_batting_second_beyond_the_grounds_usual():
-    rng = np.random.default_rng(3)
-    usual = [(bool(rng.random() < 0.5), float(rng.normal(0, 1.2))) for _ in range(30)]
-    heavy = S.dew_pick([(True, 1.6)] * 7 + [(False, 1.2)], usual)
-    assert heavy["id"] == "dew" and "chasing sides won 7 of 8" in heavy["why"]
-    assert S.dew_pick([(True, 1.4)] * 4 + [(False, 1.4)] * 4, usual)["id"] == "dewlight"   # faster, but chases split
-    assert S.dew_pick([(True, 0.0)] * 8, usual) is None                                  # chasers won, no easier batting
-    assert S.dew_pick([(True, 1.6)] * 4, usual) is None                                  # too few
-    assert S.dew_pick([(True, 1.6)] * 8, usual[:4]) is None                              # too little usual history
+def test_dew_from_the_last_5_chases():
+    assert S.dew_pick([(True, 1.0)] * 4 + [(False, 0.6)])["id"] == "dew"
+    light = S.dew_pick([(True, 0.3), (False, 0.2), (True, 0.4), (False, 0.1), (False, 0.2)])
+    assert light["id"] == "dewlight" and "chasing sides won 2 of 5" in light["why"]
+    assert S.dew_pick([(False, -0.5)] * 5) is None                                         # batting first was easier
+    assert S.dew_pick([(True, 1.0)] * 2) is None
 
 
 def test_toss_marks_both_sides_and_never_picks_a_winner():
-    t = S.toss_pick(["field"] * 8 + ["bat"] * 2, "dew", None)
+    t = S.toss_pick(["field"] * 4 + ["bat"], "dew", None)
     assert [x["id"] for x in t] == ["chasedew0", "chasedew1"] and all(x["toss"] for x in t)
-    assert [x["id"] for x in S.toss_pick(["bat"] * 7 + ["field"], None, "turner")] == ["defturn0", "defturn1"]
-    assert S.toss_pick(["field"] * 8, None, None) == []                                  # bowl first, nothing says why
-    assert S.toss_pick(["bat", "field"] * 4, None, None) == []
-    assert S.toss_pick(["bat"] * 4, None, None) == []
+    assert [x["id"] for x in S.toss_pick(["bat"] * 4 + ["field"], None, "turner")] == ["defturn0", "defturn1"]
+    assert [x["id"] for x in S.toss_pick(["bat"] * 3 + ["field"] * 2, None, None)] == ["bat0", "bat1"]
+    assert S.toss_pick(["bat"] * 2, None, None) == []
 
 
-def test_batting_picks_the_strongest_part_of_the_order():
+def test_batting_picks_the_part_of_the_order_that_moved_most():
     order = [f"p{i}" for i in range(11)]
     names = {p: p.upper() for p in order}
-    usual = {p: (5 * 25.0, 5, 25.0, 20.0) for p in order}
-    assert S.batting_pick(0, "A", order, usual, names) is None
-    hot = {**usual, "p0": (5 * 55.0, 5, 25.0, 20.0), "p1": (5 * 50.0, 5, 25.0, 20.0)}
+    usual = {p: (5 * 25.0, 5, 25.0) for p in order}
+    hot = {**usual, "p0": (5 * 33.0, 5, 25.0), "p1": (5 * 31.0, 5, 25.0)}                 # a small rise still counts
     b = S.batting_pick(0, "A", order, hot, names)
-    assert b["id"] == "open0" and "P0 and P1" in b["why"] and "52 runs an innings" in b["why"]
-    mild = {**usual, "p0": (5 * 33.0, 5, 25.0, 20.0), "p1": (5 * 33.0, 5, 25.0, 20.0)}   # +32%, but within noise
-    assert S.batting_pick(0, "A", order, mild, names) is None
-    cold = {**usual, **{f"p{i}": (5 * 6.0, 5, 30.0, 20.0) for i in (3, 4, 5)}}
+    assert b["id"] == "open0" and "P0 and P1" in b["why"] and "32 runs an innings" in b["why"]
+    cold = {**usual, **{f"p{i}": (5 * 12.0, 5, 30.0) for i in (3, 4, 5)}}
     assert S.batting_pick(1, "B", order, cold, names)["id"] == "middle1"
-    assert S.batting_pick(0, "A", order, {"p0": (500.0, 5, 10.0, 8.0)}, names) is None   # one opener isn't enough
+    assert S.batting_pick(0, "A", order, {"p0": (500.0, 5, 10.0)}, names) is None         # one opener isn't enough
 
 
-def test_bowling_seam_spin_and_the_missing_lead():
+def test_bowling_seam_spin_or_off_lengths_and_the_missing_lead():
     attack = [("s1", "pace_right"), ("s2", "pace_left"), ("sp", "off_spin")]
-    f = lambda w, r: {"n": 5, "balls": 120, "runs": r, "wkts": w, "u_rpb": 1.35, "u_wpb": 1 / 20, "sd_r": 8.0, "sd_w": 1.0}
-    usual = {"s1": f(6, 162), "s2": f(6, 162), "sp": f(6, 162)}
-    assert S.bowling_pick(0, "A", attack, usual, None, 0) is None
-    seam = {**usual, "s1": f(13, 140), "s2": f(12, 150)}
+    f = lambda w, r: {"n": 5, "balls": 120, "runs": r, "wkts": w, "u_rpb": 1.35, "u_wpb": 1 / 20}
+    seam = {"s1": f(8, 150), "s2": f(7, 155), "sp": f(5, 165)}
     assert S.bowling_pick(0, "A", attack, seam, None, 0)["id"] == "pacefire0"
-    hit = {k: f(3, 215) for k in usual}
+    spin = {"s1": f(5, 170), "s2": f(6, 165), "sp": f(9, 140)}
+    assert S.bowling_pick(0, "A", attack, spin, None, 0)["id"] == "spinfire0"
+    hit = {k: f(3, 215) for k in seam}
     assert S.bowling_pick(1, "B", attack, hit, None, 0)["id"] == "hit1"
-    out = S.bowling_pick(0, "A", attack, usual, "s1", 2)
+    out = S.bowling_pick(0, "A", attack, seam, "s1", 2)
     assert out["id"] == "injured0" and out["player"] == "s1"
-    assert S.bowling_pick(0, "A", attack, usual, "s1", 1) is None
 
 
-def test_scripts_against_the_sides_own_usual_rate():
-    base = {"ppcollapse": 0.15, "flyer": 0.2, "fivedown": 0.08}
-    calm = [False] * 20
-    s = S.script_pick([("A", {"fivedown": ([True, True, True, False, False], calm)})], base)
-    assert s["id"] == "fivedown" and "3 of their last 5" in s["why"]
-    usual = [True, False, False, False] * 5                                               # their own rate: 1 in 4
-    assert S.script_pick([("A", {"ppcollapse": ([True] * 3 + [False] * 2, usual)})], base) is None  # 3 of 5: chance
-    assert S.script_pick([("A", {"fivedown": ([True] * 3 + [False] * 2, [True, False] * 10)})], base) is None  # their usual
-    assert S.script_pick([("A", {"flyer": ([True] * 4, [])})], {}) is None
-    g = S.script_pick([("", {"lastover": ([True] * 4 + [False] * 4, [False] * 20)})], {"lastover": 0.1})
-    assert g["id"] == "lastover" and g["why"].startswith("In 4 of the last 8 matches at this ground, chasing sides took the chase into the final over")
+def test_scripts_pick_what_happened_most_often_against_the_format():
+    base = {"ppcollapse": 0.15, "flyer": 0.2, "fivedown": 0.08, "lastover": 0.1}
+    s = S.script_pick([("A", {"ppcollapse": [True, True, False, False, False], "flyer": [True, True, False, False, False]})], base)
+    assert s["id"] == "ppcollapse" and "2 of their last 5" in s["why"]
+    g = S.script_pick([("", {"lastover": [True, True, False, False, False]})], base)
+    assert g["why"].startswith("In 2 of the last 5 matches at this ground, chasing sides took the chase into the final over")
+    assert S.script_pick([("A", {"flyer": [True, False, False, False, False]})], base) is None   # once isn't a pattern
 
 
 @pytest.fixture(scope="module")
@@ -138,6 +120,8 @@ def test_suggest_end_to_end_on_the_synthetic_world(world):
     assert set(base) == set(S.SCRIPTS) and 0 < base["ppcollapse"] < 0.6 and 0.1 < base["bigtarget"] < 0.3
     out = S.suggest(sd, doc, pack, today=date(2025, 1, 10))
     assert out["basis"]["ground_matches"] > 5 and out["as_of"] == "2025-01-10"
+    got = {i["group"] for i in out["items"]}
+    assert {"Pitch", "Batting", "Bowling"} <= got        # enough data: these always suggest (the synthetic world has no toss)
     groups = {"Pitch", "Weather", "Toss", "Batting", "Bowling", "Match scripts"}
     for it in out["items"]:                       # whatever the synthetic world suggests, it is well formed
         assert it["group"] in groups and it["id"] and it["why"]

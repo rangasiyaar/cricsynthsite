@@ -6,17 +6,17 @@ export const metadata: Metadata = seo("/lab/suggestions/", "How Lab suggestions 
   "How MatchSynth Lab picks a suggested preset for each tab from recent real matches: the ground, both sides and their players.");
 
 const ROWS: [string, string, string][] = [
-  ["Pitch", "The ground's last 8 matches against its earlier ones (up to 6 years): boundaries and wickets per ball, and the share of wickets taken by spin.",
+  ["Pitch", "The ground's last 5 matches against the average ground: boundaries and wickets per ball, and the share of wickets taken by spin. The preset closest to that picture.",
    "Flat deck, Slow and low, Two-paced, Green tinge, Rank turner, Gripping surface, Balanced, Pace and bounce"],
-  ["Weather", "How much faster the side batting second has scored than the side batting first in the ground's last 8 matches, against its usual gap, and how many chases were won. We don't use a weather forecast.",
+  ["Weather", "The ground's last 5 matches: how much faster the side batting second scored than the side batting first, and how many chases were won. We don't use a weather forecast, so only dew is suggested.",
    "Heavy dew, Light dew"],
-  ["Toss", "What toss winners chose in the ground's last 10 matches. Shown for both sides, because who wins the toss is open.",
+  ["Toss", "What most toss winners chose in the ground's last 5 matches. Shown for both sides, because who wins the toss is open.",
    "Bat first, Bat first with the pitch wearing, Chase with dew"],
-  ["Batting", "Each batter's last 5 innings against the 25 before, grouped by place in the batting order. One suggestion per side at most.",
+  ["Batting", "Each batter's last 5 innings against their usual level, grouped by place in the batting order: the part of the order that has moved most. One per side.",
    "Openers fire, Top order fails, Middle order wobbles, Finishers fire, Whole line-up in form"],
-  ["Bowling", "Each bowler's last 5 matches against the 25 before, for seam and spin separately. If the side's leading wicket-taker in our forecast missed both of its last 2 matches and the XIs aren't confirmed, that's suggested first.",
+  ["Bowling", "Each bowler's last 5 matches against their usual level: seam or spin, whichever has done better, or the attack off its lengths if neither has. A leading wicket-taker who missed both of the side's last 2 matches comes first.",
    "Seamers on song, Spin controls the middle, Attack off its lengths, Without their lead bowler"],
-  ["Match scripts", "Each side's last 5 innings, and the ground's last 8 matches, against their own earlier ones: how the powerplay went, wickets at each stage, the size of first-innings totals, and how chases went.",
+  ["Match scripts", "Both sides' last 5 innings and the ground's last 5 matches: the script that happened most often (at least twice) compared with how often it usually happens.",
    "Fast powerplay, Powerplay collapse, Five down early, Middle-overs squeeze, Platform for the death, Tail-end recovery, Big chase, Small total to defend, Chase in trouble, Final over"],
 ];
 
@@ -27,22 +27,15 @@ export default function Suggestions() {
       <h1 style={{ fontSize: "clamp(36px, 5vw, 56px)" }}>How suggestions work</h1>
       <div className="small" style={{ color: "var(--cs-ink-2)", lineHeight: 1.7, marginTop: 20, display: "grid", gap: 14 }}>
         <p style={{ margin: 0 }}>
-          In each preset tab, the Lab can mark one preset as <b>Suggested</b>, with the numbers behind it. Suggestions come from
+          In each preset tab, the Lab marks one preset as <b>Suggested</b>, with the numbers behind it. Suggestions come from
           recent real matches: the ground, both sides and their players. They never come from our own simulations. They&apos;re
           worked out each night alongside the forecast.
         </p>
-        <h2 style={{ fontSize: 20, margin: "12px 0 0", color: "var(--cs-ink)" }}>Recent form against usual form</h2>
+        <h2 style={{ fontSize: 20, margin: "12px 0 0", color: "var(--cs-ink)" }}>Read from the last 5</h2>
         <p style={{ margin: 0 }}>
-          The forecast already knows how a ground usually plays and how good each player usually is. So a suggestion compares
-          recent matches with that ground&apos;s or player&apos;s <i>own</i> usual level, never with other grounds or players.
-          A ground that always turns isn&apos;t a suggestion. A ground that has turned much more than usual lately is.
-        </p>
-        <h2 style={{ fontSize: 20, margin: "12px 0 0", color: "var(--cs-ink)" }}>Only clear changes</h2>
-        <p style={{ margin: 0 }}>
-          Five innings or eight matches is a small sample, and most short runs of form are chance. A preset is suggested only
-          when the change is large and, judged against how much that ground or player normally varies, would happen by chance
-          about 1 time in 100 or less. With too little history (fewer than 3 recent matches at the ground, or 10 innings for a
-          player), the tab suggests nothing. Most tabs will say <i>nothing stands out</i> for most matches, and that&apos;s expected.
+          Each tab looks at the last 5 matches (at this ground, for each side, or for each player) and suggests the preset closest to
+          what happened. A tab is left without a suggestion only when there isn&apos;t enough data: a new ground, or players with too
+          few matches. Five matches is a short run, so treat a suggestion as a starting point, and check the numbers shown with it.
         </p>
         <h2 style={{ fontSize: 20, margin: "12px 0 0", color: "var(--cs-ink)" }}>What each tab looks at</h2>
         <div className="table-wrap">
