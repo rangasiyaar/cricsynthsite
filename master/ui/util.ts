@@ -46,15 +46,22 @@ export function download(name: string, text: string, type = "text/csv") {
 export function delta(cur: number, prev: number, lowerBetter = false): string {
   if (!prev && !cur) return `<span class="dl0">no change</span>`;
   if (!prev) return `<span class="dlt up">new</span>`;
+  if (Math.abs(prev) < 10) {                     // a percentage on a tiny base misleads: show the difference instead
+    const d = cur - prev, good = lowerBetter ? d <= 0 : d >= 0;
+    return d ? `<span class="dlt ${good ? "up" : "down"}">${d > 0 ? "+" : "−"}${Math.abs(Math.round(d)).toLocaleString("en-IN")}</span>` : `<span class="dl0">no change</span>`;
+  }
   const d = (cur - prev) / prev, up = d >= 0, good = lowerBetter ? !up : up;
   if (Math.abs(d) < 0.005) return `<span class="dl0">no change</span>`;
   return `<span class="dlt ${good ? "up" : "down"}">${up ? "+" : "−"}${Math.abs(d * 100) >= 100 ? Math.round(Math.abs(d * 100)) : Math.abs(d * 100).toFixed(Math.abs(d) < 0.1 ? 1 : 0)}%</span>`;
 }
 
 /** A headline metric card: label, big value, change badge, a note and an optional sparkline. */
-export function kpi(o: { label: string; value: string; delta?: string; note?: string; spark?: string; href?: string; icon?: string }): string {
+/** The info mark beside a label: the metric's definition, shown on hover or keyboard focus. */
+export const info = (text: string) => `<span class="i" tabindex="0" role="note" aria-label="${esc(text)}" data-tip="${esc(text)}">i</span>`;
+
+export function kpi(o: { label: string; value: string; delta?: string; note?: string; spark?: string; href?: string; icon?: string; info?: string }): string {
   // label, value, change and note: no icon tiles or arrows (the whole tile is the link)
-  const inner = `<div class="k-top"><span class="k-l">${esc(o.label)}</span></div>
+  const inner = `<div class="k-top"><span class="k-l">${esc(o.label)}${o.info ? info(o.info) : ""}</span></div>
     <div class="k-row"><div class="k-v">${o.value}</div>${o.spark ? `<div class="k-spark">${o.spark}</div>` : ""}</div>
     <div class="k-foot">${o.delta || ""}${o.note ? `<span class="k-n">${o.note}</span>` : ""}</div>`;
   return o.href ? `<a class="kpi" href="${esc(o.href)}">${inner}</a>` : `<div class="kpi">${inner}</div>`;

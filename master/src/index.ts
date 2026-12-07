@@ -54,7 +54,7 @@ export async function build(env: Env, now = new Date()): Promise<Snapshot> {
   const uids = new Set<string>([...(auth || []).map((a) => a.uid), ...profiles.map((p) => p._id),
                                 ...keys.map((k) => k._path.split("/")[1]), ...requests.map((r) => r._path.split("/")[1])]);
   // every account's usage in one request (Cloudflare's free plan allows 50 subrequests per call, so never one per user)
-  const from = daysAgo(29, now), usage: Record<string, any[]> = {};
+  const from = daysAgo(89, now), usage: Record<string, any[]> = {};   // 90 days: the console's 7 / 30 / 90-day ranges
   try {
     for (const d of await g.group("usage")) {
       const uid = d._path.split("/")[1];

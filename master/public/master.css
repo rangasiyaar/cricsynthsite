@@ -307,3 +307,58 @@ main > [id] > .empty { background: var(--surface); border: 1px dashed var(--line
 }
 @media (max-width: 520px) { .k-v { font-size: 22px; } .k-spark { display: none; } td { white-space: nowrap; } }
 @media (prefers-reduced-motion: reduce) { .side { transition: none; } }
+
+/* ── foundation (step 1): range switch, info marks, five-number strip, 8/4 grid, inbox, activation table ── */
+.built .fresh { display: inline-flex; align-items: center; gap: 6px; }
+.seg { display: inline-flex; border: 1px solid var(--line-2); border-radius: var(--r-sm); overflow: hidden; background: var(--surface); }
+.seg button { font: 500 12.5px var(--ui); color: var(--ink-2); background: none; border: 0; padding: 0 10px; height: 28px; cursor: pointer; }
+.seg button + button { border-left: 1px solid var(--line-2); }
+.seg button:hover { background: var(--surface-2); color: var(--ink); }
+.seg button[aria-pressed="true"] { background: var(--surface-3); color: var(--ink); font-weight: 600; }
+.seg.sm button { height: 26px; font-size: 12px; padding: 0 9px; }
+.i { position: relative; display: inline-grid; place-items: center; width: 14px; height: 14px; margin-left: 6px; border-radius: 50%; border: 1px solid var(--line-2);
+     color: var(--ink-3); font: 600 9.5px/1 var(--ui); font-style: italic; cursor: help; vertical-align: 1px; }
+.i:hover, .i:focus-visible { color: var(--ink); border-color: var(--ink-3); outline: none; }
+.i::after { content: attr(data-tip); position: absolute; z-index: 30; left: 50%; top: calc(100% + 6px); transform: translateX(-50%); width: max-content; max-width: 260px;
+            background: var(--surface); color: var(--ink-2); border: 1px solid var(--line-2); border-radius: var(--r-sm); padding: 7px 9px; box-shadow: 0 4px 16px rgba(0, 0, 0, .08);
+            font: 400 12px/1.45 var(--ui); font-style: normal; text-align: left; white-space: normal; opacity: 0; pointer-events: none; transition: opacity .1s; }
+.i:hover::after, .i:focus-visible::after { opacity: 1; }
+h2 .i { vertical-align: 1px; }
+.kpis.k5 { grid-template-columns: repeat(5, minmax(0, 1fr)); }
+.grid-84 { display: grid; grid-template-columns: minmax(0, 2fr) minmax(260px, 1fr); gap: 16px; margin-bottom: 16px; }
+.grid-84 > .card { margin-bottom: 0; }
+.grid-84 + .grid2 { margin-bottom: 16px; }
+.card-h { align-items: center; }
+.card-h .seg { margin-left: auto; }
+.inbox { display: grid; }
+.ib { display: flex; align-items: baseline; gap: 12px; padding: 9px 2px; color: var(--ink); border-bottom: 1px solid var(--tick); }
+.ib:last-child { border-bottom: 0; }
+.ib:hover { background: var(--surface-2); text-decoration: none; }
+.ib b { min-width: 28px; text-align: right; font-size: 15px; font-weight: 600; color: var(--warn); font-variant-numeric: tabular-nums; }
+.ib span { font-size: 13px; }
+.ib.warn-row b { color: var(--bad); }
+.empty-line { color: var(--ink-3); font-size: 13px; margin: 6px 0; }
+.funnel-t td, .funnel-t th { height: 36px; }
+.funnel-t .bar-c { width: 30%; }
+.funnel-t .rb { display: block; }
+@media (max-width: 1180px) { .kpis.k5 { grid-template-columns: repeat(3, minmax(0, 1fr)); } .kpis.k5 .kpi:nth-child(4) { border-left: 0; } .kpis.k5 .kpi:nth-child(n+4) { border-top: 1px solid var(--line); } .kpis.k5 .kpi:nth-child(3) { border-left: 1px solid var(--line); } .kpis.k5 .kpi:nth-child(3) { border-top: 0; } .grid-84 { grid-template-columns: 1fr; } }
+@media (max-width: 600px) { .kpis.k5 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .kpis.k5 .kpi { border-left: 1px solid var(--line); border-top: 1px solid var(--line); } .kpis.k5 .kpi:nth-child(odd) { border-left: 0; } .kpis.k5 .kpi:nth-child(-n+2) { border-top: 0; } .head .built { flex-wrap: wrap; } .funnel-t .bar-c { display: none; } }
+
+/* fixes: tooltips escape the strip; activation labels on one line; the inbox keeps its own height */
+.kpis { overflow: visible; }
+.kpi:first-child { border-radius: var(--r) 0 0 var(--r); } .kpi:last-child { border-radius: 0 var(--r) var(--r) 0; }
+.i::after { left: -8px; transform: none; }
+.kpi:last-child .i::after, .kpis.k5 .kpi:nth-child(5) .i::after { left: auto; right: -8px; }
+.funnel-t td:first-child { white-space: nowrap; }
+.funnel-t .bar-c { width: 22%; }
+.grid-84 { align-items: start; }
+
+/* the five-number strip: hairlines from a 1px gap, so any column count stays tidy */
+.kpis.k5 { gap: 1px; background: var(--line); }
+.kpis.k5 .kpi { border: 0 !important; background: var(--surface); border-radius: 0; }
+.kpis.k5 .kpi:first-child { border-radius: var(--r) 0 0 var(--r); } .kpis.k5 .kpi:last-child { border-radius: 0 var(--r) var(--r) 0; }
+a.kpi:hover { background: var(--surface-2) !important; }
+.funnel-t .bar-c { width: 26%; min-width: 120px; }
+@media (max-width: 1180px) { .kpis.k5 .kpi:nth-child(5) { grid-column: span 2; } .kpis.k5 .kpi { border-radius: 0 !important; } }
+@media (max-width: 600px) { .card-h { flex-wrap: wrap; } .card-h .seg { margin-left: 0; width: 100%; overflow-x: auto; } .card-h .seg button { flex: 1 0 auto; white-space: nowrap; } }
+.funnel-t .rb { width: 100%; min-width: 100px; }

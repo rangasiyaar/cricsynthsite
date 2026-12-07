@@ -95,12 +95,13 @@ export function keyRow(k: Doc, usage: Doc[], today: string, from30: string) {
 /** The per-user summary row (users table) for one account. */
 export function userRow(uid: string, a: AuthUser | null, profile: Doc | undefined, keys: Doc[], requests: Doc[], usage: Doc[], now: Date,
                         billing?: Doc | null, admin?: Doc | null, act?: Doc | null) {
-  const today = dayKey(now), from7 = daysAgo(6, now), from30 = daysAgo(29, now);
+  const today = dayKey(now), from7 = daysAgo(6, now), from30 = daysAgo(29, now), from90 = daysAgo(89, now);
   const live = keys.filter((k) => !k.revoked);
   const apiPlan = live.reduce((p, k) => ((RANK[k.plan] ?? 0) > (RANK[p] ?? 0) ? k.plan : p), "free");
-  let calls7 = 0, calls30 = 0, callsToday = 0, mcp30 = 0, mcpDays = 0, lastCall: string | null = null;
+  let calls7 = 0, calls30 = 0, calls90 = 0, callsToday = 0, mcp30 = 0, mcpDays = 0, lastCall: string | null = null;
   for (const u of usage) {
     const n = Number(u.total || 0);
+    if (u._id >= from90) calls90 += n;
     if (u._id >= from30) { calls30 += n; const m = Number(u.keys?.mcp || 0); mcp30 += m; if (m) mcpDays++; }
     if (u._id >= from7) calls7 += n;
     if (u._id === today) callsToday += n;
@@ -119,7 +120,8 @@ export function userRow(uid: string, a: AuthUser | null, profile: Doc | undefine
     ...(() => { const s = subscription(apiPlan, web, requests, admin, billing); return { tier: s.tier, tierName: s.tierName, tag: s.tag, until: s.until }; })(),
     paid: subscription(apiPlan, web, requests, admin).tag === "paid", websiteStatus: web.status ?? null,
     keys: keys.length, activeKeys: live.length, mcpDays, mcp30,
-    today: callsToday, calls7, calls30, lastCall,
+    today: callsToday, calls7, calls30, calls90, lastCall,
+    billing: billing?.billing ?? null,          // monthly or yearly (CricSynthesis Pro), for MRR
     requestsOpen: requests.filter((r) => r.status === "pending").length,
     // where the account is active (users/{uid}/activity/recent, edge/src/activity.ts): website, app or both in 30 days
     activeOn: onWeb && onApp ? "both" : onApp ? "app" : onWeb ? "web" : null,
@@ -158,17 +160,18 @@ export function snapshot(inp: Inputs) {
 
   const keys = inp.keys.map((k) => ({ ...keyRow(k, inp.usage[uidOf(k._path)] || [], today, from30), email: emailOf.get(uidOf(k._path)) ?? null }));
 
-  // daily series, categories, endpoints, limit hits
+  // daily series (90 days), categories, endpoints, limit hits (30 days)
   const days: Row = {};
-  for (let i = 29; i >= 0; i--) days[daysAgo(i, now)] = { day: daysAgo(i, now), signups: 0, calls: 0, api: 0, mcp: 0, active: 0 };
+  for (let i = 89; i >= 0; i--) days[daysAgo(i, now)] = { day: daysAgo(i, now), signups: 0, calls: 0, api: 0, mcp: 0, active: 0 };
   const cats: Record<string, number> = {}, eps: Record<string, number> = {};
   const limitHits: Row[] = [];
   for (const [uid, docs] of Object.entries(inp.usage)) {
     for (const u of docs) {
-      if (u._id < from30) continue;
       const d = days[u._id];
+      if (!d) continue;
       const total = Number(u.total || 0), mcp = Number(u.keys?.mcp || 0);
-      if (d) { d.calls += total; d.mcp += mcp; d.api += total - mcp; if (total) d.active += 1; }
+      d.calls += total; d.mcp += mcp; d.api += total - mcp; if (total) d.active += 1;
+      if (u._id < from30) continue;                      // categories, endpoints and limit hits stay 30 days
       for (const [c, n] of Object.entries<number>(u.cats || {})) cats[c] = (cats[c] || 0) + Number(n);
       for (const [e, n] of Object.entries<number>(u.eps || {})) eps[e] = (eps[e] || 0) + Number(n);
       const limit = accountLimit(keysBy.get(uid) || []);

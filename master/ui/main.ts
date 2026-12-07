@@ -3,7 +3,7 @@ import { initializeApp } from "@firebase/app";
 import { browserPopupRedirectResolver, GoogleAuthProvider, inMemoryPersistence, initializeAuth, signInWithPopup, signOut } from "@firebase/auth";
 import { bars, donut, ranked, spark, wireTips } from "./charts.ts";
 import { type Col, table } from "./table.ts";
-import { $, $$, ago, badge, csv, day, delta, download, esc, kpi, n, pct, provider, tile, when } from "./util.ts";
+import { $, $$, ago, badge, csv, day, delta, download, esc, info, kpi, n, pct, provider, tile, when } from "./util.ts";
 import { PRO } from "../../app/lib/pro.ts";
 import { API_PLUS } from "../../app/lib/plans.ts";
 
@@ -138,30 +138,52 @@ function renderLogin(msg = "") {
 
 // ── shell ──
 const NAV: [string, [string, string][]][] = [
-  ["", [["", "Overview"]]],
-  ["Customers", [["users", "Users"], ["keys", "API keys"], ["usage", "Usage"], ["requests", "Upgrade requests"], ["payments", "Payments"], ["messages", "Messages"], ["applications", "Applications"]]],
-  ["Growth", [["product", "Product (GA4)"], ["app", "App"], ["ux", "UX (Clarity)"], ["search", "Search"], ["traffic", "Traffic"]]],
-  ["Operations", [["health", "Pipeline health"], ["accuracy", "Model accuracy"], ["log", "Audit log"]]],
+  ["", [["", "Home"], ["payments", "Revenue"]]],
+  ["Accounts", [["users", "Accounts"], ["keys", "API keys"], ["usage", "Usage"]]],
+  ["Inbox", [["requests", "Requests"], ["messages", "Messages"], ["applications", "Applications"]]],
+  ["Growth", [["search", "Search"], ["traffic", "Traffic"], ["product", "Product"], ["ux", "UX"], ["app", "App"]]],
+  ["Operations", [["health", "Health"], ["accuracy", "Accuracy"], ["log", "Audit log"]]],
 ];
+const INBOX: Record<string, true> = { requests: true, messages: true, applications: true };
 const GROUP_OF: Record<string, string> = Object.fromEntries(NAV.flatMap(([g, items]) => items.map(([k]) => [k, g || "Dashboard"])));
 function shell() {
   document.body.classList.remove("out");
   $("#app")!.innerHTML = `<header class="topbar"><button class="menu" aria-label="Menu">☰</button>${LOCKUP()}</header>
     <nav class="side" aria-label="Console">${LOCKUP()}
       ${NAV.map(([g, items]) => `<div class="nav-g">${g ? `<span>${g}</span>` : ""}${items.map(([k, l]) =>
-        `<a href="#/${k}" data-k="${k}" class="nv">${ICON[k] || ""}<span>${l}</span>${k === "requests" ? `<em class="cnt" id="cnt-req" hidden></em>` : ""}</a>`).join("")}</div>`).join("")}
+        `<a href="#/${k}" data-k="${k}" class="nv">${ICON[k] || ""}<span>${l}</span>${INBOX[k] ? `<em class="cnt" id="cnt-${k}" hidden></em>` : ""}</a>`).join("")}</div>`).join("")}
       <div class="side-foot"><span class="me">${esc(me!.email[0].toUpperCase())}</span><span class="who" title="${esc(me!.email)}">${esc(me!.email)}<small>Admin, actions are logged</small></span>
         <button id="out" type="button" title="Sign out" aria-label="Sign out"><svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 4h4v16h-4M10 8l-4 4 4 4M6 12h11"/></svg></button></div></nav>
     <main id="main"></main>`;
   $("#out")!.addEventListener("click", async () => { await api("/api/session", { method: "DELETE" }).catch(() => {}); me = null; renderLogin(); });
   $(".menu")!.addEventListener("click", () => document.body.classList.toggle("nav-open"));
 }
-function navCounts(s: Row) {
-  const el = $("#cnt-req"), v = Number(s?.totals?.requestsOpen || 0);
-  if (el) { el.textContent = String(v); el.hidden = !v; }
+// the inbox counts in the sidebar: open requests (snapshot), unanswered messages, applications to review
+function setCount(k: string, v: number | null) { const el = $(`#cnt-${k}`); if (el) { el.textContent = String(v ?? ""); el.hidden = !v; } }
+function navCounts(s: Row) { setCount("requests", Number(s?.totals?.requestsOpen || 0)); }
+let queues: Promise<{ msgs: Row | null; apps: Row | null }> | null = null;
+function inbox(force = false) {
+  if (!queues || force) queues = Promise.all([api("/api/messages").catch(() => null), api("/api/applications").catch(() => null)]).then(([msgs, apps]) => {
+    setCount("messages", msgs ? ((msgs.messages || []) as Row[]).filter((m) => m.status === "new").length : null);
+    setCount("applications", apps ? ((apps.applications || []) as Row[]).filter((a) => ["new", "reviewing"].includes(a.status)).length : null);
+    return { msgs, apps };
+  });
+  return queues;
 }
+
+// one date range for every page that has one (7, 30 or 90 days), remembered on this browser
+const RANGES = [7, 30, 90];
+let range = (() => { try { const v = Number(localStorage.getItem("cs-range")); return RANGES.includes(v) ? v : 30; } catch { return 30; } })();
 async function start() {
   shell();
+  inbox();
+  main().addEventListener("click", (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLButtonElement>("button[data-range]");
+    if (!b) return;
+    range = Number(b.dataset.range);
+    try { localStorage.setItem("cs-range", String(range)); } catch { /* private window */ }
+    route();
+  });
   window.addEventListener("hashchange", route);
   route();
 }
@@ -185,13 +207,15 @@ async function snapshot(force = false): Promise<Row> {
   navCounts(snap!);
   return snap!;
 }
-const head = (title: string, s?: Row, extra = "") => {
+const head = (title: string, s?: Row, extra = "", opt: { range?: boolean } = {}) => {
   const view = location.hash.replace(/^#\/?/, "").split("/")[0];
   const stale = s ? Date.now() - Date.parse(s.built) > 7 * 3600_000 : false;
   const group = GROUP_OF[view === "user" ? "users" : view] || "Dashboard";
-  return `<div class="head"><div><nav class="crumb" aria-label="Breadcrumb"><span>${esc(group)}</span><span aria-hidden="true">/</span><span>${esc(title)}</span></nav><h1>${esc(title)}</h1></div>
-    ${s ? `<span class="built"><i class="dot${stale ? " stale" : ""}"></i>Updated ${ago(s.built)}
-      <button class="btn ghost sm" id="refresh">${ICON.refresh.replace("<svg", '<svg width="14" height="14"')}Refresh</button></span>` : ""}${extra}</div>
+  const crumb = group === "Dashboard" || group === title ? "" : `<nav class="crumb" aria-label="Breadcrumb"><span>${esc(group)}</span></nav>`;
+  const seg = opt.range ? `<div class="seg" role="group" aria-label="Date range">${RANGES.map((d) => `<button type="button" data-range="${d}" aria-pressed="${d === range}">${d}d</button>`).join("")}</div>` : "";
+  return `<div class="head"><div>${crumb}<h1>${esc(title)}</h1></div>
+    <span class="built">${seg}${s ? `<span class="fresh"><i class="dot${stale ? " stale" : ""}"></i>Updated ${ago(s.built)}</span>` : ""}
+      ${s ? `<button class="btn ghost sm" id="refresh">${ICON.refresh.replace("<svg", '<svg width="14" height="14"')}Refresh</button>` : ""}</span>${extra}</div>
   ${s?.errors?.length ? `<div class="warn"><b>Some data is missing:</b><ul>${s.errors.map((e: string) => `<li>${esc(e)}</li>`).join("")}</ul></div>` : ""}`;
 };
 function wireRefresh() {
@@ -211,103 +235,103 @@ const tierCell = (tier: string, tag: string | null, until: string | null = null)
   `${esc(TIER_NAMES[tier] || tier)} ${tagBadge(tag)}${until ? ` <small class="muted">${esc(untilText(until))}</small>` : ""}`;
 const planBadge = (p: string) => badge(p === "free" ? "Free" : p[0].toUpperCase() + p.slice(1), p === "free" ? "plain" : "good");
 
-// ── overview ──
+// ── home ──
 const sumKey = (rows: Row[], k: string) => rows.reduce((t, r) => t + Number(r[k] || 0), 0);
+// one definition per number (the console's metric dictionary)
+const DEF = {
+  mrr: "Paying accounts × monthly list price; yearly plans count as price ÷ 12. Excludes the free day, plans we assigned and Business contracts.",
+  paying: "Accounts on a paid CricSynthesis Pro or API Plus subscription today. Excludes the free day and plans we assigned.",
+  newAcc: "Accounts created in the period, compared with the period before.",
+  active: "Accounts seen in the period: signed in on the website or app, or called the API or AI connector.",
+  calls: "API and AI-connector requests in the period, compared with the period before.",
+};
+const monthly = (u: Row) => (u.tier === "api-plus" ? API_PLUS.monthly : u.tier === "pro" ? (u.billing === "yearly" ? PRO.yearly / 12 : PRO.monthly) : 0);
+const ACTIVITY: Record<string, { label: string; key: string; total: boolean }> = {
+  signups: { label: "New accounts", key: "signups", total: true },
+  active: { label: "Accounts calling the API", key: "active", total: false },
+  calls: { label: "API calls", key: "calls", total: true },
+};
+let activity = "signups";
+const callsIn = (u: Row) => Number(range === 7 ? u.calls7 : range === 30 ? u.calls30 : u.calls90) || 0;
+const accountCell = (r: Row) => `<span class="who-cell">${r.photo ? `<img src="${esc(r.photo)}" alt="" width="24" height="24" referrerpolicy="no-referrer">` : `<span class="av">${esc((r.email || r.uid)[0].toUpperCase())}</span>`}${userLink(r.uid, r.email)}</span>`;
+const emptyLine = (t: string) => `<p class="empty-line">${esc(t)}</p>`;
+
 async function overview() {
-  const [s, msgs, apps, hl] = await Promise.all([snapshot(), api("/api/messages").catch(() => null), api("/api/applications").catch(() => null),
-    api("/api/health").catch(() => null)]);
-  const t = s.totals, ser = (s.series || []) as Row[], U = s.users as Row[];
-  const last7 = ser.slice(-7), prev7 = ser.slice(-14, -7);
-  const calls7 = sumKey(last7, "calls"), callsPrev = sumKey(prev7, "calls");
-  const sign7 = sumKey(last7, "signups"), signPrev = sumKey(prev7, "signups");
-  const act7 = sumKey(last7, "active") / 7, actPrev = sumKey(prev7, "active") / 7;
-  const tiers = t.plans.tiers || {};
-  const paidNote = t.plans.tiers ? `${n(t.plans.tags?.trial || 0)} on trial · ${n(t.plans.tags?.assigned || 0)} assigned` : "";
-  // what needs a person today
-  const newMsgs = msgs ? ((msgs.messages || []) as Row[]).filter((m) => m.status === "new").length : null;
-  const openApps = apps ? ((apps.applications || []) as Row[]).filter((a) => ["new", "reviewing"].includes(a.status)).length : null;
-  const failing = hl ? ((hl.runs || []) as Row[]).filter((r) => r.last?.status === "completed" && r.last?.conclusion === "failure") : null;
-  const stale = Date.now() - Date.parse(s.built) > 7 * 3600_000;
-  const todo: [string, number | null, string, string][] = [
-    ["Upgrade requests waiting", t.requestsOpen, "#/requests", "Approve once they've paid or agreed terms."],
-    ["New messages", newMsgs, "#/messages/new", "From the contact form, not yet answered."],
-    ["Job applications to review", openApps, "#/applications/open", "New or in review."],
-    ["Failing workflows", failing?.length ?? null, "#/health", failing?.length ? failing.map((r) => esc(r.label)).join(", ") : "Last run of each passed."],
-    ["Accounts near today's limit", t.nearLimit, "#/usage", "At 80% or more of their daily calls."],
+  const [s, q, hl] = await Promise.all([snapshot(), inbox(true), api("/api/health").catch(() => null)]);
+  const U = s.users as Row[], ser = (s.series || []) as Row[], D = range, now = Date.now();
+  const from = now - D * DAY, fromPrev = now - 2 * D * DAY, at = (iso: string | null) => (iso ? Date.parse(iso) : 0);
+  const cur = ser.slice(-D), prev = ser.length >= 2 * D ? ser.slice(-2 * D, -D) : null;
+  const newCur = U.filter((u) => at(u.created) >= from).length, newPrev = U.filter((u) => at(u.created) >= fromPrev && at(u.created) < from).length;
+  const activeCur = U.filter((u) => at(u.lastSeen) >= from).length;
+  const callsCur = sumKey(cur, "calls"), callsPrev = prev ? sumKey(prev, "calls") : null;
+  const paying = U.filter((u) => u.paid), mrr = Math.round(paying.reduce((t, u) => t + monthly(u), 0));
+  const trial = Number(s.totals.plans.tags?.trial || 0);
+
+  // the inbox: only queues with something in them
+  const msgs = q.msgs ? ((q.msgs.messages || []) as Row[]).filter((m) => m.status === "new").length : 0;
+  const apps = q.apps ? ((q.apps.applications || []) as Row[]).filter((a) => ["new", "reviewing"].includes(a.status)).length : 0;
+  const failing = hl ? ((hl.runs || []) as Row[]).filter((r) => r.last?.status === "completed" && r.last?.conclusion === "failure") : [];
+  const stale = now - Date.parse(s.built) > 7 * 3600_000;
+  const items = ([
+    [Number(s.totals.requestsOpen || 0), "upgrade requests", "#/requests"], [msgs, "unanswered messages", "#/messages/new"],
+    [apps, "applications to review", "#/applications/open"],
+    [failing.length, failing.length === 1 ? `failing workflow: ${failing[0].label}` : "failing workflows", "#/health"],
+    [Number(s.totals.nearLimit || 0), "accounts near today's API limit", "#/usage"],
+  ] as [number, string, string][]).filter(([v]) => v > 0);
+  const inboxHtml = (stale ? `<a class="ib warn-row" href="#/health"><b>!</b><span>Data is over 7 hours old. The scheduled refresh may have failed.</span></a>` : "")
+    + (items.length ? items.map(([v, label, href]) => `<a class="ib" href="${href}"><b>${n(v)}</b><span>${esc(label)}</span></a>`).join("") : stale ? "" : emptyLine("Inbox is empty."));
+
+  // activation, for accounts created in the period
+  const cohort = U.filter((u) => at(u.created) >= from);
+  const steps: [string, number][] = [
+    ["Signed up", cohort.length],
+    ["Came back after the first day", cohort.filter((u) => at(u.lastSeen) - at(u.created) > DAY).length],
+    ["Used the API or AI connector", cohort.filter((u) => Number(u.calls90) > 0 || Number(u.mcpDays) > 0).length],
+    ["Paying", cohort.filter((u) => u.paid).length],
   ];
-  const todoHtml = `<ul class="todo">${todo.map(([label, v, href, sub]) => `<li class="${v ? "on" : ""}"><a href="${href}"><b>${v == null ? "–" : n(v)}</b>
-      <span>${label}<small>${sub}</small></span></a></li>`).join("")}
-    ${stale ? `<li class="on"><a href="#/health"><b>!</b><span>Data is more than 7 hours old<small>The 6-hourly refresh may have failed. Press Refresh.</small></span></a></li>` : ""}</ul>`;
-  // revenue at list price, monthly
-  const paidOf = (tier: string) => U.filter((u) => u.tier === tier && u.tag === "paid").length;
-  const pPro = paidOf("pro"), pPlus = paidOf("api-plus"), pBiz = paidOf("business");
-  const mrr = pPro * PRO.monthly + pPlus * API_PLUS.monthly;
-  // from sign-up to use
-  const steps: [string, number][] = [["Signed up", U.length], ["Created an API key", U.filter((u) => u.keys > 0).length],
-    ["Made calls in the last 30 days", U.filter((u) => u.calls30 > 0).length], ["Used the AI connector (30 days)", U.filter((u) => u.mcpDays > 0).length],
-    ["Paying", t.plans.paid]];
-  const top = Math.max(1, U.length);
-  // this week against last week
-  const wk = (k: string, from: number, to: number) => sumKey(ser.slice(from, to), k);
-  const wow: [string, number, number][] = [["Sign-ups", sign7, signPrev], ["Accounts active (daily average)", Math.round(act7), Math.round(actPrev)],
-    ["API calls", wk("api", -7, ser.length), wk("api", -14, -7)], ["AI connector calls", wk("mcp", -7, ser.length), wk("mcp", -14, -7)]];
-  const stat = (k: string, label: string, v: number, sub: string, href: string, alert = false) =>
-    `<a class="stat${alert && v ? " alert" : ""}${v ? "" : " zero"}" href="${href}"><b>${n(v)}</b><span>${label}${sub ? `<small>${sub}</small>` : ""}</span></a>`;
-  main().innerHTML = head("Overview", s) + `
-  <div class="kpis">
-    ${kpi({ label: "Users", icon: ICON.users, value: n(t.users), delta: delta(t.users, t.users - sign7), note: `+${n(t.signups.d7)} this week`, spark: spark(ser.map((r, i) => sumKey(ser.slice(0, i + 1), "signups")), S1), href: "#/users" })}
-    ${kpi({ label: "Active accounts", icon: ICON.active, value: n(t.active.d7), delta: delta(act7, actPrev), note: "in the last 7 days", spark: spark(ser.map((r) => Number(r.active || 0)), S1) })}
-    ${kpi({ label: "API calls, 7 days", icon: ICON.calls, value: n(calls7), delta: delta(calls7, callsPrev), note: `${n(t.calls.today)} today`, spark: spark(ser.map((r) => Number(r.calls || 0)), S2), href: "#/usage" })}
-    ${kpi({ label: "Paid plans", icon: ICON.paid, value: n(t.plans.paid), note: paidNote || "CricSynthesis Pro and API", href: "#/users" })}
+  const actHtml = cohort.length ? `<div class="tw"><table class="funnel-t"><thead><tr><th>Step</th><th class="num">Accounts</th><th class="num">Of sign-ups</th><th class="num">From previous</th><th class="bar-c"></th></tr></thead><tbody>
+    ${steps.map(([label, v], i) => `<tr><td>${label}</td><td class="num">${n(v)}</td><td class="num">${i ? pct(v / cohort.length) : ""}</td>
+      <td class="num">${i ? (steps[i - 1][1] ? pct(v / steps[i - 1][1]) : "–") : ""}</td><td class="bar-c"><span class="rb"><i style="width:${(100 * v / cohort.length).toFixed(1)}%"></i></span></td></tr>`).join("")}
+    </tbody></table></div>` : emptyLine("No sign-ups in this period.");
+
+  const totalCalls = U.reduce((t, u) => t + callsIn(u), 0);
+  main().innerHTML = head("Home", s, "", { range: true }) + `
+  <div class="kpis k5">
+    ${kpi({ label: "MRR", value: rupee(mrr), note: trial ? `${n(trial)} on the free day` : "", info: DEF.mrr, href: "#/payments" })}
+    ${kpi({ label: "Paying accounts", value: n(paying.length), info: DEF.paying, href: "#/payments" })}
+    ${kpi({ label: `New accounts (${D}d)`, value: n(newCur), delta: delta(newCur, newPrev), info: DEF.newAcc, href: "#/users" })}
+    ${kpi({ label: `Active accounts (${D}d)`, value: n(activeCur), note: `of ${n(U.length)}`, info: DEF.active, href: "#/users" })}
+    ${kpi({ label: `API calls (${D}d)`, value: n(callsCur), delta: callsPrev == null ? "" : delta(callsCur, callsPrev), info: DEF.calls, href: "#/usage" })}
   </div>
-  <div class="stats">
-    ${stat("signups", "sign-ups today", t.signups.d1, `${n(t.signups.d30)} in 30 days`, "#/users")}
-    ${stat("keys", "active API keys", t.keys.active, `${n(t.keys.used7)} used this week`, "#/keys")}
-    ${stat("mcp", "MCP connector accounts", t.mcpUsers30, `${n(t.calls.mcp30)} tool calls`, "#/usage")}
-    ${stat("requests", "open upgrade requests", t.requestsOpen, `${n(t.nearLimit)} near today's limit`, "#/requests", true)}
+  <div class="grid-84">
+    <section class="card"><div class="card-h"><h2>Activity</h2><div class="seg sm" role="group" aria-label="Metric">${Object.entries(ACTIVITY).map(([k, a]) =>
+      `<button type="button" data-act="${k}" aria-pressed="${k === activity}">${a.label}</button>`).join("")}</div></div><div id="act"></div></section>
+    <section class="card"><div class="card-h"><h2>Inbox</h2></div><div class="inbox">${inboxHtml}</div></section>
   </div>
   <div class="grid2">
-    <section class="card">${ch("Needs attention", "Anything here is waiting on one of us.")}${todoHtml}</section>
-    <section class="card">${ch("Monthly revenue (estimate)", "Paid subscriptions at list price. Trials, assigned plans and Business contracts aren't counted.")}
-      <div class="big">${rupee(mrr)}<span>a month</span></div>
-      <dl class="dl rev"><dt>CricSynthesis Pro</dt><dd>${n(pPro)} × ${rupee(PRO.monthly)} = ${rupee(pPro * PRO.monthly)}</dd>
-        <dt>API Plus</dt><dd>${n(pPlus)} × ${rupee(API_PLUS.monthly)} = ${rupee(pPlus * API_PLUS.monthly)}</dd>
-        <dt>Business API</dt><dd>${n(pBiz)} paid · priced per contract</dd>
-        <dt>On the free day</dt><dd>${n(t.plans.tags?.trial || 0)} · turn paid when the day ends unless they cancel</dd>
-        <dt>Assigned by us</dt><dd>${n(t.plans.tags?.assigned || 0)} · no charge</dd></dl></section>
+    <section class="card"><div class="card-h"><h2>Activation (${D}d)${info("Accounts created in the period, and how far each got. From previous: the share that reached this step from the step above.")}</h2></div>${actHtml}</section>
+    <section class="card"><div class="card-h"><h2>New accounts</h2><a href="#/users">View all</a></div><div id="new"></div></section>
   </div>
-  <div class="grid2">
-    <section class="card">${ch("From sign-up to use", "How far accounts get. The biggest drop is where to help people next.")}
-      <ol class="funnel">${steps.map(([label, v], i) => `<li><span class="fl">${label}</span><span class="rb"><i style="width:${(100 * v / top).toFixed(1)}%"></i></span>
-        <span class="rv">${n(v)}</span><span class="muted">${i ? pct(v / top) : ""}</span></li>`).join("")}</ol></section>
-    <section class="card">${ch("This week against last week", "Last 7 days compared with the 7 days before.")}<div id="wow"></div></section>
-  </div>
-  <div class="grid-main">
-    <section class="card">${bars(ser, [{ key: "api", label: "API keys", color: S1 }, { key: "mcp", label: "MCP connector", color: S2 }],
-      { x: "day", title: "API and MCP calls", sub: "Every call from API keys and the AI connector, last 30 days.", height: 260 })}</section>
-    <section class="card">${ch("Plans", "Every account by its current subscription, paid or not.", `<a href="#/users">All users →</a>`)}
-      ${donut([{ label: "CricSynthesis Free", value: tiers.free != null ? Number(tiers.free) : Math.max(0, t.users - Number(tiers.pro || 0) - Number(tiers["api-plus"] || 0) - Number(tiers.business || 0)), color: S3 },
-               { label: "CricSynthesis Pro", value: Number(tiers.pro || 0), color: S1 },
-               { label: "API Plus", value: Number(tiers["api-plus"] || 0), color: S2 },
-               { label: "Business API", value: Number(tiers.business || 0), color: S4 }], "accounts")}</section>
-  </div>
-  <div class="grid2">
-    <section class="card">${bars(ser, [{ key: "signups", label: "Sign-ups", color: S1 }], { x: "day", title: "Sign-ups", sub: "New accounts per day, last 30 days.", kind: "bars", height: 200 })}</section>
-    <section class="card">${ch("Top endpoints and tools", "What people call most, API and AI connector together, last 30 days.", `<a href="#/usage">Usage →</a>`)}
-      ${ranked(((s.endpoints || []) as Row[]).slice(0, 7).map((e) => ({ name: epName(e.ep), value: e.calls })))}</section>
-  </div>
-  <div class="grid2"><section class="card">${ch("Newest accounts", "The latest sign-ups. A quick hello helps them get started.", `<a href="#/users">All users →</a>`)}<div id="new"></div></section>
-    <section class="card">${ch("Most active · 30 days", "The accounts that call the most. Good people to ask for feedback.", `<a href="#/usage">Usage →</a>`)}<div id="top"></div></section></div>`;
-  const who = (r: Row) => `<span class="who-cell">${r.photo ? `<img src="${esc(r.photo)}" alt="" width="30" height="30" referrerpolicy="no-referrer">` : `<span class="av">${esc((r.email || r.uid)[0].toUpperCase())}</span>`}
-    <span>${userLink(r.uid, r.email)}${r.name ? `<small>${esc(r.name)}</small>` : ""}</span></span>`;
-  const cols: Col<Row>[] = [{ key: "email", label: "Account", render: who },
-                            { key: "created", label: "Joined", render: (r) => ago(r.created) }, { key: "calls30", label: "Calls 30d", num: true, render: (r) => n(r.calls30) }];
-  table($("#wow")!, [{ key: "m", label: "" }, { key: "a", label: "This week", num: true, render: (r) => n(r.a) },
-    { key: "b", label: "Last week", num: true, render: (r) => n(r.b) }, { key: "d", label: "Change", num: true, sort: () => null, render: (r) => delta(r.a, r.b) }],
-    wow.map(([m, a, b]) => ({ m, a, b })));
-  table($("#new")!, cols, s.users.slice(0, 6), { rowHref: (r) => `/user/${r.uid}` });
-  table($("#top")!, cols, s.users.filter((u: Row) => u.calls30).sort((a: Row, b: Row) => b.calls30 - a.calls30).slice(0, 6),
-        { rowHref: (r) => `/user/${r.uid}`, empty: "No API or MCP calls in the last 30 days." });
+  <section class="card"><div class="card-h"><h2>Top accounts by API calls (${D}d)</h2><a href="#/usage">Usage</a></div><div id="top"></div></section>`;
+
+  const drawActivity = () => {
+    const a = ACTIVITY[activity];
+    $("#act")!.innerHTML = bars(cur, [{ key: a.key, label: a.label, color: S1 }], { x: "day", kind: "bars", height: 240, total: a.total });
+    $$("button[data-act]").forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.act === activity)));
+    wireTips($("#act")!);
+  };
+  $$("button[data-act]").forEach((b) => b.addEventListener("click", () => { activity = b.dataset.act!; drawActivity(); }));
+  drawActivity();
+  table($("#new")!, [{ key: "email", label: "Account", render: accountCell },
+    { key: "tier", label: "Plan", render: (r) => tierCell(r.tier, r.tag) },
+    { key: "created", label: "Joined", render: (r) => esc(day(r.created)) }], U.slice(0, 8), { rowHref: (r) => `/user/${r.uid}`, empty: "No accounts yet." });
+  const top = U.filter((u) => callsIn(u) > 0).sort((a, b) => callsIn(b) - callsIn(a)).slice(0, 10);
+  table($("#top")!, [{ key: "email", label: "Account", render: accountCell },
+    { key: "tier", label: "Plan", render: (r) => tierCell(r.tier, r.tag) },
+    { key: "c", label: "API calls", num: true, sort: (r) => callsIn(r), render: (r) => n(callsIn(r)) },
+    { key: "share", label: "Share of calls", num: true, sort: (r) => callsIn(r), render: (r) => pct(callsIn(r) / Math.max(1, totalCalls)) },
+    { key: "lastSeen", label: "Last seen", render: (r) => esc(ago(r.lastSeen)) }], top,
+    { rowHref: (r) => `/user/${r.uid}`, empty: "No API or AI-connector calls in this period." });
   wireRefresh();
 }
 

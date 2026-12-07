@@ -75,7 +75,7 @@ const requests = [doc("users/u1/requests/api-pro", { plan: "api-pro", volume: "1
 const usage = {
   u1: [doc("users/u1/usage/2026-11-17", { total: 250, keys: { k1: 210, mcp: 40 }, cats: { analytics: 250 }, eps: { players_rating: 200, mcp_par_score: 40, venues: 10 } })],
   u2: [doc("users/u2/usage/2026-11-10", { total: 1000, keys: { k1: 1000 }, cats: { graphics: 1000 }, eps: { cards_match: 1000 } }),
-       doc("users/u2/usage/2026-09-01", { total: 77, keys: { k1: 77 } })],               // older than 30 days: ignored
+       doc("users/u2/usage/2026-09-01", { total: 77, keys: { k1: 77 } })],               // older than 30 days: in the 90-day figures only
 };
 
 test("snapshot totals, series, limit hits and plans", () => {
@@ -91,7 +91,9 @@ test("snapshot totals, series, limit hits and plans", () => {
   assert.equal(s.totals.requestsOpen, 1);
   assert.deepEqual(s.totals.plans.api, { free: 3, pro: 1, business: 0 });
   assert.equal(s.totals.plans.website.pro_assigned, 1);
-  assert.equal(s.series.length, 30);
+  assert.equal(s.series.length, 90);                                  // 90 days, for the 7 / 30 / 90-day ranges
+  assert.equal(s.series.find((d) => d.day === "2026-09-01")!.calls, 77);   // in the 90-day series, not in the 30-day totals
+  assert.equal(s.users.find((u) => u.uid === "u2")!.calls90, 1077);
   assert.equal(s.series.at(-1)!.calls, 250);
   assert.equal(s.series.at(-1)!.signups, 1);
   assert.deepEqual(s.limitHits.map((h) => `${h.uid}/${h.slot}`), ["u1/all"]);  // per account: u1 (free) over 200; u2 (API Plus) under 20,000
