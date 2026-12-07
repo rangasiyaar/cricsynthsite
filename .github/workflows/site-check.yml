@@ -1,5 +1,5 @@
 name: Site check
-# Smoke test of the live static site (infra/site_check.py): pages, app data with CORS, redirects, headers, MCP index.
+# Smoke test of the live static site (infra/site_check.py): pages, app data with CORS, redirects, headers.
 on:
   workflow_dispatch:
     inputs:

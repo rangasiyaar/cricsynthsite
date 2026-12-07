@@ -1,5 +1,5 @@
 """Smoke test of the live static site: pages, app data (with CORS), redirects (incl. retired match pages and www to the bare
-domain, a warning until that Cloudflare rule exists), headers, the MCP install index.
+domain, a warning until that Cloudflare rule exists), headers. (No /pypi: the MCP package left the site in Nov 2026.)
 
     python3 infra/site_check.py https://cricsynthesis.in
 Exits non-zero if any check fails.
@@ -61,8 +61,6 @@ s, h, _ = get("/results/", follow=False)
 check("/results/ redirects to /matches/", s in (301, 308) and h.get("Location", "").rstrip("/").endswith("/matches"), f"{s} {h.get('Location')}")
 s, h, _ = get("/login.html", follow=False)
 check("old .html URL redirects", s in (301, 308), f"{s} {h.get('Location')}")
-s, h, b = get("/pypi/simple/")
-check("MCP install index /pypi/simple/", s == 200 and b"cricsynthesis" in b.lower(), f"{s}")
 s, h, _ = get("/")
 check("security headers", "max-age" in h.get("Strict-Transport-Security", "") and h.get("X-Frame-Options") == "DENY",
       f"HSTS={h.get('Strict-Transport-Security')}, XFO={h.get('X-Frame-Options')}")
