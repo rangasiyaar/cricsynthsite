@@ -1,0 +1,405 @@
+{
+ "id": "bhu-v-thi-t20i-gelephu-2026-12-07",
+ "innings": [
+  {
+   "team": "Bhutan",
+   "runs": 101,
+   "wickets": 9,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Namgay Thinley",
+     "dismissal": "c P Suanchuai b W Ngowhuad",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sonam Chophel",
+     "dismissal": "runout (P Suanchuai / A Lazarus)",
+     "runs": 4,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ranjung Mikyo Dorji",
+     "dismissal": "lbw b Nopphon Senamontree",
+     "runs": 14,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tenjin Rabgey",
+     "dismissal": "runout (P Suanchuai / A Lazarus)",
+     "runs": 8,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tashi Phuntsho",
+     "dismissal": "b P Thongsa",
+     "runs": 5,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Gakul Ghalley",
+     "dismissal": "b Nopphon Senamontree",
+     "runs": 15,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Thinley Jamtsho",
+     "dismissal": "b P Thongsa",
+     "runs": 5,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Namgang Chojay",
+     "dismissal": "not out",
+     "runs": 26,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Tashi Dorji",
+     "dismissal": "lbw b W Ngowhuad",
+     "runs": 18,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Karma Dorji",
+     "dismissal": "runout (P Suanchuai)",
+     "runs": 3,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sonam Yeshey",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Wiraphan Ngowhuad",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Thanadon Buree",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Austin Lazarus",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nopphon Senamontree",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Phanuphong Thongsa",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Anucha Kalasi",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Namgay Thinley",
+     "score": 0,
+     "over": "0.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sonam Chophel",
+     "score": 10,
+     "over": "3.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ranjung Mikyo Dorji",
+     "score": 29,
+     "over": "6.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Tenjin Rabgey",
+     "score": 29,
+     "over": "7.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Tashi Phuntsho",
+     "score": 40,
+     "over": "11.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Thinley Jamtsho",
+     "score": 50,
+     "over": "13.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Gakul Ghalley",
+     "score": 54,
+     "over": "14.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Tashi Dorji",
+     "score": 86,
+     "over": "18.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Karma Dorji",
+     "score": 101,
+     "over": "19.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 27
+  },
+  {
+   "team": "Thailand",
+   "runs": 106,
+   "wickets": 6,
+   "overs": "16.2",
+   "batting": [
+    {
+     "name": "Phiriyapong Suanchuai",
+     "dismissal": "b K Dorji",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Akshay Yadav",
+     "dismissal": "c T Rabgey b N Thinley",
+     "runs": 13,
+     "balls": 16,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Pattarapol Jirapatananukul",
+     "dismissal": "lbw b T Phuntsho",
+     "runs": 6,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Austin Lazarus",
+     "dismissal": "c S Chophel b S Yeshey",
+     "runs": 3,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chaloemwong Chatphaisan",
+     "dismissal": "not out",
+     "runs": 52,
+     "balls": 34,
+     "fours": 2,
+     "sixes": 5
+    },
+    {
+     "name": "Phanuphong Thongsa",
+     "dismissal": "c RM Dorji b S Yeshey",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Satarut Rungrueang",
+     "dismissal": "lbw b S Yeshey",
+     "runs": 11,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Nopphon Senamontree",
+     "dismissal": "not out",
+     "runs": 15,
+     "balls": 18,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Karma Dorji",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tashi Phuntsho",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sonam Yeshey",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Namgay Thinley",
+     "overs": "3.2",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Thinley Jamtsho",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Ranjung Mikyo Dorji",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tashi Dorji",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Phiriyapong Suanchuai",
+     "score": 0,
+     "over": "0.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Pattarapol Jirapatananukul",
+     "score": 9,
+     "over": "1.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Akshay Yadav",
+     "score": 24,
+     "over": "5.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Austin Lazarus",
+     "score": 26,
+     "over": "6.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Phanuphong Thongsa",
+     "score": 26,
+     "over": "6.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Satarut Rungrueang",
+     "score": 50,
+     "over": "8.5"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 0,
+    "w": 0,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Thailand won",
+ "winner": "Thailand"
+}
