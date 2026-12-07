@@ -29,6 +29,8 @@ export type Article = {
 };
 
 export const previewPath = (id: string) => `/previews/${encodeURIComponent(id)}/`;
+/** "2nd ODI" → "the 2nd ODI", "Final" → "the Final"; "Match 5" stays as it is. */
+const theMatch = (no: string) => (/^match\b/i.test(no) ? no : `the ${no}`);
 const pc = (p?: number | null) => (p == null ? "—" : `${Math.round(100 * p)}%`);
 const r0 = (x?: number | null) => (x == null ? "—" : String(Math.round(x)));
 const longDate = (d?: string) =>
@@ -241,8 +243,8 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
     start: m.date ? (m.start_time ? `${m.date}T${m.start_time}:00+05:30` : m.date) : undefined,
     // codes first ("BAR vs DEL", how people search), then the full names; this page owns "prediction" and "who will win"
     title: `${codes} Prediction, Who Will Win: ${fullNames ? `${fullNames} ` : ""}Win Chances, Pitch Report & ${m.xis ? "Playing" : "Probable"} XIs${day ? `, ${day}` : ""}`,
-    // the headline reads like an editor wrote it (the codes are for the search title); the match number tells a series apart
-    h1: `${A} vs ${B}${no ? `, ${no}` : ""} prediction: who will win, and how the pitch will play`,
+    // the prediction-article headline readers know: codes, "Prediction", the question with the match number, the answer
+    h1: `${codes} Prediction: Who Will Win${no ? ` ${theMatch(no)}` : ""}? Win Chances and Pitch Report`,
     description: `${codes}${fullNames ? ` (${fullNames})` : ""}${no ? ` ${no}` : ""} prediction: ${fav} win ${pc(pFav)} of our simulations. Pitch report${groundShort ? ` for ${groundShort}` : ""}, ${xisWord} playing XIs, key players, score prediction and toss.`,
     standfirst, keypoints, sections, faq,
     siblings: [...(doc.fantasy ? [{ href: fantasyPath(id), label: `${codes} fantasy prediction` }] : []), { href: matchPath(id), label: `${codes} match centre` }],
@@ -480,7 +482,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
     start: m.date ? (m.start_time ? `${m.date}T${m.start_time}:00+05:30` : m.date) : undefined,
     // this page owns "fantasy team" and the captain picks
     title: `${codes} Fantasy Prediction: ${fullNames ? `${fullNames} ` : ""}Projected Points & Captaincy Options${day ? `, ${day}` : ""}`,
-    h1: `${A} vs ${B}${no ? `, ${no}` : ""} fantasy prediction: projected points and the captaincy call`,
+    h1: `${codes} Fantasy Prediction: Projected Points${sections.some((x) => x.id === "pitch" || x.id === "ground") ? ", Captaincy Options and Pitch Report" : " and Captaincy Options"}${no ? ` for ${theMatch(no)}` : ""}`,
     description: played ? `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy team from our match simulations: ${cap.name} captain, ${vc.name} vice-captain, safe picks, differentials and ${f.teams.length} teams for multiple entries.`
       : `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy prediction from our match simulations: projected points for every player, captaincy options, safe picks, differentials and ${f.teams.length} teams for multiple entries.`,
     standfirst: `Our fantasy team for ${A} vs ${B}${no ? `, ${no}` : ""}${groundShort ? ` at ${groundShort}` : ""}${when ? ` on ${when}` : ""}: captain, vice-captain, safe picks, differentials and punts, from our match simulations with the ${xisWord} XIs.`,
