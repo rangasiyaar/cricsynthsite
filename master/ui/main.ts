@@ -289,9 +289,9 @@ async function overview() {
     ["Used the API or AI connector", cohort.filter((u) => Number(u.calls90) > 0 || Number(u.mcpDays) > 0).length],
     ["Paying", cohort.filter((u) => u.paid).length],
   ];
-  const actHtml = cohort.length ? `<div class="tw"><table class="funnel-t"><thead><tr><th>Step</th><th class="num">Accounts</th><th class="num">Of sign-ups</th><th class="num">From previous</th><th class="bar-c"></th></tr></thead><tbody>
+  const actHtml = cohort.length ? `<div class="tw"><table class="funnel-t"><thead><tr><th>Step</th><th class="num">Accounts</th><th class="num">Of sign-ups</th><th class="num">From previous</th></tr></thead><tbody>
     ${steps.map(([label, v], i) => `<tr><td>${label}</td><td class="num">${n(v)}</td><td class="num">${i ? pct(v / cohort.length) : ""}</td>
-      <td class="num">${i ? (steps[i - 1][1] ? pct(v / steps[i - 1][1]) : "–") : ""}</td><td class="bar-c"><span class="rb"><i style="width:${(100 * v / cohort.length).toFixed(1)}%"></i></span></td></tr>`).join("")}
+      <td class="num">${i ? (steps[i - 1][1] ? pct(v / steps[i - 1][1]) : "–") : ""}</td></tr>`).join("")}
     </tbody></table></div>` : emptyLine("No sign-ups in this period.");
 
   const totalCalls = U.reduce((t, u) => t + callsIn(u), 0);

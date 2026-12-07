@@ -1,4 +1,5 @@
-/* CricSynthesis Console. A plain operations console: one UI face (Inter), a light sidebar, hairline borders, no
+/* CricSynthesis Console. A plain operations console in the brand's own type: Barlow for text and Barlow Condensed for
+   headings, headline numbers and the original logo lockup. A light sidebar, hairline borders, no
    shadows or gradients, sentence-case labels, numbers in tabular figures. Brand colour marks links, the active page
    and charts; amber marks what needs action. The condensed brand face appears only in the logo. Light and dark. */
 :root {
@@ -7,7 +8,7 @@
   --accent: #3a5b7a; --accent-bg: #eef3f8; --navy: #142130; --steel-400: #94bce3;
   --s1: #3a5b7a; --s2: #c0703f; --s3: #94bce3; --s4: #8a929a;
   --good: #1f7a45; --good-bg: #e9f5ee; --warn: #a05a00; --warn-bg: #fdf3e2; --bad: #b4382c; --bad-bg: #fcecea; --info: #3a5b7a; --info-bg: #eef3f8;
-  --ui: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif; --brand: "Barlow Condensed", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
+  --ui: "Barlow", system-ui, -apple-system, "Segoe UI", sans-serif; --brand: "Barlow Condensed", system-ui, sans-serif; --head: "Barlow Condensed", system-ui, sans-serif; --mono: "JetBrains Mono", ui-monospace, monospace;
   --r: 8px; --r-sm: 6px; color-scheme: light;
 }
 @media (prefers-color-scheme: dark) {
@@ -21,16 +22,16 @@
 }
 * { box-sizing: border-box; }
 html, body { margin: 0; }
-body { background: var(--bg); color: var(--ink); font: 14px/1.5 var(--ui); -webkit-font-smoothing: antialiased; font-feature-settings: "cv11", "ss01"; }
+body { background: var(--bg); color: var(--ink); font: 14.5px/1.5 var(--ui); -webkit-font-smoothing: antialiased; }
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 code { font: 12px var(--mono); background: var(--surface-2); border: 1px solid var(--line); padding: 0 5px; border-radius: 4px; }
 small { display: block; color: var(--ink-3); font-size: 12px; }
 .muted { color: var(--ink-3); font-size: 13px; }
-h1, h2, h3 { font-family: var(--ui); font-weight: 600; margin: 0; color: var(--ink); letter-spacing: -.01em; }
-h1 { font-size: 20px; line-height: 1.3; }
-h2 { font-size: 14px; margin-bottom: 10px; }
-h2.sec { margin: 28px 0 10px; font-size: 15px; }
+h1, h2, h3 { font-family: var(--head); font-weight: 600; margin: 0; color: var(--ink); letter-spacing: .01em; }
+h1 { font-size: 26px; line-height: 1.15; }
+h2 { font-size: 17px; margin-bottom: 10px; letter-spacing: .015em; }
+h2.sec { margin: 28px 0 10px; font-size: 18px; }
 .err { color: var(--bad); }
 .loading, .empty { color: var(--ink-3); }
 .loading { padding: 40px 0; }
@@ -48,31 +49,30 @@ h2.sec { margin: 28px 0 10px; font-size: 15px; }
 .btn.danger { background: var(--surface); color: var(--bad); border-color: var(--line-2); }
 .btn.danger:hover { background: var(--bad-bg); border-color: var(--bad); opacity: 1; }
 
-/* logo: the one place the brand face appears */
-.lockup { display: inline-flex; align-items: center; gap: 8px; text-decoration: none; color: var(--ink); white-space: nowrap; }
+/* the original brand lockup: mark + CRIC SYNTHESIS (Barlow Condensed 600, uppercase, .04em) + the CONSOLE badge */
+.lockup { display: inline-flex; align-items: center; gap: 9px; text-decoration: none; color: var(--ink); white-space: nowrap; }
 .lockup:hover { text-decoration: none; }
-.lockup svg { width: 18px; height: 18px; color: var(--accent); flex: none; }
-.lockup .word { font: 600 16px/1 var(--brand); letter-spacing: .04em; text-transform: uppercase; }
+.lockup svg { width: 24px; height: 24px; color: var(--accent); flex: none; }
+.lockup .word { font: 600 18px/1 var(--brand); letter-spacing: .04em; text-transform: uppercase; }
 .lockup .word b { font-weight: 600; color: var(--accent); }
-.lockup .tag { font: 500 12px/1 var(--ui); color: var(--ink-3); padding-left: 8px; margin-left: 2px; border-left: 1px solid var(--line-2); }
+.lockup .tag { font: 600 9.5px/1 var(--ui); letter-spacing: .12em; text-transform: uppercase; color: var(--accent);
+               border: 1px solid color-mix(in srgb, var(--accent) 35%, transparent); border-radius: 4px; padding: 3px 5px 2px; margin-left: 2px; }
 
 /* sign-in */
 body.out { background: var(--bg); }
 .login { max-width: 360px; margin: 16vh auto; padding: 32px 28px; background: var(--surface); border: 1px solid var(--line); border-radius: 12px; }
-.login .lockup { margin-bottom: 24px; }
-.login .lockup svg { width: 22px; height: 22px; }
-.login .lockup .word { font-size: 20px; }
+.login .lockup { margin-bottom: 22px; }
+.login .lockup svg { width: 30px; height: 30px; }
+.login .lockup .word { font-size: 23px; }
 .login h1 { font-size: 18px; margin: 0 0 4px; }
 .login p { color: var(--ink-3); margin: 0 0 20px; }
 .login .btn { width: 100%; justify-content: center; height: 38px; }
 .login .err { margin: 14px 0 0; }
 
 /* shell */
-body:not(.out) #app { display: grid; grid-template-columns: 240px minmax(0, 1fr); min-height: 100vh; }
+body:not(.out) #app { display: grid; grid-template-columns: 296px minmax(0, 1fr); min-height: 100vh; }
 .side { background: var(--side); border-right: 1px solid var(--line); position: sticky; top: 0; height: 100vh; overflow-y: auto; display: flex; flex-direction: column; padding: 14px 10px 10px; }
-.side > .lockup { padding: 6px 8px 18px; gap: 7px; }
-.side > .lockup .word { font-size: 15px; letter-spacing: .03em; }
-.side > .lockup .tag { padding-left: 7px; font-size: 11.5px; }
+.side > .lockup { padding: 6px 6px 18px; }
 .nav-g { margin-bottom: 14px; }
 .nav-g > span { display: block; padding: 0 8px 4px; font: 500 12px var(--ui); color: var(--ink-3); }
 .side a.nv { display: flex; align-items: center; gap: 10px; padding: 0 8px; height: 32px; border-radius: var(--r-sm); color: var(--ink-2); font-weight: 500; font-size: 13.5px; }
@@ -110,7 +110,7 @@ a.kpi:hover { background: var(--surface-2); text-decoration: none; }
 .k-top { display: flex; justify-content: space-between; align-items: center; }
 .k-l { font-size: 12.5px; font-weight: 500; color: var(--ink-3); }
 .k-row { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
-.k-v { font-size: 26px; font-weight: 600; line-height: 1.1; letter-spacing: -.02em; }
+.k-v { font: 600 32px/1.05 var(--head); letter-spacing: .01em; }
 .k-spark { width: 40%; max-width: 110px; height: 28px; }
 .spark { width: 100%; height: 100%; display: block; overflow: visible; }
 .k-foot { display: flex; align-items: baseline; gap: 6px; flex-wrap: wrap; font-size: 12.5px; color: var(--ink-3); min-height: 18px; }
@@ -124,7 +124,7 @@ a.kpi:hover { background: var(--surface-2); text-decoration: none; }
 .stat:first-child { border-left: 0; }
 a.stat:hover { background: var(--surface-2); text-decoration: none; }
 .stat .k-ico { display: none; }
-.stat b { font-size: 18px; font-weight: 600; line-height: 1.2; }
+.stat b { font: 600 22px/1.15 var(--head); }
 .stat span { font-size: 12.5px; color: var(--ink-2); line-height: 1.35; min-width: 0; }
 .stat small { font-size: 12px; }
 .stat.zero b, .stat.zero span { color: var(--ink-3); }
@@ -135,7 +135,7 @@ a.stat:hover { background: var(--surface-2); text-decoration: none; }
 .tile { display: block; padding: 12px 16px; color: var(--ink); background: var(--surface); border: 1px solid var(--line); border-radius: var(--r); }
 a.tile:hover { border-color: var(--line-2); background: var(--surface-2); text-decoration: none; }
 .t-l { font-size: 12.5px; font-weight: 500; color: var(--ink-3); }
-.t-v { font-size: 22px; font-weight: 600; line-height: 1.25; margin: 4px 0 2px; letter-spacing: -.01em; }
+.t-v { font: 600 28px/1.15 var(--head); margin: 4px 0 2px; }
 .t-s { font-size: 12.5px; color: var(--ink-3); }
 
 /* cards */
@@ -193,10 +193,10 @@ tbody tr:hover td { background: var(--surface-2); }
 /* charts */
 .chart { margin: 0; }
 .ch-head { display: flex; justify-content: space-between; align-items: flex-start; gap: 12px; margin-bottom: 6px; }
-.chart figcaption { font-size: 14px; font-weight: 600; }
+.chart figcaption { font: 600 17px var(--head); letter-spacing: .015em; }
 .ch-sub { font-size: 12.5px; color: var(--ink-3); margin-top: 2px; }
 .ch-total { text-align: right; line-height: 1.2; }
-.ch-total b { display: block; font-size: 18px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.ch-total b { display: block; font: 600 22px var(--head); font-variant-numeric: tabular-nums; }
 .ch-total span { font-size: 12px; color: var(--ink-3); }
 .ch-legend, .legend { display: flex; gap: 14px; font-size: 12.5px; color: var(--ink-2); margin: 2px 0 6px; flex-wrap: wrap; }
 .ch-legend i, .legend i { display: inline-block; width: 8px; height: 8px; border-radius: 2px; margin-right: 6px; }
@@ -221,7 +221,7 @@ tbody tr:hover td { background: var(--surface-2); }
 .tip-r.tot { border-top: 1px solid var(--line); margin-top: 4px; padding-top: 3px; }
 .donut { display: flex; align-items: center; gap: 20px; flex-wrap: wrap; }
 .donut svg { width: 128px; height: 128px; flex: none; }
-.donut-v { font: 600 22px var(--ui); fill: var(--ink); }
+.donut-v { font: 600 26px var(--head); fill: var(--ink); }
 .donut-l { font: 400 10px var(--ui); fill: var(--ink-3); }
 .donut-empty { stroke: var(--surface-3); }
 .donut-legend { list-style: none; padding: 0; margin: 0; flex: 1; min-width: 170px; display: grid; gap: 8px; }
@@ -283,7 +283,7 @@ main > [id] > .empty { background: var(--surface); border: 1px dashed var(--line
 .todo span { font-weight: 500; font-size: 13px; }
 .todo small { font-weight: 400; margin-top: 1px; }
 .todo li:not(.on) small { display: none; }
-.big { font-size: 28px; font-weight: 600; line-height: 1.1; color: var(--ink); margin: 4px 0 14px; letter-spacing: -.02em; }
+.big { font: 600 36px/1.05 var(--head); color: var(--ink); margin: 4px 0 14px; }
 .big span { margin-left: 6px; font-size: 13px; font-weight: 400; color: var(--ink-3); letter-spacing: 0; }
 
 /* responsive */
@@ -362,3 +362,5 @@ a.kpi:hover { background: var(--surface-2) !important; }
 @media (max-width: 1180px) { .kpis.k5 .kpi:nth-child(5) { grid-column: span 2; } .kpis.k5 .kpi { border-radius: 0 !important; } }
 @media (max-width: 600px) { .card-h { flex-wrap: wrap; } .card-h .seg { margin-left: 0; width: 100%; overflow-x: auto; } .card-h .seg button { flex: 1 0 auto; white-space: nowrap; } }
 .funnel-t .rb { width: 100%; min-width: 100px; }
+.funnel-t th.bar-c, .funnel-t td.bar-c { width: 160px; min-width: 120px; }
+.funnel-t td:first-child { width: auto; }
