@@ -1,0 +1,112 @@
+{
+  "id": "pbt-v-elt-t20-nairobi-2026-12-09",
+  "title": "Punjab Titans v Eldoret Tigers",
+  "date": "2026-12-09",
+  "start_time": "13:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 12th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab Titans",
+      "short": "PBT",
+      "players": [
+        "Tillakaratne Dilshan",
+        "Cameron Delport",
+        "Minod Bhanuka",
+        "Tavleen Singh",
+        "Blake Simpson",
+        "Neel Doshi",
+        "Shadab Jakati",
+        "Isuru Udana",
+        "Ankit Rajpoot",
+        "Abu Nechim",
+        "Sarel Erwee"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Tillakaratne Dilshan",
+      "squad": [
+        "Tillakaratne Dilshan",
+        "Cameron Delport",
+        "Minod Bhanuka",
+        "Tavleen Singh",
+        "Blake Simpson",
+        "Neel Doshi",
+        "Shadab Jakati",
+        "Isuru Udana",
+        "Ankit Rajpoot",
+        "Abu Nechim",
+        "Sarel Erwee"
+      ]
+    },
+    {
+      "name": "Eldoret Tigers",
+      "short": "ELT",
+      "players": [
+        "Hafeez ur Rehman",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Nahason Karanja",
+        "Shohidul Islam",
+        "Kadeem Alleyne",
+        "Ajay Singh",
+        "Abdullah Amin",
+        "Munim Shahriar",
+        "Nithin Arvind",
+        "Derval Green"
+      ],
+      "roles": [
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Kadeem Alleyne",
+      "squad": [
+        "Hafeez ur Rehman",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Nahason Karanja",
+        "Shohidul Islam",
+        "Kadeem Alleyne",
+        "Ajay Singh",
+        "Abdullah Amin",
+        "Munim Shahriar",
+        "Nithin Arvind",
+        "Derval Green"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42111,
+    "url": "https://khelnow.com/live-cricket-score/punjab-titans-vs-eldoret-tigers-super-90-league-9th-december-2026-42111",
+    "auto": true,
+    "xis": false
+  }
+}
