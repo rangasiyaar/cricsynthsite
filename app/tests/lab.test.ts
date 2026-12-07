@@ -1,7 +1,7 @@
 // MatchSynth Lab presets as on / off switches (lib/lab.ts togglePreset).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DEFAULT, togglePreset, type Preset } from "../lib/lab.ts";
+import { DEFAULT, suggestionsFor, togglePreset, type Preset } from "../lib/lab.ts";
 
 const flat: Preset = { id: "flat", group: "Pitch", title: "Flat", blurb: "", set: { boundary: 1.1 } };
 const green: Preset = { id: "green", group: "Pitch", title: "Green", blurb: "", set: { boundary: 0.9 } };
@@ -46,4 +46,17 @@ test("two batting presets for different players stack; the same players replace"
   s = togglePreset(s.levers, s.on, slump);
   assert.deepEqual(s.on.map((p) => p.id), ["mid", "slump"]);
   assert.deepEqual(s.levers.form, { c: 0.8, a: 0.8, b: 0.8 });
+});
+
+test("suggestions match this match's presets; the lead-bowler one only for the same bowler", () => {
+  const inj: Preset = { id: "injured0", group: "Bowling", title: "Without their lead bowler", blurb: "", set: { exclude: ["b1"] } };
+  const presets = [flat, green, dew, inj];
+  const m = suggestionsFor(presets, { items: [
+    { group: "Pitch", id: "flat", why: "boundaries +20%" },
+    { group: "Weather", id: "humid", why: "not a preset here" },
+    { group: "Bowling", id: "injured0", why: "missed 2", player: "b9" },
+  ] });
+  assert.deepEqual([...m.keys()], ["flat"]);
+  assert.equal(suggestionsFor(presets, { items: [{ group: "Bowling", id: "injured0", why: "", player: "b1" }] }).has("injured0"), true);
+  assert.equal(suggestionsFor(presets, null).size, 0);
 });

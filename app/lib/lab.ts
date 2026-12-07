@@ -3,7 +3,7 @@
 // talk about the match (conditions, parts of the order, types of bowler, the state of the game), never one player. A preset only sets its own levers, on top of whatever is set
 // already, so they stack: "Heavy dew" + "Openers fire" + "Chase in trouble". Reset clears everything.
 import type { Pack } from "@/lib/engine/sim";
-import type { Summary } from "@/lib/types";
+import type { LabSuggestion, LabSuggestions, Summary } from "@/lib/types";
 
 export type Levers = {
   battingFirst: "" | "0" | "1"; boundary: number; wickets: number; spin: number; pace: number; dew: number;
@@ -120,6 +120,18 @@ export function buildPresets(pack: Pack, base: Summary | null): Preset[] {
     { id: "lastover", group: "Match scripts", title: "Final over", blurb: chase(par, par + 1 - (O >= 40 ? 10 : 12), 7, O - 1), set: sit({ innings: 2, firstTotal: par, runs: par + 1 - (O >= 40 ? 10 : 12), wkts: 7, overs: O - 1 }) },
     { id: "lastpair", group: "Match scripts", title: "Last wicket standing", blurb: chase(par, par - 15, 9, at(0.85)), set: sit({ innings: 2, firstTotal: par, runs: par - 15, wkts: 9, overs: at(0.85) }) },
   );
+  return out;
+}
+
+/** The suggestions that match a preset built for this match (preset id → suggestion). "Without their lead bowler" only
+ *  counts when the Lab's lead bowler is the one the suggestion is about. Toss suggestions mark both sides. */
+export function suggestionsFor(presets: Preset[], s: LabSuggestions | null | undefined): Map<string, LabSuggestion> {
+  const out = new Map<string, LabSuggestion>();
+  for (const it of s?.items ?? []) {
+    const p = presets.find((q) => q.id === it.id && q.group === it.group);
+    if (!p || (it.player && !(p.set.exclude ?? []).includes(it.player))) continue;
+    out.set(p.id, it);
+  }
   return out;
 }
 

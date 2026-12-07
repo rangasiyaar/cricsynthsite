@@ -4,7 +4,8 @@ For every published match (data/publish/matches/<id>.json) it writes data/publis
 - the model's read of the ground (character, scoring and wicket level against a neutral ground, by phase);
 - the last few seasons at the ground in this format and gender: first-innings scores, batting first v chasing,
   the toss, runs per over / balls per wicket / boundaries by phase against all grounds, pace v spin;
-- how the players in this match's XIs have done at the ground.
+- how the players in this match's XIs have done at the ground;
+- MatchSynth Lab's suggested presets from recent real matches (suggest.py).
 Aggregates only (analytics, not raw data). Kept separate from the match document so a reused forecast never goes stale.
 
     python -m cricsim.venue_intel --parquet data/parquet --model data/models/latest --publish data/publish
@@ -312,6 +313,12 @@ def main(parquet: Path, publish: Path, model_dir: Path | None, memory: str) -> N
                          date.today())
     except Exception:
         log.exception("fantasy data failed; fantasy reads left out")
+    sd = None
+    try:                                                   # Lab suggestions are extra too (suggest.py)
+        from cricsim.suggest import SuggestData
+        sd = SuggestData(g, {p["id"] for d in docs.values() for t in d["summary"]["teams"] for p in t["players"]})
+    except Exception:
+        log.exception("suggestion data failed; Lab suggestions left out")
     for mid, doc in docs.items():
         f = publish / "matches" / f"{mid}.json"
         try:
@@ -324,6 +331,13 @@ def main(parquet: Path, publish: Path, model_dir: Path | None, memory: str) -> N
                 v["fantasy"] = fantasy_reads(fd, doc)
             except Exception:
                 log.exception("fantasy reads failed for %s", mid)
+        if v and sd:
+            try:
+                from cricsim.suggest import suggest
+                pf = publish / "matches" / f"{mid}.pack.json"
+                v["suggest"] = suggest(sd, doc, json.loads(pf.read_text()) if pf.exists() else None)
+            except Exception:
+                log.exception("Lab suggestions failed for %s", mid)
         if v:
             (out / f.name).write_text(json.dumps(v, separators=(",", ":")))
             n += 1

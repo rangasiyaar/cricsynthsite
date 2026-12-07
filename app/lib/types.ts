@@ -136,7 +136,13 @@ export type VenueIntel = {
                economy: number | null }[];
   };
   fantasy?: VenueFantasy | null;
+  suggest?: LabSuggestions | null;
 };
+
+// MatchSynth Lab's suggested presets (cricsim/suggest.py): per preset tab, what recent real matches point to.
+export type LabSuggestion = { group: "Pitch" | "Weather" | "Toss" | "Batting" | "Bowling" | "Match scripts"; id: string; why: string;
+                              toss?: boolean; player?: string; team?: number; score?: number };
+export type LabSuggestions = { items: LabSuggestion[]; basis?: { ground_matches?: number }; as_of?: string };
 
 // The fantasy page's reads (cricsim/venue_intel.py fantasy_reads): the ground's profile and similar grounds, and per
 // player recent form (fantasy points, last 5 v the 25 before) and ground fit (here + similar grounds v everywhere).

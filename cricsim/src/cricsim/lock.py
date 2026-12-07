@@ -258,6 +258,7 @@ def teaser_venue(v: dict, seed: str) -> dict:
     """The venue tab's shape: ground-level figures the Overview shows stay real; player lists keep TEASER_SHARE real."""
     rng = random.Random(seed)
     out = copy.deepcopy(v)
+    out.pop("suggest", None)                                # the Lab's suggestions are Pro only
     hist = out.get("history") or {}
     keep_hist = copy.deepcopy({k: hist.get(k) for k in ("matches", "from", "to", "first_innings", "bat_first_won", "recent") if k in hist})
     keep_bowling = copy.deepcopy(((out.get("bowling") or {}).get("here")) or {})      # pace v spin share (Overview)

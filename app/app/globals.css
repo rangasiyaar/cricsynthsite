@@ -815,6 +815,15 @@ body:has(.cs-consent) .app-promo { display: none; }
 .lab-preset.on .lab-switch::after { transform: translateX(14px); }
 .lab-preset-n { font-style: normal; font-size: 10px; margin-left: 6px; padding: 0 5px; border-radius: 999px; background: var(--cs-steel); color: var(--cs-paper); }
 .lab-preset.on { border-color: var(--cs-steel); box-shadow: inset 3px 0 0 var(--cs-steel); }
+/* suggested presets (from recent real matches, cricsim/suggest.py) */
+.lab-suggest { display: grid; gap: 8px; padding: 10px 12px; border-radius: var(--r-btn, 8px); background: var(--cs-accent-bg); color: var(--cs-ink-2); }
+.lab-suggest a { color: var(--cs-steel-700); font-weight: 600; white-space: nowrap; }
+.lab-suggest-all { justify-self: start; font-size: 13px; padding: 6px 12px; }
+.lab-suggest-dot { display: inline-block; width: 6px; height: 6px; margin-left: 6px; border-radius: 50%; background: var(--cs-steel); vertical-align: middle; }
+.lab-preset-groups button.on .lab-suggest-dot { background: var(--cs-paper); }
+.lab-sug-tag { font-style: normal; font: 700 10px var(--cs-body, inherit); letter-spacing: .04em; text-transform: uppercase; margin-left: 8px; padding: 2px 6px; border-radius: 4px; background: var(--cs-accent-bg); color: var(--cs-steel-700); vertical-align: 2px; }
+.lab-preset .lab-sug-why { color: var(--cs-ink-3); font-size: 12px; }
+.lab-preset.sug { border-color: var(--cs-steel-400, var(--cs-steel)); }
 .lab-saved { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; }
 .lab-saved-item { display: inline-flex; align-items: center; gap: 4px; }
 .lab-saved-item .iconbtn { width: 24px; height: 24px; font-size: 11px; border-radius: 6px; }

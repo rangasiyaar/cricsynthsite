@@ -1,16 +1,17 @@
 "use client";
 // MatchSynth Lab: the user's levers re-run the match in the browser, and every match-centre view (overview, scores,
 // wickets, players, match-ups) is rebuilt from those simulations alone.
+import Link from "next/link";
 import { useEffect, useMemo, useRef, useState } from "react";
 import { Num, Pct, WinBar } from "@/components/charts";
 import { ForecastTabs } from "@/components/MatchCentre";
 import Scoreboard from "@/components/Scoreboard";
 import { track } from "@/lib/analytics";
-import { loadPack } from "@/lib/data";
+import { loadPack, loadVenue } from "@/lib/data";
 import type { Pack, Scenario } from "@/lib/engine/sim";
 import { num, signed } from "@/lib/format";
-import { DEFAULT, PRESET_GROUPS, buildPresets, decodeLevers, partsOf, presetOn, togglePreset, type Levers, type Preset, type PresetGroup } from "@/lib/lab";
-import type { FantasyPicks, MatchDoc, PlayerRow, Summary } from "@/lib/types";
+import { DEFAULT, PRESET_GROUPS, buildPresets, decodeLevers, partsOf, presetOn, suggestionsFor, togglePreset, type Levers, type Preset, type PresetGroup } from "@/lib/lab";
+import type { FantasyPicks, LabSuggestions, MatchDoc, PlayerRow, Summary } from "@/lib/types";
 
 const N = 5000;
 const COLORS = ["var(--team-a)", "var(--team-b)"];
@@ -89,6 +90,12 @@ export function useLab(doc: MatchDoc) {
   const [rare, setRare] = useState(false);           // a match script few played matches came close to
   const [savedList, setSavedList] = useState<Saved[]>([]);
   const [why, setWhy] = useState<{ label: string; d: number }[] | null>(null);
+  const [suggest, setSuggest] = useState<LabSuggestions | null>(null);   // from recent real matches (venue file)
+
+  useEffect(() => {
+    setSuggest(null);
+    loadVenue(doc.match.id).then((v) => setSuggest(v.masked ? null : v.suggest ?? null)).catch(() => setSuggest(null));
+  }, [doc.match.id]);
 
   useEffect(() => {
     loadPack(doc.match.id).then(setPack).catch(() => setErr("Simulation data for this match isn't available."));
@@ -175,13 +182,14 @@ export function useLab(doc: MatchDoc) {
   const set = <K extends keyof Levers>(k: K, v: Levers[K]) => setLevers((l) => ({ ...l, [k]: v }));
   const ready = !!(pack && base && cur && labDoc);
   const presets = useMemo(() => (pack ? buildPresets(pack, base) : []), [pack, base]);
+  const suggested = useMemo(() => (suggest ? suggestionsFor(presets, suggest) : null), [presets, suggest]);
   const save = (name: string) => {
     const list = [{ name, levers }, ...savedList.filter((x) => x.name !== name)].slice(0, 12);
     setSavedList(list); storeSaved(doc.match.id, list);
   };
   const unsave = (name: string) => { const list = savedList.filter((x) => x.name !== name); setSavedList(list); storeSaved(doc.match.id, list); };
   return { err, ready, pack, base, cur, labDoc, busy, levers, set, setLevers, reset: () => setLevers(DEFAULT), changed: changed(levers), rare: rare && levers.useSituation,
-           changes: countChanges(levers), teams: pack ? pack.teams.map((t) => t.name) : [], presets, why,
+           changes: countChanges(levers), teams: pack ? pack.teams.map((t) => t.name) : [], presets, suggested, why,
            saved: savedList, save, unsave, matchId: doc.match.id };
 }
 export type Lab = ReturnType<typeof useLab>;
@@ -271,24 +279,55 @@ export function LabPresets({ lab }: { lab: Lab }) {
     setChosen(r.on.map((q) => q.id));
     if (r.on.includes(p)) track("lab_preset", { preset: p.id.replace(/\d+$/, "") });
   };
-  const list = lab.presets.filter((p) => p.group === group);
+  const sug = lab.suggested;
+  const isSug = (p: Preset) => !!sug?.has(p.id);
+  const list = lab.presets.filter((p) => p.group === group).sort((a, b) => Number(isSug(b)) - Number(isSug(a)));
   const onNow = chosen.map(byId).filter((p): p is Preset => !!p);
+  // "Apply all": every suggestion except the toss (who wins it stays open), switched on in turn
+  const toApply = lab.presets.filter((p) => isSug(p) && !sug!.get(p.id)!.toss);
+  const allOn = toApply.length > 0 && toApply.every((p) => chosen.includes(p.id));
+  const applyAll = () => {
+    let levers = lab.levers, on = chosen.map(byId).filter((q): q is Preset => !!q);
+    for (const p of toApply) if (!on.some((q) => q.id === p.id)) ({ levers, on } = togglePreset(levers, on, p));
+    lab.setLevers(levers);
+    setChosen(on.map((q) => q.id));
+    track("lab_suggest_all", { n: toApply.length });
+  };
   return (
     <div className="lever lab-presets">
       <h4 className="lab-sec">Presets</h4>
       <p className="small muted" style={{ margin: 0 }}>Switch presets on and off, and combine them across groups.</p>
+      {sug && (
+        <div className="lab-suggest">
+          <p className="small" style={{ margin: 0 }}>
+            <b>Suggested</b> presets come from both sides&apos; recent matches, their players&apos; last 5 innings and spells, and recent
+            matches at this ground. Not from our simulations. <Link href="/lab/suggestions/">How suggestions work</Link>
+          </p>
+          {toApply.length > 0 && (
+            <button type="button" className="btn ghost lab-suggest-all" disabled={allOn} onClick={applyAll}>
+              {allOn ? "Suggestions applied" : `Apply all suggestions (${toApply.length})`}</button>
+          )}
+        </div>
+      )}
       <div className="lab-preset-groups" role="tablist" aria-label="Scenario groups">
         {PRESET_GROUPS.map((g) => {
           const n = onNow.filter((p) => p.group === g).length;
-          return <button key={g} type="button" role="tab" aria-selected={g === group} className={g === group ? "on" : undefined} onClick={() => setGroup(g)}>{g}{n > 0 && <i className="lab-preset-n">{n}</i>}</button>;
+          const has = lab.presets.some((p) => p.group === g && isSug(p));
+          return <button key={g} type="button" role="tab" aria-selected={g === group} className={g === group ? "on" : undefined} onClick={() => setGroup(g)}>
+            {g}{has && <i className="lab-suggest-dot" title="Has a suggestion" />}{n > 0 && <i className="lab-preset-n">{n}</i>}</button>;
         })}
       </div>
+      {sug && !list.some(isSug) && <p className="small muted" style={{ margin: 0 }}>Nothing stands out in recent matches for this group: expect it to play as usual.</p>}
       <div className="lab-preset-list">
         {list.map((p) => {
-          const on = chosen.includes(p.id);
+          const on = chosen.includes(p.id), sg = sug?.get(p.id);
           return (
-            <button key={p.id} type="button" role="switch" className={`lab-preset${on ? " on" : ""}`} aria-checked={on} onClick={() => toggle(p)}>
-              <span className="lab-preset-text"><b>{p.title}</b>{on && <span>{p.blurb}</span>}</span>
+            <button key={p.id} type="button" role="switch" className={`lab-preset${on ? " on" : ""}${sg ? " sug" : ""}`} aria-checked={on} onClick={() => toggle(p)}>
+              <span className="lab-preset-text">
+                <b>{p.title}{sg && <em className="lab-sug-tag">Suggested</em>}</b>
+                {on && <span>{p.blurb}</span>}
+                {sg && <span className="lab-sug-why">{sg.why}</span>}
+              </span>
               <span className="lab-switch" aria-hidden="true" />
             </button>
           );
