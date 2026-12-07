@@ -1,0 +1,112 @@
+{
+  "id": "sw-v-adkr-t20-sharjah-2026-12-09",
+  "title": "Sharjah Warriorz v Abu Dhabi Knight Riders",
+  "date": "2026-12-09",
+  "start_time": "18:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 24th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Sharjah Cricket Stadium, Sharjah",
+  "venue_search": "sharjah cricket stadium",
+  "city": "Sharjah",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Sharjah Warriorz",
+      "short": "SW",
+      "players": [
+        "Tim Seifert",
+        "James Vince",
+        "Paul Walter",
+        "Tom Banton",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Logan van Beek",
+        "Farhan Khan",
+        "Waqar Salamkheil",
+        "Adil Rashid",
+        "Luqman Faisal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sikandar Raza",
+      "squad": [
+        "Tim Seifert",
+        "James Vince",
+        "Paul Walter",
+        "Tom Banton",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Logan van Beek",
+        "Farhan Khan",
+        "Waqar Salamkheil",
+        "Adil Rashid",
+        "Luqman Faisal"
+      ]
+    },
+    {
+      "name": "Abu Dhabi Knight Riders",
+      "short": "ADKR",
+      "players": [
+        "Andre Fletcher",
+        "Finn Allen",
+        "Colin Munro",
+        "Moeen Ali",
+        "Andre Russell",
+        "Jason Holder",
+        "Qais Ahmad",
+        "Gulbadin Naib",
+        "Amshi de Silva",
+        "Alishan Sharafu",
+        "Tahir Zaman"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Jason Holder",
+      "squad": [
+        "Andre Fletcher",
+        "Finn Allen",
+        "Colin Munro",
+        "Moeen Ali",
+        "Andre Russell",
+        "Jason Holder",
+        "Qais Ahmad",
+        "Gulbadin Naib",
+        "Amshi de Silva",
+        "Alishan Sharafu",
+        "Tahir Zaman"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41742,
+    "url": "https://khelnow.com/live-cricket-score/sharjah-warriorz-vs-abu-dhabi-knight-riders-international-league-t20-9th-december-2026-41742",
+    "auto": true,
+    "xis": false
+  }
+}
