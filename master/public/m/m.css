@@ -13,6 +13,8 @@ button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
 .loading{padding:40vh 0;text-align:center;color:var(--dim)}
 .brand{display:inline-flex;align-items:center;gap:8px;font:600 19px/1 'Barlow Condensed';letter-spacing:.04em;text-transform:uppercase}
 .brand svg{width:24px;height:24px;color:var(--st);flex:none}.brand b{font-weight:600;color:var(--st)}
+.brand .tag{font:600 10px/1 'Barlow Condensed';letter-spacing:.16em;color:var(--st);border:1px solid currentColor;border-radius:4px;padding:3px 5px 2px;opacity:.9}
+.signin .brand .tag{font-size:13px;padding:4px 7px 3px}
 .top{display:flex;align-items:center;justify-content:space-between;padding:12px 20px 6px;max-width:640px;margin:0 auto}
 .top .tt{font:600 16px/1 'Barlow Condensed';letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
 .ic{width:38px;height:38px;border-radius:12px;background:var(--sf);display:grid;place-items:center;border:1px solid var(--line)}

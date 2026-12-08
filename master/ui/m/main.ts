@@ -14,7 +14,7 @@ const CONFIG = {   // the site's public Firebase web config (app/lib/firebase.ts
 };
 const DAY = 86400_000;
 const MARK = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M4 15L13 24L4 33" stroke-linecap="square"/><path d="M22 15V40M30 15V40M38 15V40M20 11H29M31 11H40"/></svg>`;
-const LOCKUP = `<span class="brand">${MARK}<span>Cric<b>Synthesis</b></span></span>`;
+const LOCKUP = `<span class="brand">${MARK}<span>Cric<b>Synthesis</b></span><span class="tag">Console</span></span>`;
 const ic = (d: string) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const I = {
   home: ic('<path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/>'),
@@ -799,7 +799,7 @@ async function settings(email: string) {
 
 // ── sign in, routing ────────────────────────────────────────────────────────────────────────────────────────────────
 function signInScreen(msg = "") {
-  app().innerHTML = `<div class="signin">${LOCKUP}<div class="sub">ADMIN CONSOLE</div>
+  app().innerHTML = `<div class="signin">${LOCKUP}
     <p>Revenue, accounts, the inbox and the data pipeline, on your phone.</p>
     <button class="btn google" data-go><svg viewBox="0 0 24 24" width="18" height="18"><path fill="#4285F4" d="M22 12.2c0-.7-.1-1.4-.2-2H12v3.8h5.6a4.8 4.8 0 0 1-2.1 3.1v2.6h3.4c2-1.8 3.1-4.5 3.1-7.5z"/><path fill="#34A853" d="M12 22c2.8 0 5.2-.9 6.9-2.5l-3.4-2.6c-.9.6-2.1 1-3.5 1-2.7 0-5-1.8-5.8-4.3H2.7v2.7A10 10 0 0 0 12 22z"/><path fill="#FBBC05" d="M6.2 13.6a6 6 0 0 1 0-3.8V7.1H2.7a10 10 0 0 0 0 9.2z"/><path fill="#EA4335" d="M12 6c1.5 0 2.9.5 4 1.5l3-3A10 10 0 0 0 2.7 7.1l3.5 2.7C7 7.8 9.3 6 12 6z"/></svg>Continue with Google</button>
     ${msg ? `<p class="err">${esc(msg)}</p>` : ""}<p class="note">Admin accounts only. Every sign-in is recorded in the audit log.</p></div>`;

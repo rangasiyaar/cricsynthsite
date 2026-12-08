@@ -16,7 +16,7 @@ const S1 = "var(--s1)", S2 = "var(--s2)", S3 = "var(--s3)", S4 = "var(--s4)";
 
 // the site's brand lockup (components/Shell.tsx Brand: mark + CRIC SYNTHESIS, Barlow Condensed 600), unchanged
 const MARK = `<svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="4" aria-hidden="true"><path d="M4 15L13 24L4 33" stroke-linecap="square"/><path d="M22 15V40M30 15V40M38 15V40M20 11H29M31 11H40"/></svg>`;
-const LOCKUP = (href = "#/") => `<a href="${href}" class="lockup" aria-label="CricSynthesis Console">${MARK}<span class="word">Cric<b>Synthesis</b></span></a>`;
+const LOCKUP = (href = "#/") => `<a href="${href}" class="lockup" aria-label="CricSynthesis Console">${MARK}<span class="word">Cric<b>Synthesis</b></span><span class="tag">Console</span></a>`;
 // 24px line icons (stroke = currentColor)
 const ic = (d: string) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${d}</svg>`;
 const ICON: Record<string, string> = {
