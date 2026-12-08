@@ -1,0 +1,112 @@
+{
+  "id": "kuw-v-nam-odi-kathmandu-2026-12-10",
+  "title": "Kuwait v Namibia",
+  "date": "2026-12-10",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 12th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Kuwait",
+      "short": "KUW",
+      "players": [
+        "Ravija Sandaruwan",
+        "Clinto Anto",
+        "Meet Bhavsar",
+        "Mohammed Aslam Nawfer",
+        "Shiraz Khan Shereef",
+        "Bilal Tahir",
+        "Nimish Lathif",
+        "Yasin Patel",
+        "Ansal Nazzar",
+        "Abdullah Zaheer",
+        "Mohamed Shafeeq"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Mohammed Aslam Nawfer",
+      "squad": [
+        "Ravija Sandaruwan",
+        "Clinto Anto",
+        "Meet Bhavsar",
+        "Mohammed Aslam Nawfer",
+        "Shiraz Khan Shereef",
+        "Bilal Tahir",
+        "Nimish Lathif",
+        "Yasin Patel",
+        "Ansal Nazzar",
+        "Abdullah Zaheer",
+        "Mohamed Shafeeq"
+      ]
+    },
+    {
+      "name": "Namibia",
+      "short": "NAM",
+      "players": [
+        "Zane Green",
+        "Malan Kruger",
+        "Louren Steenkamp",
+        "Gerhard Erasmus",
+        "Jan Frylinck",
+        "Michael van Lingen",
+        "Jonathan Smit",
+        "Bernard Scholtz",
+        "Ruben Trumpelmann",
+        "Jack Brassell",
+        "Max Heingo"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Gerhard Erasmus",
+      "squad": [
+        "Zane Green",
+        "Malan Kruger",
+        "Louren Steenkamp",
+        "Gerhard Erasmus",
+        "Jan Frylinck",
+        "Michael van Lingen",
+        "Jonathan Smit",
+        "Bernard Scholtz",
+        "Ruben Trumpelmann",
+        "Jack Brassell",
+        "Max Heingo"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42047,
+    "url": "https://khelnow.com/live-cricket-score/kuwait-vs-namibia-icc-cricket-world-cup-qualifier-play-off-10th-december-2026-42047",
+    "auto": true,
+    "xis": false
+  }
+}
