@@ -89,6 +89,7 @@ def main() -> None:
     ap.add_argument("url")
     ap.add_argument("--pages", type=int, default=4)
     ap.add_argument("--extra", default="", help="more pages to open, comma-separated")
+    ap.add_argument("--grep", default="", help="a regex: print where it appears in the extra pages")
     a = ap.parse_args()
     base = a.url if a.url.endswith("/") else a.url + "/"
     report = []
@@ -131,6 +132,11 @@ def main() -> None:
             if not re.search(r"wp-content|wp-includes|\.png|\.css|feed", x):
                 print("  ", x)
         scripts(u, body)
+        if a.grep:
+            hits = list(re.finditer(a.grep, body, re.I))
+            print(f"  grep {a.grep!r}: {len(hits)} hits")
+            for m in hits[:25]:
+                print("    ", re.sub(r"\s+", " ", body[max(0, m.start() - 150): m.end() + 150]))
         match_links += [x for x in ls if re.search(r"/(live-score|scorecard|match|cricket-score)[^/]*/", x) and x not in match_links]
     for u in match_links[: a.pages]:
         time.sleep(1.5)

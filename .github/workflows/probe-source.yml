@@ -17,6 +17,10 @@ on:
         description: "More pages to open, comma-separated"
         type: string
         default: ""
+      grep:
+        description: "A regex to show in context on the extra pages"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -28,5 +32,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Probe
-        env: { URL: "${{ inputs.url }}", PAGES: "${{ inputs.pages }}", EXTRA: "${{ inputs.extra }}" }
-        run: python3 infra/probe_source.py "$URL" --pages "$PAGES" --extra "$EXTRA"
+        env: { URL: "${{ inputs.url }}", PAGES: "${{ inputs.pages }}", EXTRA: "${{ inputs.extra }}", GREP: "${{ inputs.grep }}" }
+        run: python3 infra/probe_source.py "$URL" --pages "$PAGES" --extra "$EXTRA" --grep "$GREP"
