@@ -381,6 +381,7 @@ export const GUIDE: GuidePage[] = [
       "Dew in the second innings.",
       "A bowler ruled out, or a change in a player's form.",
       "A starting score: the innings, wickets down, overs bowled and runs.",
+      "AI-enabled suggested presets, picked for each match and switched on when you open it.",
     ],
     read: [
       "Each change gives you a fresh set of win chances, scores and player numbers to set against our forecast.",
@@ -396,6 +397,31 @@ export const GUIDE: GuidePage[] = [
     ],
     faq: [
       ["What can I change in MatchSynth Lab?", "Who bats first, how the pitch plays, help for spin or seam, dew, a bowler being unavailable, a player's form and the score to start from."],
+    ],
+  },
+  {
+    kind: "article", slug: "lab-suggestions", group: "Tools", title: "Suggested presets", access: "pro",
+    short: "AI-enabled suggestions that set the Lab up for the conditions of the match.",
+    seoTitle: "Suggested presets in MatchSynth Lab: AI-enabled match conditions",
+    description: "How MatchSynth Lab's AI-enabled suggestions set the pitch, dew, toss, player form and match script for each match, and how to use them.",
+    intro: "When you open a match in MatchSynth Lab, our AI reviews the conditions and recent form and switches on the presets that best describe how the match is likely to play. You start from a realistic picture of the match instead of a blank slate.",
+    blocks: [
+      { heading: "What gets suggested", text: [
+        "Each preset group can carry one suggestion: how the pitch plays, dew, the toss call, batting and bowling form for each side, and a match script.",
+        "Suggested presets are marked with a dot. Each one comes with a short line explaining why it was picked, so you can judge it for yourself.",
+      ] },
+      { heading: "Where suggestions come from", text: [
+        "Suggestions are based on real, recent cricket: how the ground has been playing, and how both sides and their players are performing against their usual level. They don't come from our own simulations, so they add information the forecast doesn't already have.",
+        "They're refreshed every night with the forecast. If there isn't enough recent cricket to go on, for example at a new ground, that group has no suggestion.",
+      ] },
+      { heading: "Using them", text: [
+        "Suggested presets, apart from the toss, are switched on when you first open a match, so the first result already includes them. Switch one off to see what it changes, or use Reset to go back to the published forecast.",
+        "Saved scenarios and shared links open exactly as they were saved. Boundary size is never suggested: it doesn't change, and the forecast already allows for it.",
+      ] },
+    ],
+    faq: [
+      ["Are suggestions a prediction?", "No. They describe the conditions and form going into the match. The Lab then plays the match out with them, so you can see how much they move the forecast."],
+      ["Can I turn suggestions off?", "Yes. Switch off any suggested preset, or use Reset to go back to the published forecast."],
     ],
   },
   {

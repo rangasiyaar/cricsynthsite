@@ -7,6 +7,7 @@ import { Num, Pct, WinBar } from "@/components/charts";
 import { ForecastTabs } from "@/components/MatchCentre";
 import Scoreboard from "@/components/Scoreboard";
 import { track } from "@/lib/analytics";
+import { guidePath } from "@/lib/guide";
 import { loadPack, loadVenue } from "@/lib/data";
 import type { Pack, Scenario } from "@/lib/engine/sim";
 import { num, signed } from "@/lib/format";
@@ -318,11 +319,11 @@ export function LabPresets({ lab }: { lab: Lab }) {
       {sug && (
         <div className="lab-suggest">
           <p className="small" style={{ margin: 0 }}>
-            <b>Suggested</b> presets come from the last 5 matches: at this ground, for both sides, and for each player. Not from our
-            simulations. <Link href="/lab/suggestions/">How suggestions work</Link>
+            <b>AI-enabled suggestions.</b> Presets marked with a dot are picked for this match from the conditions and recent
+            form. <Link href={guidePath("lab-suggestions")}>How suggestions work</Link>
           </p>
           {toApply.length > 0 && (
-            allOn ? <p className="small muted" style={{ margin: 0 }}>Suggestions are switched on. Switch any off below, or use Reset to go back to the published forecast.</p>
+            allOn ? <p className="small muted" style={{ margin: 0 }}>Suggestions are on. Switch any off below, or use Reset to return to the published forecast.</p>
               : <button type="button" className="btn ghost lab-suggest-all" onClick={applyAll}>Apply all suggestions ({toApply.length})</button>
           )}
         </div>

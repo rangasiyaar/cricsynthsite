@@ -68,7 +68,7 @@ def pitch_pick(last: list[dict], norm: dict) -> dict | None:
     x = (b, w, sp - norm["s"])
     pid = min(PITCH_SHAPES, key=lambda k: sum((x[i] - PITCH_SHAPES[k][i]) ** 2 for i in range(3)))
     return {"group": "Pitch", "id": pid,
-            "why": f"Last {len(last)} matches here: boundaries {pct(b)}, wickets {pct(w)} against the average ground; "
+            "why": f"Recent matches here: boundaries {pct(b)}, wickets {pct(w)} against the average ground; "
                    f"spin took {round(100 * sp)}% of the wickets (usually {round(100 * norm['s'])}%)."}
 
 
@@ -86,8 +86,8 @@ def dew_pick(last: list[tuple[bool, float]]) -> dict | None:
         return None
     gap = f"{abs(rr):.1f} an over {'faster' if rr >= 0 else 'slower'}"
     return {"group": "Weather", "id": pid,
-            "why": f"Last {len(last)} matches here: the side batting second scored {gap} than the side batting first, "
-                   f"and chasing sides won {won} of {len(last)}."}
+            "why": f"Recent matches here: the side batting second scored {gap} than the side batting first, "
+                   f"and chasing sides {'have mostly won' if won * 2 > len(last) else 'have won about half' if won * 2 == len(last) else 'have mostly lost'}."}
 
 
 def toss_pick(decisions: list[str], weather: str | None, pitch: str | None) -> list[dict]:
@@ -97,11 +97,11 @@ def toss_pick(decisions: list[str], weather: str | None, pitch: str | None) -> l
         return []
     bat = sum(d == "bat" for d in decisions)
     if bat * 2 < n:
-        ids, call = ("chasedew0", "chasedew1"), f"chose to bowl first {n - bat} times in the last {n} here"
+        ids, call = ("chasedew0", "chasedew1"), "have mostly chosen to bowl first here"
     elif pitch in ("turner", "grip"):
-        ids, call = ("defturn0", "defturn1"), f"chose to bat first {bat} times in the last {n} here, and spin has been taking wickets"
+        ids, call = ("defturn0", "defturn1"), "have mostly chosen to bat first here, and spin has been taking wickets"
     else:
-        ids, call = ("bat0", "bat1"), f"chose to bat first {bat} times in the last {n} here"
+        ids, call = ("bat0", "bat1"), "have mostly chosen to bat first here"
     return [{"group": "Toss", "id": i, "toss": True, "why": f"Toss winners {call}. Who wins the toss is open."} for i in ids]
 
 
@@ -134,7 +134,7 @@ def batting_pick(k: int, team: str, order: list[str], form: dict[str, tuple[floa
             who = " and ".join(names.get(i, "?") for i in have) if len(have) <= 2 else words.lower() if pre == "deep" else words
             best = (move, {"group": "Batting", "id": f"{pre}{k}", "team": k,
                            "why": f"{team}: {who} {'have' if len(have) > 1 else 'has'} made {got / cnt:.0f} runs an innings over "
-                                  f"their last 5, usually {exp / cnt:.0f}."})
+                                  f"their recent innings, usually {exp / cnt:.0f}."})
     return best and best[1]
 
 
@@ -145,7 +145,7 @@ def bowling_pick(k: int, team: str, attack: list[tuple[str, str]], form: dict[st
     lead bowler first when he sat out both of the side's last 2 matches."""
     if lead and lead_missed >= 2:
         return {"group": "Bowling", "id": f"injured{k}", "team": k, "player": lead,
-                "why": f"{team}: their leading wicket-taker in our forecast didn't play in either of their last 2 matches."}
+                "why": f"{team}: their leading wicket-taker in our forecast has missed the side's recent matches."}
 
     def tot(ids):
         rows = [form[i] for i in ids if i in form]
@@ -163,14 +163,14 @@ def bowling_pick(k: int, team: str, attack: list[tuple[str, str]], form: dict[st
             if best is None or score > best[0]:
                 best = (score, {"group": "Bowling", "id": f"{pre}{k}", "team": k,
                                 "why": f"{team}: their {words} took {t['wkts']} wickets at {6 * t['runs'] / t['balls']:.1f} an over in "
-                                       f"their last 5 matches; their usual rates give {t['u_wkts']:.0f} at {6 * t['u_runs'] / t['balls']:.1f}."})
+                                       f"recent matches; their usual rates give {t['u_wkts']:.0f} at {6 * t['u_runs'] / t['balls']:.1f}."})
     if best and best[0] > 0:
         return best[1]
     t = tot([i for i, _ in attack])
     if not t or t["balls"] < 60:
         return None
     return {"group": "Bowling", "id": f"hit{k}", "team": k,
-            "why": f"{team}: the attack went at {6 * t['runs'] / t['balls']:.1f} an over with {t['wkts']} wickets in its last 5 "
+            "why": f"{team}: the attack went at {6 * t['runs'] / t['balls']:.1f} an over with {t['wkts']} wickets in recent "
                    f"matches; its usual rates give {6 * t['u_runs'] / t['balls']:.1f} and {t['u_wkts']:.0f}."}
 
 
@@ -204,10 +204,10 @@ def script_pick(sources: list[tuple[str, dict[str, list[bool]]]], base: dict[str
                 phrase, role = SCRIPTS[e]
                 usual = f"usually about 1 in {max(2, round(1 / p))}"
                 if who:
-                    why = f"{who} {phrase} in {c} of their last {n} {ROLE[role]} ({usual})."
+                    why = f"{who} {phrase} often in their recent {ROLE[role]} ({usual})."
                 else:
                     side = {0: "sides", 1: "sides batting first", 2: "chasing sides"}[role]
-                    why = f"In {c} of the last {n} {'innings' if role == 0 else 'matches'} at this ground, {side} {phrase} ({usual})."
+                    why = f"In recent {'innings' if role == 0 else 'matches'} at this ground, {side} {phrase} often ({usual})."
                 best = (lift, {"group": "Match scripts", "id": e, "why": why})
     return best and best[1]
 

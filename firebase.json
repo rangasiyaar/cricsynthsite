@@ -130,6 +130,16 @@
       ],
       "redirects": [
         {
+          "source": "/lab/suggestions/**",
+          "destination": "/docs/guide/lab-suggestions/",
+          "type": 301
+        },
+        {
+          "source": "/lab/suggestions",
+          "destination": "/docs/guide/lab-suggestions/",
+          "type": 301
+        },
+        {
           "source": "/download/cricsynthesis.apk",
           "destination": "https://github.com/rangasiyaar/cricsynthsite/releases/latest/download/CricSynthesis.apk",
           "type": 302

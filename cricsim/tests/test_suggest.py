@@ -28,7 +28,7 @@ NORM = {"b": 0.15, "w": 0.05, "s": 0.4}
 def test_pitch_suggests_the_closest_preset_from_the_last_5():
     rng = np.random.default_rng(1)
     flat = S.pitch_pick([match(rng, b=0.2, w=0.04) for _ in range(5)], NORM)
-    assert flat["id"] == "flat" and flat["why"].startswith("Last 5 matches here: boundaries +")
+    assert flat["id"] == "flat" and flat["why"].startswith("Recent matches here: boundaries +")
     assert S.pitch_pick([match(rng, spin=0.75, w=0.06, b=0.13) for _ in range(5)], NORM)["id"] == "turner"
     assert S.pitch_pick([match(rng, spin=0.15, w=0.06, b=0.14) for _ in range(5)], NORM)["id"] == "green"
     assert S.pitch_pick([match(rng, b=0.12, w=0.05) for _ in range(5)], NORM)["id"] == "slow"
@@ -39,7 +39,7 @@ def test_pitch_suggests_the_closest_preset_from_the_last_5():
 def test_dew_from_the_last_5_chases():
     assert S.dew_pick([(True, 1.0)] * 4 + [(False, 0.6)])["id"] == "dew"
     light = S.dew_pick([(True, 0.3), (False, 0.2), (True, 0.4), (False, 0.1), (False, 0.2)])
-    assert light["id"] == "dewlight" and "chasing sides won 2 of 5" in light["why"]
+    assert light["id"] == "dewlight" and "chasing sides have mostly lost" in light["why"]
     assert S.dew_pick([(False, -0.5)] * 5) is None                                         # batting first was easier
     assert S.dew_pick([(True, 1.0)] * 2) is None
 
@@ -80,9 +80,9 @@ def test_bowling_seam_spin_or_off_lengths_and_the_missing_lead():
 def test_scripts_pick_what_happened_most_often_against_the_format():
     base = {"ppcollapse": 0.15, "flyer": 0.2, "fivedown": 0.08, "lastover": 0.1}
     s = S.script_pick([("A", {"ppcollapse": [True, True, False, False, False], "flyer": [True, True, False, False, False]})], base)
-    assert s["id"] == "ppcollapse" and "2 of their last 5" in s["why"]
+    assert s["id"] == "ppcollapse" and "often in their recent" in s["why"]
     g = S.script_pick([("", {"lastover": [True, True, False, False, False]})], base)
-    assert g["why"].startswith("In 2 of the last 5 matches at this ground, chasing sides took the chase into the final over")
+    assert g["why"].startswith("In recent matches at this ground, chasing sides took the chase into the final over")
     assert S.script_pick([("A", {"flyer": [True, False, False, False, False]})], base) is None   # once isn't a pattern
 
 
