@@ -1,0 +1,112 @@
+{
+  "id": "mat-v-iai-t20-al-amarat-2026-12-10",
+  "title": "Majees Titans v IAS Invincibles",
+  "date": "2026-12-10",
+  "start_time": "20:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 12th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Majees Titans",
+      "short": "MAT",
+      "players": [
+        "Aamir Kaleem",
+        "Abid Ullah",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Jan Shafiq",
+        "Pruthvikumar Macchi",
+        "Syed Amir Shah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ],
+      "roles": [
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "WK",
+        "AR"
+      ],
+      "captain": "Aamir Kaleem",
+      "squad": [
+        "Aamir Kaleem",
+        "Abid Ullah",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Jan Shafiq",
+        "Pruthvikumar Macchi",
+        "Syed Amir Shah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ]
+    },
+    {
+      "name": "IAS Invincibles",
+      "short": "IAI",
+      "players": [
+        "Abdul Rauf",
+        "Amanullah Rafiqi",
+        "Muhammad Imran",
+        "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Sufyan Yousaf"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Savindu Parera",
+      "squad": [
+        "Abdul Rauf",
+        "Amanullah Rafiqi",
+        "Muhammad Imran",
+        "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Sufyan Yousaf"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42080,
+    "url": "https://khelnow.com/live-cricket-score/majees-titans-vs-ias-invincibles-oman-d20-league-10th-december-2026-42080",
+    "auto": true,
+    "xis": false
+  }
+}
