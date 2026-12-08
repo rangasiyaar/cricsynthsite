@@ -1,0 +1,28 @@
+name: Probe a data source
+
+# By hand only: look at a website as a possible source of fixtures, XIs and scorecards, from GitHub's servers (where the
+# Auto job runs, so this also shows whether the site lets those servers in). Read-only; the findings are in the log.
+on:
+  workflow_dispatch:
+    inputs:
+      url:
+        description: "Site to look at"
+        type: string
+        default: "https://livescore.sportzwiki.com/"
+      pages:
+        description: "Match pages to open"
+        type: number
+        default: 4
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - name: Probe
+        env: { URL: "${{ inputs.url }}", PAGES: "${{ inputs.pages }}" }
+        run: python3 infra/probe_source.py "$URL" --pages "$PAGES"
