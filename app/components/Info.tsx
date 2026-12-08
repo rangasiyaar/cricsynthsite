@@ -86,7 +86,7 @@ export default function Info({ k, label }: { k: GlossaryKey; label?: string }) {
         {"read" in g && g.read && <><span className="info-label">How to read it</span><p className="info-p">{g.read}</p></>}
         {"example" in g && g.example && <p className="info-eg"><b>Example: </b>{g.example}</p>}
         {GUIDE_FOR[k] && (
-          <a className="info-more" href={guideAnchor(GUIDE_FOR[k]!, typeof window !== "undefined" && window.location.pathname.startsWith("/m/"))}>Learn more in the guide</a>
+          <a className="info-more" href={guideAnchor(GUIDE_FOR[k]!, typeof window !== "undefined" && window.location.pathname.startsWith("/m/"))}>Learn more</a>
         )}
       </div>
     </>

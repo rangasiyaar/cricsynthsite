@@ -525,7 +525,8 @@ html body .lab-main .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .guide-card-head .tag { flex: none; margin-left: auto; position: relative; top: -1px; }
 .guide-card .small { line-height: 1.5; }
 @media (max-width: 640px) { .guide-cards { grid-template-columns: minmax(0, 1fr); } }
-.info-more { display: inline-block; margin-top: 12px; font-size: 13.5px; font-weight: 600; }
+.info-more { display: block; width: fit-content; margin-top: 6px; font-size: 13.5px; font-weight: 600; }
+.info-p + .info-more { margin-top: -6px; }   /* right under the explanation */
 @media (max-width: 900px) {
   .guide-layout { grid-template-columns: 1fr; gap: 40px; }
   .guide-nav { position: static; max-height: none; order: 2; border-top: 1px solid var(--cs-line); padding-top: 20px; }
