@@ -13,6 +13,10 @@ on:
         description: "Match pages to open"
         type: number
         default: 4
+      extra:
+        description: "More pages to open, comma-separated"
+        type: string
+        default: ""
 
 permissions:
   contents: read
@@ -24,5 +28,5 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Probe
-        env: { URL: "${{ inputs.url }}", PAGES: "${{ inputs.pages }}" }
-        run: python3 infra/probe_source.py "$URL" --pages "$PAGES"
+        env: { URL: "${{ inputs.url }}", PAGES: "${{ inputs.pages }}", EXTRA: "${{ inputs.extra }}" }
+        run: python3 infra/probe_source.py "$URL" --pages "$PAGES" --extra "$EXTRA"

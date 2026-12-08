@@ -76,10 +76,19 @@ def links(base: str, text: str) -> list[str]:
     return out
 
 
+def scripts(url: str, text: str) -> None:
+    """Script files and inline snippets that look like data calls (ajax, REST, fetch)."""
+    srcs = re.findall(r'<script[^>]+src="([^"]+)"', text)
+    print(f"  scripts on {url}: " + ", ".join(s.split("?")[0].rsplit("/", 2)[-2] + "/" + s.split("?")[0].rsplit("/", 1)[-1] for s in srcs[:30]))
+    for m in re.finditer(r"(admin-ajax\.php|wp-json[^\"'\s]*|fetch\(\s*[\"'][^\"']+|ajax_?url[\"']?\s*[:=]\s*[\"'][^\"']+|action[\"']?\s*[:=]\s*[\"'][a-z_]+|https?://[a-z0-9.-]*(api|feed|data)[a-z0-9.-]*\.[a-z]+[^\"'\s]*)", text, re.I):
+        print("    data call:", text[max(0, m.start() - 60): m.end() + 80].replace("\n", " ")[:220])
+
+
 def main() -> None:
     ap = argparse.ArgumentParser()
     ap.add_argument("url")
     ap.add_argument("--pages", type=int, default=4)
+    ap.add_argument("--extra", default="", help="more pages to open, comma-separated")
     a = ap.parse_args()
     base = a.url if a.url.endswith("/") else a.url + "/"
     report = []
@@ -92,7 +101,7 @@ def main() -> None:
         sys.exit(0)
 
     st, _, robots = fetch(urllib.parse.urljoin(base, "/robots.txt"))
-    print(f"\n### robots.txt: {st}\n{robots[:1500]}")
+    print(f"\n### robots.txt: {st}\n" + "\n".join(l for l in robots.splitlines() if l and not l.startswith("#"))[:3000])
     sitemaps = re.findall(r"(?im)^sitemap:\s*(\S+)", robots)
     for sm in sitemaps[:3]:
         s2, _, body = fetch(sm)
@@ -109,6 +118,20 @@ def main() -> None:
     for u in others[:40]:
         print("  ", u)
 
+    scripts(base, home)
+    extra = [x.strip() for x in a.extra.split(",") if x.strip()]
+    for u in extra:
+        time.sleep(1.5)
+        st, hd, body = fetch(u)
+        d = describe(u, st, hd, body)
+        report.append(d)
+        ls = links(u, body)
+        print(f"\n### {u}: {st}, {len(body)} bytes, {len(ls)} links")
+        for x in ls:
+            if not re.search(r"wp-content|wp-includes|\.png|\.css|feed", x):
+                print("  ", x)
+        scripts(u, body)
+        match_links += [x for x in ls if re.search(r"/(live-score|scorecard|match|cricket-score)[^/]*/", x) and x not in match_links]
     for u in match_links[: a.pages]:
         time.sleep(1.5)
         st, hd, body = fetch(u)
