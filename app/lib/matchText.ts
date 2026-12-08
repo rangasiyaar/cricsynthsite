@@ -142,8 +142,9 @@ export function sportsEvent(x: Facts, id: string) {
     eventStatus: "https://schema.org/EventScheduled", eventAttendanceMode: "https://schema.org/OfflineEventAttendanceMode",
     location: { "@type": "Place", name: x.venue, address: x.venue },
     competitor: teams, performer: teams,
-    // the competition stands in for the organiser (the closest thing in our data); left out rather than guessed
-    ...(x.series ? { organizer: { "@type": "Organization", name: x.series } } : {}),
+    // the competition is the event this match belongs to (superEvent). Not `organizer`: a series isn't an organisation, and
+    // Google wants an organiser's own url, which we don't have (Search Console warned "Missing field 'url' (in 'organizer')")
+    ...(x.series ? { superEvent: { "@type": "SportsEvent", name: x.series, sport: "Cricket" } } : {}),
   };
 }
 
