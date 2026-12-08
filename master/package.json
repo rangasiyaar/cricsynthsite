@@ -3,7 +3,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "esbuild ui/main.ts --bundle --minify --format=esm --target=es2022 --outfile=public/app.js",
+    "build": "esbuild ui/main.ts --bundle --minify --format=esm --target=es2022 --outfile=public/app.js && esbuild ui/m/main.ts --bundle --minify --format=esm --target=es2022 --outfile=public/m/app.js",
     "dev": "npm run build && wrangler dev",
     "typecheck": "tsc --noEmit",
     "test": "node --experimental-strip-types --no-warnings --test tests/*.test.ts"

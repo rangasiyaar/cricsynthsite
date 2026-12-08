@@ -9,6 +9,9 @@ import { type AuthUser, Google } from "./gcp.ts";
 import { current, seal, setCookie, signIn } from "./session.ts";
 import { check, summarize } from "./uptime.ts";
 import { ActionError, apply, expire, mailer, notices, validate } from "./actions.ts";
+import { gh } from "./external.ts";
+import { DEFAULT_PREFS, deliver, detect, getSub, okEndpoint, parsePrefs, pending, subscribe, vapid } from "./push.ts";
+import { TARGETS, parse } from "./uptime.ts";
 
 const SECURITY: Record<string, string> = {
   "Strict-Transport-Security": "max-age=31536000; includeSubDomains",
@@ -131,8 +134,14 @@ async function api(req: Request, env: Env, path: string, url: URL): Promise<Resp
     }
     if (req.method === "DELETE") return json({ ok: true }, 200, { "Set-Cookie": setCookie("", 0) });
   }
+  // a phone's service worker collecting its alerts: the subscription's own token, no session (it may have expired)
+  if (req.method === "GET" && path === "/api/push/pending") {
+    const list = await pending(google(env), url.searchParams.get("id") || "", url.searchParams.get("token") || "");
+    return list ? json({ alerts: list }) : fail(403, "Unknown phone");
+  }
   const s = await current(env, req);
   if (!s) return fail(401, "Sign in");
+  if (path.startsWith("/api/push/")) return push(req, env, path, url, s.email);
   if (path === "/api/session") return json({ email: s.email, exp: s.exp });
   if (req.method === "POST" && path === "/api/refresh") {
     if (req.headers.get("Origin") !== url.origin) return fail(403, "Bad origin");
@@ -245,6 +254,31 @@ async function api(req: Request, env: Env, path: string, url: URL): Promise<Resp
   return fail(404, "Not found");
 }
 
+/** The console app's phone alerts (push.ts): the public key, subscribing, preferences and a test alert. */
+async function push(req: Request, env: Env, path: string, url: URL, email: string): Promise<Response> {
+  const g = google(env);
+  if (req.method === "GET" && path === "/api/push/key") return json({ key: (await vapid(g, env.VAPID_PRIVATE_JWK)).pub, prefs: DEFAULT_PREFS });
+  if (req.method !== "POST") return fail(405, "Method not allowed");
+  if (req.headers.get("Origin") !== url.origin) return fail(403, "Bad origin");
+  const body: any = await req.json().catch(() => ({}));
+  if (path === "/api/push/subscribe") {
+    if (!okEndpoint(body.endpoint)) return fail(422, "That push service isn't supported");
+    const r = await subscribe(g, email, String(body.endpoint), parsePrefs(body.prefs));
+    await g.put(`adminLog/${Date.now()}-push`, { at: new Date().toISOString(), email, what: "push.subscribe" }).catch(() => {});
+    return json(r);
+  }
+  const sub = await getSub(g, String(body.id || ""));
+  if (!sub) return fail(404, "This phone isn't subscribed");
+  if (path === "/api/push/prefs") { await g.patch(`adminPushSubs/${sub.id}`, { prefs: JSON.stringify(parsePrefs(body.prefs)) }); return json({ ok: true }); }
+  if (path === "/api/push/unsubscribe") { await g.remove(`adminPushSubs/${sub.id}`); return json({ ok: true }); }
+  if (path === "/api/push/test") {
+    const sent = await deliver(g, await vapid(g, env.VAPID_PRIVATE_JWK), [{ ...sub, prefs: { ...sub.prefs, quiet: false } }],
+      [{ cat: "ops", title: "Alerts are on", body: "This is how CricSynthesis Console alerts look on this phone.", url: "#/settings", tag: "test", at: new Date().toISOString() }]);
+    return sent ? json({ ok: true }) : fail(502, "The push service didn't accept the alert");
+  }
+  return fail(404, "Not found");
+}
+
 export default {
   async fetch(req: Request, env: Env): Promise<Response> {
     const url = new URL(req.url);
@@ -263,7 +297,14 @@ export default {
   async scheduled(c: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
     if (c.cron === UPTIME_CRON) {
       const now = new Date(c.scheduledTime);
-      ctx.waitUntil(check(now).then((line) => google(env).append(`adminUptime/${now.toISOString().slice(0, 10)}`, "checks", [line])));
+      ctx.waitUntil(check(now).then(async (line) => {
+        await google(env).append(`adminUptime/${now.toISOString().slice(0, 10)}`, "checks", [line]);
+        // phone alerts (push.ts): uptime from this check, plus the inbox, money and workflows
+        const codes = parse("", line)?.res.map((r) => r.code) || [];
+        await detect({ g: google(env), vapidJwk: env.VAPID_PRIVATE_JWK, codes, labels: TARGETS.map((t) => t.label), now,
+                       gh: env.GH_TOKEN ? (p) => gh(env, p) : undefined, branch: env.GH_BRANCH || "claude/cricsynthesis-platform" })
+          .catch((e) => console.error("alerts", e));
+      }));
       return;
     }
     ctx.waitUntil(refresh(env).then(() => prunePayments(env, new Date(c.scheduledTime))).then(() => undefined));

@@ -18,6 +18,7 @@ export interface Env {
   GH_REPO?: string;
   GH_BRANCH?: string;
   API_SCRIPT?: string;                // the API Worker's script name (request counts)
+  VAPID_PRIVATE_JWK?: string;         // optional secret: the phone-alert signing key (else made once and kept in Firestore adminPush/vapid)
 }
 
 export const site = (env: Env) => (env.SITE_URL || "https://cricsynthesis.in").replace(/\/+$/, "");

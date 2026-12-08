@@ -117,7 +117,7 @@ const WORKFLOWS = [
   ["android.yml", "Android build"], ["data-freshness.yml", "Data freshness"], ["site-check.yml", "Site check"],
 ];
 
-async function gh(env: Env, path: string): Promise<any> {
+export async function gh(env: Env, path: string): Promise<any> {
   const r = await fetch(`https://api.github.com/repos/${env.GH_REPO || "rangasiyaar/cricsynthsite"}${path}`, { headers: {
     Accept: "application/vnd.github+json", "User-Agent": "cricsynthesis-console", "X-GitHub-Api-Version": "2022-11-28",
     ...(env.GH_TOKEN ? { Authorization: `Bearer ${env.GH_TOKEN}` } : {}) } });
