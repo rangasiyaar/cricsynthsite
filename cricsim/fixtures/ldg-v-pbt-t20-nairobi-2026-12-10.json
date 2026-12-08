@@ -1,0 +1,112 @@
+{
+  "id": "ldg-v-pbt-t20-nairobi-2026-12-10",
+  "title": "London Giants v Punjab Titans",
+  "date": "2026-12-10",
+  "start_time": "16:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 15th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "London Giants",
+      "short": "LDG",
+      "players": [
+        "Mayank Choudhary",
+        "Shakib Al Hasan",
+        "Mark Deyal",
+        "Leo Fransisco",
+        "Collins Obuya",
+        "Chamara Kapugedera",
+        "Rayad Emrit",
+        "Zahid Ali",
+        "Kesrick Williams",
+        "Malinda Pushpakumara",
+        "Dominic Wesonga"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Shakib Al Hasan",
+      "squad": [
+        "Mayank Choudhary",
+        "Shakib Al Hasan",
+        "Mark Deyal",
+        "Leo Fransisco",
+        "Collins Obuya",
+        "Chamara Kapugedera",
+        "Rayad Emrit",
+        "Zahid Ali",
+        "Kesrick Williams",
+        "Malinda Pushpakumara",
+        "Dominic Wesonga"
+      ]
+    },
+    {
+      "name": "Punjab Titans",
+      "short": "PBT",
+      "players": [
+        "Tillakaratne Dilshan",
+        "Khizer Ahmed",
+        "Tavleen Singh",
+        "Sarel Erwee",
+        "Minod Bhanuka",
+        "Shadab Jakati",
+        "Blake Simpson",
+        "Isuru Udana",
+        "Ankit Rajpoot",
+        "Neel Doshi",
+        "Abu Nechim"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Tillakaratne Dilshan",
+      "squad": [
+        "Tillakaratne Dilshan",
+        "Khizer Ahmed",
+        "Tavleen Singh",
+        "Sarel Erwee",
+        "Minod Bhanuka",
+        "Shadab Jakati",
+        "Blake Simpson",
+        "Isuru Udana",
+        "Ankit Rajpoot",
+        "Neel Doshi",
+        "Abu Nechim"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42114,
+    "url": "https://khelnow.com/live-cricket-score/london-giants-vs-punjab-titans-super-90-league-10th-december-2026-42114",
+    "auto": true,
+    "xis": false
+  }
+}
