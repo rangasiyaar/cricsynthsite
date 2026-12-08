@@ -1,0 +1,9 @@
+// CricSynthesis Console for Android: a Trusted Web Activity around the console's phone app
+// (https://master.cricsynthesis.in/m/). Built by .github/workflows/console-android.yml.
+buildscript {
+    repositories { google(); mavenCentral() }
+    dependencies { classpath 'com.android.tools.build:gradle:8.13.0' }
+}
+allprojects {
+    repositories { google(); mavenCentral() }
+}

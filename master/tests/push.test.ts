@@ -142,3 +142,15 @@ test("push endpoints: pending needs a known phone; the rest need the session", a
   for (const p of ["/api/push/key", "/api/push/subscribe", "/api/push/test"])
     assert.equal((await worker.fetch(new Request(`https://master.test${p}`, { method: p.endsWith("key") ? "GET" : "POST" }), env)).status, 401, p);
 });
+
+test("assetlinks.json names the console app and only well-formed fingerprints", async () => {
+  const fp = Array.from({ length: 32 }, (_, i) => (i * 7 % 256).toString(16).padStart(2, "0").toUpperCase()).join(":");
+  const env: any = { TWA_SHA256: `${fp}, not-a-print`, ASSETS: { fetch: async () => new Response("") } };
+  const r = await worker.fetch(new Request("https://master.test/.well-known/assetlinks.json"), env);
+  assert.equal(r.status, 200);
+  const j = await r.json() as any[];
+  assert.equal(j[0].target.package_name, "in.cricsynthesis.console");
+  assert.deepEqual(j[0].target.sha256_cert_fingerprints, [fp]);
+  const none = await worker.fetch(new Request("https://master.test/.well-known/assetlinks.json"), { ...env, TWA_SHA256: "" });
+  assert.deepEqual(await none.json(), []);
+});

@@ -288,6 +288,14 @@ export default {
       catch (e) { console.error(e); return fail(500, String((e as Error).message || e).slice(0, 300)); }
     }
     if (req.method !== "GET" && req.method !== "HEAD") return fail(405, "Method not allowed");
+    // Digital Asset Links: proves this site belongs to the console's Android app (console-android/, a Trusted Web
+    // Activity), so Chrome opens it full screen with no address bar. TWA_SHA256 = the signing key's fingerprint(s).
+    if (path === "/.well-known/assetlinks.json") {
+      const prints = (env.TWA_SHA256 || "").split(/[,\s]+/).map((x) => x.trim().toUpperCase()).filter((x) => /^([0-9A-F]{2}:){31}[0-9A-F]{2}$/.test(x));
+      return new Response(JSON.stringify(prints.length ? [{ relation: ["delegate_permission/common.handle_all_urls"],
+        target: { namespace: "android_app", package_name: "in.cricsynthesis.console", sha256_cert_fingerprints: prints } }] : []),
+        { headers: { "Content-Type": "application/json", "Cache-Control": "public, max-age=3600", "X-Content-Type-Options": "nosniff" } });
+    }
     const r = await env.ASSETS.fetch(req);
     const h = new Headers(r.headers);
     for (const [k, v] of Object.entries(SECURITY)) h.set(k, v);

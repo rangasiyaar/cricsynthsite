@@ -18,6 +18,7 @@ export interface Env {
   GH_REPO?: string;
   GH_BRANCH?: string;
   API_SCRIPT?: string;                // the API Worker's script name (request counts)
+  TWA_SHA256?: string;                // the Android app's signing-key SHA-256 (set by deploy-master.yml from the keystore secret)
   VAPID_PRIVATE_JWK?: string;         // optional secret: the phone-alert signing key (else made once and kept in Firestore adminPush/vapid)
 }
 

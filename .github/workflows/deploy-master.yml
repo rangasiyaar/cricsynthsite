@@ -59,9 +59,20 @@ jobs:
           S_CLARITY_TOKEN: ${{ secrets.CLARITY_TOKEN }}
           S_BING_API_KEY: ${{ secrets.BING_API_KEY }}
           S_RESEND_API_KEY: ${{ secrets.RESEND_API_KEY }}
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          KS_PASS: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          KS_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
         run: |
           [ -n "$S_ADMIN_EMAILS" ] && echo "::add-mask::$S_ADMIN_EMAILS"
           umask 077
+          # the console Android app's signing fingerprint, for /.well-known/assetlinks.json (console-android/)
+          if [ -n "$KEYSTORE_B64" ]; then
+            printf '%s' "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/k.jks"
+            S_TWA_SHA256=$(keytool -list -v -keystore "$RUNNER_TEMP/k.jks" -storepass "$KS_PASS" -alias "$KS_ALIAS" 2>/dev/null | sed -n 's/^[[:space:]]*SHA256: *//p' | head -1)
+            rm -f "$RUNNER_TEMP/k.jks"; export S_TWA_SHA256
+            [ -n "$S_TWA_SHA256" ] || echo "::warning::Couldn't read the signing fingerprint: the console app will show an address bar"
+          fi
+          unset KEYSTORE_B64 KS_PASS KS_ALIAS
           python3 - > "$RUNNER_TEMP/secrets.json" <<'PY'
           import json, os
           print(json.dumps({k[2:]: v for k, v in os.environ.items() if k.startswith("S_") and v}))

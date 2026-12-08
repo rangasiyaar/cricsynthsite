@@ -1,0 +1,88 @@
+name: Console app (Android)
+
+# CricSynthesis Console for Android (console-android/): a Trusted Web Activity around https://master.cricsynthesis.in/m/.
+# Every run makes a debug APK; with the fan app's signing secrets (ANDROID_KEYSTORE_B64, ANDROID_KEYSTORE_PASSWORD,
+# ANDROID_KEY_ALIAS, ANDROID_KEY_PASSWORD) also a signed release APK. Run it by hand with "release" ticked to publish the
+# APK as a GitHub release tagged console-v… that is never marked latest, so the fan app's download page is untouched.
+on:
+  workflow_dispatch:
+    inputs:
+      release:
+        description: "Publish the APK as a GitHub release"
+        type: boolean
+        default: false
+  push:
+    branches: [claude/cricsynthesis-platform]
+    paths: ["console-android/**", ".github/workflows/console-android.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: console-android-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    env:
+      CS_VERSION_CODE: ${{ github.run_number }}
+      CS_VERSION_NAME: "1.0.${{ github.run_number }}"
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+          cache: gradle
+      - name: Debug APK
+        run: cd console-android && chmod +x gradlew && ./gradlew --no-daemon assembleDebug
+      - name: Release APK
+        env:
+          KEYSTORE_B64: ${{ secrets.ANDROID_KEYSTORE_B64 }}
+          CS_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
+          CS_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
+          CS_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
+        run: |
+          if [ -z "$KEYSTORE_B64" ]; then echo "::notice::No signing secrets: debug APK only (it opens with an address bar)"; exit 0; fi
+          printf '%s' "$KEYSTORE_B64" | base64 -d > "$RUNNER_TEMP/release.jks"
+          export CS_KEYSTORE="$RUNNER_TEMP/release.jks"
+          cd console-android && ./gradlew --no-daemon assembleRelease
+          rm -f "$RUNNER_TEMP/release.jks"
+      - name: Summary
+        run: |
+          {
+            echo "### CricSynthesis Console for Android ${CS_VERSION_NAME}"
+            for f in console-android/app/build/outputs/apk/*/*.apk; do [ -f "$f" ] && echo "- $(basename "$f"): $(du -h "$f" | cut -f1)"; done
+            echo ""
+            echo "Opens https://master.cricsynthesis.in/m/ full screen once the console serves /.well-known/assetlinks.json for the signing key (deploy-master.yml sets it)."
+          } >> "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with:
+          name: cricsynthesis-console-android-${{ github.run_number }}
+          path: console-android/app/build/outputs/apk/**/*.apk
+          retention-days: 14
+
+  release:
+    needs: build
+    if: github.event_name == 'workflow_dispatch' && inputs.release
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: cricsynthesis-console-android-${{ github.run_number }}
+          path: out
+      - name: GitHub release, never marked latest (that is the fan app's)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          apk=$(ls out/release/*.apk 2>/dev/null | head -1); kind=release
+          [ -n "$apk" ] || { apk=$(ls out/debug/*.apk | head -1); kind=debug; }
+          cp "$apk" CricSynthesis-Console.apk
+          gh release create "console-v1.0.${GITHUB_RUN_NUMBER}" CricSynthesis-Console.apk --target "$GITHUB_SHA" --latest=false --prerelease \
+            --title "CricSynthesis Console for Android 1.0.${GITHUB_RUN_NUMBER}" \
+            --notes "Admin console app ($kind build). Opens master.cricsynthesis.in/m/ full screen; admin accounts only. Needs Chrome on the phone. Install the APK and allow installs from this source when asked."
