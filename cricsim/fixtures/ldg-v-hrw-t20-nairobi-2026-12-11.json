@@ -1,0 +1,112 @@
+{
+  "id": "ldg-v-hrw-t20-nairobi-2026-12-11",
+  "title": "London Giants v Haryana Warriors",
+  "date": "2026-12-11",
+  "start_time": "16:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 17th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "London Giants",
+      "short": "LDG",
+      "players": [
+        "Mayank Choudhary",
+        "Leo Fransisco",
+        "Shakib Al Hasan",
+        "Chamara Kapugedera",
+        "Mark Deyal",
+        "Zahid Ali",
+        "Rayad Emrit",
+        "Collins Obuya",
+        "Kesrick Williams",
+        "Malinda Pushpakumara",
+        "Dominic Wesonga"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Shakib Al Hasan",
+      "squad": [
+        "Mayank Choudhary",
+        "Leo Fransisco",
+        "Shakib Al Hasan",
+        "Chamara Kapugedera",
+        "Mark Deyal",
+        "Zahid Ali",
+        "Rayad Emrit",
+        "Collins Obuya",
+        "Kesrick Williams",
+        "Malinda Pushpakumara",
+        "Dominic Wesonga"
+      ]
+    },
+    {
+      "name": "Haryana Warriors",
+      "short": "HRW",
+      "players": [
+        "Rishi Dhawan",
+        "Phil Mustard",
+        "Asad Pathan",
+        "Peter Trego",
+        "Pawan Negi",
+        "Bhanuka Rajapaksa",
+        "Brad Evans",
+        "Wayne Parnell",
+        "Amila Aponso",
+        "Pawan Suyal",
+        "Dilshan Munaweera"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Pawan Negi",
+      "squad": [
+        "Rishi Dhawan",
+        "Phil Mustard",
+        "Asad Pathan",
+        "Peter Trego",
+        "Pawan Negi",
+        "Bhanuka Rajapaksa",
+        "Brad Evans",
+        "Wayne Parnell",
+        "Amila Aponso",
+        "Pawan Suyal",
+        "Dilshan Munaweera"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42116,
+    "url": "https://khelnow.com/live-cricket-score/london-giants-vs-haryana-warriors-super-90-league-11th-december-2026-42116",
+    "auto": true,
+    "xis": false
+  }
+}
