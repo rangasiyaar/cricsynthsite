@@ -3,6 +3,7 @@ import { NavLink, Outlet, useLocation } from "react-router-dom";
 import { useData } from "../data/store";
 import type { Person } from "../data/types";
 import { chatBadge, unreadSummary } from "../lib/chat";
+import { myUrgentTickets } from "../lib/tickets";
 import { can } from "../lib/permissions";
 import { Icon } from "./Icon";
 import { Lockup } from "./Lockup";
@@ -16,7 +17,7 @@ function visible(me: Person): NavItem[] {
 export function Shell({ me }: { me: Person }) {
   const items = visible(me);
   const data = useData();
-  const badges: Record<string, number> = { "/chat": chatBadge(unreadSummary(data, me)) };
+  const badges: Record<string, number> = { "/chat": chatBadge(unreadSummary(data, me)), "/tickets": myUrgentTickets(data.tickets, me.id) };
   const badge = (to: string) => (badges[to] ? <span className="badge" aria-label={`${badges[to]} new`}>{badges[to]}</span> : null);
   const [more, setMore] = useState(false);
   const loc = useLocation();

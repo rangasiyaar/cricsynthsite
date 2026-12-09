@@ -10,6 +10,8 @@ import { can } from "./lib/permissions";
 import { Announcements } from "./pages/chat/Announcements";
 import { ChatIndex, ChatLayout } from "./pages/chat/ChatLayout";
 import { Conversation } from "./pages/chat/Conversation";
+import { TicketList } from "./pages/tickets/TicketList";
+import { TicketView } from "./pages/tickets/TicketView";
 
 function Theme() {
   const { prefs } = useData();
@@ -44,7 +46,8 @@ function Signed() {
           <Route path=":channelId" element={<Conversation />} />
           <Route path=":channelId/:threadId" element={<Conversation />} />
         </Route>
-        <Route path="tickets/*" element={<Placeholder title="Tickets" stage={3} what="The support queue, ticket pages with customer replies and internal notes, owners and due times." />} />
+        <Route path="tickets" element={<TicketList />} />
+        <Route path="tickets/:id" element={<TicketView />} />
         <Route path="people/*" element={<Placeholder title="People" stage={4} what="The staff directory, profiles and onboarding checklists." />} />
         <Route path="leave/*" element={<Placeholder title="Leave" stage={4} what="Balances, applying for leave, approvals and the team calendar with holidays." />} />
         <Route path="meet/*" element={<Placeholder title="Meetings" stage={6} what="A lobby with your camera and microphone, and the call screen." />} />

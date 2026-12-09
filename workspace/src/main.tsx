@@ -5,6 +5,7 @@ import { boot } from "./data/store";
 import "./styles/tokens.css";
 import "./styles/base.css";
 import "./styles/chat.css";
+import "./styles/tickets.css";
 
 boot();
 createRoot(document.getElementById("root")!).render(
