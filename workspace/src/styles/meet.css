@@ -1,0 +1,80 @@
+/* ---------- meetings list ---------- */
+.notice { margin-bottom: 16px; background: var(--accent-bg); border-color: color-mix(in srgb, var(--accent) 30%, transparent); font-size: 14px; }
+.meet-list { display: flex; flex-direction: column; gap: 10px; }
+.meet-day { margin: 10px 0 0; }
+.meet { display: flex; align-items: center; gap: 16px; }
+.meet.live { border-color: var(--bad); }
+.meet-time { display: flex; flex-direction: column; gap: 4px; min-width: 150px; }
+.face-row { display: flex; align-items: center; gap: 4px; margin-top: 8px; }
+.face-row .avatar { box-shadow: 0 0 0 2px var(--surface); }
+
+/* ---------- lobby ---------- */
+.lobby-grid { display: grid; grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr); gap: 20px; align-items: start; }
+.preview { position: relative; aspect-ratio: 16 / 9; border-radius: var(--r-lg); overflow: hidden; background: #15181c; }
+.video { width: 100%; height: 100%; object-fit: cover; display: block; background: #15181c; }
+.video.mirror { transform: scaleX(-1); }
+.preview-off { position: absolute; inset: 0; display: grid; place-items: center; align-content: center; gap: 12px; color: #c9ced4; }
+.preview-bar { position: absolute; left: 0; right: 0; bottom: 14px; display: flex; justify-content: center; gap: 12px; }
+.level { position: absolute; left: 16px; top: 16px; width: 90px; height: 6px; border-radius: 3px; background: rgba(255,255,255,.25); overflow: hidden; }
+.level span { display: block; height: 100%; background: #6fcf97; transition: width .05s linear; }
+.lobby-side h1 { font: 600 26px/1.1 var(--head); text-transform: uppercase; margin-bottom: 4px; }
+.path-note { margin: 4px 0 12px; }
+
+.round {
+  display: inline-flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; min-width: 56px; height: 56px; padding: 0 10px;
+  border-radius: 28px; border: 0; background: rgba(255,255,255,.14); color: #fff; font-size: 20px; cursor: pointer; text-decoration: none;
+}
+.round span { font-size: 10.5px; font-weight: 600; letter-spacing: .02em; }
+.round:hover { background: rgba(255,255,255,.24); color: #fff; }
+.round.off { background: #a8443b; }
+.round.on { background: #416180; }
+.round.leave { background: #c0392b; padding: 0 18px; }
+.round:disabled { opacity: .45; cursor: not-allowed; }
+.preview-bar .round { background: rgba(0,0,0,.45); width: 52px; min-width: 0; height: 52px; }
+.preview-bar .round.off { background: #a8443b; }
+
+/* ---------- call ---------- */
+.call { position: fixed; inset: 0; z-index: 70; display: flex; flex-direction: column; background: #0e1013; color: #e8eaed; }
+.call-head { display: flex; align-items: center; padding: 14px 20px; }
+.call-head h1 { font: 600 20px/1.1 var(--head); text-transform: uppercase; color: #fff; }
+.call-meta { display: flex; align-items: center; gap: 8px; margin-top: 4px; font-size: 13px; color: #b9bfc6; flex-wrap: wrap; }
+.rec-dot { width: 8px; height: 8px; border-radius: 50%; background: #6fcf97; }
+.path-chip { border: 0; cursor: pointer; background: rgba(159,194,230,.16); color: #9fc2e6; }
+.call-body { flex: 1; min-height: 0; display: flex; gap: 12px; padding: 0 16px; }
+.stage { flex: 1; min-width: 0; display: flex; flex-direction: column; gap: 10px; }
+.tiles { flex: 1; min-height: 0; display: grid; gap: 10px; align-content: center; }
+.stage.sharing { flex-direction: row; }
+.stage.sharing .screen-tile { flex: 1; }
+.stage.sharing .tiles { flex: 0 0 220px; grid-template-columns: 1fr; align-content: start; overflow-y: auto; }
+.tile { position: relative; border-radius: 16px; overflow: hidden; background: #1b1f24; aspect-ratio: 16 / 9; min-height: 0; }
+/* The speaking ring is drawn inside the tile so scrolling containers never clip it. */
+.tile::after { content: ""; position: absolute; inset: 0; border-radius: inherit; box-shadow: inset 0 0 0 3px transparent; transition: box-shadow .15s; pointer-events: none; z-index: 1; }
+.tile.speaking::after { box-shadow: inset 0 0 0 3px #6fcf97; }
+.tile-name { z-index: 2; }
+.tile .video { position: absolute; inset: 0; }
+.screen-tile .video { object-fit: contain; }
+.tile-off { position: absolute; inset: 0; display: grid; place-items: center; }
+.tile-name { position: absolute; left: 10px; bottom: 10px; padding: 3px 9px; border-radius: 8px; background: rgba(0,0,0,.55); color: #fff; font-size: 13px; font-weight: 500; }
+.call-panel { flex: 0 0 300px; background: #15181c; border-radius: 16px; padding: 14px 16px; overflow-y: auto; }
+.call-panel h2 { font: 600 16px/1.2 var(--ui); color: #fff; }
+.call-panel .sec-title { color: #9fc2e6; }
+.call-panel .icon-btn { background: transparent; color: #e8eaed; border-color: #323840; }
+.call-panel .muted { color: #9aa1a9; }
+.call-bar { display: flex; justify-content: center; gap: 10px; padding: 14px 12px calc(14px + env(safe-area-inset-bottom)); flex-wrap: wrap; }
+
+@media (max-width: 1100px) { .lobby-grid { grid-template-columns: minmax(0, 1fr); } }
+@media (max-width: 860px) {
+  .meet { flex-wrap: wrap; }
+  .meet-time { min-width: 0; flex-direction: row; align-items: center; gap: 8px; width: 100%; }
+  .meet > .row-gap { width: 100%; justify-content: flex-end; }
+  .call-body { padding: 0 8px; }
+  .tiles { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; grid-auto-rows: max-content; align-content: start; overflow-y: auto; }
+  .tile { aspect-ratio: 1 / 1; min-height: auto; }
+  .tile-off .avatar { width: 64px !important; height: 64px !important; font-size: 26px !important; }
+  .stage.sharing { flex-direction: column; }
+  .stage.sharing .tiles { flex: 0 0 auto; grid-template-columns: repeat(3, minmax(0, 1fr)) !important; }
+  .call-panel { position: fixed; left: 8px; right: 8px; bottom: 96px; top: 70px; z-index: 2; }
+  .round { min-width: 48px; height: 50px; font-size: 18px; padding: 0 8px; }
+  .round span { display: none; }
+  .call-bar { gap: 8px; }
+}

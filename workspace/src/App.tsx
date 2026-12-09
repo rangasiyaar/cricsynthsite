@@ -15,6 +15,9 @@ import { TicketView } from "./pages/tickets/TicketView";
 import { Directory } from "./pages/people/Directory";
 import { Profile } from "./pages/people/Profile";
 import { Leave } from "./pages/leave/Leave";
+import { MeetHome } from "./pages/meet/MeetHome";
+import { Lobby } from "./pages/meet/Lobby";
+import { Call } from "./pages/meet/Call";
 
 function Theme() {
   const { prefs } = useData();
@@ -40,6 +43,7 @@ function Signed() {
   if (!me) return <SignIn />;
   return (
     <Routes>
+      <Route path="meet/:roomId/live" element={<Call />} />
       <Route element={<Shell me={me} />}>
         <Route index element={<Home />} />
         <Route path="chat" element={<ChatLayout />}>
@@ -54,7 +58,8 @@ function Signed() {
         <Route path="people" element={<Directory />} />
         <Route path="people/:id" element={<Profile />} />
         <Route path="leave" element={<Leave />} />
-        <Route path="meet/*" element={<Placeholder title="Meetings" stage={6} what="A lobby with your camera and microphone, and the call screen." />} />
+        <Route path="meet" element={<MeetHome />} />
+        <Route path="meet/:roomId" element={<Lobby />} />
         <Route path="admin/*" element={can(me, "admin.view") ? <Placeholder title="Admin" stage={7} what="Roles and Workspace settings." /> : <NoAccess />} />
         <Route path="*" element={<NotFound />} />
       </Route>

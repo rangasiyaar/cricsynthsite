@@ -7,6 +7,7 @@ import "./styles/base.css";
 import "./styles/chat.css";
 import "./styles/tickets.css";
 import "./styles/people.css";
+import "./styles/meet.css";
 
 boot();
 createRoot(document.getElementById("root")!).render(
