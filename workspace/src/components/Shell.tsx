@@ -1,0 +1,104 @@
+import { useEffect, useState } from "react";
+import { NavLink, Outlet, useLocation } from "react-router-dom";
+import type { Person } from "../data/types";
+import { can } from "../lib/permissions";
+import { Icon } from "./Icon";
+import { Lockup } from "./Lockup";
+import { NAV, type NavItem } from "./nav";
+import { ProfileMenu } from "./ProfileMenu";
+
+function visible(me: Person): NavItem[] {
+  return NAV.filter((n) => !n.needs || can(me, n.needs));
+}
+
+export function Shell({ me }: { me: Person }) {
+  const items = visible(me);
+  const [more, setMore] = useState(false);
+  const loc = useLocation();
+  useEffect(() => setMore(false), [loc.pathname]);
+
+  const groups = ["Work", "People", "Company"] as const;
+  const tabs = items.filter((n) => n.tab);
+  const rest = items.filter((n) => !n.tab);
+  const inRest = rest.some((n) => loc.pathname.startsWith(n.to));
+
+  return (
+    <div className="shell">
+      <a href="#main" className="sr-only">
+        Skip to content
+      </a>
+      <aside className="side" aria-label="Workspace">
+        <Lockup />
+        <nav className="nav" aria-label="Main">
+          {groups.map((g) => {
+            const list = items.filter((n) => n.group === g);
+            if (!list.length) return null;
+            return (
+              <div key={g}>
+                <div className="nav-group">{g}</div>
+                {list.map((n) => (
+                  <NavLink key={n.to} to={n.to} end={n.to === "/"}>
+                    <Icon name={n.icon} /> {n.label}
+                  </NavLink>
+                ))}
+              </div>
+            );
+          })}
+        </nav>
+        <div className="side-foot">
+          <ProfileMenu me={me} />
+        </div>
+      </aside>
+
+      <div className="main">
+        <header className="topbar">
+          <Lockup />
+          <span className="spacer" />
+          <button className="search-btn" aria-label="Search the Workspace" disabled title="Search arrives in stage 5">
+            <Icon name="search" size={18} />
+            <span className="label">Search people, chats, tickets</span>
+            <kbd>Ctrl K</kbd>
+          </button>
+          <button className="icon-btn" aria-label="Notifications" title="Notifications arrive in stage 5">
+            <Icon name="bell" />
+          </button>
+          <span className="phone-only">
+            <ProfileMenu me={me} compact />
+          </span>
+        </header>
+        <main id="main" className="content" tabIndex={-1}>
+          <Outlet />
+        </main>
+      </div>
+
+      <nav className="tabbar" aria-label="Main">
+        {tabs.map((n) => (
+          <NavLink key={n.to} to={n.to} end={n.to === "/"}>
+            <Icon name={n.icon} size={22} />
+            {n.label}
+          </NavLink>
+        ))}
+        <button aria-expanded={more || inRest} aria-haspopup="dialog" onClick={() => setMore(true)}>
+          <Icon name="more" size={22} />
+          More
+        </button>
+      </nav>
+
+      {more && (
+        <>
+          <div className="scrim" onClick={() => setMore(false)} />
+          <div className="sheet" role="dialog" aria-modal="true" aria-label="More">
+            <div className="grab" />
+            <nav className="nav" aria-label="More">
+              {rest.map((n) => (
+                <NavLink key={n.to} to={n.to}>
+                  <Icon name={n.icon} /> {n.label}
+                </NavLink>
+              ))}
+            </nav>
+          </div>
+        </>
+      )}
+    </div>
+  );
+}
