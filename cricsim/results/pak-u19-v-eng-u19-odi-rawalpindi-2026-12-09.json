@@ -1,0 +1,421 @@
+{
+ "id": "pak-u19-v-eng-u19-odi-rawalpindi-2026-12-09",
+ "innings": [
+  {
+   "team": "Pakistan Under-19s",
+   "runs": 270,
+   "wickets": 9,
+   "overs": "45",
+   "batting": [
+    {
+     "name": "Usman Khan",
+     "dismissal": "b Subhaan Ali",
+     "runs": 7,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hammad Asif",
+     "dismissal": "c L Symington b J Nelson",
+     "runs": 82,
+     "balls": 66,
+     "fours": 11,
+     "sixes": 2
+    },
+    {
+     "name": "Abdul Qadir",
+     "dismissal": "b R Albert",
+     "runs": 24,
+     "balls": 12,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Farhan Yousaf",
+     "dismissal": "c R Bowman b Charlie Taylor",
+     "runs": 46,
+     "balls": 47,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Hasnain Abbas Dar",
+     "dismissal": "c J Nelson b T Edwards",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Huzaifa Ahsan",
+     "dismissal": "not out",
+     "runs": 15,
+     "balls": 35,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Hamza Zahoor",
+     "dismissal": "c empty & b Charlie Taylor",
+     "runs": 46,
+     "balls": 44,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Mohammad Sayyam",
+     "dismissal": "c J Nelson b F Ahmed",
+     "runs": 1,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rizwanullah",
+     "dismissal": "runout (R Bowman)",
+     "runs": 18,
+     "balls": 25,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Niqab Shafiq",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tom Edwards",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Charlie Taylor",
+     "overs": "8",
+     "maidens": 2,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Subhaan Ali",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Farhan Ahmed",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ralphie Albert",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jack Nelson",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Usman Khan",
+     "score": 45,
+     "over": "6.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Abdul Qadir",
+     "score": 89,
+     "over": "10.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Hammad Asif",
+     "score": 156,
+     "over": "20.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Hasnain Abbas Dar",
+     "score": 159,
+     "over": "21.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Farhan Yousaf",
+     "score": 182,
+     "over": "27.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Mohammad Sayyam",
+     "score": 228,
+     "over": "37.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Hamza Zahoor",
+     "score": 247,
+     "over": "41.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Rizwanullah",
+     "score": 270,
+     "over": "44.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 7,
+    "w": 12,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 86
+  },
+  {
+   "team": "England Under-19s",
+   "runs": 151,
+   "wickets": 10,
+   "overs": "29.1",
+   "batting": [
+    {
+     "name": "Isaac Mohammed",
+     "dismissal": "c F Yousaf b M Sayyam",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Harry Wallace",
+     "dismissal": "c A Qadir b M Sayyam",
+     "runs": 19,
+     "balls": 21,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Ralphie Albert",
+     "dismissal": "c N Shafiq b M Sayyam",
+     "runs": 13,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Farhan Ahmed",
+     "dismissal": "c Usman Khan b M Sayyam",
+     "runs": 7,
+     "balls": 21,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Luke Symington",
+     "dismissal": "c H Aziz b M Sayyam",
+     "runs": 0,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Joe Moores",
+     "dismissal": "c (sub I Azhar) b Rizwanullah",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jack Nelson",
+     "dismissal": "c H Abbas Dar b N Shafiq",
+     "runs": 57,
+     "balls": 48,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Robbie Bowman",
+     "dismissal": "c A Qadir b Rizwanullah",
+     "runs": 44,
+     "balls": 51,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Charlie Taylor",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Subhaan Ali",
+     "dismissal": "b Rizwanullah",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tom Edwards",
+     "dismissal": "c F Yousaf b N Shafiq",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohammad Sayyam",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Hammad Aziz",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Rizwanullah",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Niqab Shafiq",
+     "overs": "5.1",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Hasnain Abbas Dar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Isaac Mohammed",
+     "score": 0,
+     "over": "0.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ralphie Albert",
+     "score": 24,
+     "over": "4.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Harry Wallace",
+     "score": 35,
+     "over": "6.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Luke Symington",
+     "score": 43,
+     "over": "8.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Farhan Ahmed",
+     "score": 44,
+     "over": "10.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Joe Moores",
+     "score": 48,
+     "over": "11.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jack Nelson",
+     "score": 146,
+     "over": "25.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Robbie Bowman",
+     "score": 150,
+     "over": "28.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Subhaan Ali",
+     "score": 150,
+     "over": "28.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Tom Edwards",
+     "score": 151,
+     "over": "29.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Pakistan Under-19s won",
+ "winner": "Pakistan Under-19s"
+}
