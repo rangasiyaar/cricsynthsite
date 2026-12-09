@@ -1,0 +1,112 @@
+{
+  "id": "nep-v-ind-a-t20i-kirtipur-2026-12-11",
+  "title": "Nepal v India A",
+  "date": "2026-12-11",
+  "start_time": "09:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "India A tour of Nepal · 2nd Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+  "venue_search": "tribhuvan university international cricket ground",
+  "city": "Kirtipur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nepal",
+      "short": "NEP",
+      "players": [
+        "Aasif Sheikh",
+        "Kushal Bhurtel",
+        "Rashid Khan",
+        "Abhishek Gautam",
+        "Arjun Kumal",
+        "KC Karan",
+        "Gulshan Jha",
+        "Rohit Paudel",
+        "Sandeep Lamichhane",
+        "Lalit Rajbanshi",
+        "Basir Ahamad"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sandeep Lamichhane",
+      "squad": [
+        "Aasif Sheikh",
+        "Kushal Bhurtel",
+        "Rashid Khan",
+        "Abhishek Gautam",
+        "Arjun Kumal",
+        "KC Karan",
+        "Gulshan Jha",
+        "Rohit Paudel",
+        "Sandeep Lamichhane",
+        "Lalit Rajbanshi",
+        "Basir Ahamad"
+      ]
+    },
+    {
+      "name": "India A",
+      "short": "IND-A",
+      "players": [
+        "Vaibhav Sooryavanshi",
+        "Abhishek Sharma",
+        "N. Tilak Varma",
+        "Kumar Kushagra",
+        "Rinku Singh",
+        "Suryansh Shedge",
+        "Shahbaz Ahamad",
+        "Tanush Kotian",
+        "Harsh Dubey",
+        "Harshit Rana",
+        "Arshad Khan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "N. Tilak Varma",
+      "squad": [
+        "Vaibhav Sooryavanshi",
+        "Abhishek Sharma",
+        "N. Tilak Varma",
+        "Kumar Kushagra",
+        "Rinku Singh",
+        "Suryansh Shedge",
+        "Shahbaz Ahamad",
+        "Tanush Kotian",
+        "Harsh Dubey",
+        "Harshit Rana",
+        "Arshad Khan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41705,
+    "url": "https://khelnow.com/live-cricket-score/nepal-vs-india-a-india-a-tour-of-nepal-11th-december-2026-41705",
+    "auto": true,
+    "xis": false
+  }
+}
