@@ -1,0 +1,431 @@
+{
+ "id": "jer-v-uga-odi-kathmandu-2026-12-09",
+ "innings": [
+  {
+   "team": "Uganda",
+   "runs": 291,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Charles Musemeza",
+     "dismissal": "lbw b Benjamin Ward",
+     "runs": 27,
+     "balls": 50,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Raghav Dhawan",
+     "dismissal": "lbw b Benjamin Ward",
+     "runs": 92,
+     "balls": 127,
+     "fours": 7,
+     "sixes": 3
+    },
+    {
+     "name": "Sumeet Verma",
+     "dismissal": "c Z Tribe b Benjamin Ward",
+     "runs": 64,
+     "balls": 57,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Olipa Gerald",
+     "dismissal": "c Jake Dunford b Julius Sumerauer",
+     "runs": 19,
+     "balls": 18,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Riazat Ali Shah",
+     "dismissal": "c Z Tribe b Charles Perchard",
+     "runs": 15,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Dinesh Nakrani",
+     "dismissal": "c Julius Sumerauer b Charles Perchard",
+     "runs": 48,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 5
+    },
+    {
+     "name": "Alpesh Ramjani",
+     "dismissal": "lbw b Julius Sumerauer",
+     "runs": 10,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kenneth Waiswa",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Juma Miyagi",
+     "dismissal": "c Jake Dunford b Charles Perchard",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Harrison Carlyon",
+     "overs": "6",
+     "maidens": 1,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Julius Sumerauer",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 52,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "George Richardson",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Benjamin Ward",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 72,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Charles Perchard",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Zak Tribe",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Josh Lawrenson",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Charles Musemeza",
+     "score": 63,
+     "over": "15.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sumeet Verma",
+     "score": 176,
+     "over": "35.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Olipa Gerald",
+     "score": 212,
+     "over": "41.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Raghav Dhawan",
+     "score": 216,
+     "over": "42.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Riazat Ali Shah",
+     "score": 251,
+     "over": "45.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Alpesh Ramjani",
+     "score": 287,
+     "over": "48.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Dinesh Nakrani",
+     "score": 291,
+     "over": "49.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Juma Miyagi",
+     "score": 291,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 6,
+    "w": 8,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 40
+  },
+  {
+   "team": "Jersey",
+   "runs": 259,
+   "wickets": 10,
+   "overs": "49.1",
+   "batting": [
+    {
+     "name": "Patrick Gouge",
+     "dismissal": "lbw b J Baguma",
+     "runs": 44,
+     "balls": 64,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Julius Sumerauer",
+     "dismissal": "c K Waiswa b Matthew Musinguzi",
+     "runs": 57,
+     "balls": 34,
+     "fours": 3,
+     "sixes": 5
+    },
+    {
+     "name": "Josh Lawrenson",
+     "dismissal": "lbw b Matthew Musinguzi",
+     "runs": 38,
+     "balls": 61,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Zak Tribe",
+     "dismissal": "c J Baguma b A Ramjani",
+     "runs": 23,
+     "balls": 48,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jonty Jenner",
+     "dismissal": "c Raghav Dhawan b Matthew Musinguzi",
+     "runs": 26,
+     "balls": 26,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Harrison Carlyon",
+     "dismissal": "b J Miyagi",
+     "runs": 23,
+     "balls": 26,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Charlie Brennan",
+     "dismissal": "c O Gerald b J Baguma",
+     "runs": 8,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Benjamin Ward",
+     "dismissal": "c A Ramjani b DM Nakrani",
+     "runs": 11,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Jake Dunford",
+     "dismissal": "b DM Nakrani",
+     "runs": 5,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Charles Perchard",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "George Richardson",
+     "dismissal": "c Riazat Ali Shah b J Miyagi",
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Matthew Musinguzi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Juma Miyagi",
+     "overs": "8.1",
+     "maidens": 1,
+     "runs": 45,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Alpesh Ramjani",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Dinesh Nakrani",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kenneth Waiswa",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Joseph Baguma",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 42,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Julius Sumerauer",
+     "score": 84,
+     "over": "10.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Patrick Gouge",
+     "score": 133,
+     "over": "22.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Josh Lawrenson",
+     "score": 161,
+     "over": "32.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Zak Tribe",
+     "score": 195,
+     "over": "37.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Jonty Jenner",
+     "score": 206,
+     "over": "39.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Charlie Brennan",
+     "score": 220,
+     "over": "42.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Benjamin Ward",
+     "score": 237,
+     "over": "44.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Jake Dunford",
+     "score": 247,
+     "over": "46.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Harrison Carlyon",
+     "score": 249,
+     "over": "47.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "George Richardson",
+     "score": 259,
+     "over": "49.1"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 6,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Uganda won by 32 runs",
+ "winner": "Uganda"
+}
