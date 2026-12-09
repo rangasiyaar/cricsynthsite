@@ -1,0 +1,112 @@
+{
+  "id": "ind-a-w-v-en-a-w-odi-mumbai-2026-12-11",
+  "title": "India A Women v England A Women",
+  "date": "2026-12-11",
+  "start_time": "14:00",
+  "format": "OD",
+  "gender": "female",
+  "competition": "England A Women tour of India · 2nd Match",
+  "comp_key": "england-a-women-tour-of-india",
+  "venue": "Dr DY Patil Sports Academy, Mumbai",
+  "venue_search": "dr dy patil sports academy",
+  "city": "Mumbai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "India A Women",
+      "short": "IND-A-W",
+      "players": [
+        "Vrinda Dinesh",
+        "Tanisha Singh",
+        "Anushka Sharma",
+        "Tejal Hasabnis",
+        "Gunalan Kamalini",
+        "Nikki Prasad",
+        "Shreyanka Patil",
+        "Akshita Bhagat",
+        "Saima Thakor",
+        "Amisha Bahukhandi",
+        "Shabnam Shakil"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Anushka Sharma",
+      "squad": [
+        "Vrinda Dinesh",
+        "Tanisha Singh",
+        "Anushka Sharma",
+        "Tejal Hasabnis",
+        "Gunalan Kamalini",
+        "Nikki Prasad",
+        "Shreyanka Patil",
+        "Akshita Bhagat",
+        "Saima Thakor",
+        "Amisha Bahukhandi",
+        "Shabnam Shakil"
+      ]
+    },
+    {
+      "name": "England A Women",
+      "short": "EN-A-W",
+      "players": [
+        "Grace Scrivens",
+        "Grace Thompson",
+        "Katie George",
+        "Kira Chathli",
+        "Mady Villiers",
+        "Charis Pavely",
+        "Emma Jones",
+        "Hannah Baker",
+        "Grace Potts",
+        "Tilly Corteen-Coleman",
+        "Lauren Filer"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Lauren Filer",
+      "squad": [
+        "Grace Scrivens",
+        "Grace Thompson",
+        "Katie George",
+        "Kira Chathli",
+        "Mady Villiers",
+        "Charis Pavely",
+        "Emma Jones",
+        "Hannah Baker",
+        "Grace Potts",
+        "Tilly Corteen-Coleman",
+        "Lauren Filer"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41431,
+    "url": "https://khelnow.com/live-cricket-score/india-a-women-vs-england-a-women-england-a-women-tour-of-india-11th-december-2026-41431",
+    "auto": true,
+    "xis": false
+  }
+}
