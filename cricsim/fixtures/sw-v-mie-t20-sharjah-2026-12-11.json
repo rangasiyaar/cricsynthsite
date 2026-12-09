@@ -1,0 +1,112 @@
+{
+  "id": "sw-v-mie-t20-sharjah-2026-12-11",
+  "title": "Sharjah Warriorz v MI Emirates",
+  "date": "2026-12-11",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 26th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Sharjah Cricket Stadium, Sharjah",
+  "venue_search": "sharjah cricket stadium",
+  "city": "Sharjah",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Sharjah Warriorz",
+      "short": "SW",
+      "players": [
+        "Tim Seifert",
+        "Paul Walter",
+        "James Rew",
+        "Farhan Khan",
+        "Brandon McMullen",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Luqman Faisal",
+        "Adil Rashid",
+        "Waqar Salamkheil",
+        "Adam Milne"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sikandar Raza",
+      "squad": [
+        "Tim Seifert",
+        "Paul Walter",
+        "James Rew",
+        "Farhan Khan",
+        "Brandon McMullen",
+        "Sikandar Raza",
+        "Mohammad Nabi",
+        "Luqman Faisal",
+        "Adil Rashid",
+        "Waqar Salamkheil",
+        "Adam Milne"
+      ]
+    },
+    {
+      "name": "MI Emirates",
+      "short": "MIE",
+      "players": [
+        "Wasim Akram",
+        "Muhammad Waseem",
+        "Tajinder Singh",
+        "Fazalhaq Farooqi",
+        "Rashid Khan",
+        "Jordan Thompson",
+        "Kusal Perera",
+        "Nicholas Pooran",
+        "Sherfane Rutherford",
+        "Romario Shepherd",
+        "Kieron Pollard"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR"
+      ],
+      "captain": "Kieron Pollard",
+      "squad": [
+        "Wasim Akram",
+        "Muhammad Waseem",
+        "Tajinder Singh",
+        "Fazalhaq Farooqi",
+        "Rashid Khan",
+        "Jordan Thompson",
+        "Kusal Perera",
+        "Nicholas Pooran",
+        "Sherfane Rutherford",
+        "Romario Shepherd",
+        "Kieron Pollard"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41744,
+    "url": "https://khelnow.com/live-cricket-score/sharjah-warriorz-vs-mi-emirates-international-league-t20-11th-december-2026-41744",
+    "auto": true,
+    "xis": false
+  }
+}
