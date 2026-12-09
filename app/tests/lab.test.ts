@@ -1,7 +1,7 @@
 // MatchSynth Lab presets as on / off switches (lib/lab.ts togglePreset).
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { DEFAULT, suggestionsFor, togglePreset, type Preset } from "../lib/lab.ts";
+import { DEFAULT, labStart, suggestionsFor, togglePreset, type Preset } from "../lib/lab.ts";
 
 const flat: Preset = { id: "flat", group: "Pitch", title: "Flat", blurb: "", set: { boundary: 1.1 } };
 const green: Preset = { id: "green", group: "Pitch", title: "Green", blurb: "", set: { boundary: 0.9 } };
@@ -59,4 +59,36 @@ test("suggestions match this match's presets; the lead-bowler one only for the s
   assert.deepEqual([...m.keys()], ["flat"]);
   assert.equal(suggestionsFor(presets, { items: [{ group: "Bowling", id: "injured0", why: "", player: "b1" }] }).has("injured0"), true);
   assert.equal(suggestionsFor(presets, null).size, 0);
+});
+
+test("Lab start: a first visit takes the suggestions", () => {
+  assert.deepEqual(labStart({ fromLink: null, kept: null, keptOn: null, touchedFlag: false }), { touched: false, levers: null, on: null, suggest: true });
+});
+
+test("Lab start: suggestions the Lab switched on itself are refreshed next visit", () => {
+  const r = labStart({ fromLink: null, kept: { dew: 1 }, keptOn: ["dew"], touchedFlag: false });
+  assert.equal(r.suggest, true);
+  assert.equal(r.levers, null);
+});
+
+test("Lab start: the person's own presets are kept, not overwritten by suggestions", () => {
+  const r = labStart({ fromLink: null, kept: { boundary: 1.1 }, keptOn: ["flat"], touchedFlag: true });
+  assert.deepEqual(r, { touched: true, levers: { boundary: 1.1 }, on: ["flat"], suggest: false });
+});
+
+test("Lab start: everything switched off (or Reset) stays off", () => {
+  const r = labStart({ fromLink: null, kept: null, keptOn: [], touchedFlag: true });
+  assert.deepEqual(r, { touched: true, levers: null, on: [], suggest: false });
+});
+
+test("Lab start: settings saved by older versions count as the person's own", () => {
+  const r = labStart({ fromLink: null, kept: { dew: 1 }, keptOn: null, touchedFlag: false });
+  assert.equal(r.touched, true);
+  assert.equal(r.suggest, false);
+  assert.deepEqual(r.levers, { dew: 1 });
+});
+
+test("Lab start: a shared link wins over what the device kept", () => {
+  const r = labStart({ fromLink: { spin: 1.2 }, kept: { dew: 1 }, keptOn: ["dew"], touchedFlag: true });
+  assert.deepEqual(r, { touched: true, levers: { spin: 1.2 }, on: null, suggest: false });
 });

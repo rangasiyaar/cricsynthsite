@@ -11,7 +11,7 @@ import { guidePath } from "@/lib/guide";
 import { loadPack, loadVenue } from "@/lib/data";
 import type { Pack, Scenario } from "@/lib/engine/sim";
 import { num, signed } from "@/lib/format";
-import { DEFAULT, PRESET_GROUPS, buildPresets, decodeLevers, partsOf, presetOn, suggestionsFor, togglePreset, type Levers, type Preset, type PresetGroup } from "@/lib/lab";
+import { DEFAULT, PRESET_GROUPS, buildPresets, decodeLevers, labStart, partsOf, presetOn, suggestionsFor, togglePreset, type Levers, type Preset, type PresetGroup } from "@/lib/lab";
 import type { FantasyPicks, LabSuggestions, MatchDoc, PlayerRow, Summary } from "@/lib/types";
 
 const N = 5000;
@@ -72,6 +72,17 @@ function loadSaved(id: string): Saved[] {
   try { const v = JSON.parse(localStorage.getItem(savedKey(id)) || "[]"); return Array.isArray(v) ? v.slice(0, 12) : []; } catch { return []; }
 }
 function storeSaved(id: string, list: Saved[]) { try { localStorage.setItem(savedKey(id), JSON.stringify(list)); } catch { /* not kept */ } }
+// Which presets are switched on (two presets can set the same levers, so the levers alone don't say), and whether the
+// user has changed anything here themselves. Until they have, the Lab follows the latest suggestions on every visit;
+// once they have, their own choice is kept, including "none" after Reset.
+const onKey = (id: string) => `cs-lab-on:${id}`;
+const touchKey = (id: string) => `cs-lab-touched:${id}`;
+function loadOn(id: string): string[] | null {
+  try { const v = JSON.parse(localStorage.getItem(onKey(id)) || "null"); return Array.isArray(v) ? v.filter((x) => typeof x === "string") : null; } catch { return null; }
+}
+function storeOn(id: string, ids: string[]) { try { localStorage.setItem(onKey(id), JSON.stringify(ids)); } catch { /* not kept */ } }
+function wasTouched(id: string) { try { return localStorage.getItem(touchKey(id)) === "1"; } catch { return false; } }
+function markTouched(id: string) { try { localStorage.setItem(touchKey(id), "1"); } catch { /* not kept */ } }
 
 /** The Lab's state for one match: the published baseline, the user's levers and the scenario re-simulated from them.
  *  The website lays it out on one page (ScenarioLab); the app spreads it over screens. */
@@ -95,6 +106,10 @@ export function useLab(doc: MatchDoc) {
   const [fresh, setFresh] = useState(false);          // nothing saved on this device and no shared link: suggestions go on
   const [auto, setAuto] = useState<string[] | null>(null);    // the suggested presets switched on when the Lab opened
   const autoDone = useRef(false);
+  const [chosen, setChosen] = useState<string[]>([]);  // presets switched on
+  const savedOn = useRef<string[] | null>(null);       // the stored list, applied once the presets are known
+  const chosenReady = useRef(false);
+  const touched = useRef(false);
 
   useEffect(() => {
     setSuggest(null);
@@ -136,14 +151,23 @@ export function useLab(doc: MatchDoc) {
     // a shared link (#s=…) wins over what this browser had saved
     const shared = typeof window !== "undefined" ? new URLSearchParams(window.location.hash.slice(1)).get("s") : null;
     const fromLink = shared ? decodeLevers(shared, pack) : null;
-    const saved = fromLink ?? loadLevers(doc.match.id, pack);
-    setFresh(!saved);
+    // Settings saved before the on-list existed count as the user's own (they may be), so they're kept. Since then,
+    // suggestions the Lab switched on by itself are saved too, but without the touched flag: those are replaced by
+    // the latest suggestions on the next visit.
+    const start = labStart({ fromLink, kept: fromLink ? null : loadLevers(doc.match.id, pack),
+                             keptOn: fromLink ? null : loadOn(doc.match.id), touchedFlag: wasTouched(doc.match.id) });
+    touched.current = start.touched;
+    if (fromLink) markTouched(doc.match.id);          // a scenario someone sent stays until changed or reset
+    const saved = start.levers;
+    savedOn.current = start.on;
+    setFresh(start.suggest);
     if (saved) setLevers(saved);
     if (fromLink) track("lab_shared_open", { match_id: doc.match.id });
     setSavedList(loadSaved(doc.match.id));
     setRestored(true);
   }, [pack, restored, doc.match.id]);
   useEffect(() => { if (restored) saveLevers(doc.match.id, levers); }, [levers, restored, doc.match.id]);
+  useEffect(() => { if (restored && chosenReady.current) storeOn(doc.match.id, chosen); }, [chosen, restored, doc.match.id]);
 
   const lastTrack = useRef(0);          // one lab_run event per 30 s of slider changes
   const scenario = useMemo(() => (pack ? toScenario(levers, pack) : null), [levers, pack]);
@@ -184,29 +208,47 @@ export function useLab(doc: MatchDoc) {
   const labDoc = useMemo<MatchDoc | null>(() => (cur ? { ...doc, summary: cur, insights: [], fantasy: fantasy ? { ...fantasy, scenario: true } : undefined,
                                                           generated_at: new Date().toISOString() } : null),
                                             [cur, doc, fantasy]);
-  const set = <K extends keyof Levers>(k: K, v: Levers[K]) => setLevers((l) => ({ ...l, [k]: v }));
+  const touch = () => { if (!touched.current) { touched.current = true; markTouched(doc.match.id); } };
+  const set = <K extends keyof Levers>(k: K, v: Levers[K]) => { touch(); setLevers((l) => ({ ...l, [k]: v })); };
   const ready = !!(pack && base && cur && labDoc);
   const presets = useMemo(() => (pack ? buildPresets(pack, base) : []), [pack, base]);
+  // once the presets are known: the stored list, else the presets the restored levers already match
+  useEffect(() => {
+    if (chosenReady.current || !restored || !presets.length) return;
+    chosenReady.current = true;
+    const ids = new Set(presets.map((p) => p.id));
+    setChosen(savedOn.current ? savedOn.current.filter((id) => ids.has(id))
+      : presets.filter((p) => changed(levers) && presetOn(levers, p)).map((p) => p.id));
+  }, [restored, presets, levers]);
+  /** The user's own change. `on` = the presets switched on after it; left out (a slider, a saved scenario), it's the
+   *  presets the new levers match. */
+  const userSetLevers = (l: Levers, on?: string[]) => {
+    touch();
+    setLevers(l);
+    setChosen(on ?? presets.filter((p) => changed(l) && presetOn(l, p)).map((p) => p.id));
+  };
   const suggested = useMemo(() => (suggest ? suggestionsFor(presets, suggest) : null), [presets, suggest]);
   // the suggested presets start switched on (all but the toss, which stays open), once, for a fresh Lab; untouched
   // levers only, so nothing the user already set is overwritten. Reset goes back to the published forecast.
   useEffect(() => {
-    if (autoDone.current || !restored || !fresh || !base || !suggested || changed(levers)) return;
+    if (autoDone.current || !restored || !fresh || !chosenReady.current || !base || !suggested || changed(levers)) return;
     autoDone.current = true;
     const list = presets.filter((p) => suggested.has(p.id) && !suggested.get(p.id)!.toss);
     if (!list.length) return;
     let l = levers, on: Preset[] = [];
     for (const p of list) ({ levers: l, on } = togglePreset(l, on, p));
     setLevers(l);
+    setChosen(on.map((p) => p.id));
     setAuto(on.map((p) => p.id));
     track("lab_suggest_auto", { n: on.length });
-  }, [restored, fresh, base, suggested, presets, levers]);
+  }, [restored, fresh, base, suggested, presets, levers, chosen]);
   const save = (name: string) => {
     const list = [{ name, levers }, ...savedList.filter((x) => x.name !== name)].slice(0, 12);
     setSavedList(list); storeSaved(doc.match.id, list);
   };
   const unsave = (name: string) => { const list = savedList.filter((x) => x.name !== name); setSavedList(list); storeSaved(doc.match.id, list); };
-  return { err, ready, pack, base, cur, labDoc, busy, levers, set, setLevers, reset: () => setLevers(DEFAULT), changed: changed(levers), rare: rare && levers.useSituation,
+  const reset = () => { touch(); setLevers(DEFAULT); setChosen([]); };
+  return { err, ready, pack, base, cur, labDoc, busy, levers, set, setLevers: userSetLevers, reset, chosen, changed: changed(levers), rare: rare && levers.useSituation,
            changes: countChanges(levers), teams: pack ? pack.teams.map((t) => t.name) : [], presets, suggested, auto, why,
            saved: savedList, save, unsave, matchId: doc.match.id };
 }
@@ -287,15 +329,12 @@ export function LabResult({ lab, movers = true }: { lab: Lab; movers?: boolean }
  *  in the same group that sets the same things replaces it. */
 export function LabPresets({ lab }: { lab: Lab }) {
   const [group, setGroup] = useState<PresetGroup>("Pitch");
-  const [chosen, setChosen] = useState<string[]>(() => lab.presets.filter((p) => lab.changed && presetOn(lab.levers, p)).map((p) => p.id));
-  useEffect(() => { if (!lab.changed) setChosen([]); }, [lab.changed]);      // reset or a cleared scenario
-  useEffect(() => { if (lab.auto) setChosen(lab.auto); }, [lab.auto]);       // suggestions switched on as the Lab opened
+  const chosen = lab.chosen;      // kept in the Lab's state (and on this device), so it survives screens and visits
   const byId = (id: string) => lab.presets.find((p) => p.id === id);
   const toggle = (p: Preset) => {
     const was = chosen.map(byId).filter((q): q is Preset => !!q);
     const r = togglePreset(lab.levers, was, p);
-    lab.setLevers(r.levers);
-    setChosen(r.on.map((q) => q.id));
+    lab.setLevers(r.levers, r.on.map((q) => q.id));
     if (r.on.includes(p)) track("lab_preset", { preset: p.id.replace(/\d+$/, "") });
   };
   const sug = lab.suggested;
@@ -308,8 +347,7 @@ export function LabPresets({ lab }: { lab: Lab }) {
   const applyAll = () => {
     let levers = lab.levers, on = chosen.map(byId).filter((q): q is Preset => !!q);
     for (const p of toApply) if (!on.some((q) => q.id === p.id)) ({ levers, on } = togglePreset(levers, on, p));
-    lab.setLevers(levers);
-    setChosen(on.map((q) => q.id));
+    lab.setLevers(levers, on.map((q) => q.id));
     track("lab_suggest_all", { n: toApply.length });
   };
   return (

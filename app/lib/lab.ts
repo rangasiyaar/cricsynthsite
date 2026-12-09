@@ -239,3 +239,14 @@ export function partsOf(l: Levers, pack: Pack): Part[] {
   if (l.useSituation) parts.push({ key: "sit", label: "The match script", without: (x) => ({ ...x, useSituation: false }) });
   return parts;
 }
+
+/** Where a Lab visit starts, from what this device kept for the match. Until the person changes something themselves
+ *  (`touchedFlag`), the Lab follows the latest suggestions on each visit; after that their own settings and switched-on
+ *  presets are kept, "none" after Reset included. A shared link always wins. Levers saved before the on-list existed
+ *  (`keptOn` null) count as the person's own, so nothing they set earlier is lost. */
+export function labStart<L>(o: { fromLink: L | null; kept: L | null; keptOn: string[] | null; touchedFlag: boolean }):
+    { touched: boolean; levers: L | null; on: string[] | null; suggest: boolean } {
+  if (o.fromLink) return { touched: true, levers: o.fromLink, on: null, suggest: false };
+  const touched = o.touchedFlag || (!!o.kept && o.keptOn === null);
+  return touched ? { touched, levers: o.kept, on: o.keptOn, suggest: false } : { touched, levers: null, on: null, suggest: true };
+}
