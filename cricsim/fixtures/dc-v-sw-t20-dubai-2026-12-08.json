@@ -12,33 +12,33 @@
   "city": "Dubai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sharjah Warriorz won the toss and bowl first.",
   "teams": [
     {
       "name": "Dubai Capitals",
       "short": "DC",
       "players": [
-        "Masood Gurbaz",
+        "Phil Salt",
         "Faf du Plessis",
+        "Sediqullah Atal",
         "Marcus Stoinis",
-        "Max Holden",
         "Sam Billings",
         "Rovman Powell",
-        "Karim Janat",
         "Hassan Khan",
+        "Mark Adair",
         "Muhammad Arfan",
         "Noor Ahmad",
-        "Dushmantha Chameera"
+        "Muhammad Zuhaib Zubair"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "AR",
         "BAT",
+        "AR",
         "WK",
         "BAT",
         "AR",
-        "AR",
+        "BOWL",
         "AR",
         "BOWL",
         "BOWL"
@@ -63,27 +63,27 @@
       "short": "SW",
       "players": [
         "Tim Seifert",
-        "James Vince",
         "Paul Walter",
         "Tom Banton",
+        "Luqman Faisal",
         "Sikandar Raza",
         "Mohammad Nabi",
         "Logan van Beek",
-        "Farhan Khan",
-        "Waqar Salamkheil",
         "Adil Rashid",
-        "Luqman Faisal"
+        "George Linde",
+        "Farhan Khan",
+        "Waqar Salamkheil"
       ],
       "roles": [
         "WK",
-        "BAT",
         "AR",
         "BAT",
+        "BOWL",
         "AR",
         "AR",
         "AR",
         "BOWL",
-        "BOWL",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -107,6 +107,7 @@
     "kn": 41741,
     "url": "https://khelnow.com/live-cricket-score/dubai-capitals-vs-sharjah-warriorz-international-league-t20-8th-december-2026-41741",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }

@@ -1,0 +1,112 @@
+{
+  "id": "ros-v-mt-t20-al-amarat-2026-12-10",
+  "title": "Royal Oman Stallions v Muscat Thunders",
+  "date": "2026-12-10",
+  "start_time": "16:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 11th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Royal Oman Stallions",
+      "short": "ROS",
+      "players": [
+        "Hasnain Ul Wahab",
+        "Hassnain Ali Shah",
+        "Jay Odedra",
+        "Junaid Ahmad",
+        "Sami Khan",
+        "Madhav Nagulluri",
+        "Mujibur Ali",
+        "Mohammed Nadeem",
+        "Sabin Raj",
+        "Sagar Parmar",
+        "Usman Shah"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Sami Khan",
+      "squad": [
+        "Hasnain Ul Wahab",
+        "Hassnain Ali Shah",
+        "Jay Odedra",
+        "Junaid Ahmad",
+        "Sami Khan",
+        "Madhav Nagulluri",
+        "Mujibur Ali",
+        "Mohammed Nadeem",
+        "Sabin Raj",
+        "Sagar Parmar",
+        "Usman Shah"
+      ]
+    },
+    {
+      "name": "Muscat Thunders",
+      "short": "MT",
+      "players": [
+        "Afriedh KT",
+        "Aryadevsinh Vaghela",
+        "Eisa Mohammad Asjad Shah",
+        "Ganesh Chandrashekhar",
+        "Hashir Anwar Dafedar",
+        "Jatinder Singh",
+        "Jeet Vrajesh Shah",
+        "Samay Shrivastava",
+        "Saumya Bhavin Sampat",
+        "Saurav Kumar Dagar",
+        "Siddharth Bukkapatnam"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Jatinder Singh",
+      "squad": [
+        "Afriedh KT",
+        "Aryadevsinh Vaghela",
+        "Eisa Mohammad Asjad Shah",
+        "Ganesh Chandrashekhar",
+        "Hashir Anwar Dafedar",
+        "Jatinder Singh",
+        "Jeet Vrajesh Shah",
+        "Samay Shrivastava",
+        "Saumya Bhavin Sampat",
+        "Saurav Kumar Dagar",
+        "Siddharth Bukkapatnam"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42079,
+    "url": "https://khelnow.com/live-cricket-score/royal-oman-stallions-vs-muscat-thunders-oman-d20-league-10th-december-2026-42079",
+    "auto": true,
+    "xis": false
+  }
+}

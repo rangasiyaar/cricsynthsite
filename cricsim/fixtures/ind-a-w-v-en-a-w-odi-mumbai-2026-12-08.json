@@ -12,7 +12,7 @@
   "city": "Mumbai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. India A Women won the toss and bowl first.",
   "teams": [
     {
       "name": "India A Women",
@@ -21,14 +21,14 @@
         "Vrinda Dinesh",
         "Tanisha Singh",
         "Anushka Sharma",
-        "Nikki Prasad",
+        "Tejal Hasabnis",
         "Gunalan Kamalini",
-        "Amanjot Kaur",
-        "Minnu Mani",
-        "Prema Rawat",
+        "Nikki Prasad",
         "Shreyanka Patil",
-        "Kashvee Gautam",
-        "Saima Thakor"
+        "Akshita Bhagat",
+        "Saima Thakor",
+        "Amisha Bahukhandi",
+        "Shabnam Shakil"
       ],
       "roles": [
         "BAT",
@@ -37,10 +37,10 @@
         "AR",
         "WK",
         "AR",
-        "AR",
-        "BOWL",
         "BOWL",
         "AR",
+        "AR",
+        "BOWL",
         "AR"
       ],
       "captain": "Anushka Sharma",
@@ -62,32 +62,32 @@
       "name": "England A Women",
       "short": "EN-A-W",
       "players": [
-        "Hannah Baker",
-        "Kira Chathli",
-        "Tilly Corteen-Coleman",
-        "Niamh Holland",
-        "Emma Jones",
-        "Ryana Macdonald-Gay",
-        "Charis Pavely",
-        "Grace Potts",
         "Grace Scrivens",
         "Grace Thompson",
-        "Mady Villiers"
+        "Katie George",
+        "Kira Chathli",
+        "Mady Villiers",
+        "Charis Pavely",
+        "Emma Jones",
+        "Hannah Baker",
+        "Grace Potts",
+        "Tilly Corteen-Coleman",
+        "Lauren Filer"
       ],
       "roles": [
+        "BAT",
+        "AR",
         "BOWL",
         "WK",
-        "BOWL",
+        "AR",
         "AR",
         "BAT",
-        "AR",
-        "AR",
         "BOWL",
-        "BAT",
-        "AR",
-        "AR"
+        "BOWL",
+        "BOWL",
+        "BOWL"
       ],
-      "captain": "Ryana Macdonald-Gay",
+      "captain": "Lauren Filer",
       "squad": [
         "Hannah Baker",
         "Kira Chathli",
@@ -107,6 +107,7 @@
     "kn": 41430,
     "url": "https://khelnow.com/live-cricket-score/india-a-women-vs-england-a-women-england-a-women-tour-of-india-8th-december-2026-41430",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }

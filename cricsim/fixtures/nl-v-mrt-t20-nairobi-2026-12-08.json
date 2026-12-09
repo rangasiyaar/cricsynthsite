@@ -12,35 +12,35 @@
   "city": "Nairobi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Nairobi Lions won the toss and bowl first.",
   "teams": [
     {
       "name": "Nairobi Lions",
       "short": "NL",
       "players": [
-        "Samit Patel",
-        "Richard Levi",
         "Katene Dalton Clarke",
+        "Richard Levi",
         "Jonathan Wells",
-        "Anureet Singh",
-        "Naman Sharma",
         "Shehan Jayasuriya",
-        "Tillakaratne Sampath",
+        "Samit Patel",
+        "Naman Sharma",
         "Asela Gunaratne",
-        "Zia ur Rehman Akbar",
-        "Shahil Halai"
+        "Nathan Coulter Nile",
+        "Tillakaratne Sampath",
+        "Ravi Shah",
+        "Anureet Singh"
       ],
       "roles": [
-        "AR",
+        "BAT",
         "WK",
         "BAT",
         "BAT",
-        "BOWL",
-        "BAT",
+        "AR",
         "BAT",
         "AR",
-        "AR",
         "BOWL",
+        "AR",
+        "AR",
         "BOWL"
       ],
       "captain": "Samit Patel",
@@ -63,29 +63,29 @@
       "short": "MRT",
       "players": [
         "Chadwick Walton",
+        "Faiz Ahmed",
+        "Romaine Morris",
         "Jermaine Blackwood",
+        "Ryan Burl",
+        "Chirag Gandhi",
         "Yash Gohil ",
         "Robert Frylinck",
-        "Jeevan Mendis",
-        "Miguel Cummins",
-        "Akalanka Ganegama",
-        "Chirag Gandhi",
-        "Ryan Burl",
+        "Saurin Thakar",
         "Saeed Ajmal",
-        "Saurin Thakar"
+        "Miguel Cummins"
       ],
       "roles": [
+        "BAT",
+        "BAT",
         "WK",
         "BAT",
-        "BOWL",
         "AR",
         "AR",
         "BOWL",
         "AR",
         "AR",
-        "AR",
         "BOWL",
-        "AR"
+        "BOWL"
       ],
       "captain": "Jermaine Blackwood",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 42109,
     "url": "https://khelnow.com/live-cricket-score/nairobi-lions-vs-meru-thunders-super-90-league-8th-december-2026-42109",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }

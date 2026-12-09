@@ -1,0 +1,458 @@
+{
+ "id": "ind-a-w-v-en-a-w-odi-mumbai-2026-12-08",
+ "innings": [
+  {
+   "team": "England A Women",
+   "runs": 260,
+   "wickets": 10,
+   "overs": "48",
+   "batting": [
+    {
+     "name": "Grace Thompson",
+     "dismissal": "c A Bhagat b A Bahukhandi",
+     "runs": 22,
+     "balls": 43,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Grace Scrivens",
+     "dismissal": "c & b A Bhagat",
+     "runs": 21,
+     "balls": 31,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Katie George",
+     "dismissal": "runout (G Kamalini / V Dinesh)",
+     "runs": 67,
+     "balls": 85,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Kira Chathli",
+     "dismissal": "b N Prasad",
+     "runs": 41,
+     "balls": 42,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Mady Villiers",
+     "dismissal": "b A Bahukhandi",
+     "runs": 35,
+     "balls": 32,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Charis Pavely",
+     "dismissal": "c S Thakor b A Bahukhandi",
+     "runs": 10,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Emma Jones",
+     "dismissal": "not out",
+     "runs": 44,
+     "balls": 27,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Hannah Baker",
+     "dismissal": "lbw b S Patil",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Grace Potts",
+     "dismissal": "b S Patil",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tilly Corteen-Coleman",
+     "dismissal": "b SM Shakil",
+     "runs": 4,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lauren Filer",
+     "dismissal": "c V Dinesh b S Thakor",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Saima Thakor",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shabnam Shakil",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Shreyanka Patil",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akshita Bhagat",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Amisha Bahukhandi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nikki Prasad",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Grace Scrivens",
+     "score": 39,
+     "over": "9.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Grace Thompson",
+     "score": 58,
+     "over": "16.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kira Chathli",
+     "score": 153,
+     "over": "32.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Katie George",
+     "score": 160,
+     "over": "34.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Charis Pavely",
+     "score": 205,
+     "over": "40.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Mady Villiers",
+     "score": 206,
+     "over": "40.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Hannah Baker",
+     "score": 211,
+     "over": "41.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Grace Potts",
+     "score": 211,
+     "over": "41.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Tilly Corteen-Coleman",
+     "score": 240,
+     "over": "45.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Lauren Filer",
+     "score": 260,
+     "over": "47.6"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 2,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  },
+  {
+   "team": "India A Women",
+   "runs": 216,
+   "wickets": 10,
+   "overs": "42",
+   "batting": [
+    {
+     "name": "Tanisha Singh",
+     "dismissal": "c C Pavely b L Filer",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anushka Sharma",
+     "dismissal": "c KM Chathli b G Potts",
+     "runs": 1,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vrinda Dinesh",
+     "dismissal": "c KM Chathli b L Filer",
+     "runs": 14,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Tejal Hasabnis",
+     "dismissal": "c KL George b H Baker",
+     "runs": 77,
+     "balls": 80,
+     "fours": 11,
+     "sixes": 0
+    },
+    {
+     "name": "Gunalan Kamalini",
+     "dismissal": "c E Jones b MK Villiers",
+     "runs": 10,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Nikki Prasad",
+     "dismissal": "b G Potts",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shreyanka Patil",
+     "dismissal": "b H Baker",
+     "runs": 29,
+     "balls": 23,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Akshita Bhagat",
+     "dismissal": "c MK Villiers b L Filer",
+     "runs": 45,
+     "balls": 57,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Saima Thakor",
+     "dismissal": "c & b C Pavely",
+     "runs": 26,
+     "balls": 36,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Shabnam Shakil",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Amisha Bahukhandi",
+     "dismissal": "b C Pavely",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Lauren Filer",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Grace Potts",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 36,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mady Villiers",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tilly Corteen-Coleman",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Hannah Baker",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Grace Scrivens",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Charis Pavely",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 1,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Tanisha Singh",
+     "score": 0,
+     "over": "0.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Vrinda Dinesh",
+     "score": 16,
+     "over": "2.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Anushka Sharma",
+     "score": 16,
+     "over": "3.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Gunalan Kamalini",
+     "score": 32,
+     "over": "6.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nikki Prasad",
+     "score": 33,
+     "over": "7.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shreyanka Patil",
+     "score": 78,
+     "over": "14.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Tejal Hasabnis",
+     "score": 178,
+     "over": "32.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Akshita Bhagat",
+     "score": 186,
+     "over": "35.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Saima Thakor",
+     "score": 216,
+     "over": "41.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Amisha Bahukhandi",
+     "score": 216,
+     "over": "41.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "England A Women won",
+ "winner": "England A Women"
+}

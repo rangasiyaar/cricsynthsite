@@ -12,7 +12,7 @@
   "city": "Kathmandu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Jersey won the toss and bowl first.",
   "teams": [
     {
       "name": "Jersey",
@@ -62,30 +62,30 @@
       "name": "Uganda",
       "short": "UGA",
       "players": [
-        "Charles Musemeza",
-        "Sumeet Verma",
-        "Alpesh Ramjani",
         "Riazat Ali Shah",
         "Kenneth Waiswa",
-        "Raghav Dhawan",
         "Dinesh Nakrani",
-        "Bilal Hassan",
-        "Olipa Gerald",
+        "Alpesh Ramjani",
         "Juma Miyagi",
-        "Joseph Baguma"
+        "Charles Musemeza",
+        "Raghav Dhawan",
+        "Olipa Gerald",
+        "Sumeet Verma",
+        "Joseph Baguma",
+        "Matthew Musinguzi"
       ],
       "roles": [
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
         "WK",
+        "AR",
+        "BOWL",
         "BAT",
-        "AR",
-        "AR",
-        "AR",
-        "AR",
-        "AR",
         "BOWL",
-        "BOWL",
-        "BOWL",
-        "BOWL"
+        "BAT"
       ],
       "captain": "Riazat Ali Shah",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 42045,
     "url": "https://khelnow.com/live-cricket-score/jersey-vs-uganda-icc-cricket-world-cup-qualifier-play-off-9th-december-2026-42045",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
