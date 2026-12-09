@@ -1,0 +1,325 @@
+{
+ "id": "sw-v-adkr-t20-sharjah-2026-12-09",
+ "innings": [
+  {
+   "team": "Sharjah Warriorz",
+   "runs": 183,
+   "wickets": 5,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Tim Seifert",
+     "dismissal": "b J Holder",
+     "runs": 5,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Paul Walter",
+     "dismissal": "c Amshi de Silva b J Holder",
+     "runs": 6,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "James Vince",
+     "dismissal": "not out",
+     "runs": 68,
+     "balls": 51,
+     "fours": 5,
+     "sixes": 2
+    },
+    {
+     "name": "Brandon McMullen",
+     "dismissal": "c Amshi de Silva b Tahir Zaman",
+     "runs": 64,
+     "balls": 39,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Sikandar Raza",
+     "dismissal": "c C Munro b Amshi de Silva",
+     "runs": 19,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Mohammad Nabi",
+     "dismissal": "b A Russell",
+     "runs": 9,
+     "balls": 5,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sunil Narine",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jason Holder",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Tahir Zaman",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Arab Gul",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Andre Russell",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Amshi de Silva",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 6
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Tim Seifert",
+     "score": 9,
+     "over": "1.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Paul Walter",
+     "score": 14,
+     "over": "3.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Brandon McMullen",
+     "score": 137,
+     "over": "14.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sikandar Raza",
+     "score": 166,
+     "over": "18.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mohammad Nabi",
+     "score": 183,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 9,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 60
+  },
+  {
+   "team": "Abu Dhabi Knight Riders",
+   "runs": 158,
+   "wickets": 5,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Andre Fletcher",
+     "dismissal": "b C Overton",
+     "runs": 31,
+     "balls": 21,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Finn Allen",
+     "dismissal": "c C Overton b A Rashid",
+     "runs": 31,
+     "balls": 17,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Colin Munro",
+     "dismissal": "c L Faisal b S Raza",
+     "runs": 28,
+     "balls": 33,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Gulbadin Naib",
+     "dismissal": "c B McMullen b A Rashid",
+     "runs": 21,
+     "balls": 25,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Moeen Ali",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 17,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Andre Russell",
+     "dismissal": "c F Khan b A Milne",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Jason Holder",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Adam Milne",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Farhan Khan",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Craig Overton",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Paul Walter",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Waqar Salamkheil",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Adil Rashid",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sikandar Raza",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Andre Fletcher",
+     "score": 55,
+     "over": "4.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Finn Allen",
+     "score": 80,
+     "over": "7.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Colin Munro",
+     "score": 112,
+     "over": "13.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Gulbadin Naib",
+     "score": 128,
+     "over": "16.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Andre Russell",
+     "score": 133,
+     "over": "17.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 12,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
