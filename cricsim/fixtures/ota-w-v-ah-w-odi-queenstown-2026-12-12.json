@@ -1,0 +1,112 @@
+{
+  "id": "ota-w-v-ah-w-odi-queenstown-2026-12-12",
+  "title": "Otago Sparks v Auckland Hearts",
+  "date": "2026-12-12",
+  "start_time": "03:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Hallyburton Johnstone Shield · 15th Match",
+  "comp_key": "hallyburton-johnstone-shield",
+  "venue": "John Davies Oval, Queenstown",
+  "venue_search": "john davies oval",
+  "city": "Queenstown",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Otago Sparks",
+      "short": "OTA-W",
+      "players": [
+        "Suzie Bates",
+        "Bella James",
+        "Saffron Wilson",
+        "Anna Browning",
+        "Polly Inglis",
+        "Anika Todd",
+        "Poppy Jay Watkins",
+        "Eden Carson",
+        "Emma Black",
+        "Harriett Cuttance",
+        "Louisa KotKamp"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Polly Inglis",
+      "squad": [
+        "Suzie Bates",
+        "Bella James",
+        "Saffron Wilson",
+        "Anna Browning",
+        "Polly Inglis",
+        "Anika Todd",
+        "Poppy Jay Watkins",
+        "Eden Carson",
+        "Emma Black",
+        "Harriett Cuttance",
+        "Louisa KotKamp"
+      ]
+    },
+    {
+      "name": "Auckland Hearts",
+      "short": "AH-W",
+      "players": [
+        "Prue Catton",
+        "Ella Drumm",
+        "Bella Armstrong",
+        "Brooke Halliday",
+        "Josie Penfold",
+        "Ayaan Lambat",
+        "Elizabeth Buchanan",
+        "Kat Thomas",
+        "Molly Penfold",
+        "Talia Nicole Hurley",
+        "Amie Hucker"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Prue Catton",
+      "squad": [
+        "Prue Catton",
+        "Ella Drumm",
+        "Bella Armstrong",
+        "Brooke Halliday",
+        "Josie Penfold",
+        "Ayaan Lambat",
+        "Elizabeth Buchanan",
+        "Kat Thomas",
+        "Molly Penfold",
+        "Talia Nicole Hurley",
+        "Amie Hucker"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42020,
+    "url": "https://khelnow.com/live-cricket-score/otago-sparks-vs-auckland-hearts-hallyburton-johnstone-shield-11th-december-2026-42020",
+    "auto": true,
+    "xis": false
+  }
+}

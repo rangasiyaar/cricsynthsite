@@ -1,0 +1,112 @@
+{
+  "id": "nb-w-v-wb-w-odi-hamilton-2026-12-12",
+  "title": "Northern Brave Women v Wellington Blaze",
+  "date": "2026-12-12",
+  "start_time": "03:00",
+  "format": "OD",
+  "gender": "female",
+  "competition": "Hallyburton Johnstone Shield · 13th Match",
+  "comp_key": "hallyburton-johnstone-shield",
+  "venue": "Seddon Park, Hamilton",
+  "venue_search": "seddon park",
+  "city": "Hamilton",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Northern Brave Women",
+      "short": "NB-W",
+      "players": [
+        "Jess Watkin",
+        "Tash Wakelin",
+        "Eve Wolland",
+        "Caitlin Gurrey",
+        "Nensi Patel",
+        "Marama Downes",
+        "Holly Topp",
+        "Skye Elizabeth Bowden",
+        "Carol Agafili",
+        "Kayley Knight",
+        "Sophie Court"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Jess Watkin",
+      "squad": [
+        "Jess Watkin",
+        "Tash Wakelin",
+        "Eve Wolland",
+        "Caitlin Gurrey",
+        "Nensi Patel",
+        "Marama Downes",
+        "Holly Topp",
+        "Skye Elizabeth Bowden",
+        "Carol Agafili",
+        "Kayley Knight",
+        "Sophie Court"
+      ]
+    },
+    {
+      "name": "Wellington Blaze",
+      "short": "WB-W",
+      "players": [
+        "Georgia Plimmer",
+        "Hannah Francis",
+        "Isy Parry",
+        "Jess Kerr",
+        "Isla McKenzie",
+        "Neha Ramanathan",
+        "Anvi Verma",
+        "Jessica Simmons",
+        "Natasha Codyre",
+        "Nicole Baird",
+        "Rachel Bryant"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Georgia Plimmer",
+      "squad": [
+        "Georgia Plimmer",
+        "Hannah Francis",
+        "Isy Parry",
+        "Jess Kerr",
+        "Isla McKenzie",
+        "Neha Ramanathan",
+        "Anvi Verma",
+        "Jessica Simmons",
+        "Natasha Codyre",
+        "Nicole Baird",
+        "Rachel Bryant"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42019,
+    "url": "https://khelnow.com/live-cricket-score/northern-brave-women-vs-wellington-blaze-hallyburton-johnstone-shield-11th-december-2026-42019",
+    "auto": true,
+    "xis": false
+  }
+}
