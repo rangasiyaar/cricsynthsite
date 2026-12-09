@@ -7,6 +7,9 @@ import { NotFound } from "./pages/NotFound";
 import { Placeholder } from "./pages/Placeholder";
 import { SignIn } from "./pages/SignIn";
 import { can } from "./lib/permissions";
+import { Announcements } from "./pages/chat/Announcements";
+import { ChatIndex, ChatLayout } from "./pages/chat/ChatLayout";
+import { Conversation } from "./pages/chat/Conversation";
 
 function Theme() {
   const { prefs } = useData();
@@ -34,7 +37,13 @@ function Signed() {
     <Routes>
       <Route element={<Shell me={me} />}>
         <Route index element={<Home />} />
-        <Route path="chat/*" element={<Placeholder title="Chat" stage={2} what="Channels, direct messages, threads, mentions and announcements with read receipts." />} />
+        <Route path="chat" element={<ChatLayout />}>
+          <Route index element={<ChatIndex />} />
+          <Route path="announcements" element={<Announcements />} />
+          <Route path="announcements/:id" element={<Announcements />} />
+          <Route path=":channelId" element={<Conversation />} />
+          <Route path=":channelId/:threadId" element={<Conversation />} />
+        </Route>
         <Route path="tickets/*" element={<Placeholder title="Tickets" stage={3} what="The support queue, ticket pages with customer replies and internal notes, owners and due times." />} />
         <Route path="people/*" element={<Placeholder title="People" stage={4} what="The staff directory, profiles and onboarding checklists." />} />
         <Route path="leave/*" element={<Placeholder title="Leave" stage={4} what="Balances, applying for leave, approvals and the team calendar with holidays." />} />

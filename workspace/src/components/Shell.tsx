@@ -1,6 +1,8 @@
 import { useEffect, useState } from "react";
 import { NavLink, Outlet, useLocation } from "react-router-dom";
+import { useData } from "../data/store";
 import type { Person } from "../data/types";
+import { chatBadge, unreadSummary } from "../lib/chat";
 import { can } from "../lib/permissions";
 import { Icon } from "./Icon";
 import { Lockup } from "./Lockup";
@@ -13,6 +15,9 @@ function visible(me: Person): NavItem[] {
 
 export function Shell({ me }: { me: Person }) {
   const items = visible(me);
+  const data = useData();
+  const badges: Record<string, number> = { "/chat": chatBadge(unreadSummary(data, me)) };
+  const badge = (to: string) => (badges[to] ? <span className="badge" aria-label={`${badges[to]} new`}>{badges[to]}</span> : null);
   const [more, setMore] = useState(false);
   const loc = useLocation();
   useEffect(() => setMore(false), [loc.pathname]);
@@ -39,6 +44,7 @@ export function Shell({ me }: { me: Person }) {
                 {list.map((n) => (
                   <NavLink key={n.to} to={n.to} end={n.to === "/"}>
                     <Icon name={n.icon} /> {n.label}
+                    {badge(n.to)}
                   </NavLink>
                 ))}
               </div>
@@ -76,6 +82,7 @@ export function Shell({ me }: { me: Person }) {
           <NavLink key={n.to} to={n.to} end={n.to === "/"}>
             <Icon name={n.icon} size={22} />
             {n.label}
+            {badge(n.to)}
           </NavLink>
         ))}
         <button aria-expanded={more || inRest} aria-haspopup="dialog" onClick={() => setMore(true)}>

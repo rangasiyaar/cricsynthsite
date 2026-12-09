@@ -27,7 +27,7 @@ Use the account menu to switch sample accounts, change status or theme, or reset
 ## Build stages
 
 1. Base: shell, navigation, sample sign-in, theme, data layer. (done)
-2. Chat and announcements
+2. Chat and announcements (done)
 3. Tickets
 4. People and leave
 5. Home, approvals inbox, notifications, search
