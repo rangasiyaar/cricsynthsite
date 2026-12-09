@@ -12,29 +12,29 @@
   "city": "Sharjah",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Abu Dhabi Knight Riders won the toss and bowl first.",
   "teams": [
     {
       "name": "Sharjah Warriorz",
       "short": "SW",
       "players": [
         "Tim Seifert",
-        "James Vince",
         "Paul Walter",
-        "Tom Banton",
+        "James Rew",
+        "Farhan Khan",
+        "Brandon McMullen",
         "Sikandar Raza",
         "Mohammad Nabi",
-        "Logan van Beek",
-        "Farhan Khan",
-        "Waqar Salamkheil",
+        "Luqman Faisal",
         "Adil Rashid",
-        "Luqman Faisal"
+        "Waqar Salamkheil",
+        "Adam Milne"
       ],
       "roles": [
         "WK",
-        "BAT",
         "AR",
         "BAT",
+        "BOWL",
         "AR",
         "AR",
         "AR",
@@ -65,10 +65,10 @@
         "Andre Fletcher",
         "Finn Allen",
         "Colin Munro",
+        "Jason Holder",
         "Moeen Ali",
         "Andre Russell",
-        "Jason Holder",
-        "Qais Ahmad",
+        "Arab Gul",
         "Gulbadin Naib",
         "Amshi de Silva",
         "Alishan Sharafu",
@@ -107,6 +107,7 @@
     "kn": 41742,
     "url": "https://khelnow.com/live-cricket-score/sharjah-warriorz-vs-abu-dhabi-knight-riders-international-league-t20-9th-december-2026-41742",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
