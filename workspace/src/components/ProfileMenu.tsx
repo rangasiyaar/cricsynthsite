@@ -81,6 +81,18 @@ export function ProfileMenu({ me, compact = false }: { me: Person; compact?: boo
               {s.label}
             </button>
           ))}
+          <div className="label">Do not disturb</div>
+          {me.dndUntil && me.dndUntil > new Date().toISOString() ? (
+            <button role="menuitem" onClick={() => actions.run((b) => b.setDnd(null))}>🔕 On until {new Date(me.dndUntil).toLocaleTimeString("en-IN", { hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" })} · turn off</button>
+          ) : (
+            <>
+              <button role="menuitem" onClick={() => actions.run((b) => b.setDnd(new Date(Date.now() + 3600_000).toISOString()))}>🔕 For 1 hour</button>
+              <button role="menuitem" onClick={() => {
+                const ist = new Date(Date.now() + 5.5 * 3600_000); ist.setUTCDate(ist.getUTCDate() + 1); ist.setUTCHours(9, 0, 0, 0);
+                actions.run((b) => b.setDnd(new Date(ist.getTime() - 5.5 * 3600_000).toISOString()));
+              }}>🔕 Until tomorrow 9 am</button>
+            </>
+          )}
           <div className="label">Theme</div>
           {THEMES.map((t) => (
             <button key={t.value} role="menuitemradio" aria-checked={data.prefs.theme === t.value} onClick={() => actions.savePrefs({ ...data.prefs, theme: t.value })}>

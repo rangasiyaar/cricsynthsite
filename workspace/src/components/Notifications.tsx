@@ -6,7 +6,7 @@ import { notifications, unseenCount, type NotifKind } from "../lib/notify";
 import { useNow } from "../lib/useNow";
 import { Icon } from "./Icon";
 
-const ICON: Record<NotifKind, string> = { mention: "chat", dm: "chat", announcement: "bell", ticket: "ticket", "leave-decision": "leave", "leave-request": "leave", onboarding: "people" };
+const ICON: Record<NotifKind, string> = { mention: "chat", dm: "chat", announcement: "bell", ticket: "ticket", "leave-decision": "leave", "leave-request": "leave", onboarding: "people", reminder: "bell" };
 
 export function NotificationsButton() {
   const d = useData();

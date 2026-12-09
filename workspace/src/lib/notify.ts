@@ -1,9 +1,9 @@
 import type { Person, Snapshot } from "../data/types";
-import { announcementFor, channelLabel, myChannels } from "./chat";
+import { announcementFor, channelLabel, mentionsMe, myChannels } from "./chat";
 import { LEAVE_LABEL, canDecide, rangeLabel, todayISO, addDays } from "./leave";
 import { isOpen, slaView } from "./tickets";
 
-export type NotifKind = "mention" | "dm" | "announcement" | "ticket" | "leave-decision" | "leave-request" | "onboarding";
+export type NotifKind = "mention" | "dm" | "announcement" | "ticket" | "leave-decision" | "leave-request" | "onboarding" | "reminder";
 
 export interface Notif {
   id: string;
@@ -32,7 +32,7 @@ export function notifications(d: Snapshot, me: Person, now: Date = new Date()): 
       if (m.channelId !== c.id || m.authorId === me.id || m.at < since || (last && m.at <= last)) continue;
       const link = m.threadOf ? `/chat/${c.id}/${m.threadOf}` : `/chat/${c.id}`;
       if (c.kind === "dm") out.push({ id: `dm-${m.id}`, kind: "dm", title: `${name(m.authorId)} sent you a message`, body: m.text, at: m.at, link });
-      else if (m.mentions.includes(me.id)) out.push({ id: `mn-${m.id}`, kind: "mention", title: `${name(m.authorId)} mentioned you in ${channelLabel(c, me.id, d.people)}`, body: m.text, at: m.at, link });
+      else if (mentionsMe(m, me.id)) out.push({ id: `mn-${m.id}`, kind: "mention", title: `${name(m.authorId)} mentioned you in ${channelLabel(c, me.id, d.people)}`, body: m.text, at: m.at, link });
     }
   }
 
@@ -70,6 +70,12 @@ export function notifications(d: Snapshot, me: Person, now: Date = new Date()): 
     if (r.status === "pending" && who && canDecide(me, who)) {
       out.push({ id: `lr-${r.id}`, kind: "leave-request", title: `${who.name} asked for leave`, body: `${LEAVE_LABEL[r.type]}, ${rangeLabel(r)}`, at: r.createdAt, link: "/leave?tab=approvals" });
     }
+  }
+
+  for (const r of d.reminders) {
+    if (r.personId !== me.id || r.done || r.at > now.toISOString()) continue;
+    const m = d.messages.find((x) => x.id === r.messageId);
+    if (m) out.push({ id: `rm-${r.id}`, kind: "reminder", title: "Reminder about a message", body: m.poll?.question ?? m.text, at: r.at, link: "/chat/saved" });
   }
 
   const soon = addDays(todayISO(now), 2);

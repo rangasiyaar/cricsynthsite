@@ -18,7 +18,10 @@ export function ChatLayout() {
   const mine = useMemo(() => myChannels(d.channels, me.id), [d.channels, me.id]);
   const q = filter.trim().toLowerCase();
   const match = (label: string) => !q || label.toLowerCase().includes(q);
-  const channels = mine.filter((c) => c.kind === "channel" && match(c.name!)).sort((a, b) => a.name!.localeCompare(b.name!));
+  const channels = mine.filter((c) => c.kind === "channel" && !c.archived && match(c.name!)).sort((a, b) => a.name!.localeCompare(b.name!));
+  const archived = mine.filter((c) => c.kind === "channel" && c.archived && match(c.name!));
+  const savedCount = (d.saved[me.id] ?? []).length;
+  const dueReminders = d.reminders.filter((r) => r.personId === me.id && !r.done && r.at <= new Date().toISOString()).length;
   const lastAt = (id: string) => d.messages.reduce((t, m) => (m.channelId === id && m.at > t ? m.at : t), "");
   const dms = mine
     .filter((c) => c.kind === "dm" && match(channelLabel(c, me.id, d.people)))
@@ -43,6 +46,11 @@ export function ChatLayout() {
             </span>
             <span className="grow">Announcements</span>
             {unreadAnn > 0 && <span className="badge">{unreadAnn}</span>}
+          </NavLink>
+          <NavLink to="/chat/saved" className="chat-item">
+            <span className="chat-ico" aria-hidden="true">🔖</span>
+            <span className="grow">Saved and reminders</span>
+            {dueReminders > 0 ? <span className="badge">{dueReminders}</span> : savedCount > 0 ? <span className="badge quiet">{savedCount}</span> : null}
           </NavLink>
 
           <div className="chat-sec">
@@ -81,12 +89,20 @@ export function ChatLayout() {
             const u = unreadCount(d.messages, c.id, reads[c.id], me.id);
             return (
               <NavLink key={c.id} to={`/chat/${c.id}`} className={`chat-item${u ? " unread" : ""}`}>
-                {p && <Avatar person={p} size={24} presence />}
+                {c.memberIds.length > 2 ? <span className="chat-ico" aria-hidden="true">👥</span> : p && <Avatar person={p} size={24} presence />}
                 <span className="grow">{channelLabel(c, me.id, d.people)}</span>
                 {u > 0 && <span className="badge">{u}</span>}
               </NavLink>
             );
           })}
+          {archived.length > 0 && (
+            <details className="archived">
+              <summary className="chat-sec">Archived ({archived.length})</summary>
+              {archived.map((c) => (
+                <NavLink key={c.id} to={`/chat/${c.id}`} className="chat-item"><span className="chat-ico" aria-hidden="true">🗄</span><span className="grow">{c.name}</span></NavLink>
+              ))}
+            </details>
+          )}
           {q && !channels.length && !dms.length && <p className="muted small" style={{ padding: "8px 10px" }}>No conversations match.</p>}
         </nav>
       </aside>
@@ -99,8 +115,8 @@ export function ChatLayout() {
       {dialog === "dm" && (
         <NewDm
           onClose={() => setDialog(null)}
-          onPick={async (pid) => {
-            const c = await actions.openDm(pid);
+          onPick={async (pids) => {
+            const c = await actions.openDm(pids);
             setDialog(null);
             nav(`/chat/${c.id}`);
           }}

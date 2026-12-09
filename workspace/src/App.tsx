@@ -9,6 +9,7 @@ import { can } from "./lib/permissions";
 import { Announcements } from "./pages/chat/Announcements";
 import { ChatIndex, ChatLayout } from "./pages/chat/ChatLayout";
 import { Conversation } from "./pages/chat/Conversation";
+import { Saved } from "./pages/chat/Saved";
 import { TicketList } from "./pages/tickets/TicketList";
 import { TicketView } from "./pages/tickets/TicketView";
 import { Directory } from "./pages/people/Directory";
@@ -48,6 +49,7 @@ function Signed() {
         <Route index element={<Home />} />
         <Route path="chat" element={<ChatLayout />}>
           <Route index element={<ChatIndex />} />
+          <Route path="saved" element={<Saved />} />
           <Route path="announcements" element={<Announcements />} />
           <Route path="announcements/:id" element={<Announcements />} />
           <Route path=":channelId" element={<Conversation />} />

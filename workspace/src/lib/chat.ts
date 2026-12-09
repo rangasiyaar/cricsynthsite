@@ -23,8 +23,20 @@ export function dmPartner(c: Channel, meId: string, people: Person[]): Person | 
   return people.find((p) => p.id === other);
 }
 
+/** Mention tokens that reach everyone in a conversation. */
+export const EVERYONE = ["@channel", "@here"] as const;
+
+/** True if a message mentions this person, directly or through @channel or @here. */
+export function mentionsMe(m: Pick<Message, "mentions">, meId: string): boolean {
+  return m.mentions.includes(meId) || m.mentions.includes("@channel") || m.mentions.includes("@here");
+}
+
 export function channelLabel(c: Channel, meId: string, people: Person[]): string {
   if (c.kind === "channel") return `#${c.name}`;
+  if (c.memberIds.length > 2) {
+    const names = c.memberIds.filter((id) => id !== meId).map((id) => people.find((p) => p.id === id)?.first ?? "someone");
+    return names.join(", ");
+  }
   const p = dmPartner(c, meId, people);
   if (!p) return "Direct message";
   return p.id === meId ? `${p.name} (you)` : p.name;
@@ -36,7 +48,7 @@ export function unreadCount(messages: Message[], channelId: string, lastRead: st
 }
 
 export function mentionCount(messages: Message[], channelId: string, lastRead: string | undefined, meId: string): number {
-  return messages.filter((m) => m.channelId === channelId && m.authorId !== meId && m.mentions.includes(meId) && (!lastRead || m.at > lastRead)).length;
+  return messages.filter((m) => m.channelId === channelId && m.authorId !== meId && mentionsMe(m, meId) && (!lastRead || m.at > lastRead)).length;
 }
 
 export function announcementFor(a: Announcement, me: Pick<Person, "teamId">): boolean {
@@ -89,6 +101,7 @@ function nameAt<T extends Pick<Person, "id" | "name">>(text: string, i: number, 
 /** People named in the text as "@Full Name", in the order they appear. */
 export function findMentions(text: string, people: Pick<Person, "id" | "name">[]): string[] {
   const out: string[] = [];
+  for (const t of EVERYONE) if (new RegExp(`(^|\\s)${t}(?![\\p{L}\\p{N}])`, "u").test(text)) out.push(t);
   for (let i = 0; i < text.length; i++) {
     const p = nameAt(text, i, people);
     if (p) {

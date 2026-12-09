@@ -1,9 +1,11 @@
-import { Fragment, useEffect, useLayoutEffect, useRef } from "react";
+import { Fragment, useEffect, useLayoutEffect, useRef, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { Avatar } from "../../components/Avatar";
 import { actions, useData, useMe } from "../../data/store";
 import { channelLabel, dayKey, dayLabel, dmPartner, startsGroup, threadReplies, topLevel } from "../../lib/chat";
 import { Composer } from "./Composer";
+import { ChannelSettings } from "./ChatDialogs";
+import { timeLabel } from "../../lib/chat";
 import { MessageItem } from "./MessageItem";
 
 export function Conversation() {
@@ -16,6 +18,8 @@ export function Conversation() {
   const lastAt = list.at(-1)?.at;
   const member = !!ch?.memberIds.includes(me.id);
   const canSee = !!ch && (member || (ch.kind === "channel" && !ch.private));
+  const [panel, setPanel] = useState<null | "pins">(null);
+  const [settings, setSettings] = useState(false);
 
   // Keep the newest message in view, and mark the conversation read while it is open.
   useLayoutEffect(() => {
@@ -40,9 +44,12 @@ export function Conversation() {
   const label = channelLabel(ch, me.id, d.people);
   const partner = ch.kind === "dm" ? dmPartner(ch, me.id, d.people) : undefined;
   const root = threadId ? d.messages.find((m) => m.id === threadId && m.channelId === ch.id && !m.threadOf) : undefined;
+  const pins = d.messages.filter((m) => m.channelId === ch.id && m.pinnedBy).sort((a, b) => b.at.localeCompare(a.at));
+  const myScheduled = d.scheduled.filter((x) => x.channelId === ch.id && x.authorId === me.id).sort((a, b) => a.sendAt.localeCompare(b.sendAt));
+  const dnd = partner?.dndUntil && partner.dndUntil > new Date().toISOString();
 
   return (
-    <div className={`convo${root ? " with-thread" : ""}`}>
+    <div className={`convo${root || panel ? " with-thread" : ""}`}>
       <div className="convo-pane">
         <header className="convo-head">
           <Link to="/chat" className="icon-btn back-btn" aria-label="Back to conversations">‹</Link>
@@ -50,12 +57,13 @@ export function Conversation() {
           <div className="grow">
             <h2>{label}</h2>
             <p className="muted small">
-              {ch.kind === "channel" ? `${ch.memberIds.length} members${ch.topic ? " · " + ch.topic : ""}` : partner?.status ?? partner?.title}
+              {ch.archived && "Archived · "}
+              {ch.kind === "channel" ? `${ch.memberIds.length} members${ch.topic ? " · " + ch.topic : ""}` : ch.memberIds.length > 2 ? `${ch.memberIds.length} people` : dnd ? `Do not disturb until ${timeLabel(partner!.dndUntil!)}` : partner?.status ?? partner?.title}
             </p>
           </div>
-          <Link to={`/meet?with=${ch.id}`} className="btn" title="Start a call in this conversation">
-            Call
-          </Link>
+          <button className={`btn${panel === "pins" ? " primary" : ""}`} aria-pressed={panel === "pins"} onClick={() => setPanel(panel === "pins" ? null : "pins")} title="Pinned messages">📌 {pins.length}</button>
+          {!ch.archived && <Link to={`/meet?with=${ch.id}`} className="btn" title="Start a call in this conversation">Call</Link>}
+          {ch.kind === "channel" && member && <button className="btn" aria-label="Channel settings" title="Channel settings" onClick={() => setSettings(true)}>⚙</button>}
         </header>
 
         <div className="msg-list" ref={scroller} role="list" aria-label={`Messages in ${label}`}>
@@ -80,8 +88,20 @@ export function Conversation() {
           })}
         </div>
 
-        {member ? (
-          <Composer channelId={ch.id} memberIds={ch.memberIds} placeholder={`Message ${label}`} />
+        {myScheduled.length > 0 && (
+          <div className="sched-bar">
+            {myScheduled.map((x) => (
+              <div key={x.id} className="sched">
+                <span>🕒 Sends {new Date(x.sendAt).toLocaleString("en-IN", { weekday: "short", hour: "numeric", minute: "2-digit", timeZone: "Asia/Kolkata" })}: <span className="muted">{x.text.slice(0, 80)}</span></span>
+                <button className="link-btn" onClick={() => actions.run((b) => b.cancelScheduled(x.id))}>Cancel</button>
+              </div>
+            ))}
+          </div>
+        )}
+        {ch.archived ? (
+          <div className="join-bar"><span>This channel is archived and read-only.</span></div>
+        ) : member ? (
+          <Composer channelId={ch.id} memberIds={ch.memberIds} placeholder={`Message ${label}`} isChannel={ch.kind === "channel"} />
         ) : (
           <div className="join-bar">
             <span>You're viewing {label}.</span>
@@ -92,6 +112,19 @@ export function Conversation() {
         )}
       </div>
 
+      {panel === "pins" && !root && (
+        <aside className="thread-pane" aria-label="Pinned messages">
+          <header className="convo-head">
+            <div className="grow"><h2>Pinned</h2><p className="muted small">{label}</p></div>
+            <button className="icon-btn" aria-label="Close pinned messages" onClick={() => setPanel(null)}>✕</button>
+          </header>
+          <div className="msg-list" role="list">
+            {pins.length === 0 && <p className="muted" style={{ padding: "0 20px" }}>Nothing pinned yet. Use ⋯ on a message to pin it.</p>}
+            {pins.map((m) => <MessageItem key={m.id} m={m} groupStart readOnly />)}
+          </div>
+        </aside>
+      )}
+      {settings && <ChannelSettings channelId={ch.id} onClose={() => setSettings(false)} />}
       {root && (
         <aside className="thread-pane" aria-label="Thread">
           <header className="convo-head">
@@ -110,7 +143,7 @@ export function Conversation() {
               <MessageItem key={m.id} m={m} groupStart={startsGroup(arr[i - 1], m)} inThread />
             ))}
           </div>
-          {member && <Composer channelId={ch.id} threadOf={root.id} memberIds={ch.memberIds} placeholder="Reply in thread" />}
+          {member && !ch.archived && <Composer channelId={ch.id} threadOf={root.id} memberIds={ch.memberIds} placeholder="Reply in thread" isChannel={ch.kind === "channel"} />}
         </aside>
       )}
     </div>
