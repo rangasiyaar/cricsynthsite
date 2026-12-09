@@ -1,0 +1,374 @@
+{
+ "id": "can-v-ita-odi-kirtipur-2026-12-09",
+ "innings": [
+  {
+   "team": "Canada",
+   "runs": 233,
+   "wickets": 10,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Yuvraj Samra",
+     "dismissal": "c (sub Z Ali) b C Kalugamage",
+     "runs": 86,
+     "balls": 99,
+     "fours": 4,
+     "sixes": 5
+    },
+    {
+     "name": "Ali Nadeem Abbasi",
+     "dismissal": "c G Stewart b A Hasan",
+     "runs": 10,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Toby Albert",
+     "dismissal": "c Rakibul Hasan b G Stewart",
+     "runs": 2,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aaditya  Varadharajan",
+     "dismissal": "c & b WL Madsen",
+     "runs": 7,
+     "balls": 20,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Harsh Thaker",
+     "dismissal": "c C Kalugamage b Rakibul Hasan",
+     "runs": 20,
+     "balls": 36,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Hamza Tariq",
+     "dismissal": "b C Kalugamage",
+     "runs": 4,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nicholas Kirton",
+     "dismissal": "b A Hasan",
+     "runs": 53,
+     "balls": 61,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Sukhjinder Singh",
+     "dismissal": "c & b JJT Smuts",
+     "runs": 1,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sheel Patel",
+     "dismissal": "c C Kalugamage b HJ Manenti",
+     "runs": 10,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kaleem Sana",
+     "dismissal": "b A Hasan",
+     "runs": 18,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Zahid Shirzad",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Grant Stewart",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ali Hasan",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 53,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "JJ Smuts",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 35,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Wayne Madsen",
+     "overs": "4.2",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Crishan Kalugamage",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Harry Manenti",
+     "overs": "9.4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Rakibul Hasan",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ali Nadeem Abbasi",
+     "score": 32,
+     "over": "7.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Toby Albert",
+     "score": 35,
+     "over": "8.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aaditya  Varadharajan",
+     "score": 71,
+     "over": "16.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Harsh Thaker",
+     "score": 123,
+     "over": "27.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Hamza Tariq",
+     "score": 137,
+     "over": "31.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Yuvraj Samra",
+     "score": 153,
+     "over": "34.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sukhjinder Singh",
+     "score": 164,
+     "over": "37.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sheel Patel",
+     "score": 198,
+     "over": "45.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Nicholas Kirton",
+     "score": 226,
+     "over": "49.2"
+    },
+    {
+     "wicket": 10,
+     "batter": "Kaleem Sana",
+     "score": 233,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 2,
+    "w": 15,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 44
+  },
+  {
+   "team": "Italy",
+   "runs": 234,
+   "wickets": 4,
+   "overs": "46.4",
+   "batting": [
+    {
+     "name": "Justin Mosca",
+     "dismissal": "b H Thaker",
+     "runs": 29,
+     "balls": 26,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "JJ Smuts",
+     "dismissal": "not out",
+     "runs": 110,
+     "balls": 123,
+     "fours": 9,
+     "sixes": 0
+    },
+    {
+     "name": "Marcus Campopiano",
+     "dismissal": "lbw b S Patel",
+     "runs": 2,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Wayne Madsen",
+     "dismissal": "b S Patel",
+     "runs": 13,
+     "balls": 23,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Akash Senaratne",
+     "dismissal": "c AN Abbasi b S Patel",
+     "runs": 28,
+     "balls": 47,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Harry Manenti",
+     "dismissal": "not out",
+     "runs": 47,
+     "balls": 51,
+     "fours": 4,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kaleem Sana",
+     "overs": "7.1",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Zahid Shirzad",
+     "overs": "10.3",
+     "maidens": 0,
+     "runs": 62,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sukhjinder Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Harsh Thaker",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sheel Patel",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Justin Mosca",
+     "score": 52,
+     "over": "7.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Marcus Campopiano",
+     "score": 60,
+     "over": "11.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Wayne Madsen",
+     "score": 92,
+     "over": "19.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Akash Senaratne",
+     "score": 154,
+     "over": "31.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Italy won",
+ "winner": "Italy"
+}
