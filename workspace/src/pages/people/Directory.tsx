@@ -11,7 +11,7 @@ export function Directory() {
   const today = todayISO();
   const away = new Set(awayOn(today, d.leave).map((r) => r.personId));
   const list = d.people
-    .filter((p) => (!team || p.teamId === team) && (!q || `${p.name} ${p.title} ${p.location} ${p.email}`.toLowerCase().includes(q.toLowerCase())))
+    .filter((p) => !p.deactivated && (!team || p.teamId === team) && (!q || `${p.name} ${p.title} ${p.location} ${p.email}`.toLowerCase().includes(q.toLowerCase())))
     .sort((a, b) => a.name.localeCompare(b.name));
 
   return (
@@ -20,7 +20,7 @@ export function Directory() {
         <div>
           <h1>People</h1>
           <p>
-            {d.people.length} people in {d.teams.length} teams · {away.size} away today
+            {d.people.filter((p) => !p.deactivated).length} people in {d.teams.length} teams · {away.size} away today
           </p>
         </div>
       </div>

@@ -6,13 +6,17 @@ export type Permission =
   | "leave.manage-all"
   | "tickets.manage"
   | "people.edit"
-  | "announcements.post";
+  | "announcements.post"
+  /** Can open Admin at all (HR and admins). */
+  | "admin.area"
+  /** Change roles, teams, ticket targets and deactivate accounts. */
+  | "admin.manage";
 
 const grants: Record<Role, Permission[]> = {
   employee: [],
   manager: ["leave.approve", "tickets.manage", "announcements.post"],
-  hr: ["leave.approve", "leave.manage-all", "people.edit", "announcements.post"],
-  admin: ["admin.view", "people.edit", "announcements.post", "tickets.manage"],
+  hr: ["leave.approve", "leave.manage-all", "people.edit", "announcements.post", "admin.area"],
+  admin: ["admin.view", "admin.area", "admin.manage", "people.edit", "announcements.post", "tickets.manage"],
 };
 
 export function can(person: Pick<Person, "roles"> | null | undefined, permission: Permission): boolean {

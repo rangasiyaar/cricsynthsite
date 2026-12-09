@@ -28,8 +28,8 @@ export function addMinutes(iso: string, min: number): string {
   return new Date(new Date(iso).getTime() + min * MIN).toISOString();
 }
 
-export function dueDates(createdAt: string, p: Priority) {
-  return { firstResponseDue: addMinutes(createdAt, SLA[p].firstResponse), resolveDue: addMinutes(createdAt, SLA[p].resolve) };
+export function dueDates(createdAt: string, p: Priority, sla: Record<Priority, { firstResponse: number; resolve: number }> = SLA) {
+  return { firstResponseDue: addMinutes(createdAt, sla[p].firstResponse), resolveDue: addMinutes(createdAt, sla[p].resolve) };
 }
 
 export type Tone = "good" | "warn" | "bad" | "quiet";

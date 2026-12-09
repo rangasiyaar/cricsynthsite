@@ -47,12 +47,12 @@ export interface Balance {
 }
 
 /** Balances for a calendar year from the person's requests. Pending requests are held against the balance. */
-export function balances(requests: LeaveRequest[], personId: string, year: number): Balance[] {
+export function balances(requests: LeaveRequest[], personId: string, year: number, allowance: Record<keyof typeof ALLOWANCE, number> = ALLOWANCE): Balance[] {
   return (Object.keys(ALLOWANCE) as (keyof typeof ALLOWANCE)[]).map((type) => {
     const mine = requests.filter((r) => r.personId === personId && r.type === type && r.from.startsWith(String(year)));
     const taken = mine.filter((r) => r.status === "approved").reduce((s, r) => s + r.days, 0);
     const pending = mine.filter((r) => r.status === "pending").reduce((s, r) => s + r.days, 0);
-    return { type, allowance: ALLOWANCE[type], taken, pending, left: ALLOWANCE[type] - taken - pending };
+    return { type, allowance: allowance[type], taken, pending, left: allowance[type] - taken - pending };
   });
 }
 
@@ -65,7 +65,7 @@ export const isActive = (r: Pick<LeaveRequest, "status">) => r.status === "pendi
 /** Problems with a new request, or null if it can be submitted. */
 export function leaveError(
   input: Pick<LeaveRequest, "type" | "from" | "to" | "half" | "personId">,
-  ctx: { requests: LeaveRequest[]; holidays: Holiday[]; today: string },
+  ctx: { requests: LeaveRequest[]; holidays: Holiday[]; today: string; allowance?: Record<keyof typeof ALLOWANCE, number> },
 ): string | null {
   if (!input.from || !input.to) return "Choose the dates";
   if (input.to < input.from) return "The end date is before the start date";
@@ -75,7 +75,7 @@ export function leaveError(
   if (days === 0) return "Those dates are all weekends or holidays";
   if (ctx.requests.some((r) => r.personId === input.personId && isActive(r) && overlaps(r, input))) return "You already have leave on some of these days";
   if (input.type !== "unpaid") {
-    const b = balances(ctx.requests, input.personId, Number(input.from.slice(0, 4))).find((x) => x.type === input.type)!;
+    const b = balances(ctx.requests, input.personId, Number(input.from.slice(0, 4)), ctx.allowance).find((x) => x.type === input.type)!;
     if (days > b.left) return `Only ${b.left} ${LEAVE_LABEL[input.type].toLowerCase()} days left this year`;
   }
   return null;

@@ -3,7 +3,7 @@ import { Dialog } from "../../components/Dialog";
 import { actions, useData, useMe } from "../../data/store";
 import type { Priority, Queue } from "../../data/types";
 import { can } from "../../lib/permissions";
-import { PRIORITY_LABEL, QUEUE_LABEL, SLA, duration } from "../../lib/tickets";
+import { PRIORITY_LABEL, QUEUE_LABEL, duration } from "../../lib/tickets";
 
 export function NewTicket({ onClose, onCreated }: { onClose: () => void; onCreated: (id: string) => void }) {
   const d = useData();
@@ -102,7 +102,7 @@ export function NewTicket({ onClose, onCreated }: { onClose: () => void; onCreat
             {(["P1", "P2", "P3", "P4"] as Priority[]).map((p) => <option key={p} value={p}>{PRIORITY_LABEL[p]}</option>)}
           </select>
           <span className="muted small">
-            First reply within {duration(SLA[priority].firstResponse)}, resolved within {duration(SLA[priority].resolve)}
+            First reply within {duration(d.settings.sla[priority].firstResponse)}, resolved within {duration(d.settings.sla[priority].resolve)}
           </span>
         </div>
         <div className="field">

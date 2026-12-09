@@ -99,7 +99,7 @@ export function ProfileMenu({ me, compact = false }: { me: Person; compact?: boo
             }}
             style={{ margin: "2px 0 6px" }}
           >
-            {data.people.map((p) => (
+            {data.people.filter((p) => !p.deactivated).map((p) => (
               <option key={p.id} value={p.id}>
                 {p.name} ({ROLE_LABEL[primaryRole(p)]})
               </option>

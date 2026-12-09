@@ -48,7 +48,7 @@ function MyLeave() {
   const me = useMe()!;
   const today = todayISO();
   const year = Number(today.slice(0, 4));
-  const bal = balances(d.leave, me.id, year);
+  const bal = balances(d.leave, me.id, year, d.settings.allowance);
   const mine = d.leave.filter((r) => r.personId === me.id).sort((a, b) => b.from.localeCompare(a.from));
   const [err, setErr] = useState<string | null>(null);
 
@@ -121,7 +121,7 @@ function ApplyForm() {
   const manager = d.people.find((p) => p.id === me.managerId);
   const single = from === to;
   const days = workingDays(from, to, d.holidays, single && half ? half : undefined);
-  const problem = leaveError({ type, from, to, half: single && half ? half : undefined, personId: me.id }, { requests: d.leave, holidays: d.holidays, today });
+  const problem = leaveError({ type, from, to, half: single && half ? half : undefined, personId: me.id }, { requests: d.leave, holidays: d.holidays, today, allowance: d.settings.allowance });
   const holidaysInRange = d.holidays.filter((h) => h.date >= from && h.date <= to);
 
   const submit = async () => {
@@ -144,7 +144,7 @@ function ApplyForm() {
       <div className="field">
         <label htmlFor="lv-type">Type</label>
         <select id="lv-type" className="input" value={type} onChange={(e) => setType(e.target.value as LeaveType)}>
-          {(Object.keys(LEAVE_LABEL) as LeaveType[]).map((t) => <option key={t} value={t}>{LEAVE_LABEL[t]}{t !== "unpaid" ? ` (${ALLOWANCE[t as keyof typeof ALLOWANCE]} a year)` : ""}</option>)}
+          {(Object.keys(LEAVE_LABEL) as LeaveType[]).map((t) => <option key={t} value={t}>{LEAVE_LABEL[t]}{t !== "unpaid" ? ` (${d.settings.allowance[t as keyof typeof ALLOWANCE]} a year)` : ""}</option>)}
         </select>
       </div>
       <div className="form-grid">
@@ -200,7 +200,7 @@ function Approvals({ list }: { list: LeaveRequest[] }) {
     <ul className="plain-list approvals">
       {list.sort((a, b) => a.from.localeCompare(b.from)).map((r) => {
         const p = d.people.find((x) => x.id === r.personId)!;
-        const bal = balances(d.leave, p.id, Number(r.from.slice(0, 4))).find((b) => b.type === r.type);
+        const bal = balances(d.leave, p.id, Number(r.from.slice(0, 4)), d.settings.allowance).find((b) => b.type === r.type);
         const team = d.people.filter((x) => x.teamId === p.teamId && x.id !== p.id);
         const clash = d.leave.filter((x) => x.status === "approved" && team.some((t) => t.id === x.personId) && x.from <= r.to && r.from <= x.to);
         return (

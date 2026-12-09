@@ -4,7 +4,6 @@ import { Shell } from "./components/Shell";
 import { useData, useMe, useStore } from "./data/store";
 import { Home } from "./pages/Home";
 import { NotFound } from "./pages/NotFound";
-import { Placeholder } from "./pages/Placeholder";
 import { SignIn } from "./pages/SignIn";
 import { can } from "./lib/permissions";
 import { Announcements } from "./pages/chat/Announcements";
@@ -18,6 +17,7 @@ import { Leave } from "./pages/leave/Leave";
 import { MeetHome } from "./pages/meet/MeetHome";
 import { Lobby } from "./pages/meet/Lobby";
 import { Call } from "./pages/meet/Call";
+import { Admin } from "./pages/admin/Admin";
 
 function Theme() {
   const { prefs } = useData();
@@ -33,7 +33,7 @@ function NoAccess() {
   return (
     <div className="card empty">
       <h2>No access</h2>
-      <p>This page is for Workspace admins. Ask an admin if you need it.</p>
+      <p>This page is for HR and Workspace admins. Ask an admin if you need it.</p>
     </div>
   );
 }
@@ -60,7 +60,7 @@ function Signed() {
         <Route path="leave" element={<Leave />} />
         <Route path="meet" element={<MeetHome />} />
         <Route path="meet/:roomId" element={<Lobby />} />
-        <Route path="admin/*" element={can(me, "admin.view") ? <Placeholder title="Admin" stage={7} what="Roles and Workspace settings." /> : <NoAccess />} />
+        <Route path="admin" element={can(me, "admin.area") ? <Admin /> : <NoAccess />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

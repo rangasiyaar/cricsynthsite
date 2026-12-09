@@ -10,7 +10,7 @@ const SHOWCASE = ["meera", "arjun", "vikram", "rohan", "priya"];
 export function SignIn() {
   const data = useData();
   const [busy, setBusy] = useState<string | null>(null);
-  const people = SHOWCASE.map((id) => data.people.find((p) => p.id === id)!).filter(Boolean);
+  const people = SHOWCASE.map((id) => data.people.find((p) => p.id === id)!).filter((p) => p && !p.deactivated);
 
   return (
     <div className="signin">

@@ -17,5 +17,5 @@ export const NAV: NavItem[] = [
   { to: "/meet", label: "Meetings", icon: "video", group: "Work" },
   { to: "/people", label: "People", icon: "people", group: "People", tab: true },
   { to: "/leave", label: "Leave", icon: "leave", group: "People" },
-  { to: "/admin", label: "Admin", icon: "shield", group: "Company", needs: "admin.view" },
+  { to: "/admin", label: "Admin", icon: "shield", group: "Company", needs: "admin.area" },
 ];

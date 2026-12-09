@@ -32,4 +32,4 @@ Use the account menu to switch sample accounts, change status or theme, or reset
 4. People and leave (done)
 5. Home, approvals inbox, notifications, search (done)
 6. Meetings screens (lobby and call layout) (done)
-7. Admin
+7. Admin (done)
