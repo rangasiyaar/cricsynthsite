@@ -6,6 +6,7 @@ import "./styles/tokens.css";
 import "./styles/base.css";
 import "./styles/chat.css";
 import "./styles/tickets.css";
+import "./styles/people.css";
 
 boot();
 createRoot(document.getElementById("root")!).render(

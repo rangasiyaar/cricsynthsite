@@ -4,6 +4,7 @@ import { useData } from "../data/store";
 import type { Person } from "../data/types";
 import { chatBadge, unreadSummary } from "../lib/chat";
 import { myUrgentTickets } from "../lib/tickets";
+import { canDecide } from "../lib/leave";
 import { can } from "../lib/permissions";
 import { Icon } from "./Icon";
 import { Lockup } from "./Lockup";
@@ -17,7 +18,9 @@ function visible(me: Person): NavItem[] {
 export function Shell({ me }: { me: Person }) {
   const items = visible(me);
   const data = useData();
-  const badges: Record<string, number> = { "/chat": chatBadge(unreadSummary(data, me)), "/tickets": myUrgentTickets(data.tickets, me.id) };
+  const badges: Record<string, number> = { "/chat": chatBadge(unreadSummary(data, me)), "/tickets": myUrgentTickets(data.tickets, me.id),
+    "/leave": data.leave.filter((r) => r.status === "pending" && canDecide(me, data.people.find((p) => p.id === r.personId)!)).length,
+  };
   const badge = (to: string) => (badges[to] ? <span className="badge" aria-label={`${badges[to]} new`}>{badges[to]}</span> : null);
   const [more, setMore] = useState(false);
   const loc = useLocation();
@@ -89,6 +92,7 @@ export function Shell({ me }: { me: Person }) {
         <button aria-expanded={more || inRest} aria-haspopup="dialog" onClick={() => setMore(true)}>
           <Icon name="more" size={22} />
           More
+          {rest.reduce((n, r) => n + (badges[r.to] ?? 0), 0) > 0 && <span className="badge">{rest.reduce((n, r) => n + (badges[r.to] ?? 0), 0)}</span>}
         </button>
       </nav>
 
@@ -101,6 +105,7 @@ export function Shell({ me }: { me: Person }) {
               {rest.map((n) => (
                 <NavLink key={n.to} to={n.to}>
                   <Icon name={n.icon} /> {n.label}
+                  {badge(n.to)}
                 </NavLink>
               ))}
             </nav>
