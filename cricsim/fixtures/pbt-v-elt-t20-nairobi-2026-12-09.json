@@ -12,36 +12,36 @@
   "city": "Nairobi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Punjab Titans won the toss and bat first.",
   "teams": [
     {
       "name": "Punjab Titans",
       "short": "PBT",
       "players": [
         "Tillakaratne Dilshan",
-        "Cameron Delport",
-        "Minod Bhanuka",
         "Tavleen Singh",
-        "Blake Simpson",
-        "Neel Doshi",
+        "Minod Bhanuka",
+        "Khizer Ahmed",
+        "Cameron Delport",
         "Shadab Jakati",
-        "Isuru Udana",
-        "Ankit Rajpoot",
         "Abu Nechim",
-        "Sarel Erwee"
+        "Ankit Rajpoot",
+        "Sarel Erwee",
+        "Himanshu Shaille",
+        "Anthony Ndungu"
       ],
       "roles": [
         "BAT",
         "AR",
         "WK",
-        "AR",
-        "AR",
-        "AR",
-        "BOWL",
+        "BAT",
         "AR",
         "BOWL",
         "BOWL",
-        "BAT"
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR"
       ],
       "captain": "Tillakaratne Dilshan",
       "squad": [
@@ -62,30 +62,30 @@
       "name": "Eldoret Tigers",
       "short": "ELT",
       "players": [
-        "Hafeez ur Rehman",
-        "Nicholson Gordon",
-        "Hiren Varaiya",
-        "Nahason Karanja",
-        "Shohidul Islam",
         "Kadeem Alleyne",
         "Ajay Singh",
+        "Derval Green",
         "Abdullah Amin",
-        "Munim Shahriar",
-        "Nithin Arvind",
-        "Derval Green"
+        "Hafeez ur Rehman",
+        "Gurpal Sidhu",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Morris Ouma",
+        "Alex Obanda",
+        "Sourav Saini"
       ],
       "roles": [
-        "BOWL",
-        "BOWL",
-        "BOWL",
-        "BOWL",
-        "BOWL",
-        "AR",
+        "BAT",
         "BAT",
         "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
         "WK",
         "BAT",
-        "BOWL"
+        "BAT"
       ],
       "captain": "Kadeem Alleyne",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 42111,
     "url": "https://khelnow.com/live-cricket-score/punjab-titans-vs-eldoret-tigers-super-90-league-9th-december-2026-42111",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
