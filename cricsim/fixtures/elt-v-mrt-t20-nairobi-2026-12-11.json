@@ -1,0 +1,112 @@
+{
+  "id": "elt-v-mrt-t20-nairobi-2026-12-11",
+  "title": "Eldoret Tigers v Meru Thunders",
+  "date": "2026-12-11",
+  "start_time": "13:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 16th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Eldoret Tigers",
+      "short": "ELT",
+      "players": [
+        "Hafeez ur Rehman",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Nahason Karanja",
+        "Shohidul Islam",
+        "Kadeem Alleyne",
+        "Ajay Singh",
+        "Abdullah Amin",
+        "Munim Shahriar",
+        "Nithin Arvind",
+        "Derval Green"
+      ],
+      "roles": [
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Kadeem Alleyne",
+      "squad": [
+        "Hafeez ur Rehman",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Nahason Karanja",
+        "Shohidul Islam",
+        "Kadeem Alleyne",
+        "Ajay Singh",
+        "Abdullah Amin",
+        "Munim Shahriar",
+        "Nithin Arvind",
+        "Derval Green"
+      ]
+    },
+    {
+      "name": "Meru Thunders",
+      "short": "MRT",
+      "players": [
+        "Chadwick Walton",
+        "Faiz Ahmed",
+        "Romaine Morris",
+        "Jermaine Blackwood",
+        "Ryan Burl",
+        "Chirag Gandhi",
+        "Yash Gohil ",
+        "Robert Frylinck",
+        "Saurin Thakar",
+        "Saeed Ajmal",
+        "Miguel Cummins"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Jermaine Blackwood",
+      "squad": [
+        "Chadwick Walton",
+        "Faiz Ahmed",
+        "Romaine Morris",
+        "Jermaine Blackwood",
+        "Ryan Burl",
+        "Chirag Gandhi",
+        "Yash Gohil ",
+        "Robert Frylinck",
+        "Saurin Thakar",
+        "Saeed Ajmal",
+        "Miguel Cummins"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42115,
+    "url": "https://khelnow.com/live-cricket-score/eldoret-tigers-vs-meru-thunders-super-90-league-11th-december-2026-42115",
+    "auto": true,
+    "xis": false
+  }
+}
