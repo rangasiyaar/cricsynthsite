@@ -12,17 +12,17 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Italy won the toss and bowl first.",
   "teams": [
     {
       "name": "Canada",
       "short": "CAN",
       "players": [
         "Hamza Tariq",
-        "Ali Nadeem Abbasi",
         "Toby Albert",
+        "Ali Nadeem Abbasi",
+        "Aaditya  Varadharajan",
         "Yuvraj Samra",
-        "Samit Gohel",
         "Harsh Thaker",
         "Nicholas Kirton",
         "Sukhjinder Singh",
@@ -31,8 +31,8 @@
         "Sheel Patel"
       ],
       "roles": [
-        "BAT",
         "WK",
+        "BAT",
         "BAT",
         "BAT",
         "BAT",
@@ -63,14 +63,14 @@
       "short": "ITA",
       "players": [
         "Gian-Piero Meade",
+        "Marcus Campopiano",
         "Wayne Madsen",
         "Akash Senaratne",
-        "Anthony Mosca",
         "Justin Mosca",
         "JJ Smuts",
         "Harry Manenti",
+        "Rakibul Hasan",
         "Ali Hasan",
-        "Jonty Webb",
         "Grant Stewart",
         "Crishan Kalugamage"
       ],
@@ -107,6 +107,7 @@
     "kn": 42044,
     "url": "https://khelnow.com/live-cricket-score/canada-vs-italy-icc-cricket-world-cup-qualifier-play-off-9th-december-2026-42044",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
