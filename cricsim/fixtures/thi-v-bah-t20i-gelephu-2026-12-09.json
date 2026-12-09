@@ -12,7 +12,7 @@
   "city": "Gelephu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Bahrain won the toss and bowl first.",
   "teams": [
     {
       "name": "Thailand",
@@ -22,10 +22,10 @@
         "Anucha Kalasi",
         "Austin Lazarus",
         "Chaloemwong Chatphaisan",
+        "Nopphon Senamontree",
         "Pattarapol Jirapatananukul",
         "Phanuphong Thongsa",
         "Phiriyapong Suanchuai",
-        "Sarawut Maliwan",
         "Satarut Rungrueang",
         "Thanadon Buree",
         "Wiraphan Ngowhuad"
@@ -35,10 +35,10 @@
         "AR",
         "BAT",
         "AR",
+        "BOWL",
         "BAT",
         "AR",
         "WK",
-        "BOWL",
         "BAT",
         "AR",
         "BOWL"
@@ -64,6 +64,7 @@
       "players": [
         "Abdul Majid",
         "Ahmer Bin Nasir",
+        "Amaish Rana",
         "Asif Ali",
         "Asif Javed Basher Ahmed",
         "Asif Shaikh",
@@ -71,12 +72,12 @@
         "Imran Javed Anwar",
         "Junaid Aziz",
         "Prashanth Kurup",
-        "Shujaat Rasool",
         "Sohail Ahmed"
       ],
       "roles": [
         "BOWL",
         "BAT",
+        "AR",
         "AR",
         "BOWL",
         "BOWL",
@@ -84,7 +85,6 @@
         "AR",
         "BAT",
         "WK",
-        "AR",
         "BAT"
       ],
       "captain": "Asif Ali",
@@ -107,6 +107,7 @@
     "kn": 42132,
     "url": "https://khelnow.com/live-cricket-score/thailand-vs-bahrain-gelephu-men's-t20i-series-9th-december-2026-42132",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
