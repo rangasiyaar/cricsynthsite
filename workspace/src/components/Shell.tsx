@@ -10,6 +10,8 @@ import { Icon } from "./Icon";
 import { Lockup } from "./Lockup";
 import { NAV, type NavItem } from "./nav";
 import { ProfileMenu } from "./ProfileMenu";
+import { NotificationsButton } from "./Notifications";
+import { SearchPalette } from "./SearchPalette";
 
 function visible(me: Person): NavItem[] {
   return NAV.filter((n) => !n.needs || can(me, n.needs));
@@ -23,6 +25,17 @@ export function Shell({ me }: { me: Person }) {
   };
   const badge = (to: string) => (badges[to] ? <span className="badge" aria-label={`${badges[to]} new`}>{badges[to]}</span> : null);
   const [more, setMore] = useState(false);
+  const [searching, setSearching] = useState(false);
+  useEffect(() => {
+    const onKey = (e: KeyboardEvent) => {
+      if ((e.ctrlKey || e.metaKey) && e.key.toLowerCase() === "k") {
+        e.preventDefault();
+        setSearching(true);
+      }
+    };
+    document.addEventListener("keydown", onKey);
+    return () => document.removeEventListener("keydown", onKey);
+  }, []);
   const loc = useLocation();
   useEffect(() => setMore(false), [loc.pathname]);
 
@@ -64,14 +77,12 @@ export function Shell({ me }: { me: Person }) {
         <header className="topbar">
           <Lockup />
           <span className="spacer" />
-          <button className="search-btn" aria-label="Search the Workspace" disabled title="Search arrives in stage 5">
+          <button className="search-btn" aria-label="Search the Workspace (Ctrl K)" onClick={() => setSearching(true)}>
             <Icon name="search" size={18} />
             <span className="label">Search people, chats, tickets</span>
             <kbd>Ctrl K</kbd>
           </button>
-          <button className="icon-btn" aria-label="Notifications" title="Notifications arrive in stage 5">
-            <Icon name="bell" />
-          </button>
+          <NotificationsButton />
           <span className="phone-only">
             <ProfileMenu me={me} compact />
           </span>
@@ -95,6 +106,8 @@ export function Shell({ me }: { me: Person }) {
           {rest.reduce((n, r) => n + (badges[r.to] ?? 0), 0) > 0 && <span className="badge">{rest.reduce((n, r) => n + (badges[r.to] ?? 0), 0)}</span>}
         </button>
       </nav>
+
+      {searching && <SearchPalette onClose={() => setSearching(false)} />}
 
       {more && (
         <>

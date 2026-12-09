@@ -30,6 +30,6 @@ Use the account menu to switch sample accounts, change status or theme, or reset
 2. Chat and announcements (done)
 3. Tickets (done)
 4. People and leave (done)
-5. Home, approvals inbox, notifications, search
+5. Home, approvals inbox, notifications, search (done)
 6. Meetings screens (lobby and call layout)
 7. Admin
