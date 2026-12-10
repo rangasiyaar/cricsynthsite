@@ -12,13 +12,13 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Majees Titans won the toss and bat first.",
   "teams": [
     {
       "name": "Majees Titans",
       "short": "MAT",
       "players": [
-        "Aamir Kaleem",
+        "Abhinav Sharma",
         "Abid Ullah",
         "Adnan Khan",
         "Aryan Bisht",
@@ -31,7 +31,7 @@
         "Wasim Ali"
       ],
       "roles": [
-        "AR",
+        "BAT",
         "BOWL",
         "BAT",
         "BOWL",
@@ -43,7 +43,7 @@
         "WK",
         "AR"
       ],
-      "captain": "Aamir Kaleem",
+      "captain": "Wasim Ali",
       "squad": [
         "Aamir Kaleem",
         "Abid Ullah",
@@ -66,13 +66,13 @@
         "Amanullah Rafiqi",
         "Muhammad Imran",
         "Mehran Khan",
-        "Muzahir Raza",
         "Nadeem Khan",
         "Pasindu Ushettige",
         "Sadeep Kavishka Fernando",
         "Savindu Parera",
         "Shehzad Rahim",
-        "Sufyan Yousaf"
+        "Shivansh Kapoor",
+        "Sufyan Mehmood"
       ],
       "roles": [
         "WK",
@@ -81,11 +81,11 @@
         "BAT",
         "AR",
         "AR",
-        "AR",
         "BAT",
         "BAT",
         "AR",
-        "BAT"
+        "BAT",
+        "AR"
       ],
       "captain": "Savindu Parera",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 42080,
     "url": "https://khelnow.com/live-cricket-score/majees-titans-vs-ias-invincibles-oman-d20-league-10th-december-2026-42080",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
