@@ -44,6 +44,7 @@ jobs:
           restore-keys: |
             model-${{ steps.day.outputs.prev }}
             model-${{ steps.day.outputs.prev2 }}
+            model-engine-
       - uses: actions/cache/restore@v4               # until then: the day's full data and model
         if: steps.model.outputs.cache-matched-key == ''
         with:

@@ -57,9 +57,12 @@ jobs:
             data/parquet
             data/models/latest
           key: ${{ steps.day.outputs.key }}
+          # the last fallback is the newest saved data under any code version, so a quick publish right after an
+          # engine change doesn't download and refit inline (data-refresh.yml saves a matching copy soon after)
           restore-keys: |
             ${{ steps.day.outputs.prev }}
             ${{ steps.day.outputs.prev2 }}
+            engine-
       # recent matches Cricsheet hasn't added yet (cricsim.khelnow bridge): pages already read are kept here
       - uses: actions/cache/restore@v4
         if: steps.cache.outputs.cache-hit != 'true' && !(inputs.quick && steps.cache.outputs.cache-matched-key != '')
