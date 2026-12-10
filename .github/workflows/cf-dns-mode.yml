@@ -1,0 +1,63 @@
+name: Site domain routing
+# cricsynthesis.in and www point at the Cloudflare Pages project (cf-domain.yml). This switches those two website
+# records between "proxied" (through the domain's own Cloudflare layer) and "DNS only" (visitors reach Pages directly,
+# the same route as cricsynthesis-site.pages.dev). Dec 2026: proxied, visitors in India were served from Paris; Pages
+# directly serves them from India. Both addresses keep working as they are (no redirect; pages carry a canonical link
+# to cricsynthesis.in). Only these two records' proxy flag changes. Run by hand; "show" changes nothing.
+on:
+  workflow_dispatch:
+    inputs:
+      mode:
+        description: "show, dns-only or proxied"
+        type: choice
+        options: [show, dns-only, proxied]
+        default: show
+permissions: { contents: read }
+jobs:
+  dns:
+    runs-on: ubuntu-latest
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      MODE: ${{ inputs.mode }}
+    steps:
+      - name: Records
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.error, urllib.request
+          T, MODE = os.environ["CF_TOKEN"], os.environ["MODE"]
+          ZONE_NAME = "cricsynthesis.in"
+          HOSTS = [ZONE_NAME, "www." + ZONE_NAME]
+          def cf(method, path, body=None):
+              req = urllib.request.Request("https://api.cloudflare.com/client/v4" + path, method=method,
+                  data=json.dumps(body).encode() if body is not None else None,
+                  headers={"Authorization": f"Bearer {T}", "Content-Type": "application/json"})
+              try:
+                  return json.load(urllib.request.urlopen(req, timeout=60))
+              except urllib.error.HTTPError as e:
+                  return json.loads(e.read() or b"{}") | {"http": e.code}
+          zone = cf("GET", f"/zones?name={ZONE_NAME}")["result"][0]["id"]
+          want = {"dns-only": False, "proxied": True}.get(MODE)
+          for h in HOSTS:
+              for r in cf("GET", f"/zones/{zone}/dns_records?name={h}&per_page=100")["result"]:
+                  web = r["type"] in ("A", "AAAA", "CNAME")
+                  target = r["content"] if "pages.dev" in r["content"] else "(other)"
+                  print(f"{h:24} {r['type']:6} {target:36} proxied={r.get('proxied')}")
+                  if web and want is not None and r.get("proxied") != want:
+                      if "pages.dev" not in r["content"]:
+                          print("  not a Pages record: left alone"); continue
+                      x = cf("PATCH", f"/zones/{zone}/dns_records/{r['id']}", {"proxied": want})
+                      print(f"  -> proxied={want}:", "ok" if x.get("success") else x.get("errors"))
+          if want is None:
+              print("\nShow only: nothing changed.")
+          PY
+      - name: Check both addresses (after a short wait for DNS)
+        if: inputs.mode != 'show'
+        run: |
+          sleep 60
+          for h in cricsynthesis.in www.cricsynthesis.in; do
+            echo "== $h"
+            dig +short "$h" | head -4
+            curl -sS -m 30 -o /dev/null -w "page: %{http_code} in %{time_total}s, final address %{url_effective}\n" -L "https://$h/"
+            curl -sS -m 30 -o /dev/null -w "data: %{http_code} in %{time_total}s\n" "https://$h/data/index.json"
+            curl -sS -m 30 "https://$h/cdn-cgi/trace" | grep -E "^(colo|sliver|http)=" | tr '\n' ' '; echo
+          done
