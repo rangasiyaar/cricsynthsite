@@ -634,18 +634,27 @@ function lockupDrawn(k, cy) {                          // k: seconds since the l
   g.restore();
 }
 function s9(t, T) {
-  outroFrame();
+  // 55.0-57.3: the line, on the dark frame with the soft glow
+  // 57.3-58.65: the call to action (no logo), terms at the bottom
+  // 58.65-60.0: the outro on black, the mark drawn on, the wordmark wiped in, the brand line
+  if (t < 3.65) outroFrame();
   if (t < 0.12) cursor(W / 2 - 14, 980, T, 56, 1 - t / 0.12);
-  // timed to the voice: "The game moves fast." 55.05-56.45, "Build ahead." 56.5-57.3, the last line from 57.35
   if (t >= 0.05 && t < 1.5) headline(["THE GAME", "MOVES FAST."], W / 2, 900, 150, seg(t, 0.05, 0.6), { align: "center", a: 1 - seg(t, 1.3, 1.5) });
-  if (t >= 1.5 && t < 2.4) headline(["BUILD AHEAD."], W / 2, 980, 170, seg(t, 1.5, 1.9), { align: "center", color: C.steel, a: 1 - seg(t, 2.15, 2.4) });
-  if (t >= 2.3) {
-    const k = t - 2.3, u = eio(clamp((k - 0.8) / 0.6)), fz = eio(clamp((k - 1.2) / 0.6));
-    lockupDrawn(k, 820);
-    kicker("CRICSYNTHESIS API", W / 2, 900, eio(clamp((k - 0.6) / 0.5)), C.steel, "center");
-    text("Start building with CricSynthesis API.", W / 2, 1060, { font: BODYM, size: 50, color: "#f2f2f3", align: "center", a: u });
-    text("200 free API calls a day  ·  cricsynthesis.in/developers", W / 2, 1140, { font: BODYM, size: 34, color: C.steel, align: "center", a: fz });
-    text("AI-Powered Cricket Intelligence", W / 2, 1460, { font: BODYM, size: 24, color: "#8c9baa", align: "center", ls: 2, a: fz });
+  if (t >= 1.5 && t < 2.4) headline(["BUILD AHEAD."], W / 2, 980, 170, seg(t, 1.5, 1.9), { align: "center", color: C.steel, a: 1 - seg(t, 2.15, 2.35) });
+  if (t >= 2.3 && t < 3.65) {
+    const k = t - 2.3, out = 1 - eio(seg(t, 3.45, 3.65));
+    const line = (at) => eio(clamp((k - at) / 0.3)) * out;
+    kicker("CRICSYNTHESIS API", W / 2, 820, line(0.05), C.steel, "center");
+    text("START BUILDING", W / 2, 960, { font: HEAD, size: 120, color: "#f2f2f3", align: "center", ls: 3, a: line(0.12) });
+    text("200 free API calls a day", W / 2, 1060, { font: BODYM, size: 40, color: C.ink2, align: "center", a: line(0.22) });
+    text("cricsynthesis.in/developers", W / 2, 1140, { font: MONO, size: 38, color: C.steel, align: "center", a: line(0.3) });
+    text("Terms and conditions apply.", W / 2, 1500, { font: BODY, size: 22, color: "#8c9baa", align: "center", a: line(0.38) });
+  }
+  if (t >= 3.65) {
+    const k = t - 3.65;
+    g.fillStyle = "#000"; g.fillRect(0, 0, W, H);
+    lockupDrawn(k * 1.25, 900);                       // a touch quicker: complete by about 59.5
+    text("AI-Powered Cricket Intelligence", W / 2, 990, { font: BODYM, size: 32, color: "#8c9baa", align: "center", ls: 2, a: eio(clamp((k - 0.75) / 0.35)) });
   }
 }
 
