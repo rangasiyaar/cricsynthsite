@@ -1,0 +1,112 @@
+{
+  "id": "ch-w-v-can-w-odi-palmerston-north-2026-12-13",
+  "title": "Central Hinds v Canterbury Magicians",
+  "date": "2026-12-13",
+  "start_time": "03:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Hallyburton Johnstone Shield · 17th Match",
+  "comp_key": "hallyburton-johnstone-shield",
+  "venue": "Fitzherbert Park, Palmerston North",
+  "venue_search": "fitzherbert park",
+  "city": "Palmerston North",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Central Hinds",
+      "short": "CH-W",
+      "players": [
+        "Georgia Kate Atkinson",
+        "Emma McLeod",
+        "Cate Pedersen",
+        "Flora Devonshire",
+        "Yasmeen Kareem",
+        "Kerry-Anne Tomlinson",
+        "Hannah Rowe",
+        "Rosemary Mair",
+        "Kate Gaging",
+        "Ashtuti Kumar",
+        "Aniela Apperley"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Hannah Rowe",
+      "squad": [
+        "Georgia Kate Atkinson",
+        "Emma McLeod",
+        "Cate Pedersen",
+        "Flora Devonshire",
+        "Yasmeen Kareem",
+        "Kerry-Anne Tomlinson",
+        "Hannah Rowe",
+        "Rosemary Mair",
+        "Kate Gaging",
+        "Ashtuti Kumar",
+        "Aniela Apperley"
+      ]
+    },
+    {
+      "name": "Canterbury Magicians",
+      "short": "CAN-W",
+      "players": [
+        "Kate Anderson",
+        "Olivia Gain",
+        "Hannah Ryan",
+        "Izzy Sharp",
+        "Abigale Gerken",
+        "Darcy Rose Prasad",
+        "Ciara Hartland",
+        "Samantha Borcoski",
+        "Gabby Sullivan",
+        "Sarah Asmussen",
+        "Stella Cornelius"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kate Anderson",
+      "squad": [
+        "Kate Anderson",
+        "Olivia Gain",
+        "Hannah Ryan",
+        "Izzy Sharp",
+        "Abigale Gerken",
+        "Darcy Rose Prasad",
+        "Ciara Hartland",
+        "Samantha Borcoski",
+        "Gabby Sullivan",
+        "Sarah Asmussen",
+        "Stella Cornelius"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42021,
+    "url": "https://khelnow.com/live-cricket-score/central-hinds-vs-canterbury-magicians-hallyburton-johnstone-shield-12th-december-2026-42021",
+    "auto": true,
+    "xis": false
+  }
+}
