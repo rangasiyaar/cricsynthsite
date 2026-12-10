@@ -1,0 +1,406 @@
+{
+ "id": "kuw-v-nam-odi-kathmandu-2026-12-10",
+ "innings": [
+  {
+   "team": "Namibia",
+   "runs": 391,
+   "wickets": 5,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Michael van Lingen",
+     "dismissal": "lbw b Bilal Tahir",
+     "runs": 135,
+     "balls": 107,
+     "fours": 11,
+     "sixes": 6
+    },
+    {
+     "name": "Louren Steenkamp",
+     "dismissal": "c M Umar b Bilal Tahir",
+     "runs": 120,
+     "balls": 100,
+     "fours": 6,
+     "sixes": 8
+    },
+    {
+     "name": "Jan Frylinck",
+     "dismissal": "c & b M Bhavsar",
+     "runs": 53,
+     "balls": 39,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Gerhard Erasmus",
+     "dismissal": "c M Aslam Nawfer b Y Patel",
+     "runs": 26,
+     "balls": 29,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Malan Kruger",
+     "dismissal": "not out",
+     "runs": 20,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Jonathan Smit",
+     "dismissal": "c M Bhavsar b Y Patel",
+     "runs": 17,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Zane Green",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohamed Shafeeq",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Muhammad Aqif Farooq",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Yasin Patel",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 75,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Meet Bhavsar",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mohammed Aslam Nawfer",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shiraz Khan Shereef",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Bilal Tahir",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 50,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Ali Zaheer",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Michael van Lingen",
+     "score": 264,
+     "over": "33.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Louren Steenkamp",
+     "score": 269,
+     "over": "35.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Gerhard Erasmus",
+     "score": 340,
+     "over": "44.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Jan Frylinck",
+     "score": 356,
+     "over": "46.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Jonathan Smit",
+     "score": 381,
+     "over": "49.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 11,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 61
+  },
+  {
+   "team": "Kuwait",
+   "runs": 151,
+   "wickets": 10,
+   "overs": "33.5",
+   "batting": [
+    {
+     "name": "Ravija Sandaruwan",
+     "dismissal": "c M Heingo b B Scholtz",
+     "runs": 8,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Clinto Anto",
+     "dismissal": "c JN Balt b M Heingo",
+     "runs": 80,
+     "balls": 78,
+     "fours": 9,
+     "sixes": 4
+    },
+    {
+     "name": "Meet Bhavsar",
+     "dismissal": "c M Lingen b J Smit",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mohammed Aslam Nawfer",
+     "dismissal": "c M Lingen b J Smit",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ali Zaheer",
+     "dismissal": "c Z Green b M Heingo",
+     "runs": 28,
+     "balls": 36,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Bilal Tahir",
+     "dismissal": "c G Erasmus b M Heingo",
+     "runs": 11,
+     "balls": 17,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Muhammad Umar",
+     "dismissal": "b M Heingo",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shiraz Khan Shereef",
+     "dismissal": "c M Lingen b M Heingo",
+     "runs": 0,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Yasin Patel",
+     "dismissal": "c Z Green b JN Balt",
+     "runs": 13,
+     "balls": 31,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Mohamed Shafeeq",
+     "dismissal": "c B Scholtz b JN Balt",
+     "runs": 4,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Muhammad Aqif Farooq",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jonathan Smit",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 23,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Bernard Scholtz",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gerhard Erasmus",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Jack Brassell",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Max Heingo",
+     "overs": "8",
+     "maidens": 2,
+     "runs": 37,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jan Balt",
+     "overs": "2.5",
+     "maidens": 1,
+     "runs": 6,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ravija Sandaruwan",
+     "score": 24,
+     "over": "3.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Meet Bhavsar",
+     "score": 25,
+     "over": "4.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mohammed Aslam Nawfer",
+     "score": 25,
+     "over": "4.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ali Zaheer",
+     "score": 74,
+     "over": "15.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Bilal Tahir",
+     "score": 110,
+     "over": "21.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Muhammad Umar",
+     "score": 110,
+     "over": "21.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shiraz Khan Shereef",
+     "score": 112,
+     "over": "23.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Yasin Patel",
+     "score": 141,
+     "over": "31.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Clinto Anto",
+     "score": 147,
+     "over": "32.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Mohamed Shafeeq",
+     "score": 151,
+     "over": "33.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Namibia won",
+ "winner": "Namibia"
+}
