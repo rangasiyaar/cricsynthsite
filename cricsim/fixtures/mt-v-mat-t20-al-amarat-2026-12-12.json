@@ -1,0 +1,112 @@
+{
+  "id": "mt-v-mat-t20-al-amarat-2026-12-12",
+  "title": "Muscat Thunders v Majees Titans",
+  "date": "2026-12-12",
+  "start_time": "11:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 13th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Muscat Thunders",
+      "short": "MT",
+      "players": [
+        "Afriedh KT",
+        "Aryadevsinh Vaghela",
+        "Eisa Mohammad Asjad Shah",
+        "Ganesh Chandrashekhar",
+        "Hashir Anwar Dafedar",
+        "Jatinder Singh",
+        "Jeet Vrajesh Shah",
+        "Samay Shrivastava",
+        "Saumya Bhavin Sampat",
+        "Saurav Kumar Dagar",
+        "Siddharth Bukkapatnam"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Jatinder Singh",
+      "squad": [
+        "Afriedh KT",
+        "Aryadevsinh Vaghela",
+        "Eisa Mohammad Asjad Shah",
+        "Ganesh Chandrashekhar",
+        "Hashir Anwar Dafedar",
+        "Jatinder Singh",
+        "Jeet Vrajesh Shah",
+        "Samay Shrivastava",
+        "Saumya Bhavin Sampat",
+        "Saurav Kumar Dagar",
+        "Siddharth Bukkapatnam"
+      ]
+    },
+    {
+      "name": "Majees Titans",
+      "short": "MAT",
+      "players": [
+        "Aamir Kaleem",
+        "Abid Ullah",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Jan Shafiq",
+        "Pruthvikumar Macchi",
+        "Syed Amir Shah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ],
+      "roles": [
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "WK",
+        "AR"
+      ],
+      "captain": "Aamir Kaleem",
+      "squad": [
+        "Aamir Kaleem",
+        "Abid Ullah",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Jan Shafiq",
+        "Pruthvikumar Macchi",
+        "Syed Amir Shah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42081,
+    "url": "https://khelnow.com/live-cricket-score/muscat-thunders-vs-majees-titans-oman-d20-league-12th-december-2026-42081",
+    "auto": true,
+    "xis": false
+  }
+}
