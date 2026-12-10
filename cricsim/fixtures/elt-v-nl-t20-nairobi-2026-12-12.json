@@ -1,0 +1,112 @@
+{
+  "id": "elt-v-nl-t20-nairobi-2026-12-12",
+  "title": "Eldoret Tigers v Nairobi Lions",
+  "date": "2026-12-12",
+  "start_time": "13:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 18th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Eldoret Tigers",
+      "short": "ELT",
+      "players": [
+        "Kadeem Alleyne",
+        "Ajay Singh",
+        "Derval Green",
+        "Abdullah Amin",
+        "Hafeez ur Rehman",
+        "Gurpal Sidhu",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Morris Ouma",
+        "Alex Obanda",
+        "Sourav Saini"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Kadeem Alleyne",
+      "squad": [
+        "Kadeem Alleyne",
+        "Ajay Singh",
+        "Derval Green",
+        "Abdullah Amin",
+        "Hafeez ur Rehman",
+        "Gurpal Sidhu",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Morris Ouma",
+        "Alex Obanda",
+        "Sourav Saini"
+      ]
+    },
+    {
+      "name": "Nairobi Lions",
+      "short": "NL",
+      "players": [
+        "Katene Dalton Clarke",
+        "Richard Levi",
+        "Jonathan Wells",
+        "Shehan Jayasuriya",
+        "Samit Patel",
+        "Naman Sharma",
+        "Asela Gunaratne",
+        "Nathan Coulter Nile",
+        "Tillakaratne Sampath",
+        "Ravi Shah",
+        "Anureet Singh"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Samit Patel",
+      "squad": [
+        "Katene Dalton Clarke",
+        "Richard Levi",
+        "Jonathan Wells",
+        "Shehan Jayasuriya",
+        "Samit Patel",
+        "Naman Sharma",
+        "Asela Gunaratne",
+        "Nathan Coulter Nile",
+        "Tillakaratne Sampath",
+        "Ravi Shah",
+        "Anureet Singh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42117,
+    "url": "https://khelnow.com/live-cricket-score/eldoret-tigers-vs-nairobi-lions-super-90-league-12th-december-2026-42117",
+    "auto": true,
+    "xis": false
+  }
+}
