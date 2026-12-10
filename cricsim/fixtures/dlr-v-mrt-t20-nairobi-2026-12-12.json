@@ -1,0 +1,112 @@
+{
+  "id": "dlr-v-mrt-t20-nairobi-2026-12-12",
+  "title": "Delhi Royals v Meru Thunders",
+  "date": "2026-12-12",
+  "start_time": "16:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 19th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Delhi Royals",
+      "short": "DLR",
+      "players": [
+        "Brendan Taylor",
+        "Angelo Perera",
+        "Sukhpal Phogat",
+        "Mohit Kalyan",
+        "Yasir Kaleem",
+        "Kristopher Ramsaran",
+        "Bipul Sharma",
+        "Abhimanyu Mithun",
+        "Imran Tahir",
+        "David Mumbo",
+        "Farmanullah Ghari"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Bipul Sharma",
+      "squad": [
+        "Brendan Taylor",
+        "Angelo Perera",
+        "Sukhpal Phogat",
+        "Mohit Kalyan",
+        "Yasir Kaleem",
+        "Kristopher Ramsaran",
+        "Bipul Sharma",
+        "Abhimanyu Mithun",
+        "Imran Tahir",
+        "David Mumbo",
+        "Farmanullah Ghari"
+      ]
+    },
+    {
+      "name": "Meru Thunders",
+      "short": "MRT",
+      "players": [
+        "Faiz Ahmed",
+        "Jermaine Blackwood",
+        "Chirag Gandhi",
+        "Ryan Burl",
+        "Akalanka Ganegama",
+        "Jeevan Mendis",
+        "Yash Gohil ",
+        "Robert Frylinck",
+        "Saurin Thakar",
+        "Saeed Ajmal",
+        "Miguel Cummins"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Jermaine Blackwood",
+      "squad": [
+        "Faiz Ahmed",
+        "Jermaine Blackwood",
+        "Chirag Gandhi",
+        "Ryan Burl",
+        "Akalanka Ganegama",
+        "Jeevan Mendis",
+        "Yash Gohil ",
+        "Robert Frylinck",
+        "Saurin Thakar",
+        "Saeed Ajmal",
+        "Miguel Cummins"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42118,
+    "url": "https://khelnow.com/live-cricket-score/delhi-royals-vs-meru-thunders-super-90-league-12th-december-2026-42118",
+    "auto": true,
+    "xis": false
+  }
+}
