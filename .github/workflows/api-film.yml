@@ -1,0 +1,148 @@
+name: API film
+
+# "Build beyond the scorecard": the 60-second CricSynthesis API film (marketing/reel/api-film/).
+#   blender  — scene 5's 3D shot (240 frames), Blender 4.2 (the bpy module) on the CPU, split over 8 jobs
+#   voice    — the voice-over with Chatterbox (open-source text-to-speech); optional reference voice
+#   compose  — the 1,800 film frames (film.html), the score and sound design (audio/music.py), the mix and master
+#              (audio/mix.py: -14 LUFS, -1 dBTP), H.264 + AAC; commits the MP4 and a contact sheet, and keeps them
+#              as an artifact
+# By hand only. Free: Actions minutes cost nothing on a public repository.
+on:
+  workflow_dispatch:
+    inputs:
+      voice_ref:
+        description: "Optional: a WAV in the repo to speak in the voice of (only a recording of someone who agreed to it)"
+        default: ""
+      samples:
+        description: "Blender samples per pixel (32 is clean with the denoiser)"
+        default: "32"
+      master_4k:
+        description: "Also make a 2160x3840 master (the 3D shot is rendered at 4K too; about 4x the time)"
+        type: boolean
+        default: false
+
+permissions:
+  contents: write                  # commit the finished film
+
+concurrency: { group: api-film, cancel-in-progress: false }
+
+env:
+  FILM: marketing/reel/api-film
+
+jobs:
+  blender:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    strategy:
+      fail-fast: true
+      matrix: { shard: [0, 1, 2, 3, 4, 5, 6, 7] }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Blender 4.2 (bpy)
+        run: pip install --quiet "bpy==4.2.0"
+      - name: Render frames ${{ matrix.shard }}
+        env: { SAMPLES: "${{ inputs.samples }}", K4: "${{ inputs.master_4k }}" }
+        run: |
+          [[ "$SAMPLES" =~ ^[0-9]{1,3}$ ]] || { echo "::error::samples must be a number"; exit 1; }
+          scale=1.0; [ "$K4" = "true" ] && scale=2.0
+          start=$(( ${{ matrix.shard }} * 30 ))
+          python "$FILM/blender/ball.py" --out frames3d --start "$start" --end $(( start + 30 )) --samples "$SAMPLES" --scale "$scale" \
+            | grep -E "^frame|Error|Traceback"
+          ls frames3d | wc -l
+      - uses: actions/upload-artifact@v4
+        with: { name: "frames3d-${{ matrix.shard }}", path: frames3d, retention-days: 3 }
+
+  voice:
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - name: Chatterbox (CPU)
+        run: pip install --quiet chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
+      - name: Voice-over takes
+        env: { REF: "${{ inputs.voice_ref }}" }
+        run: |
+          args=()
+          if [ -n "$REF" ]; then
+            [[ "$REF" =~ ^[A-Za-z0-9_./-]+\.wav$ && "$REF" != *..* && -f "$REF" ]] || { echo "::error::voice_ref must be a .wav file in the repo"; exit 1; }
+            args=(--ref "$REF")
+          fi
+          python "$FILM/audio/voice.py" --out takes "${args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
+      - uses: actions/upload-artifact@v4
+        with: { name: takes, path: takes, retention-days: 3 }
+
+  compose:
+    needs: [blender, voice]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: "20" }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.11" }
+      - uses: actions/download-artifact@v4
+        with: { pattern: "frames3d-*", path: "${{ env.FILM }}/3d", merge-multiple: true }
+      - uses: actions/download-artifact@v4
+        with: { name: takes, path: takes }
+      - name: Tools
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg > /dev/null
+          pip install --quiet numpy scipy soundfile
+          npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1.49.1
+          npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium > /dev/null
+          echo "NODE_PATH=$RUNNER_TEMP/pw/node_modules" >> "$GITHUB_ENV"
+          ls "$FILM/3d" | wc -l
+      - name: Data (real API responses on the demo match)
+        run: python3 "$FILM/prep.py"
+      - name: Music, sound design and the mix
+        run: |
+          python "$FILM/audio/music.py" music.wav sfx.wav
+          python "$FILM/audio/mix.py" music.wav sfx.wav takes film.wav | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Film frames (1,800 at 30 fps)
+        env: { K4: "${{ inputs.master_4k }}" }
+        run: |
+          (cd "$FILM" && python3 -m http.server 8765 > /dev/null 2>&1 &)
+          sleep 2
+          size=1080x1920; [ "$K4" = "true" ] && size=2160x3840
+          mkdir -p frames
+          # four renderers side by side
+          for k in 0 1 2 3; do node "$FILM/render.cjs" http://localhost:8765/film.html frames $(( k * 450 )) $(( k * 450 + 450 )) --size "$size" & done
+          wait
+          ls frames | wc -l
+          [ "$(ls frames | wc -l)" = "1800" ] || { echo "::error::expected 1800 frames"; exit 1; }
+      - name: Encode
+        env: { K4: "${{ inputs.master_4k }}" }
+        run: |
+          mkdir -p "$FILM/master"
+          enc() {  # $1 out, $2 scale filter
+            ffmpeg -loglevel error -y -framerate 30 -i frames/f%04d.png -i film.wav -map 0:v -map 1:a \
+              -vf "$2,format=yuv420p" -c:v libx264 -preset slow -crf 17 -profile:v high -pix_fmt yuv420p \
+              -color_primaries bt709 -color_trc bt709 -colorspace bt709 -movflags +faststart \
+              -c:a aac -b:a 320k -ar 48000 -t 60 "$1"
+          }
+          if [ "$K4" = "true" ]; then
+            enc "$FILM/master/cricsynthesis-api-60s-2160x3840.mp4" "scale=2160:3840"
+            enc "$FILM/master/cricsynthesis-api-60s.mp4" "scale=1080:1920:flags=lanczos"
+          else
+            enc "$FILM/master/cricsynthesis-api-60s.mp4" "scale=1080:1920"
+          fi
+          # contact sheet: one frame every 2.5 s
+          ffmpeg -loglevel error -y -i "$FILM/master/cricsynthesis-api-60s.mp4" -vf "fps=0.4,scale=270:480,tile=8x3:padding=4:color=white" \
+            -frames:v 1 "$FILM/master/contact-sheet.jpg"
+          ffprobe -v error -show_entries format=duration,size:stream=codec_name,width,height,r_frame_rate -of compact \
+            "$FILM/master/cricsynthesis-api-60s.mp4" | tee -a "$GITHUB_STEP_SUMMARY"
+          ls -la "$FILM/master"
+      - uses: actions/upload-artifact@v4
+        with: { name: api-film, path: "${{ env.FILM }}/master", retention-days: 30 }
+      - name: Commit the film
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add "$FILM/master"
+          git commit -q -m "API film: render $(date -u +%Y-%m-%dT%H:%MZ)" || { echo "nothing new"; exit 0; }
+          for i in 1 2 3; do git pull --rebase -q origin "$GITHUB_REF_NAME" && git push -q origin "HEAD:$GITHUB_REF_NAME" && break; sleep 5; done

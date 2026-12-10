@@ -1,0 +1,647 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Build Beyond the Scorecard</title>
+<!-- CricSynthesis API film: 60 s, 9:16, 30 fps. Every frame is drawn by render(t); render/frames.cjs calls window.seek(t).
+     Data: data.js (real API responses on the demo match, made-up players). 3D: blender/ frames in 3d/ (optional). -->
+<style>
+  @font-face { font-family: "Barlow Condensed"; font-weight: 600; src: url(assets/fonts/BarlowCondensed-SemiBold.ttf); }
+  @font-face { font-family: "Barlow"; font-weight: 400; src: url(assets/fonts/Barlow-Regular.ttf); }
+  @font-face { font-family: "Barlow"; font-weight: 500; src: url(assets/fonts/Barlow-Medium.ttf); }
+  @font-face { font-family: "JetBrains Mono"; font-weight: 400; src: url(assets/fonts/JetBrainsMono-Regular.ttf); }
+  html, body { margin: 0; background: #0f1215; overflow: hidden; }
+  canvas { display: block; width: 100vw; height: 100vh; }
+</style>
+<script src="data.js"></script>
+</head>
+<body>
+<canvas id="c"></canvas>
+<script>
+const D = window.FILM_DATA;
+const W = 1080, H = 1920, FPS = 30, DUR = 60;
+const cv = document.getElementById("c"), g = cv.getContext("2d");
+const S = window.innerWidth / W;                       // 1 for 1080x1920, 2 for the 4K master
+cv.width = W * S; cv.height = H * S;
+
+// brand colours (CricSynthesis brand kit, dark): steel-400 on navy, clay as the second colour
+const C = {
+  bg: "#0e1114", bg2: "#141a20", navy: "#172431", panel: "#151b21", line: "rgba(230,231,232,0.14)",
+  grid: "rgba(148,188,227,0.06)", ink: "#e6e7e8", ink2: "#b6babe", ink3: "#8f9499",
+  steel: "#94bce3", steel2: "#5980a6", steel7: "#416180", clay: "#d9895f",
+  key: "#94bce3", str: "#d9b38c", num: "#b5d9fd", punct: "#8f9499",
+};
+const HEAD = "600 {s}px 'Barlow Condensed'", BODY = "400 {s}px 'Barlow'", BODYM = "500 {s}px 'Barlow'", MONO = "400 {s}px 'JetBrains Mono'";
+const f = (tpl, s) => tpl.replace("{s}", s);
+
+// ---------- maths ----------
+const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
+const seg = (t, a, b) => clamp((t - a) / (b - a));
+const eo = (x) => 1 - Math.pow(1 - x, 3), ei = (x) => x * x * x;
+const eio = (x) => (x < 0.5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2);
+const lerp = (a, b, x) => a + (b - a) * x;
+const rnd = (i) => { const x = Math.sin(i * 127.1 + 311.7) * 43758.5453; return x - Math.floor(x); };
+const BEAT = 0.5;                                      // 120 BPM
+
+// ---------- drawing helpers ----------
+function text(s, x, y, o = {}) {
+  g.save();
+  g.globalAlpha *= o.a ?? 1;
+  g.font = f(o.font || BODY, o.size || 40);
+  g.fillStyle = o.color || C.ink;
+  g.textAlign = o.align || "left";
+  g.textBaseline = o.base || "alphabetic";
+  if (o.ls) g.letterSpacing = o.ls + "px";
+  g.fillText(s, x, y);
+  const w = g.measureText(s).width;
+  g.restore();
+  return w;
+}
+function measure(s, font, size, ls = 0) { g.save(); g.font = f(font, size); if (ls) g.letterSpacing = ls + "px"; const w = g.measureText(s).width; g.restore(); return w; }
+function rrect(x, y, w, h, r) { g.beginPath(); g.roundRect(x, y, w, h, r); }
+function panel(x, y, w, h, o = {}) {
+  g.save(); g.globalAlpha *= o.a ?? 1;
+  rrect(x, y, w, h, o.r ?? 22); g.fillStyle = o.fill || C.panel; g.fill();
+  g.lineWidth = 2; g.strokeStyle = o.stroke || C.line; g.stroke(); g.restore();
+}
+// Headline: uppercase Barlow Condensed, each line rising out of a mask.
+function headline(lines, x, y, size, p, o = {}) {
+  const lh = size * (o.lh ?? 0.98);
+  lines.forEach((ln, i) => {
+    const q = eo(seg(p, i * 0.12, 0.55 + i * 0.12));
+    if (q <= 0) return;
+    g.save();
+    g.beginPath(); g.rect(0, y + i * lh - size, W, size * 1.12); g.clip();
+    text(ln, x, y + i * lh + (1 - q) * size * 0.9, { font: HEAD, size, color: (o.colors && o.colors[i]) || o.color || C.ink, align: o.align || "left", a: o.a ?? 1, ls: o.ls ?? 1 });
+    g.restore();
+  });
+}
+function kicker(s, x, y, a = 1, color = C.steel, align = "left") { text(s, x, y, { font: BODYM, size: 26, color, ls: 5, a, align }); }
+function gridBg(t, a = 1, step = 90) {
+  g.save(); g.globalAlpha = a; g.strokeStyle = C.grid; g.lineWidth = 1.5;
+  const off = (t * 12) % step;
+  for (let x = -step + off; x < W + step; x += step) { g.beginPath(); g.moveTo(x, 0); g.lineTo(x, H); g.stroke(); }
+  for (let y = -step + off * 0.6; y < H + step; y += step) { g.beginPath(); g.moveTo(0, y); g.lineTo(W, y); g.stroke(); }
+  g.restore();
+}
+function cursor(x, y, t, size = 40, a = 1) {
+  if (Math.floor(t * 2.4) % 2 === 1) return;
+  g.save(); g.globalAlpha = a; g.fillStyle = C.steel; g.fillRect(x, y - size * 0.8, size * 0.5, size); g.restore();
+}
+// JSON-ish code line with token colours; returns width.
+function codeLine(s, x, y, size, a = 1) {
+  g.save(); g.globalAlpha = a; g.font = f(MONO, size); let cx = x;
+  const re = /("(?:[^"\\]|\\.)*")(\s*:)?|(-?\d+(?:\.\d+)?)|([{}\[\],:])|([^"{}\[\],:\d-]+|-)/g;
+  let m;
+  while ((m = re.exec(s))) {
+    let tok = m[0], col = C.ink2;
+    if (m[1]) col = m[2] ? C.key : C.str;
+    else if (m[3]) col = C.num;
+    else if (m[4]) col = C.punct;
+    g.fillStyle = col; g.fillText(tok, cx, y); cx += g.measureText(tok).width;
+  }
+  g.restore(); return cx - x;
+}
+function typed(s, p) { return s.slice(0, Math.round(s.length * clamp(p))); }
+
+// ---------- assets ----------
+const IMG = {};
+function load(name, src) { return new Promise((r) => { const i = new Image(); i.onload = () => { IMG[name] = i; r(); }; i.onerror = () => r(); i.src = src; }); }
+function svgUrl(svg) { return URL.createObjectURL(new Blob([svg], { type: "image/svg+xml" })); }
+const SVGS = ["worm", "win", "scores", "phases", "duels", "venues-vid", "matchups", "players-pid-profile", "trends-scoring"];
+const KEY = (k) => Object.keys(D.svgs).find((x) => x.endsWith(k));
+const LOGO_MARK = `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" fill="none" stroke="#94bce3" stroke-width="4"><path d="M4 15L13 24L4 33" stroke-linecap="square"/><path d="M22 15V40M30 15V40M38 15V40M20 11H29M31 11H40"/></svg>`;
+let GLYPHS = [], MAXBIN = 100;                                       // particle positions sampled from the word DATA
+const ready = (async () => {
+  await document.fonts.load(f(HEAD, 100)); await document.fonts.load(f(BODY, 40)); await document.fonts.load(f(BODYM, 40)); await document.fonts.load(f(MONO, 30));
+  await document.fonts.ready;
+  const jobs = [load("mark", svgUrl(LOGO_MARK)), load("docs", "assets/site-docs.png"), load("play", "assets/site-playground-run.png"),
+                load("mcp", "assets/site-mcp.png"), load("dev", "assets/site-developers.png")];
+  for (const k of SVGS) { const key = KEY(k); if (key) jobs.push(load("svg-" + k, svgUrl(D.svgs[key]))); }
+  await Promise.all(jobs);
+  // sample the word DATA for the particle break-up
+  const o = document.createElement("canvas"); o.width = 1000; o.height = 420; const og = o.getContext("2d");
+  og.font = f(HEAD, 400); og.fillStyle = "#fff"; og.textAlign = "center"; og.textBaseline = "middle"; og.fillText("DATA", 500, 220);
+  const px = og.getImageData(0, 0, 1000, 420).data;
+  for (let y = 0; y < 420; y += 9) for (let x = 0; x < 1000; x += 9) if (px[(y * 1000 + x) * 4 + 3] > 128) GLYPHS.push([x, y]);
+  const cnt = new Array(25).fill(0);
+  GLYPHS.forEach((_, i) => { const z = Math.sqrt(-2 * Math.log(rnd(i) + 1e-6)) * Math.cos(2 * Math.PI * rnd(i + 999)); cnt[clamp(Math.round(12.5 + z * 4), 0, 24)]++; });
+  MAXBIN = Math.max(...cnt);
+  // the docs' example searches a real player's name: show the demo player instead (same page, same layout)
+  if (IMG.docs) {
+    const dc = document.createElement("canvas"); dc.width = IMG.docs.width; dc.height = IMG.docs.height; const dg = dc.getContext("2d");
+    dg.drawImage(IMG.docs, 0, 0);
+    const k = IMG.docs.width / 1800;
+    dg.fillStyle = "#23292f"; dg.fillRect(668 * k, 950 * k, 1132 * k, 70 * k);
+    dg.font = `${28 * k}px 'JetBrains Mono'`; dg.fillStyle = "#c9cdd1";
+    dg.fillText('curl "https://api.cricsynthesis.in/v1/players?q=P4-3" \\', 690 * k, 990 * k);
+    IMG.docs = dc;
+  }
+})();
+const frame3d = {};                                    // Blender frames for scene 5 (3d/f0000.png ...), loaded on demand
+async function get3d(i) {
+  if (frame3d[i] !== undefined) return frame3d[i];
+  return new Promise((r) => { const im = new Image(); im.onload = async () => { try { await im.decode(); } catch (e) {} frame3d[i] = im; r(im); };
+    im.onerror = () => { frame3d[i] = null; r(null); }; im.src = `3d/f${String(i).padStart(4, "0")}.png`; });
+}
+
+// ---------- scenes ----------
+const SAFE_TOP = 250, SAFE_BOT = 1540, X0 = 72, XW = W - 144;
+
+// 1. Data is not intelligence (0-5)
+const FEED = Array.from({ length: 40 }, (_, i) => {
+  const o = 10 + (i % 10), b = (i * 7) % 6, r = 70 + i * 3, w = Math.min(9, Math.floor(i / 5));
+  return `{"match":"Team A v Team B","over":${o}.${b},"runs":${r},"wickets":${w},"batter":"Player ${(i % 11) + 1}","ball":"${["0", "1", "4", "1", "W", "2"][i % 6]}"}`;
+});
+function s1(t) {
+  gridBg(t, 0.6);
+  const frozen = t >= 0.75, tt = Math.min(t, 0.75);
+  const dim = 1 - 0.75 * eo(seg(t, 0.75, 1.1)) - 0.25 * seg(t, 2.0, 2.4);
+  // the feed, scrolling
+  panel(X0 - 20, SAFE_TOP, XW + 40, 1180, { a: dim, fill: "#11161b" });
+  kicker("A SCORECARD FEED  ·  ILLUSTRATIVE", X0 + 10, SAFE_TOP + 52, 0.8 * dim, C.ink3);
+  const rows = Math.floor(tt * 46) + 3;
+  g.save(); g.beginPath(); g.rect(X0, SAFE_TOP + 80, XW, 1080); g.clip();
+  for (let i = 0; i < rows && i < FEED.length; i++) {
+    const y = SAFE_TOP + 130 + i * 40 - Math.max(0, rows - 26) * 40;
+    codeLine(FEED[i].slice(0, 58), X0 + 10, y, 24, dim * (i === rows - 1 && !frozen ? 0.6 : 1));
+  }
+  g.restore();
+  if (frozen) {
+    // freeze flash
+    g.save(); g.globalAlpha = 0.35 * (1 - seg(t, 0.75, 0.95)); g.fillStyle = C.steel; g.fillRect(0, 0, W, H); g.restore();
+    const p = seg(t, 0.8, 1.6), out = seg(t, 1.9, 2.2);
+    if (t < 2.2) {
+      headline(["YOU HAVE"], X0, 860, 120, p, { a: 1 - out, color: C.ink2 });
+      headline(["THE DATA."], X0, 1010, 190, seg(t, 0.95, 1.8), { a: 1 - out });
+    }
+  }
+  // DATA grows, breaks into points, points settle into a distribution over a pitch
+  if (t >= 1.9) {
+    const grow = eio(seg(t, 1.9, 2.5)), burst = eio(seg(t, 2.5, 3.4)), collapse = eio(seg(t, 4.0, 4.7));
+    const sc = lerp(0.7, 1.05, grow), cx = W / 2, cy = 860;
+    const bins = 25, cols = new Array(bins).fill(0), step = 640 / MAXBIN;
+    GLYPHS.forEach(([gx, gy], i) => {
+      const sx = cx + (gx - 500) * sc, sy = cy + (gy - 220) * sc;
+      // a normal-shaped histogram: bin from a deterministic gaussian draw
+      const z = Math.sqrt(-2 * Math.log(rnd(i) + 1e-6)) * Math.cos(2 * Math.PI * rnd(i + 999));
+      const b = clamp(Math.round(bins / 2 + z * 4), 0, bins - 1), k = cols[b]++;
+      const tx = 150 + b * 31, ty = 1240 - k * step;
+      let x = lerp(sx, tx, burst), y = lerp(sy, ty, burst);
+      x = lerp(x, W / 2, collapse); y = lerp(y, 980, collapse);
+      g.fillStyle = b > bins / 2 + 3 ? C.clay : C.steel;
+      g.globalAlpha = (1 - seg(t, 4.55, 4.75)) * (burst > 0 ? 1 : grow);
+      const r = burst > 0 ? 4.2 : 3.4;
+      g.beginPath(); g.arc(x, y, r, 0, 7); g.fill();
+    });
+    g.globalAlpha = 1;
+    // pitch outline under the distribution
+    const pa = seg(t, 3.0, 3.4) * (1 - collapse);
+    if (pa > 0) {
+      g.save(); g.globalAlpha = pa; g.strokeStyle = C.line; g.lineWidth = 2;
+      g.beginPath(); g.moveTo(130, 1262); g.lineTo(950, 1262); g.stroke();
+      text("PROJECTED TOTAL  ·  2,000 SIMULATED INNINGS", W / 2, 1310, { font: BODYM, size: 24, color: C.ink3, align: "center", ls: 3 });
+      g.restore();
+    }
+    if (t >= 2.9 && t < 4.2) headline(["BUT WHERE'S THE", "INTELLIGENCE?"], X0, 420, 118, seg(t, 2.9, 3.6), { a: 1 - seg(t, 3.9, 4.2), colors: [C.ink, C.steel] });
+  }
+  if (t >= 4.6) cursor(W / 2 - 10, 1000, t, 56);
+}
+
+// 2. Introducing CricSynthesis API (5-11)
+const REQ = ['curl https://api.cricsynthesis.in/v1/matches \\', '  -H "X-API-Key: ••••••••••••"'];
+function resLines() {
+  const r = D.matches.row;
+  return ['{"matches": [{', `  "id": "${r.id}", "format": "${r.format}",`, `  "title": "${r.title}",`,
+          `  "win": {"Premier 0": ${r.win["Premier 0"]}, "Premier 1": ${r.win["Premier 1"]}},`,
+          `  "projected": [${r.projected[0]}, ${r.projected[1]}],`, `  "headline": "${r.headline}"`, "}]}"];
+}
+function s2(t, T) {
+  gridBg(T, 0.8);
+  const zoom = eio(seg(t, 3.3, 4.6));                 // the request panel steps back and up
+  const py = lerp(560, 300, zoom), ps = lerp(1, 0.78, zoom);
+  g.save(); g.translate(W / 2, py); g.scale(ps, ps); g.translate(-W / 2, -py);
+  panel(X0 - 20, py - 120, XW + 40, 700, { fill: "#11161b" });
+  kicker("TERMINAL", X0 + 10, py - 70, 0.7, C.ink3);
+  const p1 = seg(t, 0.15, 1.2), p2 = seg(t, 1.25, 1.9);
+  codeLine(typed(REQ[0], p1), X0 + 10, py, 27);
+  codeLine(typed(REQ[1], p2), X0 + 10, py + 46, 27);
+  if (t < 2.0) cursor(X0 + 14 + measure(typed(t < 1.25 ? REQ[0] : REQ[1], t < 1.25 ? p1 : p2), MONO, 27), py + (t < 1.25 ? 0 : 46), T, 32);
+  // request travels, response lands
+  const travel = seg(t, 2.0, 2.5);
+  if (travel > 0 && travel < 1) { g.fillStyle = C.steel; g.fillRect(X0, py + 80, XW * eo(travel), 3); }
+  const lines = resLines();
+  lines.forEach((ln, i) => { const a = seg(t, 2.35 + i * 0.09, 2.55 + i * 0.09); if (a > 0) codeLine(ln, X0 + 10, py + 150 + i * 44, 25, a); });
+  if (t > 2.4) { text("200 OK", X0 + XW - 10, py + 150, { font: MONO, size: 24, color: C.steel, align: "right", a: seg(t, 2.4, 2.6) }); }
+  if (t > 2.6) text("demo match · made-up teams", X0 + XW - 10, py + 500, { font: BODY, size: 22, color: C.ink3, align: "right", a: seg(t, 2.6, 2.9) });
+  g.restore();
+  // the platform around it: three pathways to Analytics / Modelling / Graphics
+  const arch = seg(t, 3.8, 4.8);
+  if (arch > 0) {
+    const nodes = [["ANALYTICS", 200], ["MODELLING", W / 2], ["GRAPHICS", W - 200]];
+    nodes.forEach(([lab, x], i) => {
+      const q = eo(seg(t, 3.8 + i * 0.12, 4.6 + i * 0.12)), y0 = 830, y1 = 980;
+      g.save(); g.strokeStyle = C.steel2; g.lineWidth = 2.5; g.globalAlpha = q;
+      g.beginPath(); g.moveTo(W / 2, y0); g.bezierCurveTo(W / 2, y0 + 80, x, y1 - 80, x, lerp(y0, y1, q)); g.stroke();
+      g.restore();
+      text(lab, x, y1 + 46, { font: HEAD, size: 36, color: C.ink2, align: "center", ls: 3, a: q });
+    });
+  }
+  // logo, product name, line
+  const lg = seg(t, 4.3, 5.0);
+  if (lg > 0) {
+    const y = 1220;
+    g.save(); g.globalAlpha = eo(lg);
+    if (IMG.mark) g.drawImage(IMG.mark, W / 2 - 300, y - 72, 92, 92);
+    text("CRIC", W / 2 - 190, y, { font: HEAD, size: 92, color: C.ink, ls: 2 });
+    text("SYNTHESIS", W / 2 - 190 + measure("CRIC", HEAD, 92, 2), y, { font: HEAD, size: 92, color: C.steel, ls: 2 });
+    g.restore();
+    kicker("CRICSYNTHESIS API", W / 2, y + 70, eo(seg(t, 4.5, 5.0)), C.steel, "center");
+    headline(["CRICKET INTELLIGENCE.", "BUILT FOR BUILDERS."], W / 2, y + 220, 92, seg(t, 4.6, 5.6), { align: "center", colors: [C.ink, C.steel] });
+  }
+}
+
+// 3. The catalogue (11-19)
+function s3(t, T) {
+  gridBg(T, 0.8);
+  const c = D.counts;
+  const split = eio(seg(t, 1.5, 2.2));
+  if (split < 1) {
+    const n = Math.round(c.total * eo(seg(t, 0.05, 1.2)));
+    g.save(); g.globalAlpha = 1 - split;
+    text(String(n), W / 2, 1000, { font: HEAD, size: 560, color: C.ink, align: "center" });
+    kicker("DOCUMENTED ENDPOINTS", W / 2, 1110, seg(t, 0.4, 0.9), C.steel, "center");
+    g.restore();
+  }
+  const mods = [
+    [c["Analytics"], "ANALYTICS", "Players, match-ups, venues, teams, rankings", 2.0],
+    [c["Simulation & modelling"], "SIMULATION & MODELLING", "Win chances, projections, par, toss, lineups", 3.5],
+    [c["Graphics"], "GRAPHICS", "Ready-made SVG cards", 5.0],
+  ];
+  const shrink = eio(seg(t, 7.4, 8.0));
+  mods.forEach(([n, lab, sub, at], i) => {
+    const q = eo(seg(t, at, at + 0.6));
+    if (q <= 0) return;
+    const y = 330 + i * 370, h = 330, x = X0 - 10, w = XW + 20;
+    g.save(); g.globalAlpha = q * (i === 0 ? 1 : 1 - shrink);
+    g.translate(0, (1 - q) * 60);
+    panel(x, y, w, h, { fill: i === 1 ? "#14202c" : C.panel, stroke: i === 1 ? "rgba(148,188,227,0.35)" : C.line });
+    text(String(n), x + 40, y + 200, { font: HEAD, size: 210, color: C.steel });
+    text(lab, x + 300, y + 120, { font: HEAD, size: lab.length > 14 ? 54 : 64, color: C.ink, ls: 2 });
+    text(sub, x + 302, y + 172, { font: BODY, size: 28, color: C.ink2 });
+    // a small, real visual inside each module
+    if (i === 0) {                                     // match-up grid: dot size = edge
+      for (let r = 0; r < 3; r++) for (let k = 0; k < 6; k++) {
+        const v = 0.4 + rnd(r * 6 + k) * 0.6; g.fillStyle = (r + k) % 3 ? C.steel2 : C.clay;
+        g.beginPath(); g.arc(x + 320 + k * 70, y + 230 + r * 32, 6 + v * 9, 0, 7); g.fill();
+      }
+    } else if (i === 1) {                              // a ball path splitting into outcomes
+      g.strokeStyle = C.steel; g.lineWidth = 3;
+      for (let k = 0; k < 5; k++) {
+        const pp = eo(seg(t, at + 0.3 + k * 0.08, at + 1.2));
+        g.globalAlpha = q * (1 - shrink) * (0.35 + 0.15 * k);
+        g.beginPath(); g.moveTo(x + 320, y + 262); g.quadraticCurveTo(x + 500, y + 262, x + 320 + 380 * pp, y + 210 + k * 26); g.stroke();
+      }
+    } else if (IMG["svg-worm"]) {
+      g.drawImage(IMG["svg-worm"], x + 300, y + 196, 200, 112);
+      if (IMG["svg-win"]) g.drawImage(IMG["svg-win"], x + 520, y + 196, 200, 112);
+    }
+    g.restore();
+  });
+  // honesty about where each one runs
+  const na = seg(t, 5.8, 6.3) * (1 - shrink);
+  if (na > 0) {
+    const h = c.hosted;
+    text(`${h.yes} run on any request  ·  ${h.covered} on published matches  ·  ${h.local} with the local engine`,
+      W / 2, 1490, { font: BODY, size: 27, color: C.ink2, align: "center", a: na });
+  }
+}
+
+// 4. Analytics that go deeper (19-27)
+function s4(t, T) {
+  gridBg(T, 0.8);
+  const P = D.phases, ph = ["powerplay", "middle", "death"];
+  // request + response (0-1.6)
+  const outReq = eio(seg(t, 1.5, 2.0));
+  if (outReq < 1) {
+    g.save(); g.globalAlpha = 1 - outReq;
+    panel(X0 - 20, 420, XW + 40, 560, { fill: "#11161b" });
+    codeLine(typed("GET " + P.path, seg(t, 0.05, 0.6)), X0 + 10, 500, 28);
+    ph.forEach((k, i) => {
+      const a = seg(t, 0.65 + i * 0.12, 0.85 + i * 0.12);
+      const y = 590 + i * 120;
+      codeLine(`"${k}": {`, X0 + 10, y, 26, a);
+      const ln = `  "strike_rate": ${P.sr[k]}, "boundary_pct": ${P.boundary[k]},`;
+      codeLine(ln, X0 + 10, y + 44, 26, a);
+      if (t > 1.0) { g.save(); g.strokeStyle = C.clay; g.lineWidth = 3; g.globalAlpha = seg(t, 1.0, 1.2) * (1 - outReq);
+        const x0 = X0 + 10 + measure('  "strike_rate": ', MONO, 26); rrect(x0 - 8, y + 12, measure(String(P.sr[k]), MONO, 26) + 16, 44, 8); g.stroke(); g.restore(); }
+    });
+    g.restore();
+  }
+  // strike rate by phase: the three values become bars (1.6-3.4)
+  const bars = seg(t, 1.6, 2.6), barsOut = seg(t, 3.3, 3.6);
+  if (bars > 0 && barsOut < 1) {
+    headline(["PLAYER", "INTELLIGENCE."], X0, 420, 130, seg(t, 1.6, 2.3), { a: 1 - barsOut, colors: [C.ink, C.steel] });
+    ph.forEach((k, i) => {
+      const v = P.sr[k], q = eo(seg(t, 1.8 + i * 0.12, 2.6 + i * 0.12)), x = X0 + 30 + i * 320, base = 1350, hgt = (v / 190) * 600 * q;
+      g.save(); g.globalAlpha = 1 - barsOut;
+      rrect(x, base - hgt, 220, hgt, [12, 12, 0, 0]); g.fillStyle = i === 0 ? C.steel : C.steel2; g.fill();
+      text(String(Math.round(v * q * 10) / 10), x + 110, base - hgt - 22, { font: HEAD, size: 64, color: C.ink, align: "center" });
+      text(k.toUpperCase(), x + 110, base + 50, { font: BODYM, size: 26, color: C.ink2, align: "center", ls: 3 });
+      g.restore();
+    });
+    text(`STRIKE RATE BY PHASE  ·  ${P.player}  ·  ${P.path}`, X0, 1470, { font: MONO, size: 21, color: C.ink3, a: seg(t, 2.4, 2.7) * (1 - barsOut) });
+  }
+  // match-up: per-ball outcome mix against an average pairing (3.4-5.2)
+  const mu = D.matchup, mA = seg(t, 3.4, 3.8), mOut = seg(t, 5.1, 5.4);
+  if (mA > 0 && mOut < 1) {
+    headline(["MATCH-UP", "INTELLIGENCE."], X0, 420, 130, seg(t, 3.4, 4.1), { a: 1 - mOut, colors: [C.ink, C.steel] });
+    const order = ["0", "1", "2", "4", "6", "W"], cols = [C.ink3, C.steel2, C.steel7, C.steel, "#b5d9fd", C.clay];
+    const x0 = X0 + 20, wbar = XW - 40;
+    [["P4-3 v S1-8", mu.per_ball, 760], ["AVERAGE PAIRING", null, 960]].forEach(([lab, pb, y], r) => {
+      text(lab, x0, y - 26, { font: BODYM, size: 28, color: C.ink2, ls: 2, a: (1 - mOut) * mA });
+      let cx = x0; const q = eo(seg(t, 3.6 + r * 0.25, 4.5 + r * 0.25));
+      const src = pb || { "0": mu.average.dot_pct / 100, "4": (mu.average.boundary_pct - mu.average.six_pct) / 100, "6": mu.average.six_pct / 100, "W": mu.average.dismissal_per_ball };
+      const filled = order.reduce((s, k) => s + (src[k] || 0), 0);
+      order.forEach((k, j) => {
+        let v = src[k]; if (v === undefined) v = pb ? 0 : (1 - filled) / 3;
+        const w = wbar * v * q;
+        g.save(); g.globalAlpha = 1 - mOut; rrect(cx, y, Math.max(0, w - 4), 80, 8); g.fillStyle = cols[j]; g.fill();
+        if (w > 60) text(k, cx + w / 2 - 2, y + 54, { font: HEAD, size: 38, color: "#0e1114", align: "center" });
+        g.restore(); cx += w;
+      });
+    });
+    const s = `Balls per dismissal: ${mu.matchup.balls_per_dismissal} v ${mu.average.balls_per_dismissal} for an average pairing`;
+    text(s, x0, 1160, { font: BODY, size: 31, color: C.ink, a: seg(t, 4.4, 4.8) * (1 - mOut) });
+    text("GET " + mu.path, x0, 1470, { font: MONO, size: 21, color: C.ink3, a: seg(t, 4.4, 4.8) * (1 - mOut) });
+  }
+  // venue: runs per over by phase on a top-down ground (5.2-7.0)
+  const V = D.venue, vA = seg(t, 5.2, 5.6), vOut = seg(t, 6.9, 7.2);
+  if (vA > 0 && vOut < 1) {
+    headline(["VENUE", "INTELLIGENCE."], X0, 420, 130, seg(t, 5.2, 5.9), { a: 1 - vOut, colors: [C.ink, C.steel] });
+    const cx = W / 2, cy = 960, R = 270;
+    g.save(); g.globalAlpha = (1 - vOut) * eo(vA);
+    g.strokeStyle = C.line; g.lineWidth = 3; g.beginPath(); g.ellipse(cx, cy, R, R * 1.06, 0, 0, 7); g.stroke();
+    g.beginPath(); g.ellipse(cx, cy, R * 0.45, R * 0.5, 0, 0, 7); g.stroke();
+    g.fillStyle = "#1f2a35"; g.fillRect(cx - 22, cy - 90, 44, 180);
+    const arcs = ph.map((k, i) => {
+      const q = eo(seg(t, 5.5 + i * 0.2, 6.3 + i * 0.2)), a0 = -Math.PI / 2 + i * (2 * Math.PI / 3) + 0.15, a1 = a0 + (2 * Math.PI / 3 - 0.3) * q;
+      g.strokeStyle = [C.steel, C.steel2, C.clay][i]; g.lineWidth = 26; g.lineCap = "butt";
+      g.beginPath(); g.arc(cx, cy, R + 50, a0, a1); g.stroke();
+      return [k, q, a0 + (2 * Math.PI / 3 - 0.3) / 2];
+    });
+    arcs.forEach(([k, q, am]) => {                     // labels after every arc, outside the ring
+      const lx = clamp(cx + Math.cos(am) * (R + 140), 190, W - 190), ly = cy + Math.sin(am) * (R + 150);
+      text(k.toUpperCase(), lx, ly - 20, { font: BODYM, size: 24, color: C.ink2, align: "center", ls: 3, a: q });
+      text(`${V.rpo[k]}`, lx, ly + 30, { font: HEAD, size: 52, color: C.ink, align: "center", a: q });
+    });
+    g.restore();
+    text(`RUNS PER OVER  ·  ${V.name.toUpperCase()}  ·  ${V.character.toUpperCase()}`, W / 2, 1520, { font: BODYM, size: 24, color: C.ink3, align: "center", ls: 3, a: seg(t, 6.0, 6.3) * (1 - vOut) });
+  }
+  if (t > 7.1) headline(["GO BEYOND", "THE NUMBERS."], W / 2, 900, 150, seg(t, 7.1, 7.7), { align: "center", colors: [C.ink, C.steel] });
+}
+
+// 5. Predictive intelligence (27-35): the Blender shot underneath, the model's numbers on top
+function fallbackBall(t) {                             // used only when 3d/ frames aren't there (local preview)
+  const r = 260 + t * 40, cx = W / 2, cy = 900;
+  const gr = g.createRadialGradient(cx - r * 0.35, cy - r * 0.35, r * 0.1, cx, cy, r);
+  gr.addColorStop(0, "#c25a3c"); gr.addColorStop(1, "#4a1a12"); g.fillStyle = gr; g.beginPath(); g.arc(cx, cy, r, 0, 7); g.fill();
+  g.strokeStyle = "#e8dccb"; g.lineWidth = 6; g.beginPath(); g.ellipse(cx, cy, r * 0.25, r, 0.4, 0, 7); g.stroke();
+}
+function s5(t, T, img) {
+  g.fillStyle = "#07090b"; g.fillRect(0, 0, W, H);
+  if (img) g.drawImage(img, 0, 0, W, H); else fallbackBall(t);
+  // soft vignette so type reads over the render
+  const vg = g.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, "rgba(7,9,11,0.75)"); vg.addColorStop(0.3, "rgba(7,9,11,0)");
+  vg.addColorStop(0.62, "rgba(7,9,11,0)"); vg.addColorStop(1, "rgba(7,9,11,0.9)"); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  if (t > 2.3 && t < 4.0) headline(["DON'T JUST", "REPORT."], X0, 400, 140, seg(t, 2.3, 3.0), { a: 1 - seg(t, 3.7, 4.0) });
+  if (t >= 4.0) headline(["MODEL WHAT'S", "POSSIBLE."], X0, 400, 140, seg(t, 4.0, 4.7), { colors: [C.ink, C.steel] });
+  // innings projection: chance of reaching each total (4.2-6.4), then a live state (6.4-8)
+  const pr = D.projection, ks = Object.keys(pr.p_at_least);
+  const pa = seg(t, 4.2, 4.6), pOut = seg(t, 6.3, 6.6);
+  if (pa > 0 && pOut < 1) {
+    const x0 = X0, y0 = 1490, w = XW, h = 300;
+    g.save(); g.globalAlpha = 1 - pOut;
+    panel(x0 - 20, y0 - h - 110, w + 40, h + 190, { fill: "rgba(14,17,20,0.82)" });
+    text(`CHANCE OF REACHING EACH TOTAL  ·  FROM ${pr.from.runs}/${pr.from.wickets} AFTER ${pr.from.balls / 6} OVERS`, x0, y0 - h - 60, { font: BODYM, size: 22, color: C.ink2, ls: 2 });
+    ks.forEach((k, i) => {
+      const v = pr.p_at_least[k], q = eo(seg(t, 4.4 + i * 0.07, 5.2 + i * 0.07)), bw = w / ks.length;
+      rrect(x0 + i * bw + 6, y0 - h * v * q, bw - 12, h * v * q, [8, 8, 0, 0]); g.fillStyle = +k >= 170 ? C.clay : C.steel; g.fill();
+      text(k, x0 + i * bw + bw / 2, y0 + 36, { font: MONO, size: 21, color: C.ink3, align: "center" });
+      if (q > 0.9) text(Math.round(v * 100) + "%", x0 + i * bw + bw / 2, y0 - h * v - 12, { font: HEAD, size: 30, color: C.ink, align: "center" });
+    });
+    g.restore();
+    text(`POST ${pr.path}  ·  ${pr.simulations.toLocaleString("en-IN")} simulations  ·  median ${pr.q["50"]}, likely ${pr.q["10"]}–${pr.q["90"]}`, X0, 1570, { font: MONO, size: 20, color: C.ink3, a: (1 - pOut) * seg(t, 5.0, 5.3) });
+  }
+  const la = seg(t, 6.4, 6.8);
+  if (la > 0) {
+    const L = D.live, st = L.state, teams = Object.keys(L.win);
+    g.save(); g.globalAlpha = eo(la);
+    panel(X0 - 20, 1080, XW + 40, 420, { fill: "rgba(14,17,20,0.85)" });
+    text(`${st.batting.toUpperCase()}  ${st.runs}/${st.wickets} AFTER ${st.balls / 6} OVERS`, X0, 1150, { font: BODYM, size: 26, color: C.ink2, ls: 3 });
+    teams.forEach((tm, i) => {
+      const v = L.win[tm], q = eo(seg(t, 6.6, 7.4)), y = 1210 + i * 110;
+      text(tm, X0, y + 52, { font: HEAD, size: 44, color: C.ink });
+      rrect(X0 + 300, y + 14, (XW - 470) * v * q, 50, 10); g.fillStyle = i ? C.clay : C.steel; g.fill();
+      text(Math.round(v * 100 * q) + "%", X0 + XW, y + 56, { font: HEAD, size: 58, color: C.ink, align: "right" });
+    });
+    g.restore();
+    text(`GET ${L.path}  ·  published matches`, X0, 1570, { font: MONO, size: 20, color: C.ink3, a: seg(t, 7.0, 7.3) });
+    kicker("PREDICTIVE CRICKET INTELLIGENCE", X0, 610, seg(t, 6.6, 7.0));
+  }
+}
+
+// 6. Graphics as infrastructure (35-42)
+function s6(t, T) {
+  gridBg(T, 0.8);
+  const path = "GET /v1/graphics/matches/m1/worm.svg";
+  const p1Out = eio(seg(t, 1.9, 2.3));
+  if (p1Out < 1) {
+    g.save(); g.globalAlpha = 1 - p1Out;
+    panel(X0 - 20, 330, XW + 40, 470, { fill: "#11161b" });
+    codeLine(typed(path, seg(t, 0.05, 0.5)), X0 + 10, 400, 27);
+    const svg = D.svgs[KEY("worm")] || "";
+    const chunks = svg.replace(/></g, ">\n<").split("\n").slice(0, 9);
+    chunks.forEach((c, i) => text(c.slice(0, 62), X0 + 10, 460 + i * 36, { font: MONO, size: 20, color: i % 2 ? C.ink3 : C.str, a: seg(t, 0.4 + i * 0.05, 0.6 + i * 0.05) }));
+    // the markup draws itself into the graphic
+    if (IMG["svg-worm"]) {
+      const q = eio(seg(t, 0.7, 1.8)), gx = X0 - 20, gy = 860, gw = XW + 40, gh = gw * 675 / 1200;
+      panel(gx, gy, gw, gh, { fill: "#11161b" });
+      g.save(); g.beginPath(); g.rect(gx, gy, gw * q, gh); g.clip(); rrect(gx, gy, gw, gh, 22); g.clip(); g.drawImage(IMG["svg-worm"], gx, gy, gw, gh); g.restore();
+      text("worm.svg  ·  1200 × 675  ·  vector", gx + gw, gy + gh + 44, { font: MONO, size: 21, color: C.ink3, align: "right" });
+    }
+    g.restore();
+  }
+  // a grid of real cards (2.2-4.4)
+  const cards = ["win", "scores", "phases", "duels", "venues-vid", "matchups"], gOut = eio(seg(t, 4.4, 4.8));
+  if (t > 2.1 && gOut < 1) {
+    cards.forEach((k, i) => {
+      const q = eo(seg(t, 2.2 + i * 0.12, 2.8 + i * 0.12)), cw = 460, ch = cw * 675 / 1200, x = X0 - 10 + (i % 2) * (cw + 26), y = 380 + Math.floor(i / 2) * (ch + 60);
+      g.save(); g.globalAlpha = q * (1 - gOut); g.translate(0, (1 - q) * 40);
+      rrect(x, y, cw, ch, 16); g.clip(); if (IMG["svg-" + k]) g.drawImage(IMG["svg-" + k], x, y, cw, ch); g.restore();
+      text(k.replace("-vid", "") + ".svg", x, y + ch + 36, { font: MONO, size: 20, color: C.ink3, a: q * (1 - gOut) });
+    });
+    kicker("11 GRAPHICS ENDPOINTS  ·  REAL OUTPUT, DEMO MATCH", X0 - 10, 330, seg(t, 2.3, 2.7) * (1 - gOut));
+  }
+  // placed into products, clearly illustrative (4.5-7)
+  if (t > 4.4) {
+    const q = eo(seg(t, 4.5, 5.2));
+    headline(["FROM ENDPOINT.", "TO EXPERIENCE."], X0, 400, 120, seg(t, 4.5, 5.1), { colors: [C.ink, C.steel] });
+    kicker("PROGRAMMATIC CRICKET GRAPHICS", X0, 560, seg(t, 4.8, 5.2));
+    // phone
+    g.save(); g.globalAlpha = q; g.translate(0, (1 - q) * 80);
+    rrect(X0, 640, 380, 780, 48); g.fillStyle = "#0a0d10"; g.fill(); g.strokeStyle = "#2a3540"; g.lineWidth = 4; g.stroke();
+    text("Match centre", X0 + 34, 726, { font: HEAD, size: 34, color: C.ink });
+    if (IMG["svg-win"]) { rrect(X0 + 24, 760, 332, 187, 14); g.save(); g.clip(); g.drawImage(IMG["svg-win"], X0 + 24, 760, 332, 187); g.restore(); }
+    if (IMG["svg-scores"]) { rrect(X0 + 24, 970, 332, 187, 14); g.save(); g.clip(); g.drawImage(IMG["svg-scores"], X0 + 24, 970, 332, 187); g.restore(); }
+    g.fillStyle = "#1c242c"; for (let i = 0; i < 3; i++) g.fillRect(X0 + 24, 1190 + i * 40, 332 - i * 60, 18);
+    g.restore();
+    // article and broadcast
+    const q2 = eo(seg(t, 4.8, 5.5));
+    g.save(); g.globalAlpha = q2; g.translate((1 - q2) * 60, 0);
+    const ax = X0 + 420, aw = XW - 420;
+    rrect(ax, 640, aw, 470, 20); g.fillStyle = "#e9e9ea"; g.fill();
+    g.fillStyle = "#1d1f20"; g.font = f(HEAD, 34); g.fillText("Who has the edge", ax + 26, 700);
+    g.fillStyle = "#9aa0a6"; for (let i = 0; i < 2; i++) g.fillRect(ax + 26, 726 + i * 26, aw - 60 - i * 80, 12);
+    if (IMG["svg-duels"]) g.drawImage(IMG["svg-duels"], ax + 20, 800, aw - 40, (aw - 40) * 675 / 1200);
+    rrect(ax, 1140, aw, 280, 20); g.fillStyle = "#0b1622"; g.fill();
+    if (IMG["svg-worm"]) g.drawImage(IMG["svg-worm"], ax + 20, 1160, aw - 40, (aw - 40) * 675 / 1200);
+    g.fillStyle = C.steel7; g.fillRect(ax, 1370, aw, 50); text("LIVE  ·  BROADCAST LOWER THIRD", ax + 20, 1404, { font: HEAD, size: 26, color: "#fff", ls: 2 });
+    g.restore();
+    text("Illustrative uses. Not existing customers.", X0, 1490, { font: BODY, size: 24, color: C.ink3, a: seg(t, 5.3, 5.6) });
+  }
+}
+
+// 7. The developer experience (42-50)
+function browser(img, x, y, w, h, sx, sy, sw, sh, a = 1) {
+  if (!img) return;
+  g.save(); g.globalAlpha = a; rrect(x, y, w, h, 20); g.fillStyle = "#0b0e11"; g.fill(); g.strokeStyle = "#2a3540"; g.lineWidth = 3; g.stroke();
+  g.fillStyle = "#1a2129"; rrect(x, y, w, 56, [20, 20, 0, 0]); g.fill();
+  ["#3b4651", "#3b4651", "#3b4651"].forEach((c, i) => { g.fillStyle = c; g.beginPath(); g.arc(x + 30 + i * 26, y + 28, 8, 0, 7); g.fill(); });
+  g.beginPath(); g.rect(x, y + 56, w, h - 56); g.clip(); g.drawImage(img, sx, sy, sw, sh, x, y + 56, w, (h - 56)); g.restore();
+}
+function s7(t, T) {
+  gridBg(T, 0.8);
+  // EXPLORE: the docs (0-2.5)
+  const e1 = seg(t, 0, 0.4), e1o = eio(seg(t, 2.3, 2.6));
+  if (e1o < 1) {
+    headline(["EXPLORE."], X0, 400, 150, seg(t, 0.1, 0.7), { a: 1 - e1o });
+    const pan = eio(seg(t, 0.2, 2.4));
+    // the docs' API intro and rate limits (the example search for a player is kept out of frame)
+    if (IMG.docs) { const k = IMG.docs.width / 1800, sw = 1800 * k, sh = sw * (1040 - 56) / (XW + 40);
+      browser(IMG.docs, X0 - 20, 470, XW + 40, 1040, 0, pan * 700 * k, sw, sh, e1 * (1 - e1o)); }
+    text("cricsynthesis.in/docs/api", X0, 1560, { font: MONO, size: 24, color: C.ink2, a: e1 * (1 - e1o) });
+  }
+  // REQUEST: the Playground, a click on Run, the real response (2.5-5)
+  const e2 = seg(t, 2.5, 2.9), e2o = eio(seg(t, 4.9, 5.2));
+  if (e2 > 0 && e2o < 1) {
+    headline(["REQUEST."], X0, 400, 150, seg(t, 2.5, 3.1), { a: 1 - e2o });
+    const bx = X0 - 20, by = 470, bw = XW + 40, bh = 1040;
+    const SX = 920, SY = 300, SW = 880, k = bw / SW, map = (x, y) => [bx + (x - SX) * k, by + 56 + (y - SY) * k];
+    if (IMG.play) { const kk = IMG.play.width / 1800; browser(IMG.play, bx, by, bw, bh, SX * kk, SY * kk, SW * kk, SW * kk * (bh - 56) / bw, e2 * (1 - e2o)); }
+    // cursor to Run, click, response (Run sits at about 1672,596 in the 1800-wide screenshot)
+    const [rx0, ry0] = map(1672, 596), mv = eio(seg(t, 3.0, 3.7)), cxp = lerp(bx + bw * 0.35, rx0, mv), cyp = lerp(by + 760, ry0, mv);
+    g.save(); g.globalAlpha = 1 - e2o; g.fillStyle = "#fff"; g.beginPath(); g.moveTo(cxp, cyp); g.lineTo(cxp + 30, cyp + 34); g.lineTo(cxp + 12, cyp + 36); g.lineTo(cxp, cyp + 52); g.closePath(); g.fill(); g.restore();
+    const clk = seg(t, 3.7, 4.1);
+    if (clk > 0 && clk < 1) { g.save(); g.globalAlpha = (1 - clk) * (1 - e2o); g.strokeStyle = C.steel; g.lineWidth = 4; g.beginPath(); g.arc(cxp, cyp, 20 + clk * 70, 0, 7); g.stroke(); g.restore(); }
+    const rs = eo(seg(t, 3.9, 4.5));
+    if (rs > 0 && IMG["svg-worm"]) {
+      const rw = bw - 60, rh = rw * 675 / 1200, rx = bx + 30, ry = by + bh - rh - 30;
+      g.save(); g.globalAlpha = rs * (1 - e2o); rrect(rx, ry, rw, rh, 14); g.clip(); g.drawImage(IMG["svg-worm"], rx, ry, rw, rh); g.restore();
+      text("200 OK  ·  image/svg+xml", rx + rw, ry - 16, { font: MONO, size: 22, color: C.steel, align: "right", a: rs * (1 - e2o) });
+    }
+    text("cricsynthesis.in/playground", X0, 1560, { font: MONO, size: 24, color: C.ink2, a: e2 * (1 - e2o) });
+  }
+  // BUILD: formats and MCP (5-8)
+  if (t > 5.0) {
+    headline(["BUILD."], X0, 400, 150, seg(t, 5.0, 5.6));
+    const fm = ["REST API", "JSON", "SVG", "MCP"];
+    fm.forEach((s, i) => {
+      const q = eo(seg(t, 5.3 + i * 0.25, 5.8 + i * 0.25)), x = X0 + i * 236;
+      panel(x, 520, 212, 120, { a: q, fill: i === 3 ? "#14202c" : C.panel, stroke: i === 3 ? "rgba(148,188,227,0.4)" : C.line, r: 18 });
+      text(s, x + 106, 600, { font: HEAD, size: 46, color: i === 3 ? C.steel : C.ink, align: "center", a: q });
+    });
+    const m = seg(t, 6.0, 6.4);
+    if (m > 0) {
+      panel(X0 - 20, 720, XW + 40, 330, { a: m, fill: "#11161b" });
+      kicker("CONNECT AN AI APP  ·  MCP", X0 + 10, 780, m, C.ink3);
+      codeLine(typed("claude mcp add --transport http \\", seg(t, 6.1, 6.7)), X0 + 10, 870, 27, m);
+      codeLine(typed('  cricsynthesis https://mcp.cricsynthesis.in', seg(t, 6.7, 7.2)), X0 + 10, 918, 27, m);
+      text("The same intelligence, as tools an assistant can call.", X0 + 10, 1000, { font: BODY, size: 28, color: C.ink2, a: seg(t, 7.0, 7.3) });
+    }
+    headline(["BUILT FOR", "YOUR STACK."], X0, 1250, 130, seg(t, 6.6, 7.3), { colors: [C.ink, C.steel] });
+  }
+}
+
+// 8. What will you build? (50-55)
+const PRODUCTS = [["ANALYTICS SAAS", "phases"], ["MEDIA DASHBOARD", "scores"], ["AI CRICKET ASSISTANT", null], ["MATCH FORECASTS APP", "win"], ["BROADCAST GRAPHICS", "worm"], ["SCOUTING PLATFORM", "players-pid-profile"]];
+function s8(t, T) {
+  gridBg(T, 0.8);
+  const cx = W / 2, cy = 1060, pull = eio(seg(t, 0, 1.0)), out = eio(seg(t, 4.6, 5.0));
+  PRODUCTS.forEach(([lab, svg], i) => {
+    const ang = -Math.PI / 2 + i * Math.PI / 3, R = lerp(120, 330, pull) * (1 - out), x = cx + Math.cos(ang) * R * 1.05, y = cy + Math.sin(ang) * R * 1.1;
+    const q = eo(seg(t, 0.2 + i * 0.1, 0.8 + i * 0.1)) * (1 - out);
+    g.save(); g.globalAlpha = q * 0.7; g.strokeStyle = C.steel2; g.lineWidth = 2; g.setLineDash([6, 8]); g.lineDashOffset = -T * 40;
+    g.beginPath(); g.moveTo(cx, cy); g.lineTo(x, y); g.stroke(); g.restore();
+    const w = 300, h = 210;
+    g.save(); g.globalAlpha = q; panel(x - w / 2, y - h / 2, w, h, { fill: C.panel, r: 18 });
+    if (svg && IMG["svg-" + svg]) { rrect(x - w / 2 + 14, y - h / 2 + 14, w - 28, (w - 28) * 675 / 1200, 10); g.save(); g.clip(); g.drawImage(IMG["svg-" + svg], x - w / 2 + 14, y - h / 2 + 14, w - 28, (w - 28) * 675 / 1200); g.restore(); }
+    else { text("Who should bowl the 19th?", x - w / 2 + 20, y - 40, { font: BODY, size: 24, color: C.ink2 }); g.fillStyle = C.steel7; rrect(x - w / 2 + 20, y - 18, w - 40, 60, 12); g.fill(); text("S1-8: 1 in 20.8 balls v P4-3", x - w / 2 + 34, y + 20, { font: BODY, size: 22, color: "#fff" }); }
+    text(lab, x, y + h / 2 + 34, { font: HEAD, size: 26, color: C.ink2, align: "center", ls: 2 });
+    g.restore();
+  });
+  // the API at the centre
+  g.save(); g.globalAlpha = 1 - out; rrect(cx - 120, cy - 44, 240, 88, 44); g.fillStyle = C.steel7; g.fill();
+  text("CRICSYNTHESIS API", cx, cy + 12, { font: HEAD, size: 30, color: "#fff", align: "center", ls: 2 }); g.restore();
+  if (t < 3.1) headline(["YOUR PRODUCT.", "YOUR IDEAS.", "OUR CRICKET INTELLIGENCE."], X0, 330, 76, seg(t, 0.5, 1.4), { a: 1 - seg(t, 2.8, 3.1), colors: [C.ink, C.ink, C.steel] });
+  else headline(["WHAT WILL", "YOU BUILD?"], X0, 340, 130, seg(t, 3.1, 3.7), { colors: [C.ink, C.steel], a: 1 - out });
+  text("Examples of what you could build. Not existing products.", W / 2, 1650, { font: BODY, size: 24, color: C.ink3, align: "center", a: seg(t, 1.0, 1.4) * (1 - out) });
+}
+
+// 9. Call to action (55-60)
+function s9(t, T) {
+  g.fillStyle = C.navy; g.globalAlpha = eo(seg(t, 0, 0.4)); g.fillRect(0, 0, W, H); g.globalAlpha = 1;
+  gridBg(T, 0.5 * seg(t, 1.8, 2.4));
+  if (t < 0.3) cursor(W / 2 - 14, 980, T, 56);
+  if (t >= 0.25 && t < 1.25) headline(["THE GAME", "MOVES FAST."], W / 2, 900, 150, seg(t, 0.25, 0.8), { align: "center", a: 1 - seg(t, 1.1, 1.25) });
+  if (t >= 1.25 && t < 2.0) headline(["BUILD AHEAD."], W / 2, 980, 170, seg(t, 1.25, 1.7), { align: "center", color: C.steel, a: 1 - seg(t, 1.8, 2.0) });
+  if (t >= 1.85) {
+    const q = eo(seg(t, 1.85, 2.4)), y = 760;
+    g.save(); g.globalAlpha = q;
+    if (IMG.mark) g.drawImage(IMG.mark, W / 2 - 330, y - 84, 106, 106);
+    text("CRIC", W / 2 - 205, y, { font: HEAD, size: 106, color: C.ink, ls: 2 });
+    text("SYNTHESIS", W / 2 - 205 + measure("CRIC", HEAD, 106, 2), y, { font: HEAD, size: 106, color: C.steel, ls: 2 });
+    g.restore();
+    kicker("CRICSYNTHESIS API", W / 2, y + 80, seg(t, 2.2, 2.6), C.steel, "center");
+    const b = eo(seg(t, 2.5, 3.0));
+    g.save(); g.globalAlpha = b; rrect(W / 2 - 260, 1000, 520, 120, 60); g.fillStyle = "#94bce3"; g.fill();
+    text("START BUILDING", W / 2, 1080, { font: HEAD, size: 58, color: "#0e1114", align: "center", ls: 3 }); g.restore();
+    text("200 FREE API CALLS A DAY", W / 2, 1210, { font: HEAD, size: 46, color: C.ink, align: "center", ls: 3, a: seg(t, 2.8, 3.2) });
+    text("cricsynthesis.in/developers", W / 2, 1300, { font: MONO, size: 38, color: C.steel, align: "center", a: seg(t, 3.0, 3.4) });
+    text("AI-Powered Cricket Intelligence", W / 2, 1400, { font: BODY, size: 30, color: C.ink3, align: "center", a: seg(t, 3.2, 3.6) });
+  }
+}
+
+// ---------- timeline ----------
+const SCENES = [[0, 5, s1], [5, 11, s2], [11, 19, s3], [19, 27, s4], [27, 35, s5], [35, 42, s6], [42, 50, s7], [50, 55, s8], [55, 60, s9]];
+function render(T, img3d) {
+  g.setTransform(S, 0, 0, S, 0, 0);
+  g.fillStyle = C.bg; g.fillRect(0, 0, W, H);
+  const [a, b, fn] = SCENES.find(([a, b]) => T >= a && T < b) || SCENES[SCENES.length - 1];
+  fn(T - a, T, img3d);
+  // scene-edge wipe: a thin steel line sweeps across each cut
+  const k = SCENES.findIndex(([a2]) => a2 === a);
+  if (k > 0 && T - a < 0.18) { g.fillStyle = C.steel; g.globalAlpha = 1 - (T - a) / 0.18; g.fillRect(0, H * 0.5 - 1.5, W * (T - a) / 0.18, 3); g.globalAlpha = 1; }
+}
+window.seek = async (T) => {
+  await ready;
+  const img = T >= 27 && T < 35 ? await get3d(Math.min(239, Math.round((T - 27) * FPS))) : null;
+  render(T, img);
+};
+window.FILM = { duration: DUR, fps: FPS };
+if (!navigator.webdriver) {                           // opened by hand: play in real time (not when rendering)
+  const t0 = performance.now(); (async function loop() { await window.seek(((performance.now() - t0) / 1000) % DUR); requestAnimationFrame(loop); })();
+}
+</script>
+</body>
+</html>

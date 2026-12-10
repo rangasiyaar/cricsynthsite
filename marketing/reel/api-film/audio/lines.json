@@ -1,0 +1,16 @@
+{
+  "note": "Voice-over: each line, when it starts and the latest it may end (seconds), matched to film.html's scenes. 'say' is what the voice model reads (CricSynthesis spelled the way it's spoken).",
+  "lines": [
+    {"id": "l01", "start": 0.25, "end": 4.6, "text": "Data tells you what happened. What if your product knew what's next?"},
+    {"id": "l02", "start": 7.7, "end": 10.9, "text": "Meet CricSynthesis API. Cricket intelligence, built for developers."},
+    {"id": "l03", "start": 11.4, "end": 18.7, "text": "Analytics, predictive modelling and cricket graphics, in one developer platform."},
+    {"id": "l04", "start": 19.4, "end": 26.8, "text": "Understand players, match-ups, venues and match context, beyond the scorecard."},
+    {"id": "l05", "start": 27.8, "end": 34.8, "text": "Go beyond what happened. Explore probable outcomes and projected scores."},
+    {"id": "l06", "start": 35.4, "end": 41.8, "text": "Turn that intelligence into ready-made cricket graphics for your own products."},
+    {"id": "l07", "start": 42.4, "end": 49.8, "text": "Explore the docs, test requests in the Playground, and connect it to your apps and AI tools."},
+    {"id": "l08", "start": 50.4, "end": 54.8, "text": "Build smarter apps, and entirely new cricket products."},
+    {"id": "l09", "start": 55.25, "end": 56.2, "text": "The game moves fast."},
+    {"id": "l10", "start": 56.3, "end": 57.0, "text": "Build ahead."},
+    {"id": "l11", "start": 57.25, "end": 59.6, "text": "Start building with CricSynthesis API."}
+  ]
+}
