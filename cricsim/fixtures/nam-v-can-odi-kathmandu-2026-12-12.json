@@ -1,0 +1,112 @@
+{
+  "id": "nam-v-can-odi-kathmandu-2026-12-12",
+  "title": "Namibia v Canada",
+  "date": "2026-12-12",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 14th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Namibia",
+      "short": "NAM",
+      "players": [
+        "Zane Green",
+        "Malan Kruger",
+        "Louren Steenkamp",
+        "Gerhard Erasmus",
+        "Jan Frylinck",
+        "Michael van Lingen",
+        "Jonathan Smit",
+        "Jan Balt",
+        "Bernard Scholtz",
+        "Jack Brassell",
+        "Max Heingo"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Gerhard Erasmus",
+      "squad": [
+        "Zane Green",
+        "Malan Kruger",
+        "Louren Steenkamp",
+        "Gerhard Erasmus",
+        "Jan Frylinck",
+        "Michael van Lingen",
+        "Jonathan Smit",
+        "Jan Balt",
+        "Bernard Scholtz",
+        "Jack Brassell",
+        "Max Heingo"
+      ]
+    },
+    {
+      "name": "Canada",
+      "short": "CAN",
+      "players": [
+        "Hamza Tariq",
+        "Toby Albert",
+        "Ali Nadeem Abbasi",
+        "Aaditya  Varadharajan",
+        "Yuvraj Samra",
+        "Harsh Thaker",
+        "Nicholas Kirton",
+        "Sukhjinder Singh",
+        "Kaleem Sana",
+        "Zahid Shirzad",
+        "Sheel Patel"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Hamza Tariq",
+      "squad": [
+        "Hamza Tariq",
+        "Toby Albert",
+        "Ali Nadeem Abbasi",
+        "Aaditya  Varadharajan",
+        "Yuvraj Samra",
+        "Harsh Thaker",
+        "Nicholas Kirton",
+        "Sukhjinder Singh",
+        "Kaleem Sana",
+        "Zahid Shirzad",
+        "Sheel Patel"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42049,
+    "url": "https://khelnow.com/live-cricket-score/namibia-vs-canada-icc-cricket-world-cup-qualifier-play-off-12th-december-2026-42049",
+    "auto": true,
+    "xis": false
+  }
+}

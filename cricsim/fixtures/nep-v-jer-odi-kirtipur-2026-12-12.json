@@ -1,0 +1,112 @@
+{
+  "id": "nep-v-jer-odi-kirtipur-2026-12-12",
+  "title": "Nepal v Jersey",
+  "date": "2026-12-12",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 13th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+  "venue_search": "tribhuvan university international cricket ground",
+  "city": "Kirtipur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nepal",
+      "short": "NEP",
+      "players": [
+        "Aasif Sheikh",
+        "Kushal Bhurtel",
+        "Dev Khanal",
+        "Abhishek Gautam",
+        "Ishan Pandey",
+        "KC Karan",
+        "Gulshan Jha",
+        "Rohit Paudel",
+        "Sandeep Lamichhane",
+        "Lalit Rajbanshi",
+        "Basir Ahamad"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sandeep Lamichhane",
+      "squad": [
+        "Aasif Sheikh",
+        "Kushal Bhurtel",
+        "Dev Khanal",
+        "Abhishek Gautam",
+        "Ishan Pandey",
+        "KC Karan",
+        "Gulshan Jha",
+        "Rohit Paudel",
+        "Sandeep Lamichhane",
+        "Lalit Rajbanshi",
+        "Basir Ahamad"
+      ]
+    },
+    {
+      "name": "Jersey",
+      "short": "JER",
+      "players": [
+        "Julius Sumerauer",
+        "Patrick Gouge",
+        "Josh Lawrenson",
+        "Zak Tribe",
+        "Harrison Carlyon",
+        "Jonty Jenner",
+        "Charlie Brennan",
+        "Benjamin Ward",
+        "Jake Dunford",
+        "Charles Perchard",
+        "George Richardson"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Charles Perchard",
+      "squad": [
+        "Julius Sumerauer",
+        "Patrick Gouge",
+        "Josh Lawrenson",
+        "Zak Tribe",
+        "Harrison Carlyon",
+        "Jonty Jenner",
+        "Charlie Brennan",
+        "Benjamin Ward",
+        "Jake Dunford",
+        "Charles Perchard",
+        "George Richardson"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42048,
+    "url": "https://khelnow.com/live-cricket-score/nepal-vs-jersey-icc-cricket-world-cup-qualifier-play-off-12th-december-2026-42048",
+    "auto": true,
+    "xis": false
+  }
+}
