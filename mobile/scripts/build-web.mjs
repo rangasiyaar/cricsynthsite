@@ -16,7 +16,7 @@ const here = dirname(fileURLToPath(import.meta.url));
 const app = join(here, "..", "..", "app");
 const out = join(app, "out");
 const www = join(here, "..", "www");
-const DATA = process.env.CS_DATA_URL || "https://cricsynthesis-site.pages.dev/data";   // same files; served nearer in India
+const DATA = process.env.CS_DATA_URL || "https://cricsynthesis.in/data";
 
 if (!process.argv.includes("--no-build")) {
   execSync("npm run build", { cwd: app, stdio: "inherit", env: { ...process.env, NEXT_PUBLIC_DATA_URL: DATA } });
