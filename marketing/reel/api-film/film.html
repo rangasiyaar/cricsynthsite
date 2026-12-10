@@ -634,15 +634,15 @@ function lockupDrawn(k, cy) {                          // k: seconds since the l
   g.restore();
 }
 function s9(t, T) {
-  // 55.0-57.3: the line, on the dark frame with the soft glow
-  // 57.3-58.65: the call to action (no logo), terms at the bottom
-  // 58.65-60.0: the outro on black, the mark drawn on, the wordmark wiped in, the brand line
-  if (t < 3.65) outroFrame();
+  // 55.0-57.0: the line, on the dark frame with the soft glow (voice: 55.05-56.25, 56.3-57.0)
+  // 57.0-58.9: the call to action (no logo), terms at the bottom; the voice ends here
+  // 58.9-60.0: the outro on black, no voice or music, one chime: the mark drawn on, the wordmark wiped in, the brand line
+  if (t < 3.9) outroFrame();
   if (t < 0.12) cursor(W / 2 - 14, 980, T, 56, 1 - t / 0.12);
-  if (t >= 0.05 && t < 1.5) headline(["THE GAME", "MOVES FAST."], W / 2, 900, 150, seg(t, 0.05, 0.6), { align: "center", a: 1 - seg(t, 1.3, 1.5) });
-  if (t >= 1.5 && t < 2.4) headline(["BUILD AHEAD."], W / 2, 980, 170, seg(t, 1.5, 1.9), { align: "center", color: C.steel, a: 1 - seg(t, 2.15, 2.35) });
-  if (t >= 2.3 && t < 3.65) {
-    const k = t - 2.3, out = 1 - eio(seg(t, 3.45, 3.65));
+  if (t >= 0.05 && t < 1.3) headline(["THE GAME", "MOVES FAST."], W / 2, 900, 150, seg(t, 0.05, 0.55), { align: "center", a: 1 - seg(t, 1.1, 1.28) });
+  if (t >= 1.3 && t < 2.05) headline(["BUILD AHEAD."], W / 2, 980, 170, seg(t, 1.3, 1.65), { align: "center", color: C.steel, a: 1 - seg(t, 1.85, 2.02) });
+  if (t >= 2.0 && t < 3.9) {
+    const k = t - 2.0, out = 1 - eio(seg(t, 3.7, 3.9));
     const line = (at) => eio(clamp((k - at) / 0.3)) * out;
     kicker("CRICSYNTHESIS API", W / 2, 820, line(0.05), C.steel, "center");
     text("START BUILDING", W / 2, 960, { font: HEAD, size: 120, color: "#f2f2f3", align: "center", ls: 3, a: line(0.12) });
@@ -650,11 +650,11 @@ function s9(t, T) {
     text("cricsynthesis.in/developers", W / 2, 1140, { font: MONO, size: 38, color: C.steel, align: "center", a: line(0.3) });
     text("Terms and conditions apply.", W / 2, 1500, { font: BODY, size: 22, color: "#8c9baa", align: "center", a: line(0.38) });
   }
-  if (t >= 3.65) {
-    const k = t - 3.65;
+  if (t >= 3.9) {
+    const k = t - 3.9;
     g.fillStyle = "#000"; g.fillRect(0, 0, W, H);
-    lockupDrawn(k * 1.25, 900);                       // a touch quicker: complete by about 59.5
-    text("AI-Powered Cricket Intelligence", W / 2, 990, { font: BODYM, size: 32, color: "#8c9baa", align: "center", ls: 2, a: eio(clamp((k - 0.75) / 0.35)) });
+    lockupDrawn(k * 1.4, 900);                        // complete by about 59.7
+    text("AI-Powered Cricket Intelligence", W / 2, 990, { font: BODYM, size: 32, color: "#8c9baa", align: "center", ls: 2, a: eio(clamp((k - 0.6) / 0.3)) });
   }
 }
 

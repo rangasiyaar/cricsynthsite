@@ -210,15 +210,13 @@ for bar in (25, 26):
     bar_in(bar, "kick", "hat", "hat16", "clap", "sub", "pluck", "pad")
 put(mus, impact(0.9), 50.0, 0.8)
 put(mus, riser(1.4), 53.6, 1.0)
-# 55-60: resolve. A three-note signature, then a warm A major chord that rings out
+# 55-58.9: resolve under the line and the call to action, then silence for the logo
 put(mus, impact(1.0), 55.0, 0.9)
-for k, m in enumerate((69, 76, 81)):                                 # A, E, A: the sonic signature
-    put(mus, pluck(m, 1.6, 5000), 57.0 + k * 0.25, 1.6)
-put(mus, pad((A, A + 4, E + 12, A + 12, A + 16), 4.6, 2600), 55.4, 2.2)
-put(mus, sub(A - 12, 3.0), 57.0, 0.5)
+put(mus, pad((A, A + 4, E + 12, A + 12, A + 16), 3.6, 2600), 55.3, 2.2)     # warm A major
+put(mus, sub(A - 12, 2.2), 56.3, 0.5)
 
-# fade the final bar naturally, never a hard stop
-mus *= np.clip((DUR - t_all) / 1.2, 0, 1)[:, None]
+# fade out naturally under the call to action, never a hard stop
+mus *= np.clip((58.9 - t_all) / 0.9, 0, 1)[:, None]   # gone by 58.9 s: the logo outro has only the chime
 
 # ---------- sound design (synced to the picture) ----------
 keys_burst(0.0, 0.72, rate=22)                                       # the feed filling the terminal
@@ -247,6 +245,16 @@ ping(1760, 0.2, at=45.95)
 keys_burst(48.1, 49.2, rate=16)                                      # claude mcp add ...
 whoosh(50.0, 0.8, 0.3)
 whoosh(54.6, 0.5, 0.3)
+
+
+def chime(f0=1568.0):                          # the logo's ting: a bell, struck once, left to ring out
+    n = int(1.6 * SR); t = np.arange(n) / SR
+    parts = ((1.0, 1.0, 2.2), (2.76, 0.45, 3.5), (5.40, 0.22, 5.5), (8.93, 0.10, 8.0))
+    s = sum(a * np.sin(2 * np.pi * f0 * r * t) * np.exp(-t * d) for r, a, d in parts)
+    return s * np.clip(t / 0.002, 0, 1) * 0.55
+
+
+put(sfx, chime(), 58.95, 1.0)                  # as the mark starts drawing on black
 
 def stereo_out(path, x):
     peak = np.max(np.abs(x)) or 1.0

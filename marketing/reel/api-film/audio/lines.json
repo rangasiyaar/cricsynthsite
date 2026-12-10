@@ -76,7 +76,7 @@
     {
       "id": "l09",
       "start": 55.05,
-      "end": 56.45,
+      "end": 56.25,
       "text": "The game moves fast.",
       "delivery": "calm, memorable",
       "exaggeration": 0.45,
@@ -84,8 +84,8 @@
     },
     {
       "id": "l10",
-      "start": 56.5,
-      "end": 57.3,
+      "start": 56.3,
+      "end": 57.0,
       "text": "Build ahead.",
       "delivery": "calm, definitive",
       "exaggeration": 0.5,
@@ -93,9 +93,9 @@
     },
     {
       "id": "l11",
-      "start": 57.35,
-      "end": 59.9,
-      "text": "Start building with CricSynthesis API.",
+      "start": 57.05,
+      "end": 58.85,
+      "text": "Start building with CricSynthesis.",
       "delivery": "calm, definitive",
       "exaggeration": 0.45,
       "cfg": 0.42
