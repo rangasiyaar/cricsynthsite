@@ -12,8 +12,8 @@
     },
     {
       "id": "l02",
-      "start": 7.7,
-      "end": 10.9,
+      "start": 6.0,
+      "end": 11.0,
       "text": "Meet CricSynthesis API. Cricket intelligence, built for developers.",
       "delivery": "confident introduction",
       "exaggeration": 0.5,
@@ -75,30 +75,30 @@
     },
     {
       "id": "l09",
-      "start": 55.25,
-      "end": 56.2,
+      "start": 55.05,
+      "end": 56.45,
       "text": "The game moves fast.",
       "delivery": "calm, memorable",
       "exaggeration": 0.45,
-      "cfg": 0.55
+      "cfg": 0.42
     },
     {
       "id": "l10",
-      "start": 56.3,
-      "end": 57.0,
+      "start": 56.5,
+      "end": 57.3,
       "text": "Build ahead.",
       "delivery": "calm, definitive",
       "exaggeration": 0.5,
-      "cfg": 0.55
+      "cfg": 0.42
     },
     {
       "id": "l11",
-      "start": 57.25,
-      "end": 59.6,
+      "start": 57.35,
+      "end": 59.9,
       "text": "Start building with CricSynthesis API.",
       "delivery": "calm, definitive",
       "exaggeration": 0.45,
-      "cfg": 0.55
+      "cfg": 0.42
     }
   ]
 }
