@@ -1,0 +1,360 @@
+{
+ "id": "ros-v-mt-t20-al-amarat-2026-12-10",
+ "innings": [
+  {
+   "team": "Muscat Thunders",
+   "runs": 174,
+   "wickets": 3,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Jatinder Singh",
+     "dismissal": "lbw b M Nagulluri",
+     "runs": 56,
+     "balls": 40,
+     "fours": 9,
+     "sixes": 1
+    },
+    {
+     "name": "Aryadevsinh Vaghela",
+     "dismissal": "lbw b M Nadeem",
+     "runs": 9,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Jeet Vrajesh Shah",
+     "dismissal": "not out",
+     "runs": 55,
+     "balls": 44,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Usama Aqeel Ahmad",
+     "dismissal": "b HA Shah",
+     "runs": 30,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Sandeep Goud",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohammed Nadeem",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Hassnain Ali Shah",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Sagar Parmar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Junaid Ahmad",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Madhav Nagulluri",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sabin Raj",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Karan Sonavale",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aryadevsinh Vaghela",
+     "score": 25,
+     "over": "3.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Jatinder Singh",
+     "score": 110,
+     "over": "13.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Usama Aqeel Ahmad",
+     "score": 158,
+     "over": "18.3"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 4,
+    "w": 10,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 38
+  },
+  {
+   "team": "Royal Oman Stallions",
+   "runs": 139,
+   "wickets": 10,
+   "overs": "17.1",
+   "batting": [
+    {
+     "name": "Usman Shah",
+     "dismissal": "c Afriedh KT b JV Shah",
+     "runs": 29,
+     "balls": 25,
+     "fours": 0,
+     "sixes": 3
+    },
+    {
+     "name": "Hasnain Ul Wahab",
+     "dismissal": "c S Bukkapatnam b Afriedh KT",
+     "runs": 10,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Sabin Raj",
+     "dismissal": "b S Bukkapatnam",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Karan Sonavale",
+     "dismissal": "c JV Shah b S Bukkapatnam",
+     "runs": 13,
+     "balls": 7,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Junaid Ahmad",
+     "dismissal": "c G Chandrashekhar b S Shrivastava",
+     "runs": 6,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Madhav Nagulluri",
+     "dismissal": "c HA Dafedar b JV Shah",
+     "runs": 8,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sami Khan",
+     "dismissal": "c U A Ahmad b G Chandrashekhar",
+     "runs": 48,
+     "balls": 25,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Mohammed Nadeem",
+     "dismissal": "c S Shrivastava b JV Shah",
+     "runs": 11,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Adarsh Ramesh Manure",
+     "dismissal": "st A Vaghela b S Shrivastava",
+     "runs": 4,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hassnain Ali Shah",
+     "dismissal": "c A Vaghela b S Shrivastava",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sagar Parmar",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Afriedh KT",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ganesh Chandrashekhar",
+     "overs": "3.1",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Siddharth Bukkapatnam",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jeet Vrajesh Shah",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Samay Shrivastava",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 4
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Hasnain Ul Wahab",
+     "score": 19,
+     "over": "2.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sabin Raj",
+     "score": 24,
+     "over": "3.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Karan Sonavale",
+     "score": 44,
+     "over": "5.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Usman Shah",
+     "score": 58,
+     "over": "8.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Junaid Ahmad",
+     "score": 63,
+     "over": "9.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Madhav Nagulluri",
+     "score": 77,
+     "over": "10.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Mohammed Nadeem",
+     "score": 90,
+     "over": "12.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Adarsh Ramesh Manure",
+     "score": 124,
+     "over": "15.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Hassnain Ali Shah",
+     "score": 130,
+     "over": "15.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Sami Khan",
+     "score": 139,
+     "over": "17.1"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Muscat Thunders won",
+ "winner": "Muscat Thunders"
+}
