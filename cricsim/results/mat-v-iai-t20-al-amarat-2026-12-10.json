@@ -1,0 +1,444 @@
+{
+ "id": "mat-v-iai-t20-al-amarat-2026-12-10",
+ "innings": [
+  {
+   "team": "Majees Titans",
+   "runs": 157,
+   "wickets": 10,
+   "overs": "19.5",
+   "batting": [
+    {
+     "name": "Abhinav Sharma",
+     "dismissal": "c S Mehmood b N Khan",
+     "runs": 5,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Pruthvikumar Macchi",
+     "dismissal": "c S Kavishka Fernando b S Rahim",
+     "runs": 6,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Hammad Mirza",
+     "dismissal": "c & b N Khan",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vinayak Shukla",
+     "dismissal": "b S Rahim",
+     "runs": 12,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Wasim Ali",
+     "dismissal": "c M Imran b M Khan",
+     "runs": 24,
+     "balls": 27,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Adnan Khan",
+     "dismissal": "runout (Abdul Rauf / S Kavishka Fernando)",
+     "runs": 4,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aryan Bisht",
+     "dismissal": "c & b M Imran",
+     "runs": 39,
+     "balls": 30,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Syed Amir Shah",
+     "dismissal": "c S Rahim b M Khan",
+     "runs": 20,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Jan Shafiq",
+     "dismissal": "runout (M Imran / S Mehmood)",
+     "runs": 37,
+     "balls": 16,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Abid Ullah",
+     "dismissal": "runout (Abdul Rauf)",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hemal Tandel",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Shehzad Rahim",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nadeem Khan",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Muhammad Imran",
+     "overs": "3.5",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Sufyan Mehmood",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Mehran Khan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Pasindu Ushettige",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhinav Sharma",
+     "score": 11,
+     "over": "1.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Pruthvikumar Macchi",
+     "score": 11,
+     "over": "2.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Hammad Mirza",
+     "score": 13,
+     "over": "3.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vinayak Shukla",
+     "score": 27,
+     "over": "4.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Adnan Khan",
+     "score": 40,
+     "over": "8.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Wasim Ali",
+     "score": 71,
+     "over": "13.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Syed Amir Shah",
+     "score": 95,
+     "over": "15.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Aryan Bisht",
+     "score": 154,
+     "over": "19.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Jan Shafiq",
+     "score": 157,
+     "over": "19.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Abid Ullah",
+     "score": 157,
+     "over": "19.5"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 1,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 30
+  },
+  {
+   "team": "IAS Invincibles",
+   "runs": 158,
+   "wickets": 9,
+   "overs": "19.3",
+   "batting": [
+    {
+     "name": "Mehran Khan",
+     "dismissal": "c W Ali b A Ullah",
+     "runs": 10,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Sadeep Kavishka Fernando",
+     "dismissal": "runout (W Ali / H Mirza)",
+     "runs": 60,
+     "balls": 39,
+     "fours": 8,
+     "sixes": 1
+    },
+    {
+     "name": "Savindu Parera",
+     "dismissal": "c H Mirza b AR Bisht",
+     "runs": 18,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Shivansh Kapoor",
+     "dismissal": "c A Sharma b AR Bisht",
+     "runs": 12,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Abdul Rauf",
+     "dismissal": "c Pruthvikumar Macchi b J Shafiq",
+     "runs": 21,
+     "balls": 13,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Amanullah Rafiqi",
+     "dismissal": "runout (J Shafiq)",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nadeem Khan",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Pasindu Ushettige",
+     "dismissal": "c V Shukla b AR Bisht",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sufyan Mehmood",
+     "dismissal": "c V Shukla b H Tandel",
+     "runs": 8,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Shehzad Rahim",
+     "dismissal": "runout (W Ali)",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Muhammad Imran",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Abid Ullah",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Hemal Tandel",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Syed Amir Shah",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Wasim Ali",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jan Shafiq",
+     "overs": "3.3",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aryan Bisht",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Mehran Khan",
+     "score": 11,
+     "over": "0.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sadeep Kavishka Fernando",
+     "score": 92,
+     "over": "10.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Savindu Parera",
+     "score": 93,
+     "over": "11.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Abdul Rauf",
+     "score": 128,
+     "over": "15.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Amanullah Rafiqi",
+     "score": 129,
+     "over": "15.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shivansh Kapoor",
+     "score": 130,
+     "over": "16.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Pasindu Ushettige",
+     "score": 130,
+     "over": "16.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sufyan Mehmood",
+     "score": 156,
+     "over": "18.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Shehzad Rahim",
+     "score": 157,
+     "over": "19.2"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "IAS Invincibles won",
+ "winner": "IAS Invincibles"
+}
