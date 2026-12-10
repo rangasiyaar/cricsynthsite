@@ -47,6 +47,29 @@ jobs:
     timeout-minutes: 350
     steps:
       - uses: actions/checkout@v4
+      # Today's match data: if the nightly refresh hasn't saved it yet (GitHub delays or drops schedules),
+      # start it in the background. It never holds up XIs: publishes keep using the last saved data until then.
+      - id: day
+        if: ${{ !inputs.dry_run && !inputs.list && !inputs.squads }}
+        uses: ./.github/actions/engine-key
+      - id: today
+        if: ${{ !inputs.dry_run && !inputs.list && !inputs.squads }}
+        uses: actions/cache/restore@v4
+        with:
+          path: |
+            data/parquet
+            data/models/latest
+          key: ${{ steps.day.outputs.key }}
+          lookup-only: true
+      - name: Start today's data refresh
+        if: ${{ !inputs.dry_run && !inputs.list && !inputs.squads && steps.today.outputs.cache-hit != 'true' }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          if gh run list -R "$GITHUB_REPOSITORY" --workflow data-refresh.yml --json status -q '.[] | select(.status != "completed")' | grep -q .; then
+            echo "A data refresh is already running"
+          else
+            gh workflow run data-refresh.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" || echo "::warning::Couldn't start the data refresh"
+          fi
       - uses: astral-sh/setup-uv@v5
       - run: uv sync --all-extras
       - name: Dry run

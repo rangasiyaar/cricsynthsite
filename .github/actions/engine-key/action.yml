@@ -1,0 +1,19 @@
+name: Engine cache key
+description: >
+  The cache key for a day's match data and fitted model. Shared by publish-site.yml, data-refresh.yml
+  and auto.yml so all three agree on what "today's data" is.
+outputs:
+  key: { description: "Today's key (UTC date + hash of the code that shapes the data and model)", value: "${{ steps.k.outputs.key }}" }
+  prev: { description: "Yesterday's key", value: "${{ steps.k.outputs.prev }}" }
+  prev2: { description: "The day before yesterday's key", value: "${{ steps.k.outputs.prev2 }}" }
+runs:
+  using: composite
+  steps:
+    - id: k
+      shell: bash
+      run: |
+        # the code that shapes the data and the fitted model (not the backtest and lab tools beside it)
+        h="${{ hashFiles('cricsim/src/cricsim/engine/**', '!cricsim/src/cricsim/engine/backtest.py', '!cricsim/src/cricsim/engine/mvp_backtest.py', '!cricsim/src/cricsim/engine/__main__.py', 'cricdata/src/**', 'cricsim/src/cricsim/khelnow.py') }}"
+        echo "key=engine-$(date -u +%Y-%m-%d)-$h" >> "$GITHUB_OUTPUT"
+        echo "prev=engine-$(date -u -d yesterday +%Y-%m-%d)-$h" >> "$GITHUB_OUTPUT"
+        echo "prev2=engine-$(date -u -d '2 days ago' +%Y-%m-%d)-$h" >> "$GITHUB_OUTPUT"

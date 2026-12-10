@@ -1,14 +1,14 @@
 name: Publish site
 
-# Nightly: rebuild the data, refit the model, simulate the upcoming fixtures in cricsim/fixtures/,
+# Rebuild the data, refit the model, simulate the upcoming fixtures in cricsim/fixtures/,
 # build the website/app with those forecasts and deploy it to Firebase Hosting. The heavy work runs
 # here on GitHub's runners, so Google only serves static files (Hosting free tier).
 # Without Google set up (repo variable GCP_ENABLED != true) the built site is kept as an artifact.
 # GCP_BILLING=true (after infra/bootstrap.sh) also syncs the model and forecasts to Cloud Storage
 # for the API; the website itself needs no billing (Firebase Spark plan).
+# The daily data download and refit now happen in data-refresh.yml, which starts a quick publish when
+# it's done; a full (non-quick) run still downloads and refits itself.
 on:
-  schedule:
-    - cron: "30 21 * * *"          # 03:00 IST
   workflow_dispatch:
     inputs:
       resimulate:
@@ -49,13 +49,7 @@ jobs:
       # same daily cache as the Simulate fixture workflow: data + model are built once a day
       - name: Day key
         id: day
-        run: |
-          # the code that shapes the data and the fitted model (not the backtest and lab tools beside it)
-          h="${{ hashFiles('cricsim/src/cricsim/engine/**', '!cricsim/src/cricsim/engine/backtest.py', '!cricsim/src/cricsim/engine/mvp_backtest.py', '!cricsim/src/cricsim/engine/__main__.py', 'cricdata/src/**', 'cricsim/src/cricsim/khelnow.py') }}"
-          echo "key=engine-$(date -u +%Y-%m-%d)-$h" >> "$GITHUB_OUTPUT"
-          # the last two days' data and model, used when today's download fails
-          echo "prev=engine-$(date -u -d yesterday +%Y-%m-%d)-$h" >> "$GITHUB_OUTPUT"
-          echo "prev2=engine-$(date -u -d '2 days ago' +%Y-%m-%d)-$h" >> "$GITHUB_OUTPUT"
+        uses: ./.github/actions/engine-key          # shared with data-refresh.yml and auto.yml
       - uses: actions/cache/restore@v4
         id: cache
         with:
