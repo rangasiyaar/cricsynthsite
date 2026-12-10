@@ -606,6 +606,12 @@
             "notifyUsage": false
           }
         }
+      },
+      "resource": {
+        "data": {
+          "company": "Old Co",
+          "notifyProduct": false
+        }
       }
     },
     {
@@ -621,6 +627,12 @@
           "data": {
             "plan": "pro"
           }
+        }
+      },
+      "resource": {
+        "data": {
+          "company": "Old Co",
+          "notifyProduct": false
         }
       }
     },
@@ -1165,6 +1177,161 @@
           "data": {
             "company": "Acme",
             "signupSource": "app"
+          }
+        }
+      }
+    },
+    {
+      "expectation": "ALLOW",
+      "request": {
+        "auth": {
+          "uid": "u1"
+        },
+        "path": "/databases/(default)/documents/users/u1",
+        "method": "update",
+        "time": "2026-10-11T12:00:00Z",
+        "resource": {
+          "data": {
+            "company": "Acme",
+            "adult": true,
+            "ageConfirmed": "2026-10-01T12:00:00Z",
+            "welcomedAt": "2026-10-01T12:05:00Z",
+            "signupSource": "web",
+            "notifyUsage": true
+          }
+        }
+      },
+      "resource": {
+        "data": {
+          "company": "Old Co",
+          "adult": true,
+          "ageConfirmed": "2026-10-01T12:00:00Z",
+          "welcomedAt": "2026-10-01T12:05:00Z",
+          "signupSource": "web"
+        }
+      }
+    },
+    {
+      "expectation": "DENY",
+      "request": {
+        "auth": {
+          "uid": "u1"
+        },
+        "path": "/databases/(default)/documents/users/u1",
+        "method": "update",
+        "time": "2026-10-11T12:00:00Z",
+        "resource": {
+          "data": {
+            "company": "Old Co",
+            "adult": true,
+            "ageConfirmed": "2026-10-01T12:00:00Z",
+            "welcomedAt": "2026-10-11T12:00:00Z",
+            "signupSource": "web"
+          }
+        }
+      },
+      "resource": {
+        "data": {
+          "company": "Old Co",
+          "adult": true,
+          "ageConfirmed": "2026-10-01T12:00:00Z",
+          "welcomedAt": "2026-10-01T12:05:00Z",
+          "signupSource": "web"
+        }
+      }
+    },
+    {
+      "expectation": "DENY",
+      "request": {
+        "auth": {
+          "uid": "u1"
+        },
+        "path": "/databases/(default)/documents/users/u1",
+        "method": "update",
+        "time": "2026-10-11T12:00:00Z",
+        "resource": {
+          "data": {
+            "company": "Old Co",
+            "adult": true,
+            "ageConfirmed": "2026-10-01T12:00:00Z",
+            "welcomedAt": "2026-10-01T12:05:00Z",
+            "signupSource": "app"
+          }
+        }
+      },
+      "resource": {
+        "data": {
+          "company": "Old Co",
+          "adult": true,
+          "ageConfirmed": "2026-10-01T12:00:00Z",
+          "welcomedAt": "2026-10-01T12:05:00Z",
+          "signupSource": "web"
+        }
+      }
+    },
+    {
+      "expectation": "DENY",
+      "request": {
+        "auth": {
+          "uid": "u1"
+        },
+        "path": "/databases/(default)/documents/users/u1",
+        "method": "update",
+        "time": "2026-10-11T12:00:00Z",
+        "resource": {
+          "data": {
+            "company": "Old Co",
+            "adult": true,
+            "ageConfirmed": "2026-10-01T12:00:00Z",
+            "signupSource": "web"
+          }
+        }
+      },
+      "resource": {
+        "data": {
+          "company": "Old Co",
+          "adult": true,
+          "ageConfirmed": "2026-10-01T12:00:00Z",
+          "welcomedAt": "2026-10-01T12:05:00Z",
+          "signupSource": "web"
+        }
+      }
+    },
+    {
+      "expectation": "DENY",
+      "request": {
+        "auth": {
+          "uid": "u1"
+        },
+        "path": "/databases/(default)/documents/users/u1",
+        "method": "update",
+        "time": "2026-10-11T12:00:00Z",
+        "resource": {
+          "data": {
+            "company": "Old Co",
+            "welcomedAt": "2026-10-11T12:00:00Z"
+          }
+        }
+      },
+      "resource": {
+        "data": {
+          "company": "Old Co"
+        }
+      }
+    },
+    {
+      "expectation": "DENY",
+      "request": {
+        "auth": {
+          "uid": "u1"
+        },
+        "path": "/databases/(default)/documents/users/u1",
+        "method": "create",
+        "time": "2026-10-11T12:00:00Z",
+        "resource": {
+          "data": {
+            "company": "Acme",
+            "welcomedAt": "2026-10-11T12:00:00Z"
           }
         }
       }

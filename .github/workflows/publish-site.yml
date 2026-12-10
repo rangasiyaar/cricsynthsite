@@ -241,7 +241,12 @@ jobs:
         if: env.GCP == 'true'
         continue-on-error: true          # a rules problem must not hold back the site deploy; it shows as a warning
         run: |
-          python3 infra/rules-tests/run.py --project "$PROJECT"
+          if ! python3 infra/rules-tests/run.py --project "$PROJECT"; then
+            # continue-on-error hides the failure from the run's status, so say it where people look
+            echo "::warning::Firestore rules NOT released: a rules test failed (see this step's log)"
+            echo "### ⚠️ Firestore rules not released: a rules test failed" >> "$GITHUB_STEP_SUMMARY"
+            exit 1
+          fi
           echo '{"projects": {"default": "'"$PROJECT"'"}}' > .firebaserc
           npx --yes firebase-tools@13.29.1 deploy --only firestore:rules --project "$PROJECT" --non-interactive
       - name: Plan match alerts (compare with the live site before it changes)
