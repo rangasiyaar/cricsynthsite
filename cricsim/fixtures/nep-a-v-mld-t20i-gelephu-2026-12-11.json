@@ -1,0 +1,112 @@
+{
+  "id": "nep-a-v-mld-t20i-gelephu-2026-12-11",
+  "title": "Nepal A v Maldives",
+  "date": "2026-12-11",
+  "start_time": "09:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Gelephu Men's T20I Series · Eliminator 1",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nepal A",
+      "short": "NEP-A",
+      "players": [
+        "Abhisekh Tiwari",
+        "Arjun Gharti",
+        "Ashok Dhami",
+        "Bibek Kumar Yadav",
+        "Deepak Bohara",
+        "Deepak Dumre",
+        "Dipesh Kandel",
+        "Pratis GC",
+        "Rupesh Singh",
+        "Santosh Yadav",
+        "Yuvraj Khatri"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Santosh Yadav",
+      "squad": [
+        "Abhisekh Tiwari",
+        "Arjun Gharti",
+        "Ashok Dhami",
+        "Bibek Kumar Yadav",
+        "Deepak Bohara",
+        "Deepak Dumre",
+        "Dipesh Kandel",
+        "Pratis GC",
+        "Rupesh Singh",
+        "Santosh Yadav",
+        "Yuvraj Khatri"
+      ]
+    },
+    {
+      "name": "Maldives",
+      "short": "MLD",
+      "players": [
+        "Adam Nasif Umar",
+        "Ibrahim Rizan",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Nifraz Nazme",
+        "Oshen Theekshana",
+        "Janaka Malinda",
+        "Prageeth Gunathilake",
+        "Sampath Dinesh"
+      ],
+      "roles": [
+        "AR",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Adam Nasif Umar",
+      "squad": [
+        "Adam Nasif Umar",
+        "Ibrahim Rizan",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Nifraz Nazme",
+        "Oshen Theekshana",
+        "Janaka Malinda",
+        "Prageeth Gunathilake",
+        "Sampath Dinesh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42134,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-gelephu-men's-t20i-series-11th-december-2026-42134",
+    "auto": true,
+    "xis": false
+  }
+}

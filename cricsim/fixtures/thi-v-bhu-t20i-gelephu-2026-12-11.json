@@ -1,0 +1,112 @@
+{
+  "id": "thi-v-bhu-t20i-gelephu-2026-12-11",
+  "title": "Thailand v Bhutan",
+  "date": "2026-12-11",
+  "start_time": "13:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Gelephu Men's T20I Series · Eliminator 2",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Thailand",
+      "short": "THI",
+      "players": [
+        "Akshay Yadav",
+        "Anucha Kalasi",
+        "Austin Lazarus",
+        "Chaloemwong Chatphaisan",
+        "Nopphon Senamontree",
+        "Pattarapol Jirapatananukul",
+        "Phanuphong Thongsa",
+        "Phiriyapong Suanchuai",
+        "Satarut Rungrueang",
+        "Thanadon Buree",
+        "Wiraphan Ngowhuad"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Austin Lazarus",
+      "squad": [
+        "Akshay Yadav",
+        "Anucha Kalasi",
+        "Austin Lazarus",
+        "Chaloemwong Chatphaisan",
+        "Nopphon Senamontree",
+        "Pattarapol Jirapatananukul",
+        "Phanuphong Thongsa",
+        "Phiriyapong Suanchuai",
+        "Satarut Rungrueang",
+        "Thanadon Buree",
+        "Wiraphan Ngowhuad"
+      ]
+    },
+    {
+      "name": "Bhutan",
+      "short": "BHU",
+      "players": [
+        "Gakul Ghalley",
+        "Karma Dorji",
+        "Namgang Chojay",
+        "Namgay Thinley",
+        "Ranjung Mikyo Dorji",
+        "Sonam Chophel",
+        "Sonam Yeshey",
+        "Tashi Dorji",
+        "Thinley Jamtsho",
+        "Tenjin Rabgey",
+        "Tashi Phuntsho"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Ranjung Mikyo Dorji",
+      "squad": [
+        "Gakul Ghalley",
+        "Karma Dorji",
+        "Namgang Chojay",
+        "Namgay Thinley",
+        "Ranjung Mikyo Dorji",
+        "Sonam Chophel",
+        "Sonam Yeshey",
+        "Tashi Dorji",
+        "Thinley Jamtsho",
+        "Tenjin Rabgey",
+        "Tashi Phuntsho"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42135,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-gelephu-men's-t20i-series-11th-december-2026-42135",
+    "auto": true,
+    "xis": false
+  }
+}
