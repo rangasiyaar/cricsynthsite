@@ -12,36 +12,36 @@
   "city": "Nairobi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Nairobi Lions won the toss and bowl first.",
   "teams": [
     {
       "name": "Delhi Royals",
       "short": "DLR",
       "players": [
         "Brendan Taylor",
-        "Priyank Panchal",
         "Angelo Perera",
-        "Bipul Sharma",
+        "Sukhpal Phogat",
         "Mohit Kalyan",
-        "Abhimanyu Mithun",
         "Yasir Kaleem",
-        "Imran Tahir",
         "Kristopher Ramsaran",
-        "David Mumbo",
-        "Farmanullah Ghari"
+        "Bipul Sharma",
+        "Abhimanyu Mithun",
+        "Imran Tahir",
+        "Farmanullah Ghari",
+        "Lakhwinder Singh Mehla"
       ],
       "roles": [
         "WK",
-        "BAT",
         "AR",
-        "BOWL",
+        "BAT",
+        "BAT",
         "BAT",
         "BOWL",
-        "BAT",
         "BOWL",
         "BOWL",
         "BOWL",
-        "AR"
+        "AR",
+        "BOWL"
       ],
       "captain": "Bipul Sharma",
       "squad": [
@@ -62,29 +62,29 @@
       "name": "Nairobi Lions",
       "short": "NL",
       "players": [
-        "Richard Levi",
         "Katene Dalton Clarke",
         "Jonathan Wells",
         "Shehan Jayasuriya",
         "Samit Patel",
-        "Naman Sharma",
-        "Asela Gunaratne",
-        "Ravi Shah",
         "Tillakaratne Sampath",
+        "Naman Sharma",
+        "Richard Levi",
+        "Asela Gunaratne",
         "Nathan Coulter Nile",
+        "Ravi Shah",
         "Anureet Singh"
       ],
       "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
         "WK",
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "BAT",
-        "AR",
-        "AR",
         "AR",
         "BOWL",
+        "AR",
         "BOWL"
       ],
       "captain": "Samit Patel",
@@ -107,6 +107,7 @@
     "kn": 42113,
     "url": "https://khelnow.com/live-cricket-score/delhi-royals-vs-nairobi-lions-super-90-league-10th-december-2026-42113",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
