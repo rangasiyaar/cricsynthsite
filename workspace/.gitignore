@@ -1,2 +1,5 @@
 node_modules
 dist
+
+# The repo root ignores data/ folders (Cricsheet downloads); the app's data layer is source code.
+!src/data/

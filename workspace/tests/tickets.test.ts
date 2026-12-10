@@ -2,12 +2,23 @@ import { beforeEach, describe, expect, it } from "vitest";
 import type { Backend } from "../src/data/backend";
 import { createLocalBackend } from "../src/data/local";
 import type { Ticket } from "../src/data/types";
-import { dueDates, duration, inView, matchesSearch, myUrgentTickets, resumeAfterPause, slaView, sortTickets } from "../src/lib/tickets";
+import { DEFAULT_CONTEXT, dueDates, duration, inView, matchesSearch, myUrgentTickets, resumeAfterPause, slaView, sortTickets, type SlaContext } from "../src/lib/tickets";
+
+/** Round-the-clock targets, so these tests don't depend on working hours. */
+const ctx24: SlaContext = {
+  ...DEFAULT_CONTEXT,
+  sla: {
+    P1: { firstResponse: 60, resolve: 240, clock: "24x7" },
+    P2: { firstResponse: 240, resolve: 1440, clock: "24x7" },
+    P3: { firstResponse: 480, resolve: 4320, clock: "24x7" },
+    P4: { firstResponse: 1440, resolve: 7200, clock: "24x7" },
+  },
+};
 
 const base = (x: Partial<Ticket>): Ticket => ({
   id: "T-1", subject: "s", requester: { name: "A", email: "a@x.example" }, queue: "support", priority: "P2", status: "open",
   tags: [], source: "email", createdAt: "2026-12-09T00:00:00Z", updatedAt: "2026-12-09T00:00:00Z",
-  ...dueDates("2026-12-09T00:00:00Z", x.priority ?? "P2"), events: [], ...x,
+  ...dueDates("2026-12-09T00:00:00Z", x.priority ?? "P2", ctx24), events: [], ...x,
 });
 
 describe("SLA clock", () => {
@@ -27,7 +38,7 @@ describe("SLA clock", () => {
   it("pauses while waiting on the customer and pushes the target back", () => {
     const t = base({ status: "pending", pausedAt: "2026-12-09T02:00:00Z", firstRespondedAt: "2026-12-09T00:10:00Z" });
     expect(slaView(t, new Date("2026-12-10T12:00:00Z")).paused).toBe(true);
-    expect(resumeAfterPause(t, "2026-12-09T05:00:00Z")).toBe("2026-12-10T03:00:00.000Z");
+    expect(resumeAfterPause(t, "2026-12-09T05:00:00Z", ctx24)).toBe("2026-12-10T03:00:00.000Z");
   });
   it("has no clock once resolved", () => {
     expect(slaView(base({ status: "resolved" })).target).toBe("none");

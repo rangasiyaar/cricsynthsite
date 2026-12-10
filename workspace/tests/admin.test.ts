@@ -73,16 +73,16 @@ describe("settings", () => {
     await b.signIn("meera");
     const d = await b.load();
     await expect(b.saveSettings({ ...d.settings, allowance: { ...d.settings.allowance, sick: 10 } })).resolves.toBeTruthy();
-    await expect(b.saveSettings({ ...d.settings, sla: { ...d.settings.sla, P1: { firstResponse: 30, resolve: 120 } } })).rejects.toThrow(/admins/);
+    await expect(b.saveSettings({ ...d.settings, sla: { ...d.settings.sla, P1: { firstResponse: 30, resolve: 120, clock: "24x7" } } })).rejects.toThrow(/admins/);
   });
   it("rejects nonsense values", async () => {
     const d = await b.load();
     await expect(b.saveSettings({ ...d.settings, allowance: { ...d.settings.allowance, casual: -1 } })).rejects.toThrow();
-    await expect(b.saveSettings({ ...d.settings, sla: { ...d.settings.sla, P1: { firstResponse: 120, resolve: 60 } } })).rejects.toThrow();
+    await expect(b.saveSettings({ ...d.settings, sla: { ...d.settings.sla, P1: { firstResponse: 120, resolve: 60, clock: "24x7" } } })).rejects.toThrow();
   });
   it("new tickets use the new targets", async () => {
     const d = await b.load();
-    await b.saveSettings({ ...d.settings, sla: { ...d.settings.sla, P3: { firstResponse: 30, resolve: 90 } } });
+    await b.saveSettings({ ...d.settings, sla: { ...d.settings.sla, P3: { firstResponse: 30, resolve: 90, clock: "24x7" } } });
     const t = await b.createTicket({ subject: "s", body: "b", queue: "it", priority: "P3" });
     expect(Date.parse(t.firstResponseDue) - Date.parse(t.createdAt)).toBe(30 * 60_000);
   });

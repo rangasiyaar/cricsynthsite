@@ -96,3 +96,6 @@ table.cal { width: 100%; border-collapse: collapse; table-layout: fixed; }
 }
 .save-row { grid-column: 1 / -1; }
 .sla-table td { white-space: nowrap; }
+.admin-cols > .span-all { grid-column: 1 / -1; }
+.table-scroll { overflow-x: auto; }
+.sla-table td select.input { width: auto; }

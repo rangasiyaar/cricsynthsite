@@ -3,7 +3,7 @@ import { announcementFor, channelLabel, myChannels } from "./chat";
 import { NAV } from "../components/nav";
 import { can } from "./permissions";
 
-export type ResultKind = "page" | "person" | "channel" | "message" | "ticket" | "announcement";
+export type ResultKind = "page" | "person" | "channel" | "message" | "ticket" | "article" | "announcement";
 
 export interface Result {
   id: string;
@@ -19,6 +19,7 @@ export const KIND_LABEL: Record<ResultKind, string> = {
   person: "People",
   channel: "Conversations",
   ticket: "Tickets",
+  article: "Help articles",
   announcement: "Announcements",
   message: "Messages",
 };
@@ -70,11 +71,17 @@ export function search(d: Snapshot, me: Person, query: string, limitPerKind = 5)
     push({ id: `t-${t.id}`, kind: "ticket", title: `${t.id} ${t.subject}`, sub: `${t.requester.company ?? t.requester.name} · ${t.status}`, link: `/tickets/${t.id}` }, `${t.id} ${t.subject} ${t.requester.name} ${t.requester.company ?? ""} ${t.tags.join(" ")}`, 5);
   }
 
+  const editor = me.teamId === "support" || me.roles.includes("manager") || me.roles.includes("admin");
+  for (const a of d.articles ?? []) {
+    if (a.draft && !editor) continue;
+    push({ id: `ar-${a.id}`, kind: "article", title: a.title, sub: `${a.audience === "internal" ? "Staff only" : "For customers"}${a.draft ? " · draft" : ""}`, link: `/tickets/help/${a.id}` }, `${a.title} ${a.tags.join(" ")} ${a.body}`, 2);
+  }
+
   for (const a of d.announcements) {
     if (!announcementFor(a, me) && a.authorId !== me.id) continue;
     push({ id: `a-${a.id}`, kind: "announcement", title: a.title, sub: a.body, link: `/chat/announcements/${a.id}` }, `${a.title} ${a.body}`);
   }
 
-  const order: ResultKind[] = ["page", "person", "ticket", "channel", "announcement", "message"];
+  const order: ResultKind[] = ["page", "person", "ticket", "article", "channel", "announcement", "message"];
   return order.flatMap((k) => out.filter((r) => r.kind === k).sort((a, b) => b.score - a.score).slice(0, limitPerKind));
 }

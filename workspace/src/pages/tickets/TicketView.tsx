@@ -1,11 +1,15 @@
-import { useState } from "react";
-import { Link, useParams } from "react-router-dom";
+import { useMemo, useState } from "react";
+import { Link, useNavigate, useParams } from "react-router-dom";
+import { Dialog } from "../../components/Dialog";
+import { articleUrl, suggestArticles } from "../../lib/desk";
+import { hoursLabel } from "../../lib/hours";
+import { renderMarkup } from "../../lib/markup";
 import { Avatar } from "../../components/Avatar";
 import { actions, useData, useMe } from "../../data/store";
 import type { Priority, Queue, Ticket, TicketEvent, TicketStatus } from "../../data/types";
 import { initials } from "../../lib/format";
 import { can } from "../../lib/permissions";
-import { MACROS, PRIORITY_LABEL, QUEUE_LABEL, STATUS_LABEL, isOpen, slaView } from "../../lib/tickets";
+import { MACROS, PRIORITY_LABEL, QUEUE_LABEL, STATUS_LABEL, dueLabel, isOpen, mergeCandidates, slaView } from "../../lib/tickets";
 import { useNow } from "../../lib/useNow";
 import { PriorityChip, SlaChip, StatusChip } from "./bits";
 
@@ -31,7 +35,15 @@ function TicketDetail({ t }: { t: Ticket }) {
   const me = useMe()!;
   const now = useNow();
   const [error, setError] = useState<string | null>(null);
+  const [merging, setMerging] = useState(false);
   const manager = can(me, "tickets.manage");
+  const following = (t.followers ?? []).includes(me.id);
+  const canMerge = isOpen(t) && !t.mergedInto && (manager || t.assigneeId === me.id);
+  const clock = d.settings.sla[t.priority].clock;
+  const articles = useMemo(
+    () => suggestArticles(d.articles, `${t.subject} ${t.tags.join(" ")} ${t.events.filter((e) => e.kind === "customer").map((e) => e.text).join(" ")}`, { internal: true, queue: t.queue, limit: 4 }),
+    [d.articles, t],
+  );
 
   const update = async (patch: Parameters<typeof actions.updateTicket>[1]) => {
     setError(null);
@@ -42,13 +54,18 @@ function TicketDetail({ t }: { t: Ticket }) {
     }
   };
 
-  const assignOptions = manager ? d.people : d.people.filter((p) => p.id === me.id || p.id === t.assigneeId);
+  const assignOptions = (manager ? d.people : d.people.filter((p) => p.id === me.id || p.id === t.assigneeId)).filter((p) => !p.deactivated || p.id === t.assigneeId);
   const v = slaView(t, now);
 
   return (
     <div className="ticket">
       <div className="ticket-main">
         <Link to="/tickets" className="back-link">‹ Tickets</Link>
+        {t.mergedInto && (
+          <div className="banner warn" role="status">
+            This ticket was merged into <Link to={`/tickets/${t.mergedInto}`}>{t.mergedInto}</Link>. Carry on there.
+          </div>
+        )}
         <div className="ticket-head">
           <div className="row-gap wrap">
             <span className="muted">{t.id}</span>
@@ -57,6 +74,12 @@ function TicketDetail({ t }: { t: Ticket }) {
             {t.tags.map((x) => <span key={x} className="chip">#{x}</span>)}
           </div>
           <h1>{t.subject}</h1>
+          <div className="row-gap wrap ticket-actions">
+            <button className="btn small" aria-pressed={following} onClick={() => actions.followTicket(t.id, !following)}>
+              {following ? "Following" : "Follow"}
+            </button>
+            {canMerge && <button className="btn small" onClick={() => setMerging(true)}>Merge into another ticket</button>}
+          </div>
           <p className="muted">
             {t.requester.name}
             {t.requester.company && ` · ${t.requester.company}`} · opened {when(t.createdAt)} by {t.source === "internal" ? "a colleague" : t.source}
@@ -67,7 +90,7 @@ function TicketDetail({ t }: { t: Ticket }) {
           {t.events.map((e) => <EventItem key={e.id} e={e} t={t} />)}
         </ol>
 
-        <TicketComposer t={t} />
+        {t.mergedInto ? null : <TicketComposer t={t} />}
       </div>
 
       <aside className="ticket-side" aria-label="Ticket details">
@@ -78,9 +101,47 @@ function TicketDetail({ t }: { t: Ticket }) {
             <dt>First reply</dt>
             <dd>{t.firstRespondedAt ? `Sent ${when(t.firstRespondedAt)}` : `Due ${when(t.firstResponseDue)}`}</dd>
             <dt>Resolve by</dt>
-            <dd>{isOpen(t) ? (t.pausedAt ? "Paused while waiting" : when(t.resolveDue)) : t.resolvedAt ? `Resolved ${when(t.resolvedAt)}` : "Closed"}</dd>
+            <dd>{isOpen(t) ? (t.pausedAt ? "Paused while waiting" : dueLabel(t.resolveDue)) : t.resolvedAt ? `Resolved ${when(t.resolvedAt)}` : "Closed"}</dd>
+            <dt>Clock</dt>
+            <dd>{clock === "24x7" ? "Round the clock" : `Working hours: ${hoursLabel(d.settings.hours)}`}</dd>
           </dl>
+          {v.atRisk && <p className="small warn-text">At risk: most of the time allowed has gone.</p>}
         </section>
+
+        {t.rating && (
+          <section className={`card rating-card ${t.rating.score}`}>
+            <h2>Customer rating</h2>
+            <p className="strong">{t.rating.score === "good" ? "👍 Good" : "👎 Bad"}</p>
+            {t.rating.comment && <p className="small">“{t.rating.comment}”</p>}
+            <span className="muted small">{when(t.rating.at)}</span>
+          </section>
+        )}
+
+        {t.fields && t.fields.length > 0 && (
+          <section className="card">
+            <h2>Request details</h2>
+            <dl className="kv">
+              {t.fields.map((f) => (
+                <FieldRow key={f.label} label={f.label} value={f.value} />
+              ))}
+            </dl>
+            {t.formId && <span className="muted small">From the form “{d.forms.find((f) => f.id === t.formId)?.name ?? t.formId}”</span>}
+          </section>
+        )}
+
+        {articles.length > 0 && (
+          <section className="card">
+            <h2>Help articles</h2>
+            <ul className="plain-list">
+              {articles.map((a) => (
+                <li key={a.id}>
+                  <Link to={`/tickets/help/${a.id}`}>{a.title}</Link>
+                  {a.audience === "internal" && <span className="chip">Staff only</span>}
+                </li>
+              ))}
+            </ul>
+          </section>
+        )}
 
         <section className="card">
           <h2>Details</h2>
@@ -132,12 +193,81 @@ function TicketDetail({ t }: { t: Ticket }) {
         <section className="card sample-card">
           <h2>Sample data</h2>
           <p className="muted small">Customer emails arrive here once email is connected. Until then you can stand in for the customer.</p>
-          <button className="btn block" onClick={() => actions.simulateCustomerReply(t.id, "Thanks for the update. It's working on our side now, but could you confirm nothing else changed?")}>
+          <button className="btn block" disabled={!!t.mergedInto} onClick={() => actions.simulateCustomerReply(t.id, "Thanks for the update. It's working on our side now, but could you confirm nothing else changed?")}>
             Add a customer reply
           </button>
+          {(t.status === "resolved" || t.status === "closed") && !t.mergedInto && !t.rating && (
+            <div className="row-gap" style={{ marginTop: 8 }}>
+              <button className="btn" onClick={() => actions.rateTicket(t.id, "good", "Quick and clear, thanks.")}>Customer rates 👍</button>
+              <button className="btn" onClick={() => actions.rateTicket(t.id, "bad", "Took too long to sort out.")}>Customer rates 👎</button>
+            </div>
+          )}
         </section>
       </aside>
+      {merging && <MergeDialog t={t} onClose={() => setMerging(false)} />}
     </div>
+  );
+}
+
+function FieldRow({ label, value }: { label: string; value: string }) {
+  return (
+    <>
+      <dt>{label}</dt>
+      <dd>{value}</dd>
+    </>
+  );
+}
+
+function MergeDialog({ t, onClose }: { t: Ticket; onClose: () => void }) {
+  const d = useData();
+  const nav = useNavigate();
+  const [q, setQ] = useState("");
+  const [target, setTarget] = useState("");
+  const [error, setError] = useState<string | null>(null);
+  const [busy, setBusy] = useState(false);
+  const candidates = mergeCandidates(d.tickets, t).filter((x) => !q.trim() || `${x.id} ${x.subject} ${x.requester.name} ${x.requester.company ?? ""}`.toLowerCase().includes(q.toLowerCase())).slice(0, 8);
+  const go = async () => {
+    setBusy(true);
+    setError(null);
+    try {
+      await actions.mergeTicket(t.id, target);
+      onClose();
+      nav(`/tickets/${target}`);
+    } catch (e) {
+      setError(e instanceof Error ? e.message : "Couldn't merge");
+      setBusy(false);
+    }
+  };
+  return (
+    <Dialog
+      title={`Merge ${t.id} into…`}
+      onClose={onClose}
+      footer={
+        <>
+          <button className="btn" onClick={onClose}>Cancel</button>
+          <button className="btn primary" disabled={!target || busy} onClick={go}>Merge</button>
+        </>
+      }
+    >
+      <p className="muted small">{t.id} will be closed. What the customer wrote is copied into the other ticket as a note, and its followers carry over.</p>
+      <input className="input" type="search" placeholder="Search open tickets" aria-label="Search open tickets" value={q} onChange={(e) => setQ(e.target.value)} autoFocus />
+      <div className="pick-list" role="radiogroup" aria-label="Ticket to merge into">
+        {candidates.length === 0 && <p className="muted small">No open tickets match.</p>}
+        {candidates.map((x) => (
+          <label key={x.id} className={`pick-row${target === x.id ? " on" : ""}`}>
+            <input type="radio" name="merge" value={x.id} checked={target === x.id} onChange={() => setTarget(x.id)} />
+            <span>
+              <b>{x.id}</b> {x.subject}
+              <span className="muted small d-block">
+                {x.requester.company ?? x.requester.name}
+                {x.requester.email.toLowerCase() === t.requester.email.toLowerCase() && " · same customer"}
+              </span>
+            </span>
+          </label>
+        ))}
+      </div>
+      {error && <p className="err small">{error}</p>}
+    </Dialog>
   );
 }
 
@@ -165,8 +295,31 @@ function EventItem({ e, t }: { e: TicketEvent; t: Ticket }) {
             <span className={`chip ${e.kind === "note" ? "warn" : "accent"}`}>{e.kind === "note" ? "Internal note" : "Reply to customer"}</span>
             <span className="muted small">{when(e.at)}</span>
           </div>
-          <p>{e.text}</p>
+          <div className="msg-text">{renderMarkup(e.text ?? "", { people: d.people, mentions: [], meId: "" })}</div>
         </div>
+      </li>
+    );
+  }
+  if (e.kind === "merge") {
+    const other = e.from ?? e.to;
+    return (
+      <li className="ev sys-ev">
+        <span className="dot" aria-hidden="true" />
+        <span className="muted small">
+          {author?.first ?? "Someone"} {e.from ? "merged" : "merged this into"} {other && <Link to={`/tickets/${other}`}>{other}</Link>}
+          {e.from ? " into this ticket" : ""} · {when(e.at)}
+        </span>
+      </li>
+    );
+  }
+  if (e.kind === "rating") {
+    return (
+      <li className="ev sys-ev">
+        <span className="dot" aria-hidden="true" />
+        <span className="muted small">
+          {t.requester.name} rated this {e.to === "good" ? "👍 good" : "👎 bad"}
+          {e.text ? `: “${e.text}”` : ""} · {when(e.at)}
+        </span>
       </li>
     );
   }
@@ -186,6 +339,7 @@ function EventItem({ e, t }: { e: TicketEvent; t: Ticket }) {
 }
 
 function TicketComposer({ t }: { t: Ticket }) {
+  const d = useData();
   const [kind, setKind] = useState<"reply" | "note">("reply");
   const [text, setText] = useState("");
   const [after, setAfter] = useState<TicketStatus | "">("");
@@ -242,6 +396,21 @@ function TicketComposer({ t }: { t: Ticket }) {
             {MACROS.map((m) => <option key={m.id} value={m.id}>{m.title}</option>)}
           </select>
         )}
+        <select
+          className="input"
+          aria-label="Insert a help article"
+          value=""
+          onChange={(e) => {
+            const a = d.articles.find((x) => x.id === e.target.value);
+            if (!a) return;
+            const line = kind === "reply" ? `${a.title}: ${articleUrl(a)}` : `Help article: ${a.title} (in Tickets, Help articles)`;
+            setText((x) => (x ? x + "\n\n" : "") + line);
+            actions.useArticle(a.id);
+          }}
+        >
+          <option value="">Help article…</option>
+          {d.articles.filter((a) => !a.draft && (kind === "note" || a.audience === "public")).map((a) => <option key={a.id} value={a.id}>{a.title}</option>)}
+        </select>
         <select className="input" aria-label="Status after sending" value={after} onChange={(e) => setAfter(e.target.value as TicketStatus | "")}>
           <option value="">Keep status</option>
           <option value="pending">Then wait on customer</option>

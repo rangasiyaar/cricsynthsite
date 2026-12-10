@@ -2,6 +2,7 @@ import type { Person, Snapshot } from "../data/types";
 import { announcementFor, channelLabel, mentionsMe, myChannels } from "./chat";
 import { LEAVE_LABEL, canDecide, rangeLabel, todayISO, addDays } from "./leave";
 import { isOpen, slaView } from "./tickets";
+import { can } from "./permissions";
 
 export type NotifKind = "mention" | "dm" | "announcement" | "ticket" | "leave-decision" | "leave-request" | "onboarding" | "reminder";
 
@@ -42,18 +43,31 @@ export function notifications(d: Snapshot, me: Person, now: Date = new Date()): 
     }
   }
 
+  const manager = can(me, "tickets.manage");
   for (const t of d.tickets) {
-    if (t.assigneeId !== me.id || !isOpen(t)) continue;
+    if (!isOpen(t) || t.mergedInto) continue;
     const v = slaView(t, now);
-    if (v.minutesLeft !== null && v.minutesLeft <= 60) {
+    const mine = t.assigneeId === me.id;
+    const due = v.due ? new Date(v.due).getTime() : now.getTime();
+    if (mine && (v.atRisk || v.breached)) {
       // Dated when it became urgent, so it sorts sensibly and counts as new once.
-      const due = new Date(t.firstRespondedAt ? t.resolveDue : t.firstResponseDue).getTime();
-      const at = new Date(Math.min(now.getTime(), due - 60 * 60_000)).toISOString();
-      out.push({ id: `tk-${t.id}-${v.target}`, kind: "ticket", title: `${t.id} ${v.breached ? "is overdue" : "is due within the hour"}`, body: t.subject, at, link: `/tickets/${t.id}` });
+      const span = due - new Date(t.createdAt).getTime();
+      const riskAt = new Date(t.createdAt).getTime() + span * 0.75;
+      const at = new Date(Math.min(now.getTime(), v.breached ? due : Math.min(riskAt, due - 60 * 60_000))).toISOString();
+      out.push({ id: `tk-${t.id}-${v.target}-${v.breached ? "late" : "risk"}`, kind: "ticket", title: `${t.id} ${v.breached ? "is overdue" : "is at risk of missing its deadline"}`, body: t.subject, at, link: `/tickets/${t.id}` });
+    } else if (manager && !mine && v.breached && (!t.assigneeId || t.priority === "P1" || t.priority === "P2")) {
+      // Managers hear about breaches nobody is on, and urgent ones whoever owns them.
+      out.push({ id: `tm-${t.id}-${v.target}`, kind: "ticket", title: `${t.id} is overdue${t.assigneeId ? ` (${name(t.assigneeId)})` : " and unassigned"}`, body: t.subject, at: new Date(Math.min(now.getTime(), due)).toISOString(), link: `/tickets/${t.id}` });
     }
     const assigned = [...t.events].reverse().find((e) => e.kind === "assign");
-    if (assigned && assigned.authorId && assigned.authorId !== me.id && assigned.at >= since) {
+    if (mine && assigned && assigned.authorId && assigned.authorId !== me.id && assigned.at >= since) {
       out.push({ id: `ta-${t.id}-${assigned.id}`, kind: "ticket", title: `${name(assigned.authorId)} assigned ${t.id} to you`, body: t.subject, at: assigned.at, link: `/tickets/${t.id}` });
+    }
+    // A customer is waiting on us: tell the owner and followers until someone answers.
+    const last = t.events[t.events.length - 1];
+    const watching = mine || (t.followers ?? []).includes(me.id);
+    if (watching && last?.kind === "customer" && last.at >= since && t.events.length > 2) {
+      out.push({ id: `tc-${t.id}-${last.id}`, kind: "ticket", title: `${t.requester.name} replied on ${t.id}`, body: last.text, at: last.at, link: `/tickets/${t.id}` });
     }
   }
 

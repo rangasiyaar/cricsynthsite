@@ -12,6 +12,9 @@ import { Conversation } from "./pages/chat/Conversation";
 import { Saved } from "./pages/chat/Saved";
 import { TicketList } from "./pages/tickets/TicketList";
 import { TicketView } from "./pages/tickets/TicketView";
+import { HelpArticle, HelpEdit, HelpList } from "./pages/tickets/Help";
+import { Reports } from "./pages/tickets/Reports";
+import { Forms } from "./pages/tickets/Forms";
 import { Directory } from "./pages/people/Directory";
 import { Profile } from "./pages/people/Profile";
 import { Leave } from "./pages/leave/Leave";
@@ -56,6 +59,12 @@ function Signed() {
           <Route path=":channelId/:threadId" element={<Conversation />} />
         </Route>
         <Route path="tickets" element={<TicketList />} />
+        <Route path="tickets/help" element={<HelpList />} />
+        <Route path="tickets/help/new" element={<HelpEdit />} />
+        <Route path="tickets/help/:articleId" element={<HelpArticle />} />
+        <Route path="tickets/help/:articleId/edit" element={<HelpEdit />} />
+        <Route path="tickets/reports" element={<Reports />} />
+        <Route path="tickets/forms" element={<Forms />} />
         <Route path="tickets/:id" element={<TicketView />} />
         <Route path="people" element={<Directory />} />
         <Route path="people/:id" element={<Profile />} />

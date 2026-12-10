@@ -1,3 +1,4 @@
+import { DAY_NAMES, hoursLabel } from "../../lib/hours";
 import { useState } from "react";
 import { Link, useSearchParams } from "react-router-dom";
 import { Avatar } from "../../components/Avatar";
@@ -238,36 +239,69 @@ function LeaveSettings() {
   );
 }
 
+const toMin = (t: string) => { const [h, m] = t.split(":").map(Number); return h * 60 + (m || 0); };
+
+function workingDays(min: number, dayMin: number): string {
+  const n = +(min / (dayMin > 0 ? dayMin : 540)).toFixed(1);
+  return `${n} working day${n === 1 ? "" : "s"}`;
+}
+
 function TicketTargets() {
   const d = useData();
   const [name, setName] = useState(d.settings.workspaceName);
   const [sla, setSla] = useState(d.settings.sla);
+  const [hours, setHours] = useState(d.settings.hours);
   const { err, ok, run } = useAct();
   const setMin = (p: Priority, k: "firstResponse" | "resolve", hours: number) => setSla({ ...sla, [p]: { ...sla[p], [k]: Math.round(hours * 60) } });
   return (
     <div className="admin-cols">
-      <section className="card">
+      <section className="card span-all">
         <h2>Ticket targets</h2>
-        <p className="muted small">Hours to the first reply and to resolve. New tickets and priority changes use these; open tickets keep their deadlines.</p>
+        <p className="muted small">Hours to the first reply and to resolve. "Working hours" only counts time inside the hours set below, skipping weekends and holidays. New tickets and priority changes use these; open tickets keep their deadlines.</p>
+        <div className="table-scroll">
         <table className="sla-table">
-          <thead><tr><th scope="col">Priority</th><th scope="col">First reply (hours)</th><th scope="col">Resolve (hours)</th></tr></thead>
+          <thead><tr><th scope="col">Priority</th><th scope="col">First reply (hours)</th><th scope="col">Resolve (hours)</th><th scope="col">Clock</th></tr></thead>
           <tbody>
             {(Object.keys(sla) as Priority[]).map((p) => (
               <tr key={p}>
                 <th scope="row">{PRIORITY_LABEL[p]}</th>
                 <td><input className="input num" type="number" min={0.1} step={0.5} aria-label={`${p} first reply hours`} value={+(sla[p].firstResponse / 60).toFixed(2)} onChange={(e) => setMin(p, "firstResponse", Number(e.target.value))} /></td>
-                <td><input className="input num" type="number" min={0.5} step={1} aria-label={`${p} resolve hours`} value={+(sla[p].resolve / 60).toFixed(2)} onChange={(e) => setMin(p, "resolve", Number(e.target.value))} /><span className="muted small nowrap">{duration(sla[p].resolve)}</span></td>
+                <td><input className="input num" type="number" min={0.5} step={1} aria-label={`${p} resolve hours`} value={+(sla[p].resolve / 60).toFixed(2)} onChange={(e) => setMin(p, "resolve", Number(e.target.value))} /><span className="muted small nowrap">{sla[p].clock === "business" ? workingDays(sla[p].resolve, toMin(hours.end) - toMin(hours.start)) : duration(sla[p].resolve)}</span></td>
+                <td>
+                  <select className="input" aria-label={`${p} clock`} value={sla[p].clock} onChange={(e) => setSla({ ...sla, [p]: { ...sla[p], clock: e.target.value as "business" | "24x7" } })}>
+                    <option value="business">Working hours</option>
+                    <option value="24x7">Round the clock</option>
+                  </select>
+                </td>
               </tr>
             ))}
           </tbody>
         </table>
+        </div>
+      </section>
+      <section className="card">
+        <h2>Working hours</h2>
+        <p className="muted small">India time. Holidays come from the Leave and holidays tab.</p>
+        <div className="form-grid">
+          <div className="field"><label htmlFor="wh-start">Opens</label><input id="wh-start" className="input" type="time" value={hours.start} onChange={(e) => setHours({ ...hours, start: e.target.value })} /></div>
+          <div className="field"><label htmlFor="wh-end">Closes</label><input id="wh-end" className="input" type="time" value={hours.end} onChange={(e) => setHours({ ...hours, end: e.target.value })} /></div>
+        </div>
+        <fieldset className="days">
+          <legend className="small muted">Working days</legend>
+          {DAY_NAMES.map((n, i) => (
+            <label key={n} className="check">
+              <input type="checkbox" checked={hours.days.includes(i)} onChange={(e) => setHours({ ...hours, days: e.target.checked ? [...hours.days, i].sort() : hours.days.filter((x) => x !== i) })} /> {n}
+            </label>
+          ))}
+        </fieldset>
+        <p className="muted small">{hoursLabel(hours)}</p>
       </section>
       <section className="card">
         <h2>Workspace</h2>
         <div className="field"><label htmlFor="ws-name">Workspace name</label><input id="ws-name" className="input" value={name} onChange={(e) => setName(e.target.value)} /></div>
       </section>
       <div className="save-row">
-        <button className="btn primary" onClick={() => run(() => actions.admin((b) => b.saveSettings({ ...d.settings, sla, workspaceName: name })), "Saved.")}>Save</button>
+        <button className="btn primary" onClick={() => run(() => actions.admin((b) => b.saveSettings({ ...d.settings, sla, hours, workspaceName: name })), "Saved.")}>Save</button>
         {ok && <span className="ok small" style={{ marginLeft: 10 }}>{ok}</span>}
         {err && <p className="err small" role="alert">{err}</p>}
       </div>

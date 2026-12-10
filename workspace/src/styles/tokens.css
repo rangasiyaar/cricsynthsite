@@ -20,6 +20,9 @@
   --warn-bg: #f7eedb;
   --bad: #a8443b;
   --bad-bg: #f8e7e5;
+  /* chart series, validated for colour-blind separation and contrast */
+  --series-1: #2f6fb5;
+  --series-2: #d9692b;
   --scrim: rgba(17, 19, 21, 0.45);
   --shadow: 0 1px 2px rgba(17, 19, 21, 0.06), 0 8px 24px rgba(17, 19, 21, 0.08);
 
@@ -55,6 +58,8 @@
     --warn-bg: #2d2313;
     --bad: #f08a80;
     --bad-bg: #2e1816;
+    --series-1: #4f92dc;
+    --series-2: #d4702f;
     --scrim: rgba(0, 0, 0, 0.6);
     --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.35);
     color-scheme: dark;
@@ -81,6 +86,8 @@
   --warn-bg: #2d2313;
   --bad: #f08a80;
   --bad-bg: #2e1816;
+  --series-1: #4f92dc;
+  --series-2: #d4702f;
   --scrim: rgba(0, 0, 0, 0.6);
   --shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 8px 24px rgba(0, 0, 0, 0.35);
   color-scheme: dark;
