@@ -12,7 +12,7 @@ themselves.
 
 python -m cricsim.auto --fixtures cricsim/fixtures --results cricsim/results [--changed FILE] [--cache FILE] [--dry-run]
 
-Run by .github/workflows/auto.yml every 5 minutes, which commits what changed and asks for a quick publish.
+Run by .github/workflows/auto.yml every minute, which commits what changed and asks for a quick publish.
 Fixtures stay ours to edit: a hand-written fixture is linked (live.kn) and gets the confirmed XIs, nothing else.
 """
 from __future__ import annotations
@@ -46,7 +46,7 @@ def _slug(s: str) -> str:
 
 class Index:
     """The sitemap's match pages and, for those near our window, the facts from each page (cached in a file between
-    passes so a page is read once every few hours, not every 5 minutes)."""
+    passes so a page is read once every few hours, not on every pass)."""
 
     def __init__(self, page, cache: Path | None):
         self.page, self.cache = page, cache

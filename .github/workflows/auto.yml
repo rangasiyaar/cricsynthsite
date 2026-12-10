@@ -5,8 +5,8 @@ name: Auto
 # once a match is over. What changed is committed and a quick publish is asked for (a bot push alone doesn't start
 # one). Free: Actions minutes cost nothing on a public repository.
 #
-# GitHub runs frequent schedules hours late, which misses the toss, so one run stays up and makes a pass every
-# 5 minutes for about 5.5 hours, then starts the next run itself. The schedule only restarts the chain if it
+# GitHub runs frequent schedules hours late, which misses the toss, so one run stays up and starts a pass every
+# minute (PASS_SECONDS) for about 5.5 hours, then starts the next run itself. The schedule only restarts the chain if it
 # breaks; the concurrency group keeps a single run (plus at most one queued).
 on:
   schedule:
@@ -114,11 +114,12 @@ jobs:
         run: |
           npm install --silent --no-save --prefix "$RUNNER_TEMP/pw" playwright@1.63.0
           npx --prefix "$RUNNER_TEMP/pw" playwright install --with-deps chromium > /dev/null
-      - name: Fixtures, XIs, scorecards every 5 minutes
+      - name: Fixtures, XIs, scorecards every minute
         if: ${{ !inputs.dry_run && !inputs.late && !inputs.list && !inputs.squads }}
         env:
           GH_TOKEN: "${{ github.token }}"
           MINUTES: "${{ inputs.minutes || 330 }}"
+          PASS_SECONDS: "60"               # a pass starts this often; one takes a few seconds (was 300)
           ALERTS: "${{ steps.gcp.outcome == 'success' }}"
           PROJECT: "${{ secrets.GCP_PROJECT_ID }}"
           SOCIAL: "${{ steps.social.outcome == 'success' }}"
@@ -135,6 +136,7 @@ jobs:
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
           end=$(( $(date +%s) + MINUTES * 60 ))
           while :; do
+            started=$(date +%s)
             git pull --rebase -q origin "$GITHUB_REF_NAME" || git rebase --abort 2>/dev/null || true
             rm -f "$RUNNER_TEMP/rerun.txt"
             uv run python -m cricsim.auto --changed "$RUNNER_TEMP/rerun.txt" --cache "$RUNNER_TEMP/match-index.json" || echo "pass failed; retrying next round"
@@ -154,8 +156,10 @@ jobs:
                 gh workflow run publish-site.yml --ref "$GITHUB_REF_NAME" -f quick=true -f resimulate="$(cat "$RUNNER_TEMP/rerun.txt" 2>/dev/null)" || true
               fi
             fi
-            [ $(( $(date +%s) + 300 )) -lt "$end" ] || break
-            sleep 300
+            wait=$(( started + PASS_SECONDS - $(date +%s) ))    # the next pass a minute after this one began
+            [ "$wait" -gt 0 ] || wait=0
+            [ $(( $(date +%s) + wait )) -lt "$end" ] || break
+            sleep "$wait"
           done
       - name: Start the next run
         if: ${{ !inputs.dry_run && !inputs.late && !inputs.list && !inputs.squads && !cancelled() }}
