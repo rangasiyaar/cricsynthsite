@@ -1,0 +1,112 @@
+{
+  "id": "wi-w-v-pak-w-t20-roseau-2026-12-13",
+  "title": "West Indies Women v Pakistan Women",
+  "date": "2026-12-13",
+  "start_time": "04:00",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Pakistan Women tour of West Indies · 3rd Match",
+  "comp_key": "pakistan-women-tour-of-west-indies",
+  "venue": "Windsor Park, Roseau",
+  "venue_search": "windsor park",
+  "city": "Roseau",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "West Indies Women",
+      "short": "WI-W",
+      "players": [
+        "Eboni Brathwaite",
+        "Jahzara Claxton",
+        "Shemaine Campbelle",
+        "Hayley Matthews",
+        "Stafanie Taylor",
+        "Chinelle Henry",
+        "Deandra Dottin",
+        "Aaliyah Alleyne",
+        "Jannillea Glasgow",
+        "Afy Fletcher",
+        "Karishma Ramharack"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Hayley Matthews",
+      "squad": [
+        "Eboni Brathwaite",
+        "Jahzara Claxton",
+        "Shemaine Campbelle",
+        "Hayley Matthews",
+        "Stafanie Taylor",
+        "Chinelle Henry",
+        "Deandra Dottin",
+        "Aaliyah Alleyne",
+        "Jannillea Glasgow",
+        "Afy Fletcher",
+        "Karishma Ramharack"
+      ]
+    },
+    {
+      "name": "Pakistan Women",
+      "short": "PAK-W",
+      "players": [
+        "Sadaf Shamas",
+        "Shawaal Zulfiqar",
+        "Sidra Ameen",
+        "Ayesha Zafar",
+        "Fatima Sana",
+        "Muneeba Ali",
+        "Najiha Alvi",
+        "Tuba Hassan",
+        "Tasmia Rubab",
+        "Umm e Hani",
+        "Momina Riasat"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Fatima Sana",
+      "squad": [
+        "Sadaf Shamas",
+        "Shawaal Zulfiqar",
+        "Sidra Ameen",
+        "Ayesha Zafar",
+        "Fatima Sana",
+        "Muneeba Ali",
+        "Najiha Alvi",
+        "Tuba Hassan",
+        "Tasmia Rubab",
+        "Umm e Hani",
+        "Momina Riasat"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42002,
+    "url": "https://khelnow.com/live-cricket-score/west-indies-women-vs-pakistan-women-pakistan-women-tour-of-west-indies-12th-december-2026-42002",
+    "auto": true,
+    "xis": false
+  }
+}
