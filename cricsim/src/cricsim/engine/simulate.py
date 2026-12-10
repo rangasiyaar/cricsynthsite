@@ -113,6 +113,8 @@ class _Tables:
         self.sit = {name: f[name].reshape(2, n, K)[fam] for name, n in SITUATION.items()}
         self.chase_w = f["chase_w"].reshape(2, N_CHASE_W, K)[fam] if "chase_w" in f else None
         self.collapse = f["collapse"].reshape(2, 4, K)[fam] if "collapse" in f else None
+        # ball context (FitConfig.context): partnership, bowler's first/last over, after a wide, ball in the over, L-R pair
+        self.ctx = {name: f[name].reshape(2, nl, K)[fam] for name, nl in S.CONTEXT.items() if name in f} or None
         nk, nh = len(S.BOWLING_KINDS), len(S.HANDS)
         pb = np.array([model.pid(p) for p in order])
         # who walks in next: each batter's usual entry point (variant; see simulate_innings)
@@ -133,6 +135,7 @@ class _Tables:
             return out
 
         hand = attr(pb, order, model.hand, "hand", lambda a: S.hand_index(a["hand"]))
+        self.hand = np.concatenate([hand, np.zeros(max(12 - len(hand), 1), dtype=np.int64)])  # by slot; empty slots unknown
         kind = attr(pw, bowlers, model.kind, "kind", lambda a: S.bowling_kind_index(a.get("arm"), a["kind"]))
         self.kind = kind
         pair = (f["bat"][pb][:, None] + f["bat_fmt"][pb * 2 + fam][:, None]
@@ -320,6 +323,8 @@ def simulate_innings(rng: np.random.Generator, T: _Tables, n: int, rules: dict, 
         waiting = np.zeros((n, 11), dtype=bool)
         waiting[:, 2:] = True
     recent_w = np.zeros((n, 12), dtype=np.int8)       # wickets in the last 12 deliveries (collapse factor)
+    part_start = legal.copy()                          # legal balls when the current partnership began (context)
+    after_wide = np.zeros(n, dtype=np.int64)          # the previous delivery was a wide (context)
     rpos = np.zeros(n, dtype=np.int64)
     if T.overs_plan:
         planned = plan_overs(rng, T.bowl_overs, used, overs, quota, T.plan_eps, T.plan_power)
@@ -384,6 +389,13 @@ def simulate_innings(rng: np.random.Generator, T: _Tables, n: int, rules: dict, 
              + sit["dots"][S.dots_bucket(dots[a])]
              + sit["spell"][spell[a]] + sit["freehit"][free_hit[a]]
              + T.pair[st, bw])
+        if T.ctx is not None:              # ball context (FitConfig.context)
+            c = T.ctx
+            L = (L + c["part"][S.part_bucket(legal[a] - part_start[a])]
+                 + c["bover"][S.bover_bucket(used[a, bw] - 1, quota)]
+                 + c["after_wide"][after_wide[a]]
+                 + c["bpos"][S.bpos_bucket(in_over[a], bpo)]
+                 + c["lr_pair"][S.lr_bucket(T.hand[np.minimum(st, 11)], T.hand[np.minimum(non[a], 11)])])
         if T.collapse is not None:         # wickets in the last 12 deliveries (FitConfig.collapse)
             L = L + T.collapse[np.minimum(recent_w[a].sum(1), 3)]
         if T.chase_w is not None:          # chase pressure × wickets down (FitConfig.chase_wickets)
@@ -478,6 +490,9 @@ def simulate_innings(rng: np.random.Generator, T: _Tables, n: int, rules: dict, 
         sw = a[odd]
         striker[sw], non[sw] = non[sw], striker[sw].copy()
         legal[a] += lg
+        after_wide[a] = is_wide
+        if is_w.any():                     # a new partnership starts with the next legal ball
+            part_start[a[is_w]] = legal[a[is_w]]
         in_over[a] = np.where(lg, in_over[a] + 1, in_over[a])
         end_over = a[in_over[a] == bpo]
         in_over[end_over] = 0

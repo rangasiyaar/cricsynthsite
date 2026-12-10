@@ -160,7 +160,7 @@ def run_backtest(parquet: Path, cutoff: date, limit: int = 600, n_sims: int = 10
                latest_format, latest_teams, fantasy_rows, stack_rows, family_only)
     rep["half_life_years"] = cfg.half_life_years
     rep["variant"] = {"order": order, "roles": roles, "phase_skill": cfg.phase_skill, "comp_groups": cfg.comp_groups, "experience": cfg.experience, "home": cfg.home,
-                      "collapse": cfg.collapse, "bat_switch": cfg.bat_switch, "era_team_type": cfg.era_team_type,
+                      "collapse": cfg.collapse, "bat_switch": cfg.bat_switch, "context": cfg.context, "era_team_type": cfg.era_team_type,
                       "chase_wickets": cfg.chase_wickets, "rule_split": cfg.rule_split, "sim": sim_overrides or {},
                       "shrink": {k: v for k, v in cfg.shrink.items() if FitConfig().shrink.get(k) != v}}
     if insample:      # same model on its own last six months: tells model bias apart from drift after the cutoff

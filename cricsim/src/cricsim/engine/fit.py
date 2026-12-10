@@ -34,7 +34,8 @@ log = logging.getLogger(__name__)
 
 SHRINK = {  # prior strength, in balls
     "base": 300, "set": 3000, "chase": 3000, "mile": 3000, "streak": 3000, "dots": 3000, "spell": 3000,
-    "freehit": 1000, "hand_kind": 3000, "venue": 6000, "venue_g": 1000, "venue_ph": 2000, "venue_kind": 2000, "comp": 6000, "era": 20000, "era_g": 20000, "chase_w": 3000, "collapse": 3000, "bat_switch": 3000, "era_tt": 20000,
+    "freehit": 1000, "hand_kind": 3000,
+    "part": 3000, "bover": 3000, "after_wide": 3000, "bpos": 3000, "lr_pair": 3000, "venue": 6000, "venue_g": 1000, "venue_ph": 2000, "venue_kind": 2000, "comp": 6000, "era": 20000, "era_g": 20000, "chase_w": 3000, "collapse": 3000, "bat_switch": 3000, "era_tt": 20000,
     # bat 150 (was 300): backtest at 3 cutoffs, win log-loss better at 2 of 3, Brier -0.0003 on average
     "bat_exp": 3000, "bowl_exp": 3000, "home": 2000, "bat_phase": 1500, "bowl_phase": 1500,
     "bat": 150, "bowl": 300, "bat_fmt": 900, "bowl_fmt": 900, "bat_kind": 900, "bowl_hand": 900,
@@ -44,7 +45,7 @@ SHRINK = {  # prior strength, in balls
 # noise). Was: bat 150, bowl 300, comp 6000, venue 6000, bat_exp 3000, bowl_exp 3000; half-life 3, venue half-life 3,
 # new_ground off, comp_groups off.
 SHRINK.update({"bat": 62, "bowl": 100, "comp": 5200, "venue": 1000, "bat_exp": 4700, "bowl_exp": 5300})
-ORDER = ("base", "era", "era_g", "era_tt", "set", "chase", "chase_w", "collapse", "bat_switch", "mile", "streak", "dots", "spell", "freehit", "hand_kind", "venue", "venue_g", "venue_ph", "venue_kind", "comp",
+ORDER = ("base", "era", "era_g", "era_tt", "set", "chase", "chase_w", "collapse", "bat_switch", "mile", "streak", "dots", "spell", "freehit", "hand_kind", "part", "bover", "after_wide", "bpos", "lr_pair", "venue", "venue_g", "venue_ph", "venue_kind", "comp",
          "home", "bat_exp", "bowl_exp", "bat", "bowl", "bat_fmt", "bowl_fmt", "bat_kind", "bowl_hand",
          "bat_phase", "bowl_phase")
 
@@ -63,6 +64,10 @@ class FitConfig:
     era_team_type: bool = False                # international and domestic cricket each get their own season trend
     chase_wickets: bool = False                # chase pressure × wickets in hand (a slipping chase with few wickets left)
     phase_skill: bool = False                  # player × stage of innings (powerplay / middle / death), shrunk to the player
+    context: bool = False                      # ball context: partnership length, the bowler's first / last over,
+                                               # the ball after a wide, first / last ball of the over and a
+                                               # left-right batting pair (states.CONTEXT). Off until a backtest
+                                               # (engine.yml, variant --context) shows it helps
     home: bool = True                          # home advantage: batting at home / away / neutral ground
                                                # (backtest, 3 cutoffs: win Brier -0.0003, -0.0021, -0.0012)
     experience: bool = True                    # players with little history: a factor by career balls so far
@@ -157,7 +162,11 @@ def load_training(con, cfg: FitConfig) -> tuple[dict[str, np.ndarray], dict[str,
                  || CASE WHEN {ip_on} AND match_id IN (SELECT match_id FROM ip_matches) THEN '|ip' ELSE '' END AS comp,
                coalesce(team_type, '') AS team_type, batter_id, bowler_id, date_diff('day', DATE '1970-01-01', match_date) AS day, match_id,
                {OUTCOME_SQL} AS y, runs_total, byes + legbyes AS byes,
-               coalesce(wkts_last12, 0) AS wl12, {sw_col}
+               coalesce(wkts_last12, 0) AS wl12, {sw_col},
+               coalesce(part_balls, 0) AS part_balls, coalesce(bowler_overs_before, 0) AS bowler_overs_before,
+               coalesce(prev_wides, 0) > 0 AS after_wide,
+               legal_balls_before % greatest(balls_per_over, 1) AS legal_in_over, balls_per_over AS bpo,
+               non_striker_hand
         FROM balls {xp_join} {home_join} {sw_join}
         WHERE innings_no IN (1, 2) AND batter_id IS NOT NULL AND bowler_id IS NOT NULL
           AND gender IN ('male', 'female') AND {' AND '.join(where)}
@@ -189,6 +198,9 @@ def load_training(con, cfg: FitConfig) -> tuple[dict[str, np.ndarray], dict[str,
         "match": pc.dictionary_encode(t["match_id"]).combine_chunks().indices.to_numpy().astype(np.int32), "runs_total": np_("runs_total"), "byes": np_("byes"),
         "wl12": np.minimum(np_("wl12"), 3).astype(np.int8), "switch": np_("switch").astype(np.int8),
         "club": (t["team_type"].to_numpy(zero_copy_only=False) == "club").astype(np.int8),
+        "part_balls": np_("part_balls"), "bowler_overs_before": np_("bowler_overs_before"),
+        "after_wide": np_("after_wide").astype(np.int8), "legal_in_over": np_("legal_in_over"),
+        "bpo": np.where(np_("bpo") > 0, np_("bpo"), 6), "partner_hand": _encode(t["non_striker_hand"], pa.array(S.HANDS)).astype(np.int8),
     }
     # competition group: club / international × format × gender (the commonest among the competition's balls)
     tt = _encode(t["team_type"], pa.array(TEAM_TYPES), missing=len(TEAM_TYPES))
@@ -207,13 +219,14 @@ GROUP_KEYS = [f"{tt}|{f}|{g}" for tt in (*TEAM_TYPES, "unknown") for f in FORMAT
 GROUP_SHRINK = 20000.0    # balls: how much a competition's group counts before the global average takes over
 
 OVERS = np.array([S.FORMAT_RULES[f]["overs"] for f in FORMAT_LIST])
+QUOTA = np.array([S.FORMAT_RULES[f]["quota"] for f in FORMAT_LIST])
 RUNS_ONLY = ("venue_g", "venue_ph", "venue_kind")   # the venue diagnostic: these never carry over for wickets
 
 
 def level_indices(d: dict[str, np.ndarray], n_players: int, n_venues: int, n_comps: int,
                   phase_skill: bool = False, era_gender: bool = False,
                   chase_wickets: bool = False, collapse: bool = False, bat_switch: bool = False,
-                  era_team_type: bool = False) -> dict[str, tuple[np.ndarray, int]]:
+                  era_team_type: bool = False, context: bool = False) -> dict[str, tuple[np.ndarray, int]]:
     """Factor name → (level index per ball, number of levels). Mirrors simulate.py's state encoding."""
     fam = d["fam"].astype(np.int32)
     nk, nh = len(S.BOWLING_KINDS), len(S.HANDS)
@@ -242,6 +255,13 @@ def level_indices(d: dict[str, np.ndarray], n_players: int, n_venues: int, n_com
         "bat_kind": (d["bat"] * nk + d["kind"], n_players * nk),
         "bowl_hand": (d["bowl"] * nh + d["hand"], n_players * nh),
     }
+    if context:          # ball context (FitConfig.context, states.CONTEXT)
+        quota = QUOTA[d["fmt"]]
+        levels["part"] = per_family(S.part_bucket(d["part_balls"]), S.N_PART)
+        levels["bover"] = per_family(S.bover_bucket(d["bowler_overs_before"], quota), S.N_BOVER)
+        levels["after_wide"] = per_family(d["after_wide"].astype(np.int32), S.N_AFTER_WIDE)
+        levels["bpos"] = per_family(S.bpos_bucket(d["legal_in_over"], d["bpo"]), S.N_BPOS)
+        levels["lr_pair"] = per_family(S.lr_bucket(d["hand"], d["partner_hand"]), S.N_LR)
     if era_gender:       # season level × men's / women's (FitConfig.era_gender)
         levels["era_g"] = ((fam * 2 + d["gender"].astype(np.int32)) * N_ERA + era_index(d["day"]), 4 * N_ERA)
     if collapse:         # wickets in the last 12 deliveries, 0-3+ (FitConfig.collapse)
@@ -294,7 +314,8 @@ def fit_factors(d: dict[str, np.ndarray], ids: dict[str, list[str]], cfg: FitCon
     ref_day = (np.datetime64(cfg.cutoff) - np.datetime64("1970-01-01")).astype(int) if cfg.cutoff else d["day"].max()
     w = (0.5 ** ((ref_day - d["day"]) / (365.25 * cfg.half_life_years))).astype(np.float64)
     levels = level_indices(d, len(ids["players"]), len(ids["venues"]), len(ids["comps"]), cfg.phase_skill,
-                           cfg.era_gender, cfg.chase_wickets, cfg.collapse, cfg.bat_switch, cfg.era_team_type)
+                           cfg.era_gender, cfg.chase_wickets, cfg.collapse, cfg.bat_switch, cfg.era_team_type,
+                           cfg.context)
     priors = {"base": base_prior(levels["base"][0], d["y"], w)}
     logf = {name: priors.get(name, np.zeros((nl, K), dtype=np.float32)).copy() for name, (_, nl) in levels.items()}
     L = logf["base"][levels["base"][0]].astype(np.float32)

@@ -6,6 +6,9 @@ Factor layout (levels × K, natural-log multipliers):
     base       format × gender × innings × over × wickets-down     (the match situation)
     era        season × format family                             (scoring levels drift; simulate at the latest)
     set chase mile streak dots spell freehit hand_kind              (Pattern Lab situation effects, per family)
+    part bover after_wide bpos lr_pair                              (ball context, per family, optional: partnership
+                                                                      length, bowler's first / last over, after a wide,
+                                                                      first / last ball of the over, left-right pair)
     venue comp                                                       (ground and competition environment; a league
                                                                       leans on similar leagues — format × gender)
     home                                                             (batting at home / away / on a neutral ground)

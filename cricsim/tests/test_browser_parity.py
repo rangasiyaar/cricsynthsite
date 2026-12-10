@@ -9,6 +9,7 @@ from pathlib import Path
 import numpy as np
 import pytest
 
+from cricsim.engine import states as S
 from cricsim.engine.pack import engine_pack
 from cricsim.engine.simulate import simulate
 from cricsim.engine.spec import Scenario
@@ -22,7 +23,7 @@ APP = Path(__file__).resolve().parents[2] / "app"
 @pytest.mark.skipif(shutil.which("node") is None or not (APP / "lib" / "engine" / "sim.ts").exists(),
                     reason="node / app not available")
 @pytest.mark.parametrize("scenario", [{}, {"boundaryMult": 1.25, "dew": 0.6, "battingFirst": 0}, {"oversPlan": True},
-                                      {"phase": True}])
+                                      {"phase": True}, {"context": True}])
 def test_browser_engine_matches_python(world, tmp_path, scenario):  # noqa: F811
     m = world["model"]
     spec = _spec(world["world"])
@@ -32,8 +33,15 @@ def test_browser_engine_matches_python(world, tmp_path, scenario):  # noqa: F811
         g = np.random.default_rng(0)
         for name in ("bat_phase", "bowl_phase"):
             m.factors[name] = (g.normal(0, 0.25, (len(m.players) * 3, m.factors["bat"].shape[1]))).astype(np.float32)
+    saved_ctx = {k: m.factors[k] for k in S.CONTEXT if k in m.factors}
+    strong_ctx = scenario.pop("context", False)
+    if strong_ctx:                          # ball context, strong enough that ignoring it would show
+        g = np.random.default_rng(1)
+        for name, nl in S.CONTEXT.items():
+            m.factors[name] = g.normal(0, 0.4, (2 * nl, m.factors["bat"].shape[1])).astype(np.float32)
     try:
         pk = engine_pack(m, spec)
+        assert ("context" in pk and "hands" in pk["batting"][0]) == bool(strong_ctx or saved_ctx)
         assert ("bowlOvers" in pk["batting"][0]) == m.meta["sim"]["overs_plan"]
         pack.write_text(json.dumps(pk))
         _check(m, spec, pack, scenario, tmp_path)
@@ -41,6 +49,9 @@ def test_browser_engine_matches_python(world, tmp_path, scenario):  # noqa: F811
         m.meta.pop("sim")
         m.factors.pop("bat_phase", None)
         m.factors.pop("bowl_phase", None)
+        for k in S.CONTEXT:
+            m.factors.pop(k, None)
+        m.factors.update(saved_ctx)
 
 
 def _check(m, spec, pack, scenario, tmp_path):

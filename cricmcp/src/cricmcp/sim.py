@@ -95,6 +95,7 @@ class Prepared:
     overs: list | None = None   # usual overs per bowler, when the pack carries an overs plan (bowlOvers)
     bat_phase: list | None = None   # [slot][phase][K] player × stage of the innings (batPhase / bowlPhase)
     bowl_phase: list | None = None
+    hands: list | None = None       # HANDS index by batting slot, for the ball-context pair factor (batting[].hands)
 
 
 def prepare(pack: dict, team: int, inn0: int, sc: dict) -> Prepared:
@@ -130,6 +131,8 @@ def prepare(pack: dict, team: int, inn0: int, sc: dict) -> Prepared:
         pair = [pair[perm[i] * 11 + j] for i in range(11) for j in range(11)]
         if b.get("batPhase"):
             b = {**b, "batPhase": [b["batPhase"][perm[i]] for i in range(11)]}
+        if b.get("hands"):
+            b = {**b, "hands": [b["hands"][perm[i]] for i in range(11)]}
         order = list(new)
     excluded = set(sc.get("excludeBowlers") or [])
     weights = [[0] * len(row) if b["bowlers"][j] in excluded else row for j, row in enumerate(b["bowlWeights"])]
@@ -141,7 +144,7 @@ def prepare(pack: dict, team: int, inn0: int, sc: dict) -> Prepared:
     if b.get("bowlOvers") and not overs:
         overs = b["bowlOvers"]
     return Prepared(pair, weights, b["dismissal"], b["bowlerKinds"], order, b["bowlers"], overs,
-                    b.get("batPhase"), b.get("bowlPhase"))
+                    b.get("batPhase"), b.get("bowlPhase"), hands=b.get("hands"))
 
 
 def plan_overs(r, expected: list, used: list, overs: int, quota: int) -> list:
@@ -192,6 +195,9 @@ def simulate_innings(pack: dict, P: Prepared, inn0: int, target: int | None, r, 
     planned = plan_overs(r, P.overs, used, overs, quota) if P.overs else None
     plan = [] if planned else [r() < min(1, sum(row) / len(row) / PLAN_WEIGHT) for row in P.weights]
     in_over, bowler, spell, free_hit, dots = res.legal % bpo, -1, 0, 0, 0
+    ctx = pack.get("context") if P.hands else None      # ball context (simulate.py T.ctx)
+    part_edges = pack.get("partEdges") or []
+    part_start, after_wide = res.legal, 0
     max_balls = overs * bpo
     w = [0.0] * 11
     while res.wkts < 10 and res.legal < max_balls and striker < 11 and non < 11 and (target is None or res.runs < target):
@@ -230,6 +236,16 @@ def simulate_innings(pack: dict, P: Prepared, inn0: int, target: int | None, r, 
         if P.bat_phase and P.bowl_phase and pack.get("overPhase"):    # player × stage of the innings
             ph = pack["overPhase"][ov]
             L = [x + bp + wp for x, bp, wp in zip(L, P.bat_phase[st][ph], P.bowl_phase[bw][ph])]
+        if ctx:                                                     # ball context
+            def hand(slot):
+                return P.hands[slot] if slot < 11 and slot < len(P.hands) else 0
+            ob, hs, hn = used[bw] - 1, hand(st), hand(non)
+            rows = (ctx["part"][_bucket(part_edges, res.legal - part_start)],
+                    ctx["bover"][1 if ob <= 0 else 2 if ob >= quota - 1 else 0],
+                    ctx["after_wide"][after_wide],
+                    ctx["bpos"][1 if in_over <= 0 else 2 if in_over >= bpo - 1 else 0],
+                    ctx["lr_pair"][0 if hs == 0 or hn == 0 else 1 if hs == hn else 2])
+            L = [x + sum(row[k] for row in rows) for k, x in enumerate(L)]
         mx = max(L)
         L = [math.exp(x - mx) for x in L]
         y = _choose(r, L, K)
@@ -283,6 +299,9 @@ def simulate_innings(pack: dict, P: Prepared, inn0: int, target: int | None, r, 
             res.legal += 1; in_over += 1
             if in_over == bpo:
                 in_over = 0; striker, non = non, striker
+        after_wide = 1 if y == WIDE else 0
+        if y == WKT:                                # a new partnership starts with the next legal ball
+            part_start = res.legal
     return res
 
 

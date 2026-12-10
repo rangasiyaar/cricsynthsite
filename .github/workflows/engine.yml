@@ -7,6 +7,7 @@ on:
     inputs:
       cutoff: { description: "Backtest: train before this date", default: "2025-01-01" }
       matches: { description: "Backtest matches", default: "800" }
+      variant: { description: "Backtest variant flags, e.g. --context (also runs the plain model on the same matches)", default: "" }
   push:
     branches: [claude/cricsynthesis-platform]
     paths: ["cricsim/src/cricsim/engine/**", "cricsim/demo/**", ".github/workflows/engine.yml"]   # the engine; the site build is checked by Publish site and Tests
@@ -39,6 +40,15 @@ jobs:
         run: |
           uv run python -m cricsim.engine backtest --parquet data/parquet --cutoff "$CUTOFF" \
             --matches "$MATCHES" --insample 300 --sims 1000 --out data/backtest/report --memory 3GB
+      - name: Backtest the variant on the same matches
+        if: ${{ inputs.variant != '' }}
+        env: { VARIANT: "${{ inputs.variant }}" }
+        run: |
+          # flags only: letters, digits, dashes, dots, commas, = and spaces
+          [[ "$VARIANT" =~ ^[-a-zA-Z0-9.,=\ ]+$ ]] || { echo "::error::Variant must be plain flags"; exit 1; }
+          # shellcheck disable=SC2086
+          uv run python -m cricsim.engine backtest --parquet data/parquet --cutoff "$CUTOFF" \
+            --matches "$MATCHES" --sims 1000 --out data/backtest/variant --memory 3GB $VARIANT
       - name: Fit production model (all data)
         run: uv run python -m cricsim.engine fit --parquet data/parquet --out data/models/latest --memory 3GB
       - name: Pattern Lab + demo match centre
@@ -70,6 +80,10 @@ jobs:
         if: always()
         run: |
           [ -f data/backtest/report.md ] && cat data/backtest/report.md >> "$GITHUB_STEP_SUMMARY"
+          if [ -f data/backtest/variant.md ]; then
+            echo "## The variant on the same matches" >> "$GITHUB_STEP_SUMMARY"
+            cat data/backtest/variant.md >> "$GITHUB_STEP_SUMMARY"
+          fi
           true
       - uses: actions/upload-artifact@v4
         if: always()

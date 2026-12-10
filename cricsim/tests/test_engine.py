@@ -699,3 +699,19 @@ def test_matchup_captain_and_captains_lab(world, tmp_path):
     assert list(res["variants"]) == ["Current", "Bowler for the batter on strike (1)"]
     assert res["variants"]["Bowler for the batter on strike (1)"]["sim"] == {"matchup": 1.0}
     assert "Captains lab · T20 · tactics" in r.output and "captain and vice-captain" in r.output
+
+
+def test_ball_context_fits_and_simulates(world):
+    """FitConfig.context: the five ball-context factors are fitted and used by the simulator."""
+    m = fit(world["parquet"], FitConfig(context=True))
+    for name, n_levels in S.CONTEXT.items():
+        assert m.factors[name].shape == (2 * n_levels, S.K)
+        assert np.isfinite(m.factors[name]).all()
+    sims = simulate(m, _spec(world["world"]), n=400, seed=2)
+    runs = sims.parts[0].innings[0].runs
+    assert 60 < runs.mean() < 260
+    # buckets used by fitting and simulation agree at the edges
+    assert S.part_bucket([0, 5, 6, 17, 18, 59, 60]).tolist() == [0, 0, 1, 1, 2, 3, 4]
+    assert S.bover_bucket([0, 1, 2, 3], 4).tolist() == [1, 0, 0, 2]
+    assert S.bpos_bucket([0, 1, 4, 5], 6).tolist() == [1, 0, 0, 2]
+    assert S.lr_bucket([0, 1, 1, 2], [1, 0, 1, 1]).tolist() == [0, 0, 1, 2]

@@ -9,9 +9,12 @@ export type Pack = {
   base: number[][][][];                      // [innings0][over][wickets][K]
   situation: Record<"set" | "chase" | "mile" | "streak" | "dots" | "spell" | "freehit", number[][]>;
   batting: { team: number; order: string[]; bowlers: string[]; pair: number[][][]; bowlWeights: number[][];
-             bowlOvers?: number[]; batPhase?: number[][][]; bowlPhase?: number[][][];
+             bowlOvers?: number[]; batPhase?: number[][][]; bowlPhase?: number[][][]; hands?: number[];
              dismissal: number[][]; bowlerKinds: string[] }[];
   overPhase?: number[];                      // stage of the innings for each over (player × phase factors)
+  // ball context (engine FitConfig.context): [level][K] tables; batting[].hands are HANDS indices by slot
+  context?: Record<"part" | "bover" | "after_wide" | "bpos" | "lr_pair", number[][]>;
+  partEdges?: number[];
   wideRuns: number[]; byeRuns: number[]; runoutNonStriker: number;
   dismissals: string[]; bowlerDismissals: boolean[]; runOut: number;
   conditionsSd: { boundary?: number; wicket?: number };
@@ -97,7 +100,7 @@ export type InningsResult = {
 
 type Prepared = { pair: Float64Array; weights: number[][]; dismissal: number[][]; kinds: string[];
                   order: string[]; bowlers: string[]; overs: number[] | null;
-                  batPhase: number[][][] | null; bowlPhase: number[][][] | null };
+                  batPhase: number[][][] | null; bowlPhase: number[][][] | null; hands: number[] | null };
 
 /** Apply scenario levers to the neutral pair table — mirrors _Tables in simulate.py. */
 export function prepare(pack: Pack, battingTeam: number, inn0: number, sc: Scenario): Prepared {
@@ -126,7 +129,7 @@ export function prepare(pack: Pack, battingTeam: number, inn0: number, sc: Scena
   else if (b.bowlOvers) overs = b.bowlOvers.map((e, j) => (excluded.has(b.bowlers[j]) ? 0 : e));
   if (b.bowlOvers && !overs) overs = b.bowlOvers;
   return { pair, weights, dismissal: b.dismissal, kinds: b.bowlerKinds, order: b.order, bowlers: b.bowlers, overs,
-           batPhase: b.batPhase ?? null, bowlPhase: b.bowlPhase ?? null };
+           batPhase: b.batPhase ?? null, bowlPhase: b.bowlPhase ?? null, hands: b.hands ?? null };
 }
 
 export function simulateInnings(pack: Pack, P: Prepared, inn0: number, target: number | null, r: () => number,
@@ -160,6 +163,8 @@ export function simulateInnings(pack: Pack, P: Prepared, inn0: number, target: n
   const plannedOvers = P.overs ? planOvers(r, P.overs, used, overs, quota) : null;
   const plan = plannedOvers ? [] : P.weights.map((row) => r() < Math.min(1, row.reduce((a, v) => a + v, 0) / row.length / PLAN_WEIGHT));
   let inOver = res.legal % bpo, bowler = -1, spell = 0, freeHit = 0, dots = 0;
+  const ctx = pack.context && P.hands ? pack.context : null;    // ball context (simulate.py T.ctx)
+  let partStart = res.legal, afterWide = 0;
   const L = new Float64Array(K), w = new Float64Array(11);
   const maxBalls = overs * bpo;
   while (res.wkts < 10 && res.legal < maxBalls && striker < 11 && non < 11 && (target === null || res.runs < target)) {
@@ -198,11 +203,22 @@ export function simulateInnings(pack: Pack, P: Prepared, inn0: number, target: n
     const bs = base[ov][Math.min(res.wkts, 9)], po = (st * 11 + bw) * K;
     const bp = P.batPhase && pack.overPhase ? P.batPhase[st][pack.overPhase[ov]] : null;
     const wp = P.bowlPhase && pack.overPhase ? P.bowlPhase[bw][pack.overPhase[ov]] : null;
+    let cp: number[] | null = null, cb2: number[] | null = null, cw: number[] | null = null, cq: number[] | null = null, cl: number[] | null = null;
+    if (ctx) {
+      const hand = (slot: number) => (slot < 11 ? P.hands![slot] ?? 0 : 0);
+      const ob = used[bw] - 1, hs = hand(st), hn = hand(non);
+      cp = ctx.part[bucket(pack.partEdges ?? [], res.legal - partStart)];
+      cb2 = ctx.bover[ob <= 0 ? 1 : ob >= quota - 1 ? 2 : 0];
+      cw = ctx.after_wide[afterWide];
+      cq = ctx.bpos[inOver <= 0 ? 1 : inOver >= bpo - 1 ? 2 : 0];
+      cl = ctx.lr_pair[hs === 0 || hn === 0 ? 0 : hs === hn ? 1 : 2];
+    }
     let mx = -Infinity;
     for (let k = 0; k < K; k++) {
       L[k] = bs[k] + sit.set[sb][k] + sit.chase[cb][k] + sit.mile[mb][k] + sit.streak[stb][k] + sit.dots[db][k]
         + sit.spell[spell][k] + sit.freehit[freeHit][k] + P.pair[po + k] + cond[k];
       if (bp && wp) L[k] = L[k] + bp[k] + wp[k];          // player × stage of the innings
+      if (cp) L[k] = L[k] + cp[k] + cb2![k] + cw![k] + cq![k] + cl![k];   // ball context
       if (L[k] > mx) mx = L[k];
     }
     for (let k = 0; k < K; k++) L[k] = Math.exp(L[k] - mx);
@@ -250,6 +266,8 @@ export function simulateInnings(pack: Pack, P: Prepared, inn0: number, target: n
       res.legal += 1; inOver += 1;
       if (inOver === bpo) { inOver = 0; [striker, non] = [non, striker]; }
     }
+    afterWide = y === WIDE ? 1 : 0;
+    if (y === WKT) partStart = res.legal;              // a new partnership starts with the next legal ball
   }
   return res;
 }

@@ -107,3 +107,37 @@ N_DOTS = len(DOT_EDGES) + 1
 
 def dots_bucket(dots):
     return np.searchsorted(DOT_EDGES, dots, side="right")
+
+
+# ---------- ball context (FitConfig.context): fitted per family and shrunk to no effect, so a context that
+# tests as folklore on the training data ends up close to 1.0x ----------
+
+PART_EDGES = np.array([6, 18, 36, 60])                    # partnership length in legal balls → 0..4
+N_PART = len(PART_EDGES) + 1
+N_BOVER = 3                                               # bowler's over: 0 other, 1 first of the match, 2 last allowed
+N_AFTER_WIDE = 2                                          # the previous delivery was a wide
+N_BPOS = 3                                                # ball in the over: 0 middle, 1 first, 2 last
+N_LR = 3                                                  # batting pair: 0 a hand unknown, 1 same hands, 2 left and right
+CONTEXT = {"part": N_PART, "bover": N_BOVER, "after_wide": N_AFTER_WIDE, "bpos": N_BPOS, "lr_pair": N_LR}
+
+
+def part_bucket(part_balls):
+    return np.searchsorted(PART_EDGES, np.asarray(part_balls), side="right")
+
+
+def bover_bucket(overs_before, quota):
+    """overs_before: overs this bowler had already bowled in the innings before this one."""
+    ob, q = np.asarray(overs_before), np.asarray(quota)
+    return np.where(ob <= 0, 1, np.where(ob >= q - 1, 2, 0))
+
+
+def bpos_bucket(legal_in_over, bpo):
+    """legal_in_over: legal balls already bowled in this over (0 = the first ball, wides included)."""
+    lio, b = np.asarray(legal_in_over), np.asarray(bpo)
+    return np.where(lio <= 0, 1, np.where(lio >= b - 1, 2, 0))
+
+
+def lr_bucket(hand, partner_hand):
+    """HANDS indices of the striker and the non-striker."""
+    h, p = np.asarray(hand), np.asarray(partner_hand)
+    return np.where((h == 0) | (p == 0), 0, np.where(h == p, 1, 2))

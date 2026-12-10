@@ -38,6 +38,7 @@ def engine_pack(model: Model, spec: MatchSpec) -> dict:
                         **({"bowlOvers": _round(T.bowl_overs, 4)} if T.overs_plan else {}),
                         **({"batPhase": _round(T.bat_phase), "bowlPhase": _round(T.bowl_phase)}
                            if T.bat_phase is not None else {}),
+                        **({"hands": T.hand[:11].tolist()} if T.ctx is not None else {}),
                         "bowlerKinds": [S.BOWLING_KINDS[k] for k in T.kind]})
     T0 = _Tables(model, spec, neutral, 0, list(spec.teams[0].players), list(spec.teams[1].players))
     players = {}
@@ -58,5 +59,8 @@ def engine_pack(model: Model, spec: MatchSpec) -> dict:
         "bowlerDismissals": BOWLER_DISMISSALS.tolist(), "runOut": RUN_OUT,
         "conditionsSd": model.meta.get("fit", {}).get("conditions_sd", {}),
         **({"overPhase": T0.over_phase.tolist()} if T0.over_phase is not None else {}),
+        # ball context (FitConfig.context): factor tables and the partnership edges (states.CONTEXT)
+        **({"context": {k: _round(v) for k, v in T0.ctx.items()}, "partEdges": S.PART_EDGES.tolist()}
+           if T0.ctx is not None else {}),
         "teams": [{"name": t.name, "players": t.players} for t in spec.teams], "players": players,
     }
