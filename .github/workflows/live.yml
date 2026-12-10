@@ -4,9 +4,8 @@ name: Live
 # polling (the match page every 30 seconds) while one of our published matches is on, writing Firestore live/{id}
 # when an over ends or a wicket falls. One run at a time; the next scheduled run waits and takes over.
 # Free: Actions minutes cost nothing on a public repository; Firestore writes are ~50 per T20 (infra/COSTS.md).
+# Switched off: the match centre no longer shows a live projection, so nothing reads live/{id}. Kept for a manual run.
 on:
-  schedule:
-    - cron: "*/30 * * * *"
   workflow_dispatch:
     inputs:
       probe:

@@ -3,7 +3,6 @@ import TeaserLock from "@/components/TeaserLock";
 import { teaserDoc, useUnlocked } from "@/lib/unlock";
 import { useEffect, useState } from "react";
 import { ChaseCurve, Checkpoints, PlayerLadder, RunFan, WinCurve } from "@/components/Analysis";
-import LiveProjection from "@/components/LiveProjection";
 import Snapshot from "@/components/Snapshot";
 import Link from "next/link";
 import { track } from "@/lib/analytics";
@@ -203,11 +202,10 @@ function Seg<T extends string>({ value, options, onChange, label }: { value: T; 
   );
 }
 
-function Overview({ doc, live = true, onOpen, hrefFor, scoreboard }: { doc: MatchDoc; live?: boolean; onOpen?: (s: string) => void;
+function Overview({ doc, onOpen, hrefFor, scoreboard }: { doc: MatchDoc; live?: boolean; onOpen?: (s: string) => void;
                                                        hrefFor?: (s: string) => string; scoreboard?: boolean }) {
   return (
     <div className="grid">
-      {live && <LiveProjection doc={doc} />}
       <Snapshot doc={doc} onOpen={onOpen} hrefFor={hrefFor} scoreboard={scoreboard} />
     </div>
   );

@@ -27,11 +27,6 @@ export const GLOSSARY = {
     what: "Each bar is how many runs a team usually scores in that over. A ring above a bar marks an over where a wicket usually falls.",
     read: "Tall bars show the overs where runs come quickest, usually the first six and the last few.",
   },
-  "live-finish": {
-    title: "Projected finish",
-    what: "While the match is on, we take the real score so far and play the rest of the match out many times on computer.",
-    read: "It shows where each innings is heading and each team's chance of winning from here. It moves after every update, so a big over can swing it.",
-  },
   "key-duel": {
     title: "Key duel",
     what: "The bowler with the best chance of getting this batter out in this match.",

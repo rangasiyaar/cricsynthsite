@@ -66,7 +66,7 @@ export const GUIDE: GuidePage[] = [
         "Every player's record with bat and ball, how the ground tends to play, and how matches in the competition usually go. Once the toss and the playing XIs are known, they go in too. Until then we use the XIs we expect.",
       ] },
       { heading: "What moves a forecast", text: [
-        "We run it again when the XIs are named and again after the toss, so a big name left out or a reshuffled order shows up straight away. During the match, the live projection starts from the real score and plays out the rest.",
+        "We run it again when the XIs are named and again after the toss, so a big name left out or a reshuffled order shows up straight away. Once the XIs are named, the forecast is fixed: it doesn't change during the match, so you can check it against the result.",
       ] },
       { heading: "What no forecast can know", text: [
         "A mid-match injury, a dropped catch, rain that wasn't expected, someone playing the innings of their life. That's why we give chances, not calls. A team on 70% still loses about three games in ten.",
@@ -345,31 +345,6 @@ export const GUIDE: GuidePage[] = [
 
   // ── tools ──
   {
-    kind: "analysis", slug: "live-projection", group: "Tools", title: "Live projection", access: "free",
-    short: "Where the match is heading, updated as it's played.",
-    seoTitle: "Live cricket win chance and projected finish explained",
-    description: "How the live projection updates the win chance and projected finish during a cricket match.",
-    what: "While a match is on, the Overview takes the real score and plays out the rest of the match from there.",
-    see: [
-      "Where the match stands, for example needs 54 from 36 balls.",
-      "Each side's win chance from here.",
-      "The projected finish for the innings in progress.",
-    ],
-    read: [
-      "It moves with every update, so a big over or a wicket can swing it sharply.",
-      "Early on it stays close to the pre-match forecast and firms up as the match goes on.",
-    ],
-    decide: [
-      "In a chase, it tells you whether the batting side is ahead of the rate they need.",
-    ],
-    mistakes: [
-      "Overreacting to one over. Watch the trend across a few.",
-    ],
-    faq: [
-      ["How often does the live projection update?", "Every time the score updates during the match."],
-    ],
-  },
-  {
     kind: "analysis", slug: "matchsynth-lab", group: "Tools", title: "MatchSynth Lab", access: "pro",
     short: "Change the conditions or start from any score, and replay the match.",
     seoTitle: "MatchSynth Lab: cricket what-if scenarios explained",
@@ -483,11 +458,11 @@ export const GUIDE: GuidePage[] = [
     kind: "howto", slug: "is-this-chase-on", group: "Quick guides", title: "Is this chase on?", access: "free", minutes: 2,
     short: "Judge a target the moment the first innings ends.",
     seoTitle: "Is this chase on? How to judge a cricket chase",
-    description: "How to judge a cricket chase with the chase chart, the live projection and the danger overs.",
+    description: "How to judge a cricket chase with the chase chart, the target and the danger overs.",
     intro: "How to tell a good target from a gettable one, and whether the chase is on track.",
     steps: [
       { title: "Read the target", text: "When the first innings ends, find the target on the chase chart in Scores. Below the marked score, the chasing side is favourite.", page: "scores" },
-      { title: "Follow the live projection", text: "During the chase, the Overview shows each side's chance from here. Watch the trend over a few overs, not a single ball.", page: "live-projection" },
+      { title: "Replay it from the real score", text: "During the chase, open MatchSynth Lab, start from the current score and see each side's chance from there.", page: "matchsynth-lab" },
       { title: "Know the danger overs", text: "If the chasing side gets through the danger overs from the Wickets tab with wickets in hand, they're usually in charge.", page: "wickets" },
     ],
   },
@@ -515,7 +490,7 @@ export const guideAnchor = (slug: string, app = false) => `${app ? "/m/guide/" :
 /** The guide page each ⓘ explanation links to ("Learn more in the Guide"). */
 export const GUIDE_FOR: Partial<Record<GlossaryKey, string>> = {
   "win-chance": "win-chance-and-projected-scores", "projected-scores": "win-chance-and-projected-scores", "runs-wickets-bars": "win-chance-and-projected-scores",
-  "live-finish": "live-projection", "key-duel": "batter-v-bowler", "fall-of-wickets": "wickets", "players-to-watch": "players",
+  "key-duel": "batter-v-bowler", "fall-of-wickets": "wickets", "players-to-watch": "players",
   "ground-overview": "venue", "fantasy-overview": "fantasy-teams",
   "final-totals": "scores", "score-fan": "scores", "score-stages": "scores", "runs-per-over": "scores", "win-by-first-innings": "scores",
   "chase-by-target": "scores", "phase-table": "scores", "chance-of-reaching": "scores",

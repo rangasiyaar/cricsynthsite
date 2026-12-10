@@ -130,6 +130,16 @@
       ],
       "redirects": [
         {
+          "source": "/docs/guide/live-projection/**",
+          "destination": "/docs/guide/matchsynth-lab/",
+          "type": 301
+        },
+        {
+          "source": "/docs/guide/live-projection",
+          "destination": "/docs/guide/matchsynth-lab/",
+          "type": 301
+        },
+        {
           "source": "/lab/suggestions/**",
           "destination": "/docs/guide/lab-suggestions/",
           "type": 301

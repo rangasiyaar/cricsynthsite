@@ -41,7 +41,7 @@ export const FREE_HIGHLIGHTS = [
   "Match Overview for every match we cover",
   "Each team's chance of winning",
   "Projected scores and players to watch",
-  "Live win chances once the match starts",
+  "The forecast fixed once the XIs are named, then checked against the result",
 ];
 
 /** The full list, grouped the way a fan thinks about a match. */
