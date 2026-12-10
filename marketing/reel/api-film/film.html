@@ -247,17 +247,11 @@ function s2(t, T) {
       text(lab, x, y1 + 46, { font: HEAD, size: 36, color: C.ink2, align: "center", ls: 3, a: q });
     });
   }
-  // logo, product name, line
+  // the product name and the line (no logo here: the animated logo appears once, in the outro)
   const lg = seg(t, 4.3, 5.0);
   if (lg > 0) {
-    const y = 1220;
-    g.save(); g.globalAlpha = eo(lg);
-    if (IMG.mark) g.drawImage(IMG.mark, W / 2 - 300, y - 72, 92, 92);
-    text("CRIC", W / 2 - 190, y, { font: HEAD, size: 92, color: C.ink, ls: 2 });
-    text("SYNTHESIS", W / 2 - 190 + measure("CRIC", HEAD, 92, 2), y, { font: HEAD, size: 92, color: C.steel, ls: 2 });
-    g.restore();
-    kicker("CRICSYNTHESIS API", W / 2, y + 70, eo(seg(t, 4.5, 5.0)), C.steel, "center");
-    headline(["CRICKET INTELLIGENCE.", "BUILT FOR BUILDERS."], W / 2, y + 220, 92, seg(t, 4.6, 5.6), { align: "center", colors: [C.ink, C.steel] });
+    headline(["CRICSYNTHESIS API"], W / 2, 1200, 112, seg(t, 4.3, 4.9), { align: "center", ls: 3 });
+    headline(["CRICKET INTELLIGENCE.", "BUILT FOR BUILDERS."], W / 2, 1340, 80, seg(t, 4.6, 5.5), { align: "center", colors: [C.ink2, C.steel] });
   }
 }
 
