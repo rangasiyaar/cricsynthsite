@@ -598,28 +598,54 @@ function s8(t, T) {
   text("Examples of what you could build. Not existing products.", W / 2, 1650, { font: BODY, size: 24, color: C.ink3, align: "center", a: seg(t, 1.0, 1.4) * (1 - out) });
 }
 
-// 9. Call to action (55-60)
+// 9. Call to action (55-60): the outro used across our reels (what-if.html): a dark frame with a soft steel glow, the
+//    mark drawn on stroke by stroke, the wordmark wiped in, then one line, the call to action and a small print line.
+const MARK_SEGS = [[[4, 15], [13, 24], [4, 33]], [[22, 15], [22, 40]], [[30, 15], [30, 40]], [[38, 15], [38, 40]], [[20, 11], [29, 11]], [[31, 11], [40, 11]]];
+function outroFrame() {
+  g.fillStyle = "#0f161d"; g.fillRect(0, 0, W, H);
+  const glow = g.createRadialGradient(W / 2, 820, 40, W / 2, 820, 760);
+  glow.addColorStop(0, "rgba(148,188,227,0.14)"); glow.addColorStop(1, "rgba(148,188,227,0)");
+  g.fillStyle = glow; g.fillRect(0, 0, W, H);
+}
+function lockupDrawn(k, cy) {                          // k: seconds since the lockup began
+  const d = eo(clamp(k / 0.7)), wm = eio(clamp((k - 0.35) / 0.6));
+  const MK = 96, GAP = 28;
+  g.save(); g.font = f(HEAD, 92); g.letterSpacing = "5px";
+  const tw = g.measureText("CRICSYNTHESIS").width;
+  const left = W / 2 - (MK * 36 / 48 + GAP + tw) / 2 - MK * 4 / 48, x0 = left + MK * 40 / 48 + GAP;
+  // the mark, drawn on
+  g.save(); g.translate(left + MK / 2, cy - 34); g.scale(MK / 48, MK / 48); g.translate(-24, -24);
+  g.strokeStyle = C.steel; g.lineWidth = 4;
+  MARK_SEGS.forEach((sg, i) => {
+    const p = clamp(d * 1.6 - i * 0.12); if (p <= 0) return;
+    g.lineCap = i === 0 ? "square" : "butt"; g.beginPath();
+    if (sg.length === 3) {
+      const L1 = Math.hypot(9, 9), len = p * L1 * 2; g.moveTo(...sg[0]);
+      if (len <= L1) g.lineTo(lerp(4, 13, len / L1), lerp(15, 24, len / L1));
+      else { g.lineTo(13, 24); g.lineTo(lerp(13, 4, (len - L1) / L1), lerp(24, 33, (len - L1) / L1)); }
+    } else { g.moveTo(...sg[0]); g.lineTo(lerp(sg[0][0], sg[1][0], p), lerp(sg[0][1], sg[1][1], p)); }
+    g.stroke();
+  });
+  g.restore();
+  // the wordmark, wiped in
+  g.beginPath(); g.rect(x0 - 10, cy - 100, (tw + 30) * wm, 140); g.clip();
+  g.textAlign = "left"; g.fillStyle = "#f2f2f3"; g.fillText("CRIC", x0, cy);
+  const cw = g.measureText("CRIC").width; g.fillStyle = C.steel; g.fillText("SYNTHESIS", x0 + cw, cy);
+  g.restore();
+}
 function s9(t, T) {
-  g.fillStyle = C.navy; g.globalAlpha = eo(seg(t, 0, 0.4)); g.fillRect(0, 0, W, H); g.globalAlpha = 1;
-  gridBg(T, 0.5 * seg(t, 1.8, 2.4));
-  if (t < 0.3) cursor(W / 2 - 14, 980, T, 56);
+  outroFrame();
+  if (t < 0.12) cursor(W / 2 - 14, 980, T, 56, 1 - t / 0.12);
   // timed to the voice: "The game moves fast." 55.05-56.45, "Build ahead." 56.5-57.3, the last line from 57.35
   if (t >= 0.05 && t < 1.5) headline(["THE GAME", "MOVES FAST."], W / 2, 900, 150, seg(t, 0.05, 0.6), { align: "center", a: 1 - seg(t, 1.3, 1.5) });
-  if (t >= 1.5 && t < 2.4) headline(["BUILD AHEAD."], W / 2, 980, 170, seg(t, 1.5, 1.9), { align: "center", color: C.steel, a: 1 - seg(t, 2.2, 2.4) });
-  if (t >= 2.25) {
-    const q = eo(seg(t, 2.25, 2.8)), y = 760;
-    g.save(); g.globalAlpha = q;
-    if (IMG.mark) g.drawImage(IMG.mark, W / 2 - 330, y - 84, 106, 106);
-    text("CRIC", W / 2 - 205, y, { font: HEAD, size: 106, color: C.ink, ls: 2 });
-    text("SYNTHESIS", W / 2 - 205 + measure("CRIC", HEAD, 106, 2), y, { font: HEAD, size: 106, color: C.steel, ls: 2 });
-    g.restore();
-    kicker("CRICSYNTHESIS API", W / 2, y + 80, seg(t, 2.5, 2.9), C.steel, "center");
-    const b = eo(seg(t, 2.7, 3.2));
-    g.save(); g.globalAlpha = b; rrect(W / 2 - 260, 1000, 520, 120, 60); g.fillStyle = "#94bce3"; g.fill();
-    text("START BUILDING", W / 2, 1080, { font: HEAD, size: 58, color: "#0e1114", align: "center", ls: 3 }); g.restore();
-    text("200 FREE API CALLS A DAY", W / 2, 1210, { font: HEAD, size: 46, color: C.ink, align: "center", ls: 3, a: seg(t, 3.0, 3.4) });
-    text("cricsynthesis.in/developers", W / 2, 1300, { font: MONO, size: 38, color: C.steel, align: "center", a: seg(t, 3.2, 3.6) });
-    text("AI-Powered Cricket Intelligence", W / 2, 1400, { font: BODY, size: 30, color: C.ink3, align: "center", a: seg(t, 3.4, 3.8) });
+  if (t >= 1.5 && t < 2.4) headline(["BUILD AHEAD."], W / 2, 980, 170, seg(t, 1.5, 1.9), { align: "center", color: C.steel, a: 1 - seg(t, 2.15, 2.4) });
+  if (t >= 2.3) {
+    const k = t - 2.3, u = eio(clamp((k - 0.8) / 0.6)), fz = eio(clamp((k - 1.2) / 0.6));
+    lockupDrawn(k, 820);
+    kicker("CRICSYNTHESIS API", W / 2, 900, eio(clamp((k - 0.6) / 0.5)), C.steel, "center");
+    text("Start building with CricSynthesis API.", W / 2, 1060, { font: BODYM, size: 50, color: "#f2f2f3", align: "center", a: u });
+    text("200 free API calls a day  ·  cricsynthesis.in/developers", W / 2, 1140, { font: BODYM, size: 34, color: C.steel, align: "center", a: fz });
+    text("AI-Powered Cricket Intelligence", W / 2, 1460, { font: BODYM, size: 24, color: "#8c9baa", align: "center", ls: 2, a: fz });
   }
 }
 
