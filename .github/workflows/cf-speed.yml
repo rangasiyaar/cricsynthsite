@@ -1,0 +1,47 @@
+name: Site domain speed settings
+# Shows cricsynthesis.in's Cloudflare speed settings and, with "apply", turns on HTTP/3 and 0-RTT (faster connection
+# set-up; the Pages address already uses HTTP/3). Changes nothing else. Dry run by default. Run by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      apply:
+        description: "Turn on HTTP/3 and 0-RTT (otherwise only show the current settings)"
+        type: boolean
+        default: false
+permissions: { contents: read }
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    env:
+      CF_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+      APPLY: ${{ inputs.apply }}
+    steps:
+      - name: Settings
+        run: |
+          python3 - <<'PY'
+          import json, os, urllib.error, urllib.request
+          T, APPLY = os.environ["CF_TOKEN"], os.environ["APPLY"] == "true"
+          def cf(method, path, body=None):
+              req = urllib.request.Request("https://api.cloudflare.com/client/v4" + path, method=method,
+                  data=json.dumps(body).encode() if body is not None else None,
+                  headers={"Authorization": f"Bearer {T}", "Content-Type": "application/json"})
+              try:
+                  return json.load(urllib.request.urlopen(req, timeout=60))
+              except urllib.error.HTTPError as e:
+                  return json.loads(e.read() or b"{}") | {"http": e.code}
+          z = cf("GET", "/zones?name=cricsynthesis.in")
+          if not z.get("result"):
+              raise SystemExit(f"zone not readable with this token: {z.get('errors')}")
+          zone = z["result"][0]
+          print("plan:", (zone.get("plan") or {}).get("name"))
+          SHOW = ["http3", "0rtt", "http2", "early_hints", "brotli", "tls_1_3", "min_tls_version", "rocket_loader",
+                  "security_level", "development_mode", "always_online", "cache_level", "browser_cache_ttl", "ipv6"]
+          for k in SHOW:
+              r = cf("GET", f"/zones/{zone['id']}/settings/{k}")
+              print(f"  {k:18} {r['result']['value'] if r.get('success') else r.get('errors')}")
+          if not APPLY:
+              print("\nDry run: nothing changed."); raise SystemExit(0)
+          for k in ("http3", "0rtt"):
+              r = cf("PATCH", f"/zones/{zone['id']}/settings/{k}", {"value": "on"})
+              print(f"set {k} on:", "ok" if r.get("success") else r.get("errors"))
+          PY

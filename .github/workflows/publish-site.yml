@@ -215,7 +215,12 @@ jobs:
           [ -f data/publish/patterns.json ] && gcloud storage cp data/publish/patterns.json "$B/patterns/report.json" || true
 
       - name: Build site
-        env: { NEXT_PUBLIC_TURNSTILE_SITE_KEY: "${{ vars.TURNSTILE_SITE_KEY }}" }   # the forms' bot check (public key)
+        env:
+          NEXT_PUBLIC_TURNSTILE_SITE_KEY: "${{ vars.TURNSTILE_SITE_KEY }}"   # the forms' bot check (public key)
+          # data, scripts and styles from the Pages address of this same deployment: Cloudflare serves it from a nearby
+          # data centre, while cricsynthesis.in is routed via Paris for visitors in India (the page itself stays on it)
+          NEXT_PUBLIC_DATA_URL: https://cricsynthesis-site.pages.dev/data
+          NEXT_PUBLIC_ASSET_PREFIX: https://cricsynthesis-site.pages.dev
         run: |
           rm -rf app/public/data && cp -r data/publish app/public/data
           rm -rf app/public/data/analytics      # the analytics kit stays private (the Worker ships its own copy)
