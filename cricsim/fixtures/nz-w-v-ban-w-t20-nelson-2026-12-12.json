@@ -1,0 +1,112 @@
+{
+  "id": "nz-w-v-ban-w-t20-nelson-2026-12-12",
+  "title": "New Zealand Women v Bangladesh Women",
+  "date": "2026-12-12",
+  "start_time": "05:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Bangladesh Women tour of New Zealand · 2nd T20I",
+  "comp_key": "bangladesh-women-tour-of-new-zealand",
+  "venue": "Saxton Oval, Nelson",
+  "venue_search": "saxton oval",
+  "city": "Nelson",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "New Zealand Women",
+      "short": "NZ-W",
+      "players": [
+        "Georgia Plimmer",
+        "Flora Devonshire",
+        "Amelia Kerr",
+        "Maddy Green",
+        "Izzy Sharp",
+        "Brooke Halliday",
+        "Jess Kerr",
+        "Polly Inglis",
+        "Rosemary Mair",
+        "Nensi Patel",
+        "Bree Illing"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Amelia Kerr",
+      "squad": [
+        "Georgia Plimmer",
+        "Flora Devonshire",
+        "Amelia Kerr",
+        "Maddy Green",
+        "Izzy Sharp",
+        "Brooke Halliday",
+        "Jess Kerr",
+        "Polly Inglis",
+        "Rosemary Mair",
+        "Nensi Patel",
+        "Bree Illing"
+      ]
+    },
+    {
+      "name": "Bangladesh Women",
+      "short": "BAN-W",
+      "players": [
+        "Nigar Sultana",
+        "Dilara Akter",
+        "Sharmin Akhter",
+        "Disha Biswas",
+        "Sathi Rani",
+        "Ritu Moni",
+        "Sobhana Mostary",
+        "Rabeya Khan",
+        "Shorna Akter",
+        "Sanjida Akter Meghla",
+        "Jannatul Ferdus"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Sobhana Mostary",
+      "squad": [
+        "Nigar Sultana",
+        "Dilara Akter",
+        "Sharmin Akhter",
+        "Disha Biswas",
+        "Sathi Rani",
+        "Ritu Moni",
+        "Sobhana Mostary",
+        "Rabeya Khan",
+        "Shorna Akter",
+        "Sanjida Akter Meghla",
+        "Jannatul Ferdus"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40786,
+    "url": "https://khelnow.com/live-cricket-score/new-zealand-women-vs-bangladesh-women-bangladesh-women-tour-of-new-zealand-12th-december-2026-40786",
+    "auto": true,
+    "xis": false
+  }
+}
