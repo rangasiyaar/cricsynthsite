@@ -1,0 +1,112 @@
+{
+  "id": "iai-v-ysg-t20-al-amarat-2026-12-12",
+  "title": "IAS Invincibles v Yalla Shabab Giants",
+  "date": "2026-12-12",
+  "start_time": "16:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 14th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "IAS Invincibles",
+      "short": "IAI",
+      "players": [
+        "Abdul Rauf",
+        "Amanullah Rafiqi",
+        "Muhammad Imran",
+        "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Sufyan Yousaf"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Savindu Parera",
+      "squad": [
+        "Abdul Rauf",
+        "Amanullah Rafiqi",
+        "Muhammad Imran",
+        "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Sufyan Yousaf"
+      ]
+    },
+    {
+      "name": "Yalla Shabab Giants",
+      "short": "YSG",
+      "players": [
+        "Aashish Mahesh",
+        "Alevur Anshuman Guruprasanna",
+        "Shah Faisal",
+        "Farman Ullah",
+        "Kamaleeshwaran Ambikapathy",
+        "Zohaib Amanat",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Usman Afridi",
+        "Yashas GL"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Zohaib Amanat",
+      "squad": [
+        "Aashish Mahesh",
+        "Alevur Anshuman Guruprasanna",
+        "Shah Faisal",
+        "Farman Ullah",
+        "Kamaleeshwaran Ambikapathy",
+        "Zohaib Amanat",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Usman Afridi",
+        "Yashas GL"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42082,
+    "url": "https://khelnow.com/live-cricket-score/ias-invincibles-vs-yalla-shabab-giants-oman-d20-league-12th-december-2026-42082",
+    "auto": true,
+    "xis": false
+  }
+}

@@ -12,19 +12,19 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Muscat Thunders won the toss and bat first.",
   "teams": [
     {
       "name": "Royal Oman Stallions",
       "short": "ROS",
       "players": [
+        "Adarsh Ramesh Manure",
         "Hasnain Ul Wahab",
         "Hassnain Ali Shah",
-        "Jay Odedra",
         "Junaid Ahmad",
-        "Sami Khan",
+        "Karan Sonavale",
+        "Muhammad Sami Kargil",
         "Madhav Nagulluri",
-        "Mujibur Ali",
         "Mohammed Nadeem",
         "Sabin Raj",
         "Sagar Parmar",
@@ -32,18 +32,18 @@
       ],
       "roles": [
         "BAT",
-        "BOWL",
-        "AR",
         "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
         "WK",
         "BAT",
-        "AR",
         "BAT",
         "AR",
         "BOWL",
         "BAT"
       ],
-      "captain": "Sami Khan",
+      "captain": "Muhammad Sami Kargil",
       "squad": [
         "Hasnain Ul Wahab",
         "Hassnain Ali Shah",
@@ -64,27 +64,27 @@
       "players": [
         "Afriedh KT",
         "Aryadevsinh Vaghela",
-        "Eisa Mohammad Asjad Shah",
         "Ganesh Chandrashekhar",
         "Hashir Anwar Dafedar",
         "Jatinder Singh",
         "Jeet Vrajesh Shah",
         "Samay Shrivastava",
+        "Sandeep Goud",
         "Saumya Bhavin Sampat",
-        "Saurav Kumar Dagar",
-        "Siddharth Bukkapatnam"
+        "Siddharth Bukkapatnam",
+        "Usama Aqeel Ahmad"
       ],
       "roles": [
         "BOWL",
         "WK",
         "AR",
-        "AR",
         "BAT",
         "BAT",
         "BAT",
         "BOWL",
         "AR",
-        "BAT",
+        "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Jatinder Singh",
@@ -107,6 +107,7 @@
     "kn": 42079,
     "url": "https://khelnow.com/live-cricket-score/royal-oman-stallions-vs-muscat-thunders-oman-d20-league-10th-december-2026-42079",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
