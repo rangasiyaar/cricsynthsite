@@ -408,11 +408,16 @@ function s5(t, T, img) {
   // soft vignette so type reads over the render
   const vg = g.createLinearGradient(0, 0, 0, H); vg.addColorStop(0, "rgba(7,9,11,0.75)"); vg.addColorStop(0.3, "rgba(7,9,11,0)");
   vg.addColorStop(0.62, "rgba(7,9,11,0)"); vg.addColorStop(1, "rgba(7,9,11,0.9)"); g.fillStyle = vg; g.fillRect(0, 0, W, H);
+  // dark band behind the headline: the ball stays visible above and below it
+  const band = g.createLinearGradient(0, 200, 0, 700);
+  band.addColorStop(0, "rgba(7,9,11,0)"); band.addColorStop(0.25, "rgba(7,9,11,0.8)");
+  band.addColorStop(0.75, "rgba(7,9,11,0.8)"); band.addColorStop(1, "rgba(7,9,11,0)");
+  g.globalAlpha = seg(t, 2.0, 2.5); g.fillStyle = band; g.fillRect(0, 200, W, 500); g.globalAlpha = 1;
   if (t > 2.3 && t < 4.0) headline(["DON'T JUST", "REPORT."], X0, 400, 140, seg(t, 2.3, 3.0), { a: 1 - seg(t, 3.7, 4.0) });
   if (t >= 4.0) headline(["MODEL WHAT'S", "POSSIBLE."], X0, 400, 140, seg(t, 4.0, 4.7), { colors: [C.ink, C.steel] });
   // innings projection: chance of reaching each total (4.2-6.4), then a live state (6.4-8)
   const pr = D.projection, ks = Object.keys(pr.p_at_least);
-  const pa = seg(t, 4.2, 4.6), pOut = seg(t, 6.3, 6.6);
+  const pa = seg(t, 4.2, 4.6), pOut = t >= 6.5 ? 1 : 0;
   if (pa > 0 && pOut < 1) {
     const x0 = X0, y0 = 1490, w = XW, h = 300;
     g.save(); g.globalAlpha = 1 - pOut;
@@ -427,20 +432,20 @@ function s5(t, T, img) {
     g.restore();
     text(`POST ${pr.path}  ·  ${pr.simulations.toLocaleString("en-IN")} simulations  ·  median ${pr.q["50"]}, likely ${pr.q["10"]}–${pr.q["90"]}`, X0, 1570, { font: MONO, size: 20, color: C.ink3, a: (1 - pOut) * seg(t, 5.0, 5.3) });
   }
-  const la = seg(t, 6.4, 6.8);
+  const la = t >= 6.5 ? 1 : 0;
   if (la > 0) {
     const L = D.live, st = L.state, teams = Object.keys(L.win);
-    g.save(); g.globalAlpha = eo(la);
+    g.save();
     panel(X0 - 20, 1080, XW + 40, 420, { fill: "rgba(14,17,20,0.85)" });
     text(`${st.batting.toUpperCase()}  ${st.runs}/${st.wickets} AFTER ${st.balls / 6} OVERS`, X0, 1150, { font: BODYM, size: 26, color: C.ink2, ls: 3 });
     teams.forEach((tm, i) => {
-      const v = L.win[tm], q = eo(seg(t, 6.6, 7.4)), y = 1210 + i * 110;
+      const v = L.win[tm], q = eo(seg(t, 6.5, 7.3)), y = 1210 + i * 110;
       text(tm, X0, y + 52, { font: HEAD, size: 44, color: C.ink });
       rrect(X0 + 300, y + 14, (XW - 470) * v * q, 50, 10); g.fillStyle = i ? C.clay : C.steel; g.fill();
       text(Math.round(v * 100 * q) + "%", X0 + XW, y + 56, { font: HEAD, size: 58, color: C.ink, align: "right" });
     });
     g.restore();
-    text(`GET ${L.path}  ·  published matches`, X0, 1570, { font: MONO, size: 20, color: C.ink3, a: seg(t, 7.0, 7.3) });
+    text(`GET ${L.path}  ·  published matches`, X0, 1570, { font: MONO, size: 20, color: C.ink3, a: seg(t, 6.6, 6.9) });
     kicker("PREDICTIVE CRICKET INTELLIGENCE", X0, 610, seg(t, 6.6, 7.0));
   }
 }
