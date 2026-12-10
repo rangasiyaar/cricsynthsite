@@ -1,12 +1,11 @@
 """Voice-over takes with Chatterbox (Resemble AI's open-source text-to-speech, MIT licence): one WAV per line in
 lines.json, each with its own emotion ('exaggeration') and steadiness ('cfg') for an energetic, ad-style read.
 
-The read is in a female voice. Chatterbox's built-in voice is used if it is female (its pitch is checked on the first
-line); otherwise Chatterbox speaks in the timbre of --female-ref, a short synthetic clip (Kokoro's af_heart voice, which
-belongs to no real person). It is an AI voice. With --ref it uses a recording instead: only use a recording of someone
-who has agreed to it.
+It uses Chatterbox's built-in voice only. A female read is preferred; if the built-in voice is not female (its pitch
+is checked and logged), the same voice reads the lines anyway, in the same ad style. It is an AI voice. With --ref it
+uses a recording instead: only use a recording of someone who has agreed to it.
 
-  python voice.py --out takes/ [--female-ref female.wav] [--ref voice.wav]
+  python voice.py --out takes/ [--ref voice.wav]
 """
 import argparse
 import json
@@ -21,7 +20,6 @@ from chatterbox.tts import ChatterboxTTS
 ap = argparse.ArgumentParser()
 ap.add_argument("--out", required=True)
 ap.add_argument("--ref", default=None)
-ap.add_argument("--female-ref", default=None)
 a = ap.parse_args()
 out = Path(a.out)
 out.mkdir(parents=True, exist_ok=True)
@@ -58,13 +56,7 @@ def take(ln, ref):
 ref = a.ref
 if not ref:
     f0 = median_f0(take(lines[0], None), model.sr)
-    female = f0 >= 165
-    print(f"built-in voice: median pitch {f0:.0f} Hz ({'female' if female else 'not female'})", flush=True)
-    if not female:
-        if not a.female_ref:
-            raise SystemExit("the built-in voice is not female and no --female-ref was given")
-        ref = a.female_ref
-        print(f"using the female reference {ref}", flush=True)
+    print(f"built-in voice: median pitch {f0:.0f} Hz ({'female' if f0 >= 165 else 'male'}); used as is", flush=True)
 for ln in lines:
     wav = take(ln, ref)
     ta.save(str(out / f"{ln['id']}.wav"), wav, model.sr)

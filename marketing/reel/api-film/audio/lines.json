@@ -1,5 +1,5 @@
 {
-  "note": "Voice-over: each line, when it starts and the latest it may end (seconds), matched to film.html's scenes. 'say' is what the voice model reads (CricSynthesis spelled the way it's spoken). 'delivery' is an energetic ad read by a female voice; 'exaggeration' (emotion) and 'cfg' (steadiness) set it for Chatterbox.",
+  "note": "Voice-over: each line, when it starts and the latest it may end (seconds), matched to film.html's scenes. 'say' is what the voice model reads (CricSynthesis spelled the way it's spoken). 'delivery' is an energetic ad read; 'exaggeration' (emotion) and 'cfg' (steadiness) set it for Chatterbox.",
   "lines": [
     {
       "id": "l01",

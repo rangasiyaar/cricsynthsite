@@ -2,7 +2,7 @@ name: API film
 
 # "Build beyond the scorecard": the 60-second CricSynthesis API film (marketing/reel/api-film/).
 #   blender  — scene 5's 3D shot (240 frames), Blender 4.2 (the bpy module) on the CPU, split over 8 jobs
-#   voice    — the voice-over with Chatterbox (open-source text-to-speech): an energetic female ad read, emotion set per line;
+#   voice    — the voice-over with Chatterbox (open-source text-to-speech): its built-in voice, an energetic ad read, emotion set per line;
 #              optional: a reference recording instead (only of someone who agreed to it)
 #   compose  — the 1,800 film frames (film.html), the score and sound design (audio/music.py), the mix and master
 #              (audio/mix.py: -14 LUFS, -1 dBTP), H.264 + AAC; commits the MP4 and a contact sheet, and keeps them
@@ -67,27 +67,12 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: { python-version: "3.11" }
-      - name: Chatterbox (CPU), and Kokoro for a synthetic female reference clip
-        run: |
-          sudo apt-get update -qq && sudo apt-get install -y -qq espeak-ng > /dev/null
-          pip install --quiet chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
-          pip install --quiet "kokoro>=0.9" soundfile --extra-index-url https://download.pytorch.org/whl/cpu
-      - name: Female reference clip (used only if Chatterbox's built-in voice is not female)
-        run: |
-          python - <<'PY'
-          import numpy as np, soundfile as sf
-          from kokoro import KPipeline
-          pipe = KPipeline(lang_code="a")
-          text = ("Cricket moves fast, and the best products move with it. Build something brilliant today. "
-                  "Every ball tells a story, and now your app can tell it too.")
-          audio = np.concatenate([np.asarray(a) for _, _, a in pipe(text, voice="af_heart", speed=1.05)])
-          sf.write("female-ref.wav", audio, 24000)
-          print(f"reference: {len(audio) / 24000:.1f} s")
-          PY
+      - name: Chatterbox (CPU)
+        run: pip install --quiet chatterbox-tts --extra-index-url https://download.pytorch.org/whl/cpu
       - name: Voice-over takes
         env: { REF: "${{ inputs.voice_ref }}" }
         run: |
-          args=(--female-ref female-ref.wav)
+          args=()
           if [ -n "$REF" ]; then
             [[ "$REF" =~ ^[A-Za-z0-9_./-]+\.wav$ && "$REF" != *..* && -f "$REF" ]] || { echo "::error::voice_ref must be a .wav file in the repo"; exit 1; }
             args=(--ref "$REF")
