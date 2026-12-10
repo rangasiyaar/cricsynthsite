@@ -123,7 +123,8 @@ jobs:
             uv run python -m cricsim.resolve --parquet data/parquet --fixture "$f" \
               --out "data/coverage/matches/$(basename "$f")"
           done
-      - name: Simulate + publish
+      - name: Simulate + publish            # a forecast published with the confirmed XIs is kept as it is (xi_locked)
+        env: { RESIMULATE: "${{ inputs.resimulate }}" }
         run: uv run python -m cricsim.publish --model data/models/latest --coverage data/coverage --out data/publish --n 20000
       - name: Forecast archive (every frozen forecast, kept on its own branch so results never depend on the live site)
         run: |

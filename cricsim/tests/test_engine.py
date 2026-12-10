@@ -562,6 +562,51 @@ def test_publish_keeps_a_live_forecast_with_the_same_inputs(world, tmp_path, mon
     assert calls == [1, 1]
 
 
+def test_forecast_freezes_at_the_confirmed_xi_publish(world, tmp_path, monkeypatch):
+    """Once published with the confirmed XIs, a forecast (match centre doc and Lab pack) stays exactly as it was:
+    a new model or code change doesn't re-simulate it. A corrected XI, a new toss or a by-hand re-run does."""
+    from cricsim import publish as P
+    spec = _spec(world["world"])
+    cov = {"id": "fx", "format": "T20", "gender": "male", "venue_id": spec.venue_id, "comp_key": spec.comp_key,
+           "title": "A v B", "live": {"xis": True}, "batting_first": 0,
+           "teams": [{"name": t.name, "players": list(t.players)} for t in spec.teams]}
+    (tmp_path / "cov" / "matches").mkdir(parents=True)
+    (tmp_path / "cov" / "matches" / "fx.json").write_text(json.dumps(cov))
+    P.publish_all(world["model"], tmp_path / "cov", tmp_path / "live", n=300, model_id="m1")
+    live = {p.relative_to(tmp_path / "live").as_posix(): json.loads(p.read_text())
+            for p in (tmp_path / "live").rglob("*.json")}
+    assert live["matches/fx.json"]["match"]["xis"] and live["matches/fx.json"]["xi_inputs"]["batting_first"] == 0
+    fetch = lambda path, sites=None: json.loads(json.dumps(live[path])) if path in live else None  # noqa: E731
+    calls = []
+    real = P.simulate
+    monkeypatch.setattr(P, "simulate", lambda *a, **k: calls.append(1) or real(*a, **k))
+    monkeypatch.setattr(P, "code_key", lambda: "changed-code")
+    P.publish_all(world["model"], tmp_path / "cov", tmp_path / "out", n=300, fetch=fetch, model_id="m2")  # refit
+    doc = json.loads((tmp_path / "out" / "matches" / "fx.json").read_text())
+    pack = json.loads((tmp_path / "out" / "matches" / "fx.pack.json").read_text())
+    assert not calls and doc["summary"] == live["matches/fx.json"]["summary"] and pack == live["matches/fx.pack.json"]
+    # the same XIs listed in another order are still the same XIs
+    cov["teams"][1]["players"] = cov["teams"][1]["players"][::-1]
+    (tmp_path / "cov" / "matches" / "fx.json").write_text(json.dumps(cov))
+    P.publish_all(world["model"], tmp_path / "cov", tmp_path / "out", n=300, fetch=fetch, model_id="m2")
+    assert not calls
+    # a new toss result: simulate again
+    cov["batting_first"] = 1
+    (tmp_path / "cov" / "matches" / "fx.json").write_text(json.dumps(cov))
+    P.publish_all(world["model"], tmp_path / "cov", tmp_path / "out", n=300, fetch=fetch, model_id="m2")
+    assert calls == [1]
+    # a by-hand re-run (publish-site's resimulate input) always simulates
+    cov["batting_first"] = 0
+    (tmp_path / "cov" / "matches" / "fx.json").write_text(json.dumps(cov))
+    P.publish_all(world["model"], tmp_path / "cov", tmp_path / "out", n=300, fetch=fetch, model_id="m2",
+                  fresh=frozenset({"fx.json"}))
+    assert calls == [1, 1]
+    # a forecast published before the XIs were confirmed is not frozen
+    early = json.loads(json.dumps(live["matches/fx.json"]))
+    early["match"]["xis"] = False
+    assert not P.xi_locked((early, live["matches/fx.pack.json"]), cov)
+
+
 def test_fantasy_rows_and_lab(world, tmp_path):
     """Backtest rows carry predictions, recent real form and real points; the lab scores strategies on them."""
     import json
