@@ -12,35 +12,35 @@
   "city": "Kathmandu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Namibia won the toss and bat first.",
   "teams": [
     {
       "name": "Kuwait",
       "short": "KUW",
       "players": [
-        "Ravija Sandaruwan",
-        "Clinto Anto",
         "Meet Bhavsar",
-        "Mohammed Aslam Nawfer",
-        "Shiraz Khan Shereef",
+        "Clinto Anto",
         "Bilal Tahir",
-        "Nimish Lathif",
+        "Ali Zaheer",
+        "Ravija Sandaruwan",
+        "Muhammad Umar",
+        "Mohammed Aslam Nawfer",
         "Yasin Patel",
-        "Ansal Nazzar",
-        "Abdullah Zaheer",
-        "Mohamed Shafeeq"
+        "Mohamed Shafeeq",
+        "Shiraz Khan Shereef",
+        "Muhammad Aqif Farooq"
       ],
       "roles": [
-        "AR",
+        "BAT",
         "WK",
         "BAT",
-        "AR",
-        "BOWL",
         "BAT",
         "AR",
+        "AR",
+        "AR",
         "BOWL",
         "BOWL",
-        "BAT",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Mohammed Aslam Nawfer",
@@ -69,8 +69,8 @@
         "Jan Frylinck",
         "Michael van Lingen",
         "Jonathan Smit",
+        "Jan Balt",
         "Bernard Scholtz",
-        "Ruben Trumpelmann",
         "Jack Brassell",
         "Max Heingo"
       ],
@@ -82,7 +82,7 @@
         "AR",
         "AR",
         "AR",
-        "BOWL",
+        "AR",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -107,6 +107,7 @@
     "kn": 42047,
     "url": "https://khelnow.com/live-cricket-score/kuwait-vs-namibia-icc-cricket-world-cup-qualifier-play-off-10th-december-2026-42047",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }

@@ -12,7 +12,7 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. United Arab Emirates won the toss and bowl first.",
   "teams": [
     {
       "name": "Nepal",
@@ -20,9 +20,9 @@
       "players": [
         "Aasif Sheikh",
         "Kushal Bhurtel",
-        "Rashid Khan",
+        "Dev Khanal",
         "Abhishek Gautam",
-        "Arjun Kumal",
+        "Ishan Pandey",
         "KC Karan",
         "Gulshan Jha",
         "Rohit Paudel",
@@ -68,21 +68,21 @@
         "Harpreet Singh Bhatia",
         "Akshdeep Nath",
         "Ali Naseer",
-        "Basil Hameed",
         "Aayan Afzal Khan",
         "Muhammad Shahdad",
+        "Awais Ali Shah",
         "Muhammad Rohid Khan",
-        "Khuzaima Bin Tanvir"
+        "Junaid Siddique"
       ],
       "roles": [
+        "BAT",
         "BAT",
         "WK",
         "BAT",
         "BAT",
-        "BAT",
-        "AR",
         "AR",
         "BOWL",
+        "AR",
         "AR",
         "BOWL",
         "BOWL"
@@ -107,6 +107,7 @@
     "kn": 42046,
     "url": "https://khelnow.com/live-cricket-score/nepal-vs-united-arab-emirates-icc-cricket-world-cup-qualifier-play-off-10th-december-2026-42046",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
