@@ -114,7 +114,9 @@ class _Tables:
         self.chase_w = f["chase_w"].reshape(2, N_CHASE_W, K)[fam] if "chase_w" in f else None
         self.collapse = f["collapse"].reshape(2, 4, K)[fam] if "collapse" in f else None
         # ball context (FitConfig.context): partnership, bowler's first/last over, after a wide, ball in the over, L-R pair
-        self.ctx = {name: f[name].reshape(2, nl, K)[fam] for name, nl in S.CONTEXT.items() if name in f} or None
+        # a model with only some of them gets zeros (no effect) for the rest, so every simulator reads all five
+        self.ctx = ({name: (f[name].reshape(2, nl, K)[fam] if name in f else np.zeros((nl, K), dtype=np.float32))
+                     for name, nl in S.CONTEXT.items()} if any(n in f for n in S.CONTEXT) else None)
         nk, nh = len(S.BOWLING_KINDS), len(S.HANDS)
         pb = np.array([model.pid(p) for p in order])
         # who walks in next: each batter's usual entry point (variant; see simulate_innings)

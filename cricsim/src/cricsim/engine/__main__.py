@@ -86,6 +86,7 @@ def simulate(model_dir: Path, spec_file: Path, n: int, out: Path | None) -> None
 @click.option("--bat-switch/--no-bat-switch", default=None, help="Variant: batter coming from the other format family")
 @click.option("--context/--no-context", default=None,
               help="Variant: ball context (partnership, bowler's first/last over, after a wide, ball in over, L-R pair)")
+@click.option("--context-only", default=None, help="Variant: only these ball-context factors, e.g. part or part,bpos")
 @click.option("--era-team-type/--no-era-team-type", default=None, help="Variant: own season trend for internationals and domestic")
 @click.option("--era-ahead", type=float, default=None, help="Variant: years ahead the scoring trend is aimed (default 0.5)")
 @click.option("--dyn-order", type=float, default=None, help="Variant: next batter by usual entry point (spread, e.g. 0.1)")
@@ -114,7 +115,7 @@ def backtest(parquet: Path, cutoff, end, matches: int, latest: int, latest_forma
              phase_skill: bool | None, form: float | None, sims: int, new_ground: bool | None,
              venue_half_life: float | None, era_wickets: str | None, era_gender: bool | None,
              team_day: bool | None, chase_wickets: bool | None, collapse: bool | None, bat_switch: bool | None,
-             context: bool | None,
+             context: bool | None, context_only: str | None,
              era_team_type: bool | None, era_ahead: float | None, twelve: bool,
              dyn_order: float | None, matchup: float | None, rule_split: bool | None, impact12: bool, fielding: str | None,
              fantasy_rows: bool, stack_rows: bool, out: Path, memory: str) -> None:
@@ -130,6 +131,8 @@ def backtest(parquet: Path, cutoff, end, matches: int, latest: int, latest_forma
     for k, v in (("rule_split", rule_split), ("collapse", collapse), ("bat_switch", bat_switch), ("era_team_type", era_team_type), ("context", context)):
         if v is not None:
             over[k] = v
+    if context_only:
+        over["context"] = context_only
     if chase_wickets is not None:
         over["chase_wickets"] = chase_wickets
     if era_gender is not None:

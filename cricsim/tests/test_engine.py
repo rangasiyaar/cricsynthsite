@@ -715,3 +715,13 @@ def test_ball_context_fits_and_simulates(world):
     assert S.bover_bucket([0, 1, 2, 3], 4).tolist() == [1, 0, 0, 2]
     assert S.bpos_bucket([0, 1, 4, 5], 6).tolist() == [1, 0, 0, 2]
     assert S.lr_bucket([0, 1, 1, 2], [1, 0, 1, 1]).tolist() == [0, 0, 1, 2]
+
+
+def test_ball_context_subset(world):
+    """FitConfig.context can name a subset; the simulator treats the rest as no effect."""
+    m = fit(world["parquet"], FitConfig(context="part"))
+    assert "part" in m.factors and not any(k in m.factors for k in ("bover", "after_wide", "bpos", "lr_pair"))
+    sims = simulate(m, _spec(world["world"]), n=200, seed=5)
+    assert 60 < sims.parts[0].innings[0].runs.mean() < 260
+    with pytest.raises(ValueError, match="unknown context"):
+        fit(world["parquet"], FitConfig(context="partnership"))

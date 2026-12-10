@@ -64,10 +64,11 @@ class FitConfig:
     era_team_type: bool = False                # international and domestic cricket each get their own season trend
     chase_wickets: bool = False                # chase pressure × wickets in hand (a slipping chase with few wickets left)
     phase_skill: bool = False                  # player × stage of innings (powerplay / middle / death), shrunk to the player
-    context: bool = False                      # ball context: partnership length, the bowler's first / last over,
+    context: bool | str = False                # ball context: partnership length, the bowler's first / last over,
                                                # the ball after a wide, first / last ball of the over and a
                                                # left-right batting pair (states.CONTEXT). Off until a backtest
-                                               # (engine.yml, variant --context) shows it helps
+                                               # (engine.yml, variant --context) shows it helps. A comma-separated
+                                               # list ("part,bpos") fits only those factors
     home: bool = True                          # home advantage: batting at home / away / neutral ground
                                                # (backtest, 3 cutoffs: win Brier -0.0003, -0.0021, -0.0012)
     experience: bool = True                    # players with little history: a factor by career balls so far
@@ -226,7 +227,7 @@ RUNS_ONLY = ("venue_g", "venue_ph", "venue_kind")   # the venue diagnostic: thes
 def level_indices(d: dict[str, np.ndarray], n_players: int, n_venues: int, n_comps: int,
                   phase_skill: bool = False, era_gender: bool = False,
                   chase_wickets: bool = False, collapse: bool = False, bat_switch: bool = False,
-                  era_team_type: bool = False, context: bool = False) -> dict[str, tuple[np.ndarray, int]]:
+                  era_team_type: bool = False, context: bool | str = False) -> dict[str, tuple[np.ndarray, int]]:
     """Factor name → (level index per ball, number of levels). Mirrors simulate.py's state encoding."""
     fam = d["fam"].astype(np.int32)
     nk, nh = len(S.BOWLING_KINDS), len(S.HANDS)
@@ -255,13 +256,22 @@ def level_indices(d: dict[str, np.ndarray], n_players: int, n_venues: int, n_com
         "bat_kind": (d["bat"] * nk + d["kind"], n_players * nk),
         "bowl_hand": (d["bowl"] * nh + d["hand"], n_players * nh),
     }
-    if context:          # ball context (FitConfig.context, states.CONTEXT)
+    if context:          # ball context (FitConfig.context, states.CONTEXT): all five, or the ones named
+        want = set(S.CONTEXT) if context is True else {x.strip() for x in str(context).split(",") if x.strip()}
+        unknown = want - set(S.CONTEXT)
+        if unknown:
+            raise ValueError(f"unknown context factor(s): {sorted(unknown)}; choose from {list(S.CONTEXT)}")
         quota = QUOTA[d["fmt"]]
-        levels["part"] = per_family(S.part_bucket(d["part_balls"]), S.N_PART)
-        levels["bover"] = per_family(S.bover_bucket(d["bowler_overs_before"], quota), S.N_BOVER)
-        levels["after_wide"] = per_family(d["after_wide"].astype(np.int32), S.N_AFTER_WIDE)
-        levels["bpos"] = per_family(S.bpos_bucket(d["legal_in_over"], d["bpo"]), S.N_BPOS)
-        levels["lr_pair"] = per_family(S.lr_bucket(d["hand"], d["partner_hand"]), S.N_LR)
+        if "part" in want:
+            levels["part"] = per_family(S.part_bucket(d["part_balls"]), S.N_PART)
+        if "bover" in want:
+            levels["bover"] = per_family(S.bover_bucket(d["bowler_overs_before"], quota), S.N_BOVER)
+        if "after_wide" in want:
+            levels["after_wide"] = per_family(d["after_wide"].astype(np.int32), S.N_AFTER_WIDE)
+        if "bpos" in want:
+            levels["bpos"] = per_family(S.bpos_bucket(d["legal_in_over"], d["bpo"]), S.N_BPOS)
+        if "lr_pair" in want:
+            levels["lr_pair"] = per_family(S.lr_bucket(d["hand"], d["partner_hand"]), S.N_LR)
     if era_gender:       # season level × men's / women's (FitConfig.era_gender)
         levels["era_g"] = ((fam * 2 + d["gender"].astype(np.int32)) * N_ERA + era_index(d["day"]), 4 * N_ERA)
     if collapse:         # wickets in the last 12 deliveries, 0-3+ (FitConfig.collapse)
