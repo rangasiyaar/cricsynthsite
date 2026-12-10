@@ -98,3 +98,37 @@ def test_ground_lab_report(parquet):
     from cricsim.ground_lab import run
     rep = run(parquet["parquet"], date(2024, 1, 1), "T20")
     assert "Form (last 5" in rep and "Record at this ground only" in rep and "player-matches" in rep
+
+
+def test_venue_tab_reused_when_nothing_changed(parquet, tmp_path, monkeypatch):
+    """A quick publish keeps a match's live Venue tab when its key (match, pack, data, model, code, date) is the same,
+    and builds it again when any of those changed."""
+    from click.testing import CliRunner
+
+    from cricsim import results, venue_intel as V
+    con = duckdb.connect()
+    vid = con.execute(f"SELECT venue_id FROM read_parquet('{parquet['parquet'].as_posix()}/matches/*.parquet') "
+                      "WHERE team1 LIKE 'Premier%' GROUP BY 1 ORDER BY count(*) DESC, 1 LIMIT 1").fetchone()[0]
+    pub = tmp_path / "publish"
+    (pub / "matches").mkdir(parents=True)
+    doc = _doc(parquet["world"], vid)
+    (pub / "matches" / "x.json").write_text(json.dumps(doc))
+    model = tmp_path / "model"
+    model.mkdir()
+    (model / "model.json").write_text("{}")
+    built = []
+    real = V.intel
+    monkeypatch.setattr(V, "intel", lambda *a, **k: built.append(1) or real(*a, **k))
+    monkeypatch.setattr("cricsim.engine.model.Model.load", staticmethod(lambda d: None))
+    live = {}
+    monkeypatch.setattr(results, "_fetch", lambda path, sites=None: live.get(path))
+    args = ["--parquet", str(parquet["parquet"]), "--publish", str(pub), "--model", str(model)]
+    assert CliRunner().invoke(V.main, args).exit_code == 0 and built == [1]
+    first = json.loads((pub / "venue" / "x.json").read_text())
+    assert first["key"]
+    live["venue/x.json"] = first                       # now live on the site
+    assert CliRunner().invoke(V.main, args).exit_code == 0 and built == [1]          # kept, not built
+    assert json.loads((pub / "venue" / "x.json").read_text()) == first
+    doc["summary"]["teams"][0]["players"] = doc["summary"]["teams"][0]["players"][1:]   # a changed XI
+    (pub / "matches" / "x.json").write_text(json.dumps(doc))
+    assert CliRunner().invoke(V.main, args).exit_code == 0 and built == [1, 1]

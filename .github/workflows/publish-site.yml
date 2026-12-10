@@ -114,15 +114,19 @@ jobs:
         run: |
           mkdir -p data/coverage/matches
           started=$(uv run python -m cricsim.results --started)      # forecasts freeze at the start time
+          : > todo.txt
           for f in cricsim/fixtures/*.json; do
             [ -e "$f" ] || continue
             case ",$RESIMULATE," in
               *",all,"*|*",$(basename "$f"),"*) ;;
               *) echo "$started" | grep -qx "$(basename "$f")" && { echo "skip $f (started: forecast frozen)"; continue; } ;;
             esac
-            uv run python -m cricsim.resolve --parquet data/parquet --fixture "$f" \
-              --out "data/coverage/matches/$(basename "$f")"
+            echo "$f" >> todo.txt
           done
+          # each fixture is resolved on its own (same result as one by one), four at a time
+          xargs -a todo.txt -P 4 -I{} sh -c \
+            'uv run --no-sync python -m cricsim.resolve --parquet data/parquet --fixture "$1" --out "data/coverage/matches/$(basename "$1")"' _ {}
+          echo "resolved $(ls data/coverage/matches | wc -l) of $(wc -l < todo.txt) fixtures"
       - name: Simulate + publish            # a forecast published with the confirmed XIs is kept as it is (xi_locked)
         env: { RESIMULATE: "${{ inputs.resimulate }}" }
         run: uv run python -m cricsim.publish --model data/models/latest --coverage data/coverage --out data/publish --n 20000
@@ -173,7 +177,8 @@ jobs:
         env: { GH_TOKEN: "${{ github.token }}" }
         run: gh workflow run edge-data.yml -R "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f publish_run=${{ github.run_id }}
       - name: Venue intelligence (the match centre's Venue tab; a failure leaves the tab empty, never blocks publishing)
-        continue-on-error: true
+        continue-on-error: true            # a match whose inputs are unchanged keeps its live Venue tab (venue_key)
+        env: { PRO_DATA_KEY: "${{ secrets.PRO_DATA_KEY }}" }
         run: |
           [ -d data/parquet/deliveries ] || { echo "::warning::No parquet: Venue tab left empty"; exit 0; }
           uv run python -m cricsim.venue_intel --parquet data/parquet --model data/models/latest --publish data/publish --memory 3GB \
@@ -238,8 +243,17 @@ jobs:
           else:
               print("::warning::The latest release has no CricSynthesis.apk yet")
           PY
-      - name: Firestore rules (test against the Rules API, then release; unchanged rules are skipped)
+      - name: Rules unchanged since the last release?
+        id: rules
         if: env.GCP == 'true'
+        uses: actions/cache/restore@v4
+        with:
+          path: .rules-released
+          key: rules-${{ hashFiles('infra/firestore.rules', 'infra/firestore.indexes.json', 'infra/rules-tests/**') }}
+          lookup-only: true
+      - name: Firestore rules (test against the Rules API, then release; unchanged rules are skipped)
+        id: rules_release
+        if: env.GCP == 'true' && steps.rules.outputs.cache-hit != 'true'
         continue-on-error: true          # a rules problem must not hold back the site deploy; it shows as a warning
         run: |
           if ! python3 infra/rules-tests/run.py --project "$PROJECT"; then
@@ -250,6 +264,13 @@ jobs:
           fi
           echo '{"projects": {"default": "'"$PROJECT"'"}}' > .firebaserc
           npx --yes firebase-tools@13.29.1 deploy --only firestore:rules --project "$PROJECT" --non-interactive
+          echo released > .rules-released
+      - name: Remember the released rules (the next runs skip the test until they change)
+        if: env.GCP == 'true' && steps.rules.outputs.cache-hit != 'true' && steps.rules_release.outcome == 'success' && hashFiles('.rules-released') != ''
+        uses: actions/cache/save@v4
+        with:
+          path: .rules-released
+          key: rules-${{ hashFiles('infra/firestore.rules', 'infra/firestore.indexes.json', 'infra/rules-tests/**') }}
       - name: Plan match alerts (compare with the live site before it changes)
         if: env.GCP == 'true' && vars.ALERTS_ENABLED == 'true'
         continue-on-error: true
@@ -270,11 +291,11 @@ jobs:
             || $W pages project create cricsynthesis-site --production-branch main
           $W pages deploy app/out --project-name cricsynthesis-site --branch main --commit-dirty=true | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Keep Hosting storage under the free cap (latest 10 versions per site; never the live one)
-        if: env.GCP == 'true'
+        if: env.GCP == 'true' && github.event_name == 'push'
         continue-on-error: true          # a cleanup problem must not hold back the deploy
         run: FIREBASE_TOKEN="$(gcloud auth print-access-token)" python3 infra/hosting_prune.py --project "$PROJECT" --keep 10
-      - name: Deploy to Firebase Hosting (the old host, kept current as cricsynthesis.web.app while it still serves)
-        if: env.GCP == 'true'
+      - name: Deploy to Firebase Hosting (the old host, cricsynthesis.web.app; only on code pushes, quick publishes skip it)
+        if: env.GCP == 'true' && github.event_name == 'push'
         continue-on-error: true          # Cloudflare Pages is the live host now; Firebase must not hold the run back
         run: |
           cat > .firebaserc <<EOF

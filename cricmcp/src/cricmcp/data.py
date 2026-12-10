@@ -15,7 +15,7 @@ from pathlib import Path
 from mcp.server.mcpserver.exceptions import ToolError
 
 DEFAULT_URL = "https://cricsynthesis.in/data"
-FALLBACK_URL = "https://cricsynthesis.web.app/data"     # same files; used if the main domain is unreachable
+FALLBACK_URL = "https://cricsynthesis-site.pages.dev/data"     # same files (Cloudflare Pages); used if the main domain is unreachable
 TTL = 600          # seconds; forecasts are rebuilt nightly
 UA = "cricsynthesis-mcp/0.2"
 

@@ -12,8 +12,10 @@ Aggregates only (analytics, not raw data). Kept separate from the match document
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import logging
+import os
 from datetime import date, timedelta
 from pathlib import Path
 
@@ -292,21 +294,64 @@ def fantasy_reads(fd: FantasyData, doc: dict) -> dict | None:
     return {"ground": ground, "players": out}
 
 
+def _code() -> str:
+    """The code the Venue tab is built with: a change means building it again."""
+    h = hashlib.sha256()
+    here = Path(__file__).parent
+    for name in ("venue_intel.py", "suggest.py", "fantasy_history.py", "fantasy.py"):
+        f = here / name
+        if f.exists():
+            h.update(f.read_bytes())
+    return h.hexdigest()[:16]
+
+
+def venue_key(doc: dict, pack: str, model_id: str, code: str, today: str) -> str:
+    """Everything a match's Venue tab depends on: the match document (teams, XIs, forecast, fantasy picks), its Lab
+    pack, the day's data and model, the code and the date (its windows count back from today). Same key, same tab."""
+    h = hashlib.sha256()
+    h.update(json.dumps({k: doc.get(k) for k in ("match", "summary", "fantasy")}, sort_keys=True).encode())
+    h.update(pack.encode())
+    h.update(f"{model_id}|{code}|{today}".encode())
+    return h.hexdigest()[:20]
+
+
 @click.command()
 @click.option("--parquet", type=click.Path(exists=True, path_type=Path), required=True)
 @click.option("--publish", type=click.Path(exists=True, path_type=Path), required=True)
 @click.option("--model", "model_dir", type=click.Path(path_type=Path), default=None)
 @click.option("--memory", default="2GB")
-def main(parquet: Path, publish: Path, model_dir: Path | None, memory: str) -> None:
+@click.option("--reuse/--no-reuse", default=True,
+              help="Keep a match's live Venue tab when nothing it depends on has changed (venue_key)")
+def main(parquet: Path, publish: Path, model_dir: Path | None, memory: str, reuse: bool) -> None:
     logging.basicConfig(level=logging.INFO, format="%(levelname)s %(message)s")
-    model = None
+    model, model_id = None, ""
     if model_dir and model_dir.exists():
         from cricsim.engine.model import Model
-        model = Model.load(model_dir)
-    g, out, n = Ground(parquet, memory), publish / "venue", 0
+        from cricsim.publish import model_key
+        model, model_id = Model.load(model_dir), model_key(model_dir)
+    out = publish / "venue"
     out.mkdir(parents=True, exist_ok=True)
-    docs = {f.stem: json.loads(f.read_text()) for f in sorted((publish / "matches").glob("*.json"))
-            if not f.name.endswith(".pack.json")}
+    every = {f.stem: json.loads(f.read_text()) for f in sorted((publish / "matches").glob("*.json"))
+             if not f.name.endswith(".pack.json")}
+    code, today = _code(), date.today().isoformat()
+    keys, docs, kept = {}, {}, 0
+    for mid, doc in every.items():
+        pf = publish / "matches" / f"{mid}.pack.json"
+        keys[mid] = venue_key(doc, pf.read_text() if pf.exists() else "", model_id, code, today)
+        prev = None
+        if reuse and model_id:
+            from cricsim.results import _fetch                # best effort: unreadable means "build it again"
+            prev = _fetch(f"venue/{mid}.json")
+            if prev and prev.get("locked"):                    # Pro locking on: the full file, or build it again
+                from cricsim.lock import unlock_venue
+                prev = unlock_venue(prev, mid, os.environ.get("PRO_DATA_KEY")) if os.environ.get("PRO_DATA_KEY") else None
+        if prev and prev.get("key") == keys[mid]:
+            (out / f"{mid}.json").write_text(json.dumps(prev, separators=(",", ":")))
+            kept += 1
+        else:
+            docs[mid] = doc
+    click.echo(f"venue intelligence kept for {kept} matches (nothing changed); building {len(docs)}")
+    g, n = Ground(parquet, memory), 0
     fd = None
     try:                                                   # the fantasy reads are extra: a failure leaves them out
         fd = FantasyData(g, {p["id"] for d in docs.values() for t in d["summary"]["teams"] for p in t["players"]},
@@ -319,6 +364,9 @@ def main(parquet: Path, publish: Path, model_dir: Path | None, memory: str) -> N
         sd = SuggestData(g, {p["id"] for d in docs.values() for t in d["summary"]["teams"] for p in t["players"]})
     except Exception:
         log.exception("suggestion data failed; Lab suggestions left out")
+    if not docs:
+        click.echo(f"venue intelligence: all {kept} reused → {out}")
+        return
     for mid, doc in docs.items():
         f = publish / "matches" / f"{mid}.json"
         try:
@@ -339,6 +387,7 @@ def main(parquet: Path, publish: Path, model_dir: Path | None, memory: str) -> N
             except Exception:
                 log.exception("Lab suggestions failed for %s", mid)
         if v:
+            v["key"] = keys[mid]
             (out / f.name).write_text(json.dumps(v, separators=(",", ":")))
             n += 1
     click.echo(f"venue intelligence for {n} matches → {out}")
