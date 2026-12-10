@@ -1,5 +1,6 @@
 """Original score and sound design for the API film: 60 s, 120 BPM, 4/4 (30 bars; a beat is 0.5 s = 15 frames).
-Minimal techno in A minor that resolves to a warm A major chord. Written as code: every note and hit is placed on the
+Energetic, driving electronic in A minor (four-on-the-floor, pumping bass, rolls into each scene) that resolves to
+a warm A major chord. Written as code: every note and hit is placed on the
 film's timeline (see film.html's scene times). Writes two stems, 48 kHz stereo float WAV:
 
   python music.py music.wav sfx.wav
@@ -142,78 +143,153 @@ CHORDS = [(A, C, E), (F, A, C), (C, E, G), (G, D + 12, G + 12)]      # Am F C G,
 def beat_t(bar, beat=0.0): return (bar * 4 + beat) * B
 
 
-# 0-5 s (bars 0-2.5): keyboard rhythm, tension, the freeze, one hit
+# Energetic arrangement: four-on-the-floor from 5 s, an 8th-note bass that pumps against the kick (sidechain),
+# open hats on the off-beats, a snare roll and a crash into every scene change. Drums go in `mus`, the tonal parts
+# in `ton`, which is ducked after each kick at the end.
+ton = np.zeros((N, 2))
+KICKS = []
+
+
+def crash():
+    n = int(1.8 * SR); t = np.arange(n) / SR
+    return hp(rng.standard_normal(n), 5000) * np.exp(-t * 2.6) * 0.32
+
+
+def snare():
+    n = int(0.18 * SR); t = np.arange(n) / SR
+    body = np.sin(2 * np.pi * 190 * t) * np.exp(-t * 30) * 0.5
+    return (bp(rng.standard_normal(n), 1500, 7000) * np.exp(-t * 22) + body) * 0.5
+
+
+def roll(end, beats=2):                         # a snare roll that speeds up into `end`
+    start = end - beats * B
+    k = 0
+    tt = start
+    while tt < end - 1e-6:
+        frac = (tt - start) / (end - start)
+        put(mus, snare(), tt, 0.25 + 0.55 * frac, pan=0.1)
+        step = B / 2 if frac < 0.5 else (B / 4 if frac < 0.8 else B / 8)
+        tt += step
+        k += 1
+    put(mus, riser(beats * B), start, 0.9)
+
+
+def hit(at, big=False):                         # crash (and impact) on a scene change
+    put(mus, crash(), at, 1.0, pan=0.0)
+    if big:
+        put(mus, impact(0.6), at, 0.6)
+
+
+# 0-5 s: the hook. Fast ticks over the feed, the freeze, the hit, a build into the reveal.
 for k in range(6):
-    put(mus, tick(), k * B / 2, 0.5)
-put(mus, impact(1.0), 0.75, 0.9)                                     # the freeze
+    put(mus, tick(), k * B / 4, 0.6)
+put(mus, impact(1.0), 0.75, 0.95)                                    # the freeze
 put(mus, impact(0.7), 2.0, 0.7)                                      # DATA grows
-put(mus, riser(1.5), 2.5, 1.0)
-put(mus, pad((A, C + 12, E + 12), 4.5, 1200), 0.75, 1.0)
+put(ton, pad((A, C + 12, E + 12), 4.5, 1200), 0.75, 1.0)
+for k in range(8):                                                   # kick pulse building under the question
+    KICKS.append(2.5 + k * B / 2 if k > 3 else 2.5 + k * B)
+for at in sorted(set(KICKS)):
+    put(mus, kick(0.8), at, 0.6)
+roll(5.0, beats=2)
 put(mus, reverse_suck(0.6), 4.4, 1.0)
 
-# 5-50 s: the groove, building scene by scene
-def bar_in(bar, *parts):
-    """One bar of drums and bass, with the given parts switched on."""
+
+def bar_in(bar, *parts, beats=4):
+    """One bar (or its first `beats` beats) of drums and bass, with the given parts switched on."""
     t0 = beat_t(bar)
     ch = CHORDS[int(bar) % 4]
-    for b in range(4):
+    for b in range(beats):
         if "kick" in parts:
-            put(mus, kick(), t0 + b * B, 0.9)
+            put(mus, kick(), t0 + b * B, 0.95)
+            KICKS.append(t0 + b * B)
         if "hat" in parts:
-            put(mus, hat(), t0 + b * B + B / 2, 0.5, pan=0.2)
+            put(mus, hat(True), t0 + b * B + B / 2, 0.42, pan=0.2)            # open hat on the off-beat
             if "hat16" in parts:
-                put(mus, hat(), t0 + b * B + B / 4, 0.25, pan=-0.3)
-                put(mus, hat(), t0 + b * B + 3 * B / 4, 0.25, pan=0.3)
+                for q in (0.25, 0.75):
+                    put(mus, hat(), t0 + b * B + q * B, 0.3, pan=-0.3 if q < 0.5 else 0.3)
         if "clap" in parts and b in (1, 3):
-            put(mus, clap(), t0 + b * B, 0.6)
+            put(mus, clap(), t0 + b * B, 0.7)
+            put(mus, snare(), t0 + b * B, 0.35)
         if "tick" in parts:
             put(mus, tick(), t0 + b * B + B * 0.75, 0.35, pan=-0.4)
-        if "sub" in parts:
-            put(mus, sub(ch[0] - 12, B * 0.9), t0 + b * B + B / 2, 0.8)
+        if "bass" in parts:                                                # driving 8th-note bass
+            for e8 in range(2):
+                m = ch[0] - 12 + (12 if (b * 2 + e8) % 4 == 3 else 0)
+                put(ton, sub(m, B * 0.42), t0 + b * B + e8 * B / 2, 0.85)
         if "acid" in parts:
             for s16 in range(4):
                 m = ch[0] - 12 + (12 if s16 == 2 else 0) + (7 if s16 == 3 else 0)
-                put(mus, acid(m, B / 4.2, 700 + 900 * ((int(bar) % 2) + s16 / 4)), t0 + b * B + s16 * B / 4, 0.45)
+                put(ton, acid(m, B / 4.2, 800 + 1100 * ((int(bar) % 2) + s16 / 4)), t0 + b * B + s16 * B / 4, 0.5)
     if "pluck" in parts:
         arp = [ch[0] + 12, ch[1] + 12, ch[2] + 12, ch[1] + 24]
-        for s8 in range(8):
-            put(mus, pluck(arp[s8 % 4], 0.35), t0 + s8 * B / 2, 0.55, pan=0.35 if s8 % 2 else -0.35)
+        for s16 in range(4 * beats):
+            put(ton, pluck(arp[s16 % 4] + (12 if s16 % 8 == 6 else 0), 0.22, 5200), t0 + s16 * B / 4, 0.5,
+                pan=0.35 if s16 % 2 else -0.35)
+    if "lead" in parts:                                                    # a hook on top for the peak
+        for k, (beat, m) in enumerate(((0, 76), (1.5, 74), (2, 72), (3, 71))):
+            put(ton, pluck(m + (0 if int(bar) % 2 == 0 else 2), 0.5, 7000), t0 + beat * B, 0.8, pan=0.1)
     if "pad" in parts:
-        put(mus, pad(tuple(m + 12 for m in ch), 4 * B, 2200), t0, 1.0)
+        put(ton, pad(tuple(m + 12 for m in ch), beats * B, 2600), t0, 1.2)
 
 
+FULL = ("kick", "hat", "hat16", "clap", "bass", "pluck", "pad", "tick")
 # bars are numbered from 0 at t=0; bar 2.5 = 5 s
-bar_in(2.5, "kick", "sub")                                           # 5-7: the API reveal groove starts
-for bar in (3, 4):                                                   # 6-10
-    bar_in(bar, "kick", "hat", "sub", "pad")
-put(mus, impact(0.6), 9.3, 0.5)                                      # logo lands
-bar_in(5, "kick", "hat", "sub", "pad", "tick")                       # 10-12
-for bar in (6, 7, 8):                                                # 12-18: the catalogue
-    bar_in(bar, "kick", "hat", "clap", "sub", "pad", "tick")
-for at, m in ((13.0, 69), (14.5, 72), (16.0, 76)):                   # one accent per module
-    put(mus, pluck(m, 0.9, 6000), at, 1.4)
+hit(5.0, big=True)                                                   # the API reveal: everything comes in
+bar_in(2.5, "kick", "hat", "clap", "bass", "pad")
+for bar in (3.5, 4.5):
+    bar_in(bar, "kick", "hat", "hat16", "clap", "bass", "pad")
+roll(11.0, beats=2)
+hit(11.0)                                                            # the catalogue
+for bar in (5.5, 6.5, 7.5, 8.5):
+    bar_in(bar, *FULL)
+for at, m in ((13.0, 81), (14.5, 84), (16.0, 88)):                   # one accent per module
+    put(ton, pluck(m, 0.9, 8000), at, 1.4)
     put(mus, impact(0.35), at, 0.6)
-for bar in (9, 10, 11, 12):                                          # 18-26: analytics
-    bar_in(bar, "kick", "hat", "hat16", "clap", "sub", "pluck", "tick")
-bar_in(13, "kick", "hat", "clap", "sub", "pad")                      # 26-28
-# 27-29: breakdown for the ball, then build
-put(mus, pad((A, C, E, A + 12), 3.0, 900), 27.0, 1.6)
-put(mus, riser(2.5), 29.5, 1.2)
+roll(19.0, beats=2)
+hit(19.0)                                                            # analytics
+for bar in (9.5, 10.5, 11.5):
+    bar_in(bar, *FULL, "acid")
+bar_in(12.5, "kick", "hat", "clap", "bass", "pad")
+roll(27.0, beats=2)
+# 27-28: a one-bar drop-out for the ball (pad, sub and the impact only), then straight back in
+hit(27.0, big=True)
+put(ton, pad((A, C, E, A + 12), 2.0, 1200), 27.0, 1.6)
+put(ton, sub(A - 12, 1.9), 27.0, 0.6)
+put(mus, riser(1.0), 28.0, 1.1)
 for bar in (14.5, 15.5, 16.5):                                       # 29-35: rising
-    bar_in(bar, "kick", "hat", "sub", "pluck", "pad")
-for bar in (17.5, 18.5, 19.5, 20.5):                                 # 35-43: graphics, the bassline arrives
-    bar_in(bar, "kick", "hat", "hat16", "clap", "acid", "tick")
-for bar in (21.5, 22.5, 23.5, 24.5):                                 # 43-51: developer experience, widest
-    bar_in(bar, "kick", "hat", "hat16", "clap", "acid", "pluck", "pad", "tick")
-# 50-55: the peak
+    bar_in(bar, *FULL)
+roll(35.0, beats=2)
+hit(35.0)                                                            # graphics: the acid bass arrives
+for bar in (17.5, 18.5, 19.5):
+    bar_in(bar, "kick", "hat", "hat16", "clap", "acid", "pluck", "tick")
+bar_in(20.5, "kick", "hat", "hat16", "clap", "acid", beats=2)
+roll(42.0, beats=2)
+hit(42.0)                                                            # developer experience, widest
+for bar in (21, 22, 23):
+    bar_in(bar, *FULL, "acid")
+bar_in(24, *FULL)
+roll(50.0, beats=2)
+hit(50.0, big=True)                                                  # 50-55: the peak, with the hook on top
 for bar in (25, 26):
-    bar_in(bar, "kick", "hat", "hat16", "clap", "sub", "pluck", "pad")
-put(mus, impact(0.9), 50.0, 0.8)
-put(mus, riser(1.4), 53.6, 1.0)
+    bar_in(bar, *FULL, "lead")
+bar_in(27, *FULL, beats=2)
+roll(55.0, beats=2)
 # 55-58.9: resolve under the line and the call to action, then silence for the logo
-put(mus, impact(1.0), 55.0, 0.9)
-put(mus, pad((A, A + 4, E + 12, A + 12, A + 16), 3.6, 2600), 55.3, 2.2)     # warm A major
-put(mus, sub(A - 12, 2.2), 56.3, 0.5)
+put(mus, impact(1.0), 55.0, 0.95)
+put(mus, crash(), 55.0, 1.2)
+put(ton, pad((A, A + 4, E + 12, A + 12, A + 16), 3.6, 3000), 55.3, 2.4)     # warm A major
+put(ton, sub(A - 12, 2.2), 56.3, 0.5)
+for k in range(4):                                                   # a last pulse under "Build ahead"
+    put(mus, kick(0.7), 56.3 + k * B, 0.5)
+
+# sidechain: the tonal parts duck after every kick, the pumping feel of dance music
+pump = np.ones(N)
+for at in KICKS:
+    i = int(at * SR)
+    if 0 <= i < N:
+        n = min(N - i, int(0.35 * SR))
+        pump[i:i + n] = np.minimum(pump[i:i + n], 1 - 0.55 * np.exp(-np.arange(n) / SR / 0.11))
+mus += ton * pump[:, None]
 
 # fade out naturally under the call to action, never a hard stop
 mus *= np.clip((58.9 - t_all) / 0.9, 0, 1)[:, None]   # gone by 58.9 s: the logo outro has only the chime

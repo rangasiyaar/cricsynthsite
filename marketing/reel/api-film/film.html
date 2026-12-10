@@ -158,12 +158,12 @@ function s1(t) {
   const frozen = t >= 0.75, tt = Math.min(t, 0.75);
   const dim = 1 - 0.75 * eo(seg(t, 0.75, 1.1)) - 0.25 * seg(t, 2.0, 2.4);
   // the feed, scrolling
-  panel(X0 - 20, SAFE_TOP, XW + 40, 1180, { a: dim, fill: "#11161b" });
+  panel(X0 - 20, SAFE_TOP, XW + 40, 1330, { a: dim, fill: "#11161b" });
   kicker("A SCORECARD FEED  ·  ILLUSTRATIVE", X0 + 10, SAFE_TOP + 52, 0.8 * dim, C.ink3);
-  const rows = Math.floor(tt * 46) + 3;
-  g.save(); g.beginPath(); g.rect(X0, SAFE_TOP + 80, XW, 1080); g.clip();
+  const rows = Math.floor(tt * 30) + 14;
+  g.save(); g.beginPath(); g.rect(X0, SAFE_TOP + 80, XW, 1230); g.clip();
   for (let i = 0; i < rows && i < FEED.length; i++) {
-    const y = SAFE_TOP + 130 + i * 40 - Math.max(0, rows - 26) * 40;
+    const y = SAFE_TOP + 130 + i * 40 - Math.max(0, rows - 30) * 40;
     codeLine(FEED[i].slice(0, 58), X0 + 10, y, 24, dim * (i === rows - 1 && !frozen ? 0.6 : 1));
   }
   g.restore();
@@ -219,7 +219,7 @@ function resLines() {
 function s2(t, T) {
   gridBg(T, 0.8);
   const zoom = eio(seg(t, 3.3, 4.6));                 // the request panel steps back and up
-  const py = lerp(560, 300, zoom), ps = lerp(1, 0.78, zoom);
+  const py = lerp(760, 330, zoom), ps = lerp(1.08, 0.84, zoom);
   g.save(); g.translate(W / 2, py); g.scale(ps, ps); g.translate(-W / 2, -py);
   panel(X0 - 20, py - 120, XW + 40, 700, { fill: "#11161b" });
   kicker("TERMINAL", X0 + 10, py - 70, 0.7, C.ink3);
@@ -240,7 +240,7 @@ function s2(t, T) {
   if (arch > 0) {
     const nodes = [["ANALYTICS", 200], ["MODELLING", W / 2], ["GRAPHICS", W - 200]];
     nodes.forEach(([lab, x], i) => {
-      const q = eo(seg(t, 3.8 + i * 0.12, 4.6 + i * 0.12)), y0 = 830, y1 = 980;
+      const q = eo(seg(t, 3.8 + i * 0.12, 4.6 + i * 0.12)), y0 = 880, y1 = 1040;
       g.save(); g.strokeStyle = C.steel2; g.lineWidth = 2.5; g.globalAlpha = q;
       g.beginPath(); g.moveTo(W / 2, y0); g.bezierCurveTo(W / 2, y0 + 80, x, y1 - 80, x, lerp(y0, y1, q)); g.stroke();
       g.restore();
@@ -250,8 +250,8 @@ function s2(t, T) {
   // the product name and the line (no logo here: the animated logo appears once, in the outro)
   const lg = seg(t, 4.3, 5.0);
   if (lg > 0) {
-    headline(["CRICSYNTHESIS API"], W / 2, 1200, 112, seg(t, 4.3, 4.9), { align: "center", ls: 3 });
-    headline(["CRICKET INTELLIGENCE.", "BUILT FOR BUILDERS."], W / 2, 1340, 80, seg(t, 4.6, 5.5), { align: "center", colors: [C.ink2, C.steel] });
+    headline(["CRICSYNTHESIS API"], W / 2, 1270, 120, seg(t, 4.3, 4.9), { align: "center", ls: 3 });
+    headline(["CRICKET INTELLIGENCE.", "BUILT FOR BUILDERS."], W / 2, 1420, 86, seg(t, 4.6, 5.5), { align: "center", colors: [C.ink2, C.steel] });
   }
 }
 
@@ -273,10 +273,15 @@ function s3(t, T) {
     [c["Graphics"], "GRAPHICS", "Ready-made SVG cards", 5.0],
   ];
   const shrink = eio(seg(t, 7.4, 8.0));
+  const H3 = 340, GAP = 36;
+  const share = mods.map(([, , , at], i) => eo(seg(t, at, at + 0.6)) * (i === 0 ? 1 : 1 - shrink));
+  const total = share.reduce((a, q) => a + q * (H3 + GAP), 0) - GAP;
+  let ycur = 930 - total / 2;
+  const ys = share.map((q) => { const y = ycur; ycur += q * (H3 + GAP); return y; });
   mods.forEach(([n, lab, sub, at], i) => {
     const q = eo(seg(t, at, at + 0.6));
     if (q <= 0) return;
-    const y = 330 + i * 370, h = 330, x = X0 - 10, w = XW + 20;
+    const y = ys[i], h = H3, x = X0 - 10, w = XW + 20;
     g.save(); g.globalAlpha = q * (i === 0 ? 1 : 1 - shrink);
     g.translate(0, (1 - q) * 60);
     panel(x, y, w, h, { fill: i === 1 ? "#14202c" : C.panel, stroke: i === 1 ? "rgba(148,188,227,0.35)" : C.line });
@@ -307,7 +312,7 @@ function s3(t, T) {
   if (na > 0) {
     const h = c.hosted;
     text(`${h.yes} run on any request  ·  ${h.covered} on published matches  ·  ${h.local} with the local engine`,
-      W / 2, 1490, { font: BODY, size: 27, color: C.ink2, align: "center", a: na });
+      W / 2, 1570, { font: BODY, size: 28, color: C.ink2, align: "center", a: na });
   }
 }
 
@@ -319,16 +324,17 @@ function s4(t, T) {
   const outReq = eio(seg(t, 1.5, 2.0));
   if (outReq < 1) {
     g.save(); g.globalAlpha = 1 - outReq;
-    panel(X0 - 20, 420, XW + 40, 560, { fill: "#11161b" });
-    codeLine(typed("GET " + P.path, seg(t, 0.05, 0.6)), X0 + 10, 500, 28);
+    panel(X0 - 20, 560, XW + 40, 760, { fill: "#11161b" });
+    kicker("PLAYER PHASES  ·  DEMO PLAYER", X0 + 10, 620, 0.8, C.ink3);
+    codeLine(typed("GET " + P.path, seg(t, 0.05, 0.6)), X0 + 10, 700, 30);
     ph.forEach((k, i) => {
       const a = seg(t, 0.65 + i * 0.12, 0.85 + i * 0.12);
-      const y = 590 + i * 120;
-      codeLine(`"${k}": {`, X0 + 10, y, 26, a);
+      const y = 800 + i * 160;
+      codeLine(`"${k}": {`, X0 + 10, y, 28, a);
       const ln = `  "strike_rate": ${P.sr[k]}, "boundary_pct": ${P.boundary[k]},`;
-      codeLine(ln, X0 + 10, y + 44, 26, a);
+      codeLine(ln, X0 + 10, y + 50, 28, a);
       if (t > 1.0) { g.save(); g.strokeStyle = C.clay; g.lineWidth = 3; g.globalAlpha = seg(t, 1.0, 1.2) * (1 - outReq);
-        const x0 = X0 + 10 + measure('  "strike_rate": ', MONO, 26); rrect(x0 - 8, y + 12, measure(String(P.sr[k]), MONO, 26) + 16, 44, 8); g.stroke(); g.restore(); }
+        const x0 = X0 + 10 + measure('  "strike_rate": ', MONO, 28); rrect(x0 - 8, y + 16, measure(String(P.sr[k]), MONO, 28) + 16, 48, 8); g.stroke(); g.restore(); }
     });
     g.restore();
   }
@@ -337,14 +343,14 @@ function s4(t, T) {
   if (bars > 0 && barsOut < 1) {
     headline(["PLAYER", "INTELLIGENCE."], X0, 420, 130, seg(t, 1.6, 2.3), { a: 1 - barsOut, colors: [C.ink, C.steel] });
     ph.forEach((k, i) => {
-      const v = P.sr[k], q = eo(seg(t, 1.8 + i * 0.12, 2.6 + i * 0.12)), x = X0 + 30 + i * 320, base = 1350, hgt = (v / 190) * 600 * q;
+      const v = P.sr[k], q = eo(seg(t, 1.8 + i * 0.12, 2.6 + i * 0.12)), x = X0 + 30 + i * 320, base = 1430, hgt = (v / 190) * 700 * q;
       g.save(); g.globalAlpha = 1 - barsOut;
       rrect(x, base - hgt, 220, hgt, [12, 12, 0, 0]); g.fillStyle = i === 0 ? C.steel : C.steel2; g.fill();
       text(String(Math.round(v * q * 10) / 10), x + 110, base - hgt - 22, { font: HEAD, size: 64, color: C.ink, align: "center" });
       text(k.toUpperCase(), x + 110, base + 50, { font: BODYM, size: 26, color: C.ink2, align: "center", ls: 3 });
       g.restore();
     });
-    text(`STRIKE RATE BY PHASE  ·  ${P.player}  ·  ${P.path}`, X0, 1470, { font: MONO, size: 21, color: C.ink3, a: seg(t, 2.4, 2.7) * (1 - barsOut) });
+    text(`STRIKE RATE BY PHASE  ·  ${P.player}  ·  ${P.path}`, X0, 1560, { font: MONO, size: 21, color: C.ink3, a: seg(t, 2.4, 2.7) * (1 - barsOut) });
   }
   // match-up: per-ball outcome mix against an average pairing (3.4-5.2)
   const mu = D.matchup, mA = seg(t, 3.4, 3.8), mOut = seg(t, 5.1, 5.4);
@@ -352,7 +358,7 @@ function s4(t, T) {
     headline(["MATCH-UP", "INTELLIGENCE."], X0, 420, 130, seg(t, 3.4, 4.1), { a: 1 - mOut, colors: [C.ink, C.steel] });
     const order = ["0", "1", "2", "4", "6", "W"], cols = [C.ink3, C.steel2, C.steel7, C.steel, "#b5d9fd", C.clay];
     const x0 = X0 + 20, wbar = XW - 40;
-    [["P4-3 v S1-8", mu.per_ball, 760], ["AVERAGE PAIRING", null, 960]].forEach(([lab, pb, y], r) => {
+    [["P4-3 v S1-8", mu.per_ball, 820], ["AVERAGE PAIRING", null, 1090]].forEach(([lab, pb, y], r) => {
       text(lab, x0, y - 26, { font: BODYM, size: 28, color: C.ink2, ls: 2, a: (1 - mOut) * mA });
       let cx = x0; const q = eo(seg(t, 3.6 + r * 0.25, 4.5 + r * 0.25));
       const src = pb || { "0": mu.average.dot_pct / 100, "4": (mu.average.boundary_pct - mu.average.six_pct) / 100, "6": mu.average.six_pct / 100, "W": mu.average.dismissal_per_ball };
@@ -360,20 +366,20 @@ function s4(t, T) {
       order.forEach((k, j) => {
         let v = src[k]; if (v === undefined) v = pb ? 0 : (1 - filled) / 3;
         const w = wbar * v * q;
-        g.save(); g.globalAlpha = 1 - mOut; rrect(cx, y, Math.max(0, w - 4), 80, 8); g.fillStyle = cols[j]; g.fill();
-        if (w > 60) text(k, cx + w / 2 - 2, y + 54, { font: HEAD, size: 38, color: "#0e1114", align: "center" });
+        g.save(); g.globalAlpha = 1 - mOut; rrect(cx, y, Math.max(0, w - 4), 110, 10); g.fillStyle = cols[j]; g.fill();
+        if (w > 60) text(k, cx + w / 2 - 2, y + 72, { font: HEAD, size: 44, color: "#0e1114", align: "center" });
         g.restore(); cx += w;
       });
     });
     const s = `Balls per dismissal: ${mu.matchup.balls_per_dismissal} v ${mu.average.balls_per_dismissal} for an average pairing`;
-    text(s, x0, 1160, { font: BODY, size: 31, color: C.ink, a: seg(t, 4.4, 4.8) * (1 - mOut) });
-    text("GET " + mu.path, x0, 1470, { font: MONO, size: 21, color: C.ink3, a: seg(t, 4.4, 4.8) * (1 - mOut) });
+    text(s, x0, 1330, { font: BODY, size: 34, color: C.ink, a: seg(t, 4.4, 4.8) * (1 - mOut) });
+    text("GET " + mu.path, x0, 1560, { font: MONO, size: 21, color: C.ink3, a: seg(t, 4.4, 4.8) * (1 - mOut) });
   }
   // venue: runs per over by phase on a top-down ground (5.2-7.0)
   const V = D.venue, vA = seg(t, 5.2, 5.6), vOut = seg(t, 6.9, 7.2);
   if (vA > 0 && vOut < 1) {
     headline(["VENUE", "INTELLIGENCE."], X0, 420, 130, seg(t, 5.2, 5.9), { a: 1 - vOut, colors: [C.ink, C.steel] });
-    const cx = W / 2, cy = 960, R = 270;
+    const cx = W / 2, cy = 1020, R = 290;
     g.save(); g.globalAlpha = (1 - vOut) * eo(vA);
     g.strokeStyle = C.line; g.lineWidth = 3; g.beginPath(); g.ellipse(cx, cy, R, R * 1.06, 0, 0, 7); g.stroke();
     g.beginPath(); g.ellipse(cx, cy, R * 0.45, R * 0.5, 0, 0, 7); g.stroke();
@@ -390,7 +396,7 @@ function s4(t, T) {
       text(`${V.rpo[k]}`, lx, ly + 30, { font: HEAD, size: 52, color: C.ink, align: "center", a: q });
     });
     g.restore();
-    text(`RUNS PER OVER  ·  ${V.name.toUpperCase()}  ·  ${V.character.toUpperCase()}`, W / 2, 1520, { font: BODYM, size: 24, color: C.ink3, align: "center", ls: 3, a: seg(t, 6.0, 6.3) * (1 - vOut) });
+    text(`RUNS PER OVER  ·  ${V.name.toUpperCase()}  ·  ${V.character.toUpperCase()}`, W / 2, 1580, { font: BODYM, size: 24, color: C.ink3, align: "center", ls: 3, a: seg(t, 6.0, 6.3) * (1 - vOut) });
   }
   if (t > 7.1) headline(["GO BEYOND", "THE NUMBERS."], W / 2, 900, 150, seg(t, 7.1, 7.7), { align: "center", colors: [C.ink, C.steel] });
 }
@@ -475,12 +481,12 @@ function s6(t, T) {
   const cards = ["win", "scores", "phases", "duels", "venues-vid", "matchups"], gOut = eio(seg(t, 4.4, 4.8));
   if (t > 2.1 && gOut < 1) {
     cards.forEach((k, i) => {
-      const q = eo(seg(t, 2.2 + i * 0.12, 2.8 + i * 0.12)), cw = 460, ch = cw * 675 / 1200, x = X0 - 10 + (i % 2) * (cw + 26), y = 380 + Math.floor(i / 2) * (ch + 60);
+      const q = eo(seg(t, 2.2 + i * 0.12, 2.8 + i * 0.12)), cw = 466, ch = cw * 675 / 1200, x = X0 - 10 + (i % 2) * (cw + 20), y = 440 + Math.floor(i / 2) * (ch + 90);
       g.save(); g.globalAlpha = q * (1 - gOut); g.translate(0, (1 - q) * 40);
       rrect(x, y, cw, ch, 16); g.clip(); if (IMG["svg-" + k]) g.drawImage(IMG["svg-" + k], x, y, cw, ch); g.restore();
       text(k.replace("-vid", "") + ".svg", x, y + ch + 36, { font: MONO, size: 20, color: C.ink3, a: q * (1 - gOut) });
     });
-    kicker("11 GRAPHICS ENDPOINTS  ·  REAL OUTPUT, DEMO MATCH", X0 - 10, 330, seg(t, 2.3, 2.7) * (1 - gOut));
+    kicker("11 GRAPHICS ENDPOINTS  ·  REAL OUTPUT, DEMO MATCH", X0 - 10, 370, seg(t, 2.3, 2.7) * (1 - gOut));
   }
   // placed into products, clearly illustrative (4.5-7)
   if (t > 4.4) {
@@ -522,9 +528,9 @@ function browser(img, x, y, w, h, sx, sy, sw, sh, a = 1) {
 function s7(t, T) {
   gridBg(T, 0.8);
   // EXPLORE: the docs (0-2.5)
-  const e1 = seg(t, 0, 0.4), e1o = eio(seg(t, 2.3, 2.6));
+  const e1 = 1, e1o = t >= 2.5 ? 1 : 0;
   if (e1o < 1) {
-    headline(["EXPLORE."], X0, 400, 150, seg(t, 0.1, 0.7), { a: 1 - e1o });
+    headline(["EXPLORE."], X0, 400, 150, seg(t, 0, 0.45), { a: 1 - e1o });
     const pan = eio(seg(t, 0.2, 2.4));
     // the docs' API intro and rate limits (the example search for a player is kept out of frame)
     if (IMG.docs) { const k = IMG.docs.width / 1800, sw = 1800 * k, sh = sw * (1040 - 56) / (XW + 40);
@@ -532,9 +538,9 @@ function s7(t, T) {
     text("cricsynthesis.in/docs/api", X0, 1560, { font: MONO, size: 24, color: C.ink2, a: e1 * (1 - e1o) });
   }
   // REQUEST: the Playground, a click on Run, the real response (2.5-5)
-  const e2 = seg(t, 2.5, 2.9), e2o = eio(seg(t, 4.9, 5.2));
+  const e2 = t >= 2.5 ? 1 : 0, e2o = t >= 5.0 ? 1 : 0;
   if (e2 > 0 && e2o < 1) {
-    headline(["REQUEST."], X0, 400, 150, seg(t, 2.5, 3.1), { a: 1 - e2o });
+    headline(["REQUEST."], X0, 400, 150, seg(t, 2.5, 2.95), { a: 1 - e2o });
     const bx = X0 - 20, by = 470, bw = XW + 40, bh = 1040;
     const SX = 920, SY = 300, SW = 880, k = bw / SW, map = (x, y) => [bx + (x - SX) * k, by + 56 + (y - SY) * k];
     if (IMG.play) { const kk = IMG.play.width / 1800; browser(IMG.play, bx, by, bw, bh, SX * kk, SY * kk, SW * kk, SW * kk * (bh - 56) / bw, e2 * (1 - e2o)); }
@@ -553,22 +559,22 @@ function s7(t, T) {
   }
   // BUILD: formats and MCP (5-8)
   if (t > 5.0) {
-    headline(["BUILD."], X0, 400, 150, seg(t, 5.0, 5.6));
+    headline(["BUILD."], X0, 400, 150, seg(t, 5.0, 5.45));
     const fm = ["REST API", "JSON", "SVG", "MCP"];
     fm.forEach((s, i) => {
-      const q = eo(seg(t, 5.3 + i * 0.25, 5.8 + i * 0.25)), x = X0 + i * 236;
+      const q = eo(seg(t, 5.1 + i * 0.12, 5.5 + i * 0.12)), x = X0 + i * 236;
       panel(x, 520, 212, 120, { a: q, fill: i === 3 ? "#14202c" : C.panel, stroke: i === 3 ? "rgba(148,188,227,0.4)" : C.line, r: 18 });
       text(s, x + 106, 600, { font: HEAD, size: 46, color: i === 3 ? C.steel : C.ink, align: "center", a: q });
     });
-    const m = seg(t, 6.0, 6.4);
+    const m = seg(t, 5.4, 5.8);
     if (m > 0) {
       panel(X0 - 20, 720, XW + 40, 330, { a: m, fill: "#11161b" });
       kicker("CONNECT AN AI APP  ·  MCP", X0 + 10, 780, m, C.ink3);
-      codeLine(typed("claude mcp add --transport http \\", seg(t, 6.1, 6.7)), X0 + 10, 870, 27, m);
-      codeLine(typed('  cricsynthesis https://mcp.cricsynthesis.in', seg(t, 6.7, 7.2)), X0 + 10, 918, 27, m);
-      text("The same intelligence, as tools an assistant can call.", X0 + 10, 1000, { font: BODY, size: 28, color: C.ink2, a: seg(t, 7.0, 7.3) });
+      codeLine(typed("claude mcp add --transport http \\", seg(t, 5.5, 6.1)), X0 + 10, 870, 27, m);
+      codeLine(typed('  cricsynthesis https://mcp.cricsynthesis.in', seg(t, 6.1, 6.6)), X0 + 10, 918, 27, m);
+      text("The same intelligence, as tools an assistant can call.", X0 + 10, 1000, { font: BODY, size: 28, color: C.ink2, a: seg(t, 6.5, 6.8) });
     }
-    headline(["BUILT FOR", "YOUR STACK."], X0, 1250, 130, seg(t, 6.6, 7.3), { colors: [C.ink, C.steel] });
+    headline(["BUILT FOR", "YOUR STACK."], X0, 1280, 140, seg(t, 6.0, 6.6), { colors: [C.ink, C.steel] });
   }
 }
 
@@ -576,10 +582,10 @@ function s7(t, T) {
 const PRODUCTS = [["ANALYTICS SAAS", "phases"], ["MEDIA DASHBOARD", "scores"], ["AI CRICKET ASSISTANT", null], ["MATCH FORECASTS APP", "win"], ["BROADCAST GRAPHICS", "worm"], ["SCOUTING PLATFORM", "players-pid-profile"]];
 function s8(t, T) {
   gridBg(T, 0.8);
-  const cx = W / 2, cy = 1060, pull = eio(seg(t, 0, 1.0)), out = eio(seg(t, 4.6, 5.0));
+  const cx = W / 2, cy = 1080, pull = eio(seg(t, 0, 0.6)), out = eio(seg(t, 4.6, 5.0));
   PRODUCTS.forEach(([lab, svg], i) => {
-    const ang = -Math.PI / 2 + i * Math.PI / 3, R = lerp(120, 330, pull) * (1 - out), x = cx + Math.cos(ang) * R * 1.05, y = cy + Math.sin(ang) * R * 1.1;
-    const q = eo(seg(t, 0.2 + i * 0.1, 0.8 + i * 0.1)) * (1 - out);
+    const ang = -Math.PI / 2 + i * Math.PI / 3, R = lerp(240, 350, pull) * (1 - out), x = cx + Math.cos(ang) * R * 1.05, y = cy + Math.sin(ang) * R * 1.1;
+    const q = eo(seg(t, -0.25 + i * 0.05, 0.25 + i * 0.05)) * (1 - out);
     g.save(); g.globalAlpha = q * 0.7; g.strokeStyle = C.steel2; g.lineWidth = 2; g.setLineDash([6, 8]); g.lineDashOffset = -T * 40;
     g.beginPath(); g.moveTo(cx, cy); g.lineTo(x, y); g.stroke(); g.restore();
     const w = 300, h = 210;
@@ -592,9 +598,9 @@ function s8(t, T) {
   // the API at the centre
   g.save(); g.globalAlpha = 1 - out; rrect(cx - 120, cy - 44, 240, 88, 44); g.fillStyle = C.steel7; g.fill();
   text("CRICSYNTHESIS API", cx, cy + 12, { font: HEAD, size: 30, color: "#fff", align: "center", ls: 2 }); g.restore();
-  if (t < 3.1) headline(["YOUR PRODUCT.", "YOUR IDEAS.", "OUR CRICKET INTELLIGENCE."], X0, 330, 76, seg(t, 0.5, 1.4), { a: 1 - seg(t, 2.8, 3.1), colors: [C.ink, C.ink, C.steel] });
+  if (t < 3.1) headline(["YOUR PRODUCT.", "YOUR IDEAS.", "OUR CRICKET INTELLIGENCE."], X0, 330, 76, seg(t, 0.05, 0.8), { a: 1 - seg(t, 2.8, 3.1), colors: [C.ink, C.ink, C.steel] });
   else headline(["WHAT WILL", "YOU BUILD?"], X0, 340, 130, seg(t, 3.1, 3.7), { colors: [C.ink, C.steel], a: 1 - out });
-  text("Examples of what you could build. Not existing products.", W / 2, 1650, { font: BODY, size: 24, color: C.ink3, align: "center", a: seg(t, 1.0, 1.4) * (1 - out) });
+  text("Examples of what you could build. Not existing products.", W / 2, 1640, { font: BODY, size: 24, color: C.ink3, align: "center", a: seg(t, 0.5, 0.9) * (1 - out) });
 }
 
 // 9. Call to action (55-60): the outro used across our reels (what-if.html): a dark frame with a soft steel glow, the

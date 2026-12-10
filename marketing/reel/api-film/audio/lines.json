@@ -1,76 +1,76 @@
 {
-  "note": "Voice-over: each line, when it starts and the latest it may end (seconds), matched to film.html's scenes. 'say' is what the voice model reads (CricSynthesis spelled the way it's spoken). 'delivery' follows the brief; 'exaggeration' (emotion) and 'cfg' (steadiness) set it for Chatterbox.",
+  "note": "Voice-over: each line, when it starts and the latest it may end (seconds), matched to film.html's scenes. 'say' is what the voice model reads (CricSynthesis spelled the way it's spoken). 'delivery' is an energetic ad read by a female voice; 'exaggeration' (emotion) and 'cfg' (steadiness) set it for Chatterbox.",
   "lines": [
     {
       "id": "l01",
       "start": 0.25,
       "end": 4.6,
       "text": "Data tells you what happened. What if your product knew what's next?",
-      "delivery": "curious, slightly challenging",
-      "exaggeration": 0.6,
-      "cfg": 0.45
+      "delivery": "curious, punchy hook",
+      "exaggeration": 0.75,
+      "cfg": 0.4
     },
     {
       "id": "l02",
       "start": 6.0,
       "end": 11.0,
-      "text": "Meet CricSynthesis API. Cricket intelligence, built for developers.",
-      "delivery": "confident introduction",
-      "exaggeration": 0.5,
-      "cfg": 0.5
+      "text": "Meet CricSynthesis API. Cricket intelligence, built for builders.",
+      "delivery": "bright, confident reveal",
+      "exaggeration": 0.8,
+      "cfg": 0.4
     },
     {
       "id": "l03",
       "start": 11.4,
       "end": 18.7,
-      "text": "Analytics, predictive modelling and cricket graphics, in one developer platform.",
-      "delivery": "confident introduction",
-      "exaggeration": 0.5,
-      "cfg": 0.5
+      "text": "Analytics. Predictive modelling. Cricket graphics. One developer platform.",
+      "delivery": "upbeat, rhythmic",
+      "exaggeration": 0.75,
+      "cfg": 0.4
     },
     {
       "id": "l04",
       "start": 19.4,
       "end": 26.8,
-      "text": "Understand players, match-ups, venues and match context, beyond the scorecard.",
-      "delivery": "technically assured",
-      "exaggeration": 0.45,
-      "cfg": 0.5
+      "text": "Players, match-ups, venues, match context. Go beyond the scorecard.",
+      "delivery": "upbeat, assured",
+      "exaggeration": 0.75,
+      "cfg": 0.4
     },
     {
       "id": "l05",
       "start": 27.8,
       "end": 34.8,
-      "text": "Go beyond what happened. Explore probable outcomes and projected scores.",
-      "delivery": "technically assured, a little wonder",
-      "exaggeration": 0.55,
-      "cfg": 0.5
+      "text": "Don't just report what happened. Model what's possible.",
+      "delivery": "rising excitement",
+      "exaggeration": 0.8,
+      "cfg": 0.4
     },
     {
       "id": "l06",
       "start": 35.4,
       "end": 41.8,
-      "text": "Turn that intelligence into ready-made cricket graphics for your own products.",
+      "text": "Turn intelligence into ready-made cricket graphics, for your own products.",
       "delivery": "energetic, purposeful",
-      "exaggeration": 0.6,
-      "cfg": 0.45
+      "exaggeration": 0.8,
+      "cfg": 0.4
     },
     {
       "id": "l07",
       "start": 42.4,
       "end": 49.8,
-      "text": "Explore the docs, test requests in the Playground, and connect it to your apps and AI tools.",
-      "delivery": "energetic, purposeful",
-      "exaggeration": 0.6,
-      "cfg": 0.45
+      "text": "Explore the docs. Test it in the Playground. Connect your apps and AI tools.",
+      "delivery": "energetic, quick",
+      "exaggeration": 0.8,
+      "cfg": 0.4
     },
     {
       "id": "l08",
       "start": 50.4,
       "end": 54.8,
-      "text": "Build smarter apps, and entirely new cricket products.",
-      "delivery": "expansive, empowering",
-      "exaggeration": 0.7,
+      "text": "Your product. Your ideas. Our cricket intelligence.",
+      "delivery": "big, empowering",
+      "exaggeration": 0.85,
       "cfg": 0.4
     },
     {
@@ -78,8 +78,8 @@
       "start": 55.05,
       "end": 56.25,
       "text": "The game moves fast.",
-      "delivery": "calm, memorable",
-      "exaggeration": 0.45,
+      "delivery": "confident, punchy",
+      "exaggeration": 0.7,
       "cfg": 0.42
     },
     {
@@ -87,8 +87,8 @@
       "start": 56.3,
       "end": 57.0,
       "text": "Build ahead.",
-      "delivery": "calm, definitive",
-      "exaggeration": 0.5,
+      "delivery": "confident, definitive",
+      "exaggeration": 0.7,
       "cfg": 0.42
     },
     {
@@ -96,8 +96,8 @@
       "start": 57.05,
       "end": 58.85,
       "text": "Start building with CricSynthesis.",
-      "delivery": "calm, definitive",
-      "exaggeration": 0.45,
+      "delivery": "warm, definitive",
+      "exaggeration": 0.65,
       "cfg": 0.42
     }
   ]
