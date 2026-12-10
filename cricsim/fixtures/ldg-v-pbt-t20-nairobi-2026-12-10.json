@@ -12,36 +12,36 @@
   "city": "Nairobi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. London Giants won the toss and bowl first.",
   "teams": [
     {
       "name": "London Giants",
       "short": "LDG",
       "players": [
         "Mayank Choudhary",
-        "Shakib Al Hasan",
-        "Mark Deyal",
         "Leo Fransisco",
-        "Collins Obuya",
+        "Shakib Al Hasan",
         "Chamara Kapugedera",
-        "Rayad Emrit",
         "Zahid Ali",
-        "Kesrick Williams",
-        "Malinda Pushpakumara",
-        "Dominic Wesonga"
+        "Mark Deyal",
+        "Rayad Emrit",
+        "Dominic Wesonga",
+        "Navodya",
+        "Usman",
+        "Yuvraj Bhatti"
       ],
       "roles": [
         "BAT",
-        "AR",
-        "AR",
         "WK",
         "AR",
         "BAT",
+        "BOWL",
+        "AR",
         "AR",
         "BOWL",
         "BOWL",
         "AR",
-        "BOWL"
+        "AR"
       ],
       "captain": "Shakib Al Hasan",
       "squad": [
@@ -63,29 +63,29 @@
       "short": "PBT",
       "players": [
         "Tillakaratne Dilshan",
-        "Khizer Ahmed",
-        "Tavleen Singh",
         "Sarel Erwee",
+        "Cameron Delport",
+        "Tavleen Singh",
         "Minod Bhanuka",
         "Shadab Jakati",
-        "Blake Simpson",
-        "Isuru Udana",
+        "Abu Nechim",
         "Ankit Rajpoot",
+        "Anthony Ndungu",
         "Neel Doshi",
-        "Abu Nechim"
+        "Blake Simpson"
       ],
       "roles": [
         "BAT",
         "BAT",
         "AR",
-        "BAT",
+        "AR",
         "WK",
         "BOWL",
-        "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "AR",
-        "BOWL"
+        "AR",
+        "AR"
       ],
       "captain": "Tillakaratne Dilshan",
       "squad": [
@@ -107,6 +107,7 @@
     "kn": 42114,
     "url": "https://khelnow.com/live-cricket-score/london-giants-vs-punjab-titans-super-90-league-10th-december-2026-42114",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 1
 }
