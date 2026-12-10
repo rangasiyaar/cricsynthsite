@@ -12,18 +12,18 @@
   "city": "Nelson",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Bangladesh Women won the toss and bowl first.",
   "teams": [
     {
       "name": "New Zealand Women",
       "short": "NZ-W",
       "players": [
-        "Georgia Plimmer",
-        "Flora Devonshire",
         "Amelia Kerr",
-        "Maddy Green",
+        "Georgia Plimmer",
         "Izzy Sharp",
+        "Maddy Green",
         "Brooke Halliday",
+        "Flora Devonshire",
         "Jess Kerr",
         "Polly Inglis",
         "Rosemary Mair",
@@ -31,16 +31,16 @@
         "Bree Illing"
       ],
       "roles": [
-        "BAT",
-        "AR",
         "AR",
         "BAT",
         "BAT",
+        "BAT",
+        "BAT",
         "AR",
-        "BOWL",
+        "AR",
         "WK",
         "BOWL",
-        "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Amelia Kerr",
@@ -62,32 +62,32 @@
       "name": "Bangladesh Women",
       "short": "BAN-W",
       "players": [
-        "Sathi Rani",
         "Dilara Akter",
-        "Sharmin Akhter",
+        "Juairiya Ferdous",
+        "Sathi Rani",
         "Nigar Sultana",
         "Sobhana Mostary",
-        "Shorna Akter",
-        "Ritu Moni",
+        "Afia Ashima",
         "Rabeya Khan",
-        "Jannatul Ferdus",
+        "Habiba Islam",
+        "Nahida Akter",
         "Disha Biswas",
         "Sanjida Akter Meghla"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "BAT",
+        "AR",
         "WK",
-        "AR",
-        "AR",
-        "AR",
-        "AR",
         "BAT",
-        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
         "BOWL"
       ],
-      "captain": "Sobhana Mostary",
+      "captain": "Nahida Akter",
       "squad": [
         "Sathi Rani",
         "Dilara Akter",
@@ -107,6 +107,7 @@
     "kn": 40785,
     "url": "https://khelnow.com/live-cricket-score/new-zealand-women-vs-bangladesh-women-bangladesh-women-tour-of-new-zealand-10th-december-2026-40785",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
