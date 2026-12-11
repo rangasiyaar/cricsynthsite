@@ -12,35 +12,35 @@
   "city": "Mumbai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. England A Women won the toss and bowl first.",
   "teams": [
     {
       "name": "India A Women",
       "short": "IND-A-W",
       "players": [
         "Vrinda Dinesh",
-        "Tanisha Singh",
+        "Priya Punia",
         "Anushka Sharma",
         "Tejal Hasabnis",
         "Gunalan Kamalini",
         "Nikki Prasad",
-        "Shreyanka Patil",
+        "Minnu Mani",
         "Akshita Bhagat",
-        "Saima Thakor",
+        "Kashvee Gautam",
         "Amisha Bahukhandi",
-        "Shabnam Shakil"
+        "Saima Thakor"
       ],
       "roles": [
         "BAT",
-        "AR",
+        "BAT",
         "BAT",
         "AR",
         "WK",
         "AR",
-        "BOWL",
         "AR",
         "AR",
-        "BOWL",
+        "AR",
+        "AR",
         "AR"
       ],
       "captain": "Anushka Sharma",
@@ -63,22 +63,22 @@
       "short": "EN-A-W",
       "players": [
         "Grace Scrivens",
-        "Grace Thompson",
-        "Katie George",
         "Kira Chathli",
+        "Jodi Grewcock",
+        "Katie George",
         "Mady Villiers",
-        "Charis Pavely",
+        "Niamh Holland",
         "Emma Jones",
         "Hannah Baker",
         "Grace Potts",
-        "Tilly Corteen-Coleman",
+        "Grace Ballinger",
         "Lauren Filer"
       ],
       "roles": [
         "BAT",
-        "AR",
-        "BOWL",
         "WK",
+        "AR",
+        "AR",
         "AR",
         "AR",
         "BAT",
@@ -87,7 +87,7 @@
         "BOWL",
         "BOWL"
       ],
-      "captain": "Lauren Filer",
+      "captain": "Kira Chathli",
       "squad": [
         "Grace Scrivens",
         "Grace Thompson",
@@ -107,7 +107,8 @@
     "kn": 41431,
     "url": "https://khelnow.com/live-cricket-score/india-a-women-vs-england-a-women-england-a-women-tour-of-india-11th-december-2026-41431",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "england-a-women-tour-of-india-2026"
+  "series_id": "england-a-women-tour-of-india-2026",
+  "batting_first": 0
 }
