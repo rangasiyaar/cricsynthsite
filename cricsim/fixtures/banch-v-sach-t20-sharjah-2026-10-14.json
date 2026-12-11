@@ -5,7 +5,7 @@
   "start_time": "21:00",
   "format": "T20",
   "gender": "male",
-  "competition": "World Championship of Legends 2026 \u00b7 17th Match",
+  "competition": "World Championship of Legends 2026 · 17th Match",
   "venue": "Sharjah Cricket Stadium, Sharjah",
   "venue_search": "sharjah",
   "status": "scheduled",
@@ -101,5 +101,6 @@
       ],
       "captain": "Faf du Plessis"
     }
-  ]
+  ],
+  "series_id": "world-championship-of-legends-2026"
 }

@@ -5,7 +5,7 @@
   "start_time": "18:30",
   "format": "T20",
   "gender": "male",
-  "competition": "Sri Lanka tour of Pakistan 2026 \u00b7 2nd T20I",
+  "competition": "Sri Lanka tour of Pakistan 2026 · 2nd T20I",
   "comp_key": "intl-international-T20",
   "venue": "Rawalpindi Cricket Stadium, Rawalpindi",
   "venue_search": "rawalpindi",
@@ -109,5 +109,6 @@
       ],
       "captain": "Kusal Mendis"
     }
-  ]
+  ],
+  "series_id": "sri-lanka-tour-of-pakistan-2026"
 }

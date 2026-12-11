@@ -124,5 +124,6 @@
     "auto": true,
     "xis": true
   },
-  "batting_first": 0
+  "batting_first": 0,
+  "series_id": "csa-t20-challenge-2026"
 }

@@ -5,7 +5,7 @@
   "start_time": "12:30",
   "format": "T20",
   "gender": "male",
-  "competition": "India tour of New Zealand 2026 \u00b7 3rd T20I",
+  "competition": "India tour of New Zealand 2026 · 3rd T20I",
   "comp_key": "intl-international-T20",
   "venue": "Hnry Stadium, Wellington",
   "venue_search": "stadium",
@@ -117,5 +117,6 @@
       }
     }
   ],
-  "city": "Wellington"
+  "city": "Wellington",
+  "series_id": "india-tour-of-new-zealand-2026"
 }

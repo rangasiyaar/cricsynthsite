@@ -5,7 +5,7 @@
   "start_time": "13:30",
   "format": "T20",
   "gender": "female",
-  "competition": "T20 Spring Challenge 2026 \u00b7 7th Match",
+  "competition": "T20 Spring Challenge 2026 · 7th Match",
   "venue": "Bankstown Oval, Sydney",
   "venue_search": "bankstown",
   "status": "scheduled",
@@ -108,5 +108,6 @@
       ],
       "captain": "Georgia Redmayne"
     }
-  ]
+  ],
+  "series_id": "t20-spring-challenge-2026"
 }

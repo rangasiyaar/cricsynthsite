@@ -5,7 +5,7 @@
   "start_time": "19:00",
   "format": "T20",
   "gender": "male",
-  "competition": "West Indies tour of India 2026/27 \u00b7 3rd T20I",
+  "competition": "West Indies tour of India 2026/27 · 3rd T20I",
   "comp_key": "intl-international-T20",
   "venue": "Holkar Cricket Stadium, Indore",
   "venue_search": "holkar",
@@ -110,5 +110,6 @@
       ],
       "captain": "Shai Hope"
     }
-  ]
+  ],
+  "series_id": "west-indies-tour-of-india-2026"
 }

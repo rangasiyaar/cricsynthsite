@@ -5,7 +5,7 @@
   "start_time": "04:30",
   "format": "T20",
   "gender": "female",
-  "competition": "T20 Spring Challenge 2026 \u00b7 5th Match",
+  "competition": "T20 Spring Challenge 2026 · 5th Match",
   "venue": "Bankstown Oval, Sydney",
   "venue_search": "bankstown",
   "status": "scheduled",
@@ -105,5 +105,6 @@
       ],
       "captain": "Grace Lyons"
     }
-  ]
+  ],
+  "series_id": "t20-spring-challenge-2026"
 }

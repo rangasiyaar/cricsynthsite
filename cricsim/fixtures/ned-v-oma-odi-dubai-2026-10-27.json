@@ -5,7 +5,7 @@
   "start_time": "11:00",
   "format": "OD",
   "gender": "male",
-  "competition": "ICC Cricket World Cup League Two 2023-27 \u00b7 141st Match",
+  "competition": "ICC Cricket World Cup League Two 2023-27 · 141st Match",
   "comp_key": "intl-international-OD",
   "venue": "ICC Academy Ground, Dubai",
   "venue_search": "icc academy",
@@ -126,5 +126,6 @@
         ]
       }
     }
-  ]
+  ],
+  "series_id": "icc-cricket-world-cup-league-two-2026"
 }

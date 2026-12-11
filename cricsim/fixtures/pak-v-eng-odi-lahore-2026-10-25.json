@@ -5,7 +5,7 @@
   "start_time": "13:30",
   "format": "OD",
   "gender": "male",
-  "competition": "Pakistan ODI Tri-Series 2026 \u00b7 4th Match",
+  "competition": "Pakistan ODI Tri-Series 2026 · 4th Match",
   "comp_key": "intl-international-OD",
   "venue": "Gaddafi Stadium, Lahore",
   "venue_search": "gaddafi",
@@ -117,5 +117,6 @@
         ]
       }
     }
-  ]
+  ],
+  "series_id": "pakistan-odi-tri-series-2026"
 }
