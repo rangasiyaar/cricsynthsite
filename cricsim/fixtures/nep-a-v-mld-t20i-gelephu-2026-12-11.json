@@ -12,7 +12,7 @@
   "city": "Gelephu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Maldives won the toss and bowl first.",
   "teams": [
     {
       "name": "Nepal A",
@@ -22,24 +22,24 @@
         "Arjun Gharti",
         "Ashok Dhami",
         "Bibek Kumar Yadav",
+        "Bishal Sushling",
         "Deepak Bohara",
         "Deepak Dumre",
         "Dipesh Kandel",
-        "Pratis GC",
-        "Rupesh Singh",
+        "Prakash Jaisi",
         "Santosh Yadav",
         "Yuvraj Khatri"
       ],
       "roles": [
         "AR",
-        "BAT",
-        "BOWL",
-        "AR",
-        "BAT",
         "WK",
-        "AR",
         "BOWL",
         "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
         "AR",
         "BOWL"
       ],
@@ -68,11 +68,11 @@
         "Ismail Ali",
         "Leem Shafeeq",
         "Abdulla Ibrahim Mabsar",
-        "Nifraz Nazme",
-        "Oshen Theekshana",
         "Janaka Malinda",
+        "Oshen Theekshana",
         "Prageeth Gunathilake",
-        "Sampath Dinesh"
+        "Sampath Dinesh",
+        "Iqbal Sheraz"
       ],
       "roles": [
         "AR",
@@ -81,10 +81,10 @@
         "BAT",
         "BOWL",
         "BAT",
+        "AR",
+        "BAT",
         "BOWL",
         "BAT",
-        "AR",
-        "BOWL",
         "BAT"
       ],
       "captain": "Adam Nasif Umar",
@@ -107,6 +107,7 @@
     "kn": 42134,
     "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-gelephu-men's-t20i-series-11th-december-2026-42134",
     "auto": true,
-    "xis": false
-  }
+    "xis": true
+  },
+  "batting_first": 0
 }
