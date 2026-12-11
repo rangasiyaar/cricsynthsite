@@ -177,6 +177,9 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
     con = duckdb.connect()
     missing = []
     everyone = None
+    from cricsim import player_map as pm
+    pmap = pm.load()                     # the admin console's decisions (CRICSIM_PLAYER_MAP), before any name matching
+    resolution: list[dict] = []
     for team in fx["teams"]:
         # records name women's sides like men's ("India", not "India Women")
         cands = candidates(con, parquet, team.get("record_name") or re.sub(r"\s+Women$", "", team["name"]), fx["gender"])
@@ -190,13 +193,30 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
             return None, "unresolved"
         # exact names first, so a loose match can't take a player who is named in full elsewhere in the XI
         found: dict[str, tuple[dict | None, str]] = {}
+        fixed = {n: d for n in team["players"] if (d := pm.decided(pmap.get(pm.key("kn", team["name"], n))))}
         for name in team["players"]:
+            if name in fixed:
+                continue
             c, how = match(name, cands)
             if how.startswith("exact"):
                 found[name] = (c, how)
-        taken = {c["id"] for c, _ in found.values()}
+        taken = {c["id"] for c, _ in found.values()} | {d for d in fixed.values() if not d.startswith("new:")}
         ids = []
+
+        def near(name: str, chosen: str | None) -> list[dict]:
+            """Other records with the same surname in this team, for the review screen."""
+            sur = _keys(name)[1]
+            same = [c for c in cands if c["id"] != chosen and any(_keys(x)[1] == sur for x in c["names"])]
+            return [{"id": c["id"], "name": c["name"], "n": c["n"], "last": c["last"]}
+                    for c in sorted(same, key=lambda c: (c["last"], c["n"]), reverse=True)[:3]]
         for name in team["players"]:
+            k = pm.key("kn", team["name"], name)
+            if name in fixed:                  # decided in the admin console: used as it is
+                ids.append(fixed[name])
+                resolution.append({"key": k, "team": team["name"], "name": name, "id": fixed[name], "how": "admin",
+                                   "confidence": 1.0})
+                click.echo(f"  {team['name']:12} {name:28} → {fixed[name]} (admin console)")
+                continue
             c, how = found.get(name) or match(name, cands, taken, shorter=True)
             if c is None:      # not capped for this team yet: their league / domestic record still counts
                 everyone = everyone or candidates(con, parquet, None, fx["gender"])
@@ -206,9 +226,14 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
                 missing.append(f"{team['name']}: {name}")
                 click.echo(f"  {team['name']:12} {name:28} → no record, simulated as a newcomer")
                 ids.append(f"new:{name}")
+                resolution.append({"key": k, "team": team["name"], "name": name, "id": f"new:{name}", "how": how,
+                                   "confidence": 0.0, "candidates": near(name, None)})
                 continue
             taken.add(c["id"])
             ids.append(c["id"])
+            resolution.append({"key": k, "team": team["name"], "name": name, "id": c["id"], "how": how,
+                               "confidence": pm.confidence(how), "record_name": c["name"], "n": c["n"], "last": c["last"],
+                               "candidates": near(name, c["id"])})
             click.echo(f"  {team['name']:12} {name:28} → {c['id']} {c['name']:24} ({how}; {c['n']} matches, last {c['last']})")
         by_name = dict(zip(team["players"], ids))
         if team.get("bowlers"):      # bowling plan, written as names from the XI
@@ -262,6 +287,7 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
             click.echo(f"  bowling form: {sum(f['n'] > 0 for f in fx['bowl_form'].values())}/{len(ids)} players have bowled")
     if missing:
         click.echo("  newcomers: " + "; ".join(missing))
+    fx["resolution"] = resolution          # for the player map (player_map.py push): how each name was matched
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(fx, indent=2))
 

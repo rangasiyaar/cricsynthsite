@@ -21,7 +21,7 @@ on:
         default: false
   push:
     branches: [claude/cricsynthesis-platform]
-    paths: ["app/**", "cricsim/fixtures/**", "cricsim/src/cricsim/kit.py", "cricsim/src/cricsim/venue_intel.py", "cricsim/src/cricsim/suggest.py", "cricsim/src/cricsim/resolve.py", "cricsim/src/cricsim/results.py", "cricsim/src/cricsim/series.py", "cricsim/series.json", "cricsim/src/cricsim/publish.py", "cricsim/src/cricsim/fantasy.py", "cricsim/src/cricsim/fantasy_weights.json", "cricsim/src/cricsim/stack.py", "cricsim/src/cricsim/stack_weights.json", "cricsim/results/**", "cricsim/fantasy/**", "firebase.json", "infra/firestore.*", ".github/workflows/publish-site.yml"]
+    paths: ["app/**", "cricsim/fixtures/**", "cricsim/src/cricsim/kit.py", "cricsim/src/cricsim/venue_intel.py", "cricsim/src/cricsim/suggest.py", "cricsim/src/cricsim/resolve.py", "cricsim/src/cricsim/results.py", "cricsim/src/cricsim/series.py", "cricsim/src/cricsim/player_map.py", "cricsim/series.json", "cricsim/src/cricsim/publish.py", "cricsim/src/cricsim/fantasy.py", "cricsim/src/cricsim/fantasy_weights.json", "cricsim/src/cricsim/stack.py", "cricsim/src/cricsim/stack_weights.json", "cricsim/results/**", "cricsim/fantasy/**", "firebase.json", "infra/firestore.*", ".github/workflows/publish-site.yml"]
 
 permissions:
   contents: write                  # the forecast-archive branch (a durable copy of every frozen forecast)
@@ -109,10 +109,29 @@ jobs:
             data/parquet
             data/models/latest
           key: ${{ steps.day.outputs.key }}
+      - uses: google-github-actions/auth@v2
+        if: env.GCP == 'true'
+        with:
+          workload_identity_provider: ${{ secrets.GCP_WIF_PROVIDER }}
+          service_account: ${{ secrets.GCP_DEPLOYER_SA }}
+      - uses: google-github-actions/setup-gcloud@v2
+        if: env.GCP == 'true'
+      - uses: actions/cache/restore@v4        # which players the last runs already sent to the player map
+        if: env.GCP == 'true'
+        with:
+          path: data/player_map_sent.json
+          key: player-map-sent-${{ github.run_id }}
+          restore-keys: player-map-sent-
       - name: Upcoming fixtures
         env: { RESIMULATE: "${{ inputs.resimulate }}" }
         run: |
           mkdir -p data/coverage/matches
+          # the admin console's player decisions (cricsim/player_map.py), used before any name matching
+          if [ "$GCP" = true ]; then
+            uv run python -m cricsim.player_map pull --project "$PROJECT" --out data/player_map.json \
+              && echo "CRICSIM_PLAYER_MAP=$PWD/data/player_map.json" >> "$GITHUB_ENV" \
+              && export CRICSIM_PLAYER_MAP="$PWD/data/player_map.json" || echo "::warning::player map not read: names only"
+          fi
           started=$(uv run python -m cricsim.results --started)      # forecasts freeze at the start time
           : > todo.txt
           for f in cricsim/fixtures/*.json; do
@@ -127,6 +146,15 @@ jobs:
           xargs -a todo.txt -P 4 -I{} sh -c \
             'uv run --no-sync python -m cricsim.resolve --parquet data/parquet --fixture "$1" --out "data/coverage/matches/$(basename "$1")"' _ {}
           echo "resolved $(ls data/coverage/matches | wc -l) of $(wc -l < todo.txt) fixtures"
+          if [ "$GCP" = true ] && [ -s data/player_map.json ]; then   # how each name was matched, for the admin console
+            uv run python -m cricsim.player_map push --project "$PROJECT" --coverage data/coverage --fixtures cricsim/fixtures \
+              --map data/player_map.json --sent data/player_map_sent.json || echo "::warning::player map not updated"
+          fi
+      - uses: actions/cache/save@v4
+        if: env.GCP == 'true' && hashFiles('data/player_map_sent.json') != ''
+        with:
+          path: data/player_map_sent.json
+          key: player-map-sent-${{ github.run_id }}
       - name: Simulate + publish            # a forecast published with the confirmed XIs is kept as it is (xi_locked)
         env: { RESIMULATE: "${{ inputs.resimulate }}" }
         run: uv run python -m cricsim.publish --model data/models/latest --coverage data/coverage --out data/publish --n 20000
@@ -184,17 +212,13 @@ jobs:
           uv run python -m cricsim.venue_intel --parquet data/parquet --model data/models/latest --publish data/publish --memory 3GB \
             | tee -a "$GITHUB_STEP_SUMMARY"
 
-      - uses: google-github-actions/auth@v2
-        if: env.GCP == 'true'
-        with:
-          workload_identity_provider: ${{ secrets.GCP_WIF_PROVIDER }}
-          service_account: ${{ secrets.GCP_DEPLOYER_SA }}
-      - uses: google-github-actions/setup-gcloud@v2
-        if: env.GCP == 'true'
       - name: Series (each published match's series, with the admin console's names and merges; data/publish/series/)
         run: |
           uv run python -m cricsim.series index --fixtures cricsim/fixtures --scorecards cricsim/results --out data/publish \
             $([ "$GCP" = true ] && echo "--firestore $PROJECT") | tee -a "$GITHUB_STEP_SUMMARY"
+          # every Cricsheet player with their Cricinfo ID, for the admin console's player check
+          [ -d data/parquet/players ] && uv run python -m cricsim.player_map register --parquet data/parquet \
+            --out data/publish/players/register.json || echo "::warning::player register not built"
       - name: Pattern Lab report (latest weekly run) for the patterns page
         env: { GH_TOKEN: "${{ github.token }}" }
         run: |

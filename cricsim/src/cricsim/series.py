@@ -258,7 +258,10 @@ def page(row: dict, fixtures: dict[str, dict], cards: dict[str, dict]) -> dict:
                                  for t in fx.get("teams", [])],
                        "scores": [{"team": i.get("team"), "runs": i.get("runs"), "wickets": i.get("wickets"),
                                    "overs": str(i.get("overs") or "")} for i in inns if i.get("team")] or None})
-    return {**row, "others": others}
+    # every match's title and start, for the admin console's match picker
+    titles = {mid: {"title": fixtures[mid].get("title"), "date": fixtures[mid].get("date"),
+                    "start_time": fixtures[mid].get("start_time")} for mid in row["fixtures"] if mid in fixtures}
+    return {**row, "others": others, "titles": titles}
 
 
 def _load(dir_: Path) -> list[dict]:

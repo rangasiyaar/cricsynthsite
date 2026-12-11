@@ -126,3 +126,28 @@ def test_junction_oval_fixture_resolves_to_its_own_ground(tmp_path, monkeypatch)
     (tmp_path / "fx.json").write_text(json.dumps(fx))
     resolve.main.callback(tmp_path, tmp_path / "fx.json", tmp_path / "out.json")
     assert "venue_id" not in json.loads((tmp_path / "out.json").read_text())
+
+
+def test_admin_decisions_win_over_name_matching_and_every_name_is_reported(tmp_path, monkeypatch):
+    import json
+
+    from cricsim import player_map as pm
+    from cricsim import resolve
+    cands = [{"id": "sm", "name": "S Mandhana", "last": "2026-09-01", "n": 400, "names": {"S Mandhana", "Smriti Mandhana"}},
+             {"id": "kg", "name": "K Goud", "last": "2026-09-01", "n": 20, "names": {"K Goud"}},
+             {"id": "kg2", "name": "K Gaud", "last": "2025-01-01", "n": 2, "names": {"K Gaud"}}]
+    monkeypatch.setattr(resolve, "candidates", lambda con, parquet, team, gender: cands)
+    pmap = {pm.key("kn", "India Women", "Kranti Gaud"): {"status": "corrected", "cricsheet_id": "kg"},
+            pm.key("kn", "India Women", "New Girl"): {"status": "newcomer", "name": "New Girl"},
+            pm.key("kn", "India Women", "Smriti Mandhana"): {"status": "auto", "cricsheet_id": "zz"}}   # a suggestion only
+    (tmp_path / "map.json").write_text(json.dumps(pmap))
+    monkeypatch.setenv("CRICSIM_PLAYER_MAP", str(tmp_path / "map.json"))
+    fx = {"id": "x", "gender": "female", "teams": [
+        {"name": "India Women", "players": ["Smriti Mandhana", "Kranti Gaud", "New Girl"]}, {"name": "Zimbabwe Women", "players": []}]}
+    (tmp_path / "fx.json").write_text(json.dumps(fx))
+    resolve.main.callback(tmp_path, tmp_path / "fx.json", tmp_path / "out.json")
+    out = json.loads((tmp_path / "out.json").read_text())
+    assert out["teams"][0]["players"] == ["sm", "kg", "new:New Girl"]
+    res = {r["name"]: r for r in out["resolution"]}
+    assert res["Smriti Mandhana"]["how"] == "exact" and res["Smriti Mandhana"]["confidence"] == 1.0
+    assert res["Kranti Gaud"]["how"] == "admin" and res["New Girl"]["how"] == "admin"

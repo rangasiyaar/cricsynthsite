@@ -142,7 +142,7 @@ const NAV: [string, [string, string][]][] = [
   ["Accounts", [["users", "Accounts"], ["keys", "API keys"], ["usage", "Usage"]]],
   ["Inbox", [["requests", "Requests"], ["messages", "Messages"], ["applications", "Applications"]]],
   ["Growth", [["search", "Search"], ["traffic", "Traffic"], ["product", "Product"], ["ux", "UX"], ["app", "App"]]],
-  ["Site", [["series", "Series"]]],
+  ["Site", [["players", "Players"], ["series", "Series"]]],
   ["Operations", [["health", "Health"], ["accuracy", "Accuracy"], ["log", "Audit log"]]],
 ];
 const INBOX: Record<string, true> = { requests: true, messages: true, applications: true };
@@ -195,7 +195,7 @@ async function route() {
   main().innerHTML = `<p class="loading">Loading…</p>`;
   window.scrollTo(0, 0);
   try {
-    const views: Record<string, (a: string) => Promise<void>> = { "": overview, users, user, keys, usage, requests, payments, messages, app: appPage, applications, product, ux, search, traffic, health, accuracy, series: seriesPage, log };
+    const views: Record<string, (a: string) => Promise<void>> = { "": overview, users, user, keys, usage, requests, payments, messages, app: appPage, applications, product, ux, search, traffic, health, accuracy, series: seriesPage, players: playersPage, log };
     await (views[view] || overview)(decodeURIComponent(arg));
     wireTips(main());
   } catch (e) {
@@ -1394,6 +1394,119 @@ async function seriesPage() {
   $$<HTMLButtonElement>("button[data-reset]", main()).forEach((b) => b.addEventListener("click", () => {
     if (confirm(`Clear the name and merge for ${b.dataset.reset}?`)) post({ type: "series.reset", id: b.dataset.reset });
   }));
+}
+
+// ── player IDs: each source player linked once to a Cricsheet player (cricsim/player_map.py) ──
+const P_STATUS: Record<string, [string, "good" | "warn" | "bad" | "info" | "plain"]> = {
+  review: ["To check", "warn"], auto: ["Auto", "info"], confirmed: ["Confirmed", "good"], corrected: ["Corrected", "good"], newcomer: ["Newcomer", "plain"] };
+const P_DECIDED = ["confirmed", "corrected", "newcomer"];
+type Reg = Record<string, [string, string | null, string | null, string | null, number]>;
+let REGISTER: Reg | null = null;
+async function registerData(): Promise<Reg> {
+  if (!REGISTER) REGISTER = await api<Reg>("/api/players/register");
+  return REGISTER;
+}
+/** A pasted Cricinfo ID (digits) or Cricsheet ID (8 hex) → the Cricsheet player, from the register. */
+async function lookupPlayer(text: string): Promise<{ id: string; name: string; ci: string | null; team: string | null; last: string | null; n: number } | null> {
+  // a profile link ("…/cricketers/virat-kohli-253802") or an ID
+  const t = text.trim().toLowerCase().replace(/[?#].*$/, "").replace(/\/+$/, "").replace(/^.*\//, "").replace(/^.*-(?=\d+$)/, "");
+  const reg = await registerData();
+  const hit = /^[0-9a-f]{8}$/.test(t) && reg[t] ? [t, reg[t]] as const
+    : /^\d+$/.test(t) ? (Object.entries(reg).find(([, v]) => v[1] === t) ?? null) : null;
+  if (!hit) return null;
+  const [id, v] = hit;
+  return { id, name: v[0], ci: v[1], team: v[2], last: v[3], n: v[4] };
+}
+
+async function playersPage(arg = "") {
+  const [series = "", match = "", q0 = ""] = arg.split("~").map((x) => decodeURIComponent(x));
+  const go = (s: string, m: string, q: string) => { location.hash = `#/players/${[s, m, q].map(encodeURIComponent).join("~")}`; };
+  // one Firestore query per view: the match, else the series, else a search, else the queue of players to check
+  let q = q0.trim();
+  if (/^\d+$/.test(q)) { const hit = await lookupPlayer(q).catch(() => null); if (hit) q = hit.id; }      // a Cricinfo ID
+  const params = new URLSearchParams(match ? { match } : series ? { series } : q ? { q } : { status: "review" });
+  const [data, ser, due, mats] = await Promise.all([api(`/api/players?${params}`), api("/api/series").catch(() => ({ series: [] })),
+    api("/api/players/due").catch(() => ({ due: [] })), series ? api(`/api/players/series?id=${encodeURIComponent(series)}`).catch(() => ({ matches: [] })) : Promise.resolve({ matches: [] })]);
+  let rows = (data.players || []) as Row[];
+  if (q && (match || series)) { const lq = q.toLowerCase(); rows = rows.filter((r) => `${r.name} ${r.team} ${r.cricsheet || ""}`.toLowerCase().includes(lq)); }
+  rows.sort((a, b) => Number(b.status === "review") - Number(a.status === "review") || String(a.nextStart || "9").localeCompare(String(b.nextStart || "9"))
+    || String(a.team).localeCompare(String(b.team)));
+  const count = (st: string) => rows.filter((r) => (st === "decided" ? P_DECIDED.includes(r.status) : r.status === st)).length;
+  const serOpts = ((ser.series || []) as Row[]).filter((x) => x.status !== "completed")
+    .concat(((ser.series || []) as Row[]).filter((x) => x.status === "completed").slice(0, 30));
+  const dueN = ((due.due || []) as Row[]).reduce((n, d) => n + d.names.length, 0);
+  const autoKeys = rows.filter((r) => r.status === "auto" && r.cricsheet).map((r) => r.key).slice(0, 60);
+  main().innerHTML = head("Players") + `
+    <div class="tiles">
+      ${tile(match || series || q ? "Shown" : "To check", n(rows.length), match ? "in this match" : series ? "in this series" : q ? "matching the search" : "no sure Cricsheet match")}
+      ${tile("To check", n(count("review")), "here")}
+      ${tile("Auto", n(count("auto")), "matched by name, confident")}
+      ${tile("Decided", n(count("decided")), "confirmed, corrected or newcomer")}
+      ${tile("Due in 24 hours", n(dueN), dueN ? `${((due.due || []) as Row[]).length} match${((due.due || []) as Row[]).length === 1 ? "" : "es"}` : "nothing to check")}
+    </div>
+    ${note("Each source player is linked once to a Cricsheet player, and the link is kept for every later match. Fix a wrong one by pasting the player's Cricinfo or Cricsheet ID. A decision reaches the site within a few minutes: a match that hasn't started is forecast again with the right player; a match under way keeps its forecast.")}
+    <section class="card"><div class="pm-filters" style="display:flex;gap:8px;flex-wrap:wrap;align-items:center">
+      <select id="pm-series" aria-label="Series"><option value="">All series: players to check</option>
+        ${serOpts.map((x) => `<option value="${esc(x.id)}"${x.id === series ? " selected" : ""}>${esc(x.name)}${x.status === "live" ? " · live" : x.status === "upcoming" ? " · upcoming" : ""}</option>`).join("")}</select>
+      <select id="pm-match" aria-label="Match"${series ? "" : " disabled"}><option value="">${series ? "Every match in the series" : "Pick a series first"}</option>
+        ${((mats.matches || []) as Row[]).map((m) => `<option value="${esc(m.id)}"${m.id === match ? " selected" : ""}>${esc(m.title)} · ${esc(day(m.date))}${m.time ? ` ${esc(m.time)}` : ""}</option>`).join("")}</select>
+      <input id="pm-q" type="search" placeholder="Name, Cricsheet ID or Cricinfo ID" value="${esc(q0)}" style="min-width:240px">
+      <button class="btn sm" id="pm-go">Search</button>
+      ${match && autoKeys.length ? `<button class="btn ghost sm" id="pm-bulk">Confirm all auto (${autoKeys.length})</button>` : ""}
+      ${match || series || q0 ? `<a class="btn ghost sm" href="#/players/">Clear</a>` : ""}
+    </div></section>
+    <section class="card"><div id="pm-table"></div></section>`;
+  const suggestion = (r: Row) => r.cricsheet
+    ? `${esc(r.suggested || "")} <code>${esc(r.cricsheet)}</code><small>${r.n != null ? `${n(r.n)} matches` : ""}${r.last ? `, last ${esc(day(r.last))}` : ""}${r.method ? ` · ${esc(r.method)}` : ""}</small>`
+    : `<span class="muted">${r.status === "newcomer" ? "No Cricsheet record yet" : "No match"}</span>`;
+  const others = (r: Row) => (r.candidates || []).length && !P_DECIDED.includes(r.status)
+    ? `<small>${(r.candidates as Row[]).map((c) => `<button class="btn ghost xs" data-use="${esc(r.key)}" data-id="${esc(c.id)}" data-nm="${esc(c.name)}">Use ${esc(c.name)} (${n(c.n)})</button>`).join(" ")}</small>` : "";
+  table($("#pm-table")!, [
+    { key: "name", label: "Player", render: (r) => `<b>${esc(r.name)}</b>${r.inXi ? ` ${badge("In XI", "info")}` : ""}<small>${esc(r.team)}</small>` },
+    { key: "nextStart", label: "Next match", render: (r) => (r.nextMatch ? `${esc(r.nextLabel || r.nextMatch)}<small>${r.nextStart ? esc(when(r.nextStart)) : ""}</small>` : "–") },
+    { key: "cricsheet", label: "Cricsheet player", render: (r) => suggestion(r) + others(r) },
+    { key: "confidence", label: "Sure", num: true, render: (r) => (r.confidence == null ? "–" : pct(r.confidence)) },
+    { key: "status", label: "Status", render: (r) => `${badge(P_STATUS[r.status]?.[0] || r.status, P_STATUS[r.status]?.[1] || "plain")}${r.pending ? `<small>reaching the site</small>` : ""}${r.changedBy ? `<small>${esc(r.changedBy)} ${esc(when(r.changedAt))}</small>` : ""}` },
+    { key: "act", label: "", render: (r) => [
+      !P_DECIDED.includes(r.status) && r.cricsheet ? `<button class="btn xs" data-confirm="${esc(r.key)}">Confirm</button>` : "",
+      `<button class="btn ghost xs" data-fix="${esc(r.key)}" data-who="${esc(`${r.name} (${r.team})`)}">Fix ID…</button>`,
+      r.status !== "newcomer" ? `<button class="btn ghost xs" data-new="${esc(r.key)}" data-who="${esc(`${r.name} (${r.team})`)}">Newcomer</button>` : "",
+      r.undo ? `<button class="btn ghost xs" data-undo="${esc(r.key)}">Undo</button>` : "",
+      `<button class="btn ghost xs" data-hist="${esc(r.key)}">History</button>`].join(" ") },
+  ], rows, { empty: match || series || q0 ? "No players here yet. Players appear once a match's squads are in." : "Nothing to check: every player in the coming matches has a sure Cricsheet match." });
+
+  const post = async (body: Row) => {
+    try { const r = await api<Row>("/api/action", { method: "POST", body: JSON.stringify(body) }); toast(r.done || "Done"); route(); }
+    catch (e) { toast((e as Error).message, true); }
+  };
+  $("#pm-series")!.addEventListener("change", (e) => go((e.target as HTMLSelectElement).value, "", ""));
+  $("#pm-match")!.addEventListener("change", (e) => go(series, (e.target as HTMLSelectElement).value, ""));
+  const search = () => go(series, match, ($("#pm-q") as HTMLInputElement).value);
+  $("#pm-go")!.addEventListener("click", search);
+  $("#pm-q")!.addEventListener("keydown", (e) => { if ((e as KeyboardEvent).key === "Enter") search(); });
+  $("#pm-bulk")?.addEventListener("click", () => { if (confirm(`Confirm the ${autoKeys.length} confident automatic links in this match?`)) post({ type: "player.confirmMany", keys: autoKeys }); });
+  const on = (attr: string, fn: (b: HTMLButtonElement) => void) =>
+    $$<HTMLButtonElement>(`button[data-${attr}]`, main()).forEach((b) => b.addEventListener("click", () => fn(b)));
+  on("confirm", (b) => post({ type: "player.confirm", key: b.dataset.confirm }));
+  on("new", (b) => { if (confirm(`Mark ${b.dataset.who} as a newcomer with no Cricsheet record? They're simulated as a league-average player until linked.`)) post({ type: "player.newcomer", key: b.dataset.new }); });
+  on("undo", (b) => { if (confirm("Undo the last decision for this player?")) post({ type: "player.undo", key: b.dataset.undo }); });
+  on("use", async (b) => {
+    const hit = await lookupPlayer(b.dataset.id!).catch(() => null);
+    if (confirm(`Link to ${b.dataset.nm} (${b.dataset.id})${hit?.team ? `, last for ${hit.team} on ${hit.last}` : ""}?`)) post({ type: "player.fix", key: b.dataset.use, cricsheet: b.dataset.id, name: b.dataset.nm });
+  });
+  on("fix", async (b) => {
+    const text = prompt(`Paste the Cricinfo ID (or profile link) or the Cricsheet ID for ${b.dataset.who}:`, "");
+    if (!text || !text.trim()) return;
+    let hit = null;
+    try { hit = await lookupPlayer(text); } catch { toast("Couldn't load the player register. Try again.", true); return; }
+    if (!hit) { toast("No Cricsheet player has that ID. Check it, or mark the player a newcomer.", true); return; }
+    if (confirm(`Link ${b.dataset.who} to:\n\n${hit.name}\nCricsheet ${hit.id}${hit.ci ? ` · Cricinfo ${hit.ci}` : ""}\n${hit.team ? `Last played for ${hit.team} on ${hit.last}` : "No matches in our data yet"} (${hit.n} matches)`))
+      post({ type: "player.fix", key: b.dataset.fix, cricsheet: hit.id, name: hit.name });
+  });
+  on("hist", async (b) => {
+    const h = ((await api(`/api/players/history?key=${encodeURIComponent(b.dataset.hist!)}`)).history || []) as Row[];
+    alert(h.length ? h.map((x) => `${when(x.at)} · ${x.by}: ${x.before} → ${x.after}`).join("\n") : "No decisions yet: the link is the matcher's.");
+  });
 }
 
 // ── boot ──

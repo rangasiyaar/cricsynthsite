@@ -202,6 +202,18 @@ export async function seriesIndex(env: Env) {
   return r.json() as Promise<{ series: Record<string, unknown>[]; redirects: Record<string, string> }>;
 }
 
+/** One series' page file (match titles for the Players screen's match picker). */
+export async function seriesPage(env: Env, id: string) {
+  const r = await fetch(`${site(env)}/data/series/${encodeURIComponent(id)}.json`, { cf: { cacheTtl: 120 } } as RequestInit);
+  if (!r.ok) throw new Error(`series ${r.status}`);
+  return r.json() as Promise<Record<string, any>>;
+}
+
+/** Every Cricsheet player with their Cricinfo ID (cricsim/player_map.py register), passed through unparsed. */
+export function register(env: Env): Promise<Response> {
+  return fetch(`${site(env)}/data/players/register.json`, { cf: { cacheTtl: 3600 } } as RequestInit);
+}
+
 // ── Google Analytics 4 (website visitors who accepted analytics cookies) ──
 export const FUNNEL = [["page_view", "Visited"], ["match_view", "Opened a match"], ["sign_up", "Signed up"], ["api_key_created", "Created an API key"]];
 

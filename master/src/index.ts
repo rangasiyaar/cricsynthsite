@@ -2,9 +2,10 @@
 // all behind the admin session (src/session.ts). The overview and tables come from a snapshot rebuilt every 6 hours
 // by the cron (and on demand with POST /api/refresh), stored in Firestore adminSnapshot/latest so page views cost one
 // read; a user's profile is read live. Never writes anything about users.
+import { dueSoon, history as playerHistory, matchLabel, players as playerRows } from "./players.ts";
 import { daysAgo, profile, snapshot, type Snapshot } from "./data.ts";
 import { type Env, project } from "./env.ts";
-import { accuracy, seriesIndex, analytics, appStats, bing, CLARITY_TTL_MS, clarityFetch, clarityShape, health, meters, search, traffic } from "./external.ts";
+import { accuracy, register, seriesIndex, seriesPage, analytics, appStats, bing, CLARITY_TTL_MS, clarityFetch, clarityShape, health, meters, search, traffic } from "./external.ts";
 import { type AuthUser, Google } from "./gcp.ts";
 import { current, seal, setCookie, signIn } from "./session.ts";
 import { check, summarize } from "./uptime.ts";
@@ -250,6 +251,25 @@ async function api(req: Request, env: Env, path: string, url: URL): Promise<Resp
     case "/api/search": return json(await cached("search", 3 * 3600, () => search(env, google(env))));
     case "/api/ux": return json(await clarity(env));
     case "/api/accuracy": return json(await cached("accuracy", 1800, () => accuracy(env)));
+    case "/api/players": {                                   // the Players screen: one filter at a time
+      const q = url.searchParams;
+      const f = { match: q.get("match") || undefined, series: q.get("series") || undefined, status: q.get("status") || undefined,
+                  q: q.get("q") || undefined };
+      const rows = await playerRows(google(env), f);
+      return json({ players: rows.map((r) => ({ ...r, nextLabel: r.nextMatch ? matchLabel(r.nextMatch) : null })) });
+    }
+    case "/api/players/history": return json({ history: await playerHistory(google(env), url.searchParams.get("key") || "") });
+    case "/api/players/series": {                            // a series' matches, for the match picker
+      const p = await seriesPage(env, url.searchParams.get("id") || "").catch(() => null);
+      const t = (p?.titles || {}) as Record<string, any>;
+      return json({ matches: Object.entries(t).map(([id, m]) => ({ id, title: m.title || matchLabel(id), date: m.date, time: m.start_time }))
+        .sort((a, b) => `${a.date}${a.time}`.localeCompare(`${b.date}${b.time}`)) });
+    }
+    case "/api/players/register": {
+      const r = await register(env);
+      return new Response(r.body, { status: r.status, headers: { "Content-Type": "application/json", "Cache-Control": "private, max-age=3600" } });
+    }
+    case "/api/players/due": return json({ due: await dueSoon(google(env), new Date(), 24) });
     case "/api/series": {                                    // the site's series and the corrections waiting to publish
       const [idx, fixes] = await Promise.all([seriesIndex(env).catch(() => ({ series: [], redirects: {} })), google(env).list("seriesFix")]);
       return json({ ...idx, fixes: fixes.map((f) => ({ id: f._id, name: f.name || null, mergedInto: f.mergedInto || null, by: f.by || null, at: f.at || null })) });

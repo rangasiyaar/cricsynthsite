@@ -5,6 +5,7 @@ import { PLANS } from "../../edge/src/keys.ts";
 import * as E from "../../edge/src/emails.ts";
 import { apiPlanFor, type Tier, TIERS } from "./data.ts";
 import type { AuthUser, Google } from "./gcp.ts";
+import { applyPlayer, PlayerError, type PlayerAction, validatePlayer } from "./players.ts";
 
 type Row = Record<string, any>;
 export class ActionError extends Error { status: number; constructor(m: string, s = 422) { super(m); this.status = s; } }
@@ -29,7 +30,8 @@ export type Action =
   | { type: "application.delete"; uid: ""; id: string }
   | { type: "series.rename"; uid: ""; id: string; name: string }
   | { type: "series.merge"; uid: ""; id: string; into: string }
-  | { type: "series.reset"; uid: ""; id: string };
+  | { type: "series.reset"; uid: ""; id: string }
+  | PlayerAction;
 
 /** Series corrections (seriesFix/{series id}): a display name, or "shown as part of" another series. The site's
  *  publish run reads them (cricsim/series.py --firestore); a merged series' page redirects to the one it joined. */
@@ -78,6 +80,9 @@ export function validate(a: Row | null): Action {
     }
     if (a.type === "application.delete") return { type: a.type, uid: "", id: a.id };
     throw new ActionError("Unknown action");
+  }
+  if (typeof a?.type === "string" && a.type.startsWith("player.")) {      // the player ID map (players.ts)
+    try { return validatePlayer(a); } catch (e) { if (e instanceof PlayerError) throw new ActionError(e.message, e.status); throw e; }
   }
   if (typeof a?.type === "string" && a.type.startsWith("series.")) {      // a series on the site, not an account
     if (!SERIES_ID.test(String(a.id || ""))) throw new ActionError("Bad series");
@@ -259,6 +264,10 @@ export async function apply(g: Google, admin: string, a: Action, now = new Date(
       done = `Account data deleted (${removed.length + 1} documents); ${signIn}; ${emailed ? "confirmation emailed" : "no email sent"}`;
       break;
     }
+  }
+  if (a.type.startsWith("player.")) {
+    try { ({ done, detail } = await applyPlayer(g, admin, a as PlayerAction, now)); }
+    catch (e) { if (e instanceof PlayerError) throw new ActionError(e.message, e.status); throw e; }
   }
   if (a.type === "series.rename" || a.type === "series.merge" || a.type === "series.reset") {
     if (a.type === "series.merge") {

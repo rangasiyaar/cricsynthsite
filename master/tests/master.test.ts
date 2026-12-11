@@ -511,3 +511,52 @@ test("series: rename, merge and undo are written to seriesFix and logged; bad in
   assert.deepEqual(removed, ["seriesFix/cup-2026"]);
   assert.ok(writes.some(([p, d]) => p.startsWith("adminLog/") && d.what === "series.merge"));
 });
+
+test("players: confirm, fix, newcomer and undo are written with history; the matcher's links can be bulk-confirmed", async () => {
+  const { validate, apply, ActionError } = await import("../src/actions.ts");
+  assert.throws(() => validate({ type: "player.fix", key: "kn.a.ann", cricsheet: "XYZ" }), ActionError);
+  assert.throws(() => validate({ type: "player.confirm", key: "../x" }), ActionError);
+  assert.throws(() => validate({ type: "player.confirmMany", keys: [] }), ActionError);
+  const docs: Record<string, any> = {
+    "playerMap/kn.a.ann": { name: "Ann", team: "A", status: "review", cricsheet_id: "ab12cd34", method: "shorter name", confidence: 0.7 },
+    "playerMap/kn.a.bo": { name: "Bo", team: "A", status: "auto", cricsheet_id: "0000beef", confidence: 1 },
+    "playerMap/kn.a.cy": { name: "Cy", team: "A", status: "review", cricsheet_id: null } };
+  const writes: [string, any][] = [];
+  const g: any = {
+    get: async (p: string) => docs[p] ?? null,
+    patch: async (p: string, d: any) => { writes.push([p, d]); docs[p] = { ...docs[p], ...d }; },
+    put: async (p: string, d: any) => { writes.push([p, d]); },
+  };
+  const now = new Date(2000);
+  let r = await apply(g, "boss@example.com", validate({ type: "player.fix", key: "kn.a.ann", cricsheet: "DEADBEEF", name: "Ann Smith" }), now);
+  assert.match(r.done, /Ann \(A\) linked to Ann Smith, deadbeef/);
+  assert.equal(docs["playerMap/kn.a.ann"].status, "corrected");
+  assert.equal(docs["playerMap/kn.a.ann"].pending, true);
+  assert.ok(writes.some(([p, d]) => p.startsWith("playerMapLog/") && d.after === "corrected deadbeef" && d.before === "review ab12cd34"));
+  // undo puts the matcher's suggestion back
+  await apply(g, "boss@example.com", validate({ type: "player.undo", key: "kn.a.ann" }), now);
+  assert.equal(docs["playerMap/kn.a.ann"].status, "review");
+  assert.equal(docs["playerMap/kn.a.ann"].cricsheet_id, "ab12cd34");
+  await assert.rejects(apply(g, "boss@example.com", validate({ type: "player.undo", key: "kn.a.ann" }), now), /Nothing to undo/);
+  // nothing to confirm without a suggestion; a newcomer instead
+  await assert.rejects(apply(g, "boss@example.com", validate({ type: "player.confirm", key: "kn.a.cy" }), now), /No suggestion/);
+  await apply(g, "boss@example.com", validate({ type: "player.newcomer", key: "kn.a.cy" }), now);
+  assert.equal(docs["playerMap/kn.a.cy"].status, "newcomer");
+  // bulk: only confident automatic links
+  r = await apply(g, "boss@example.com", validate({ type: "player.confirmMany", keys: ["kn.a.bo", "kn.a.ann"] }), now);
+  assert.match(r.done, /^1 player confirmed/);
+  assert.equal(docs["playerMap/kn.a.bo"].status, "confirmed");
+  assert.equal(docs["playerMap/kn.a.ann"].status, "review");
+});
+
+test("players: matches due soon and their labels", async () => {
+  const { dueSoon, matchLabel } = await import("../src/players.ts");
+  assert.equal(matchLabel("adkr-v-dv-t20-dubai-2026-12-12"), "ADKR v DV, 12 Dec");
+  const now = new Date("2026-12-12T12:00:00Z");
+  const g: any = { query: async () => [
+    { name: "Ann", next_match: "m1", next_start: "2026-12-12T13:30+00:00" },
+    { name: "Bo", next_match: "m1", next_start: "2026-12-12T13:30+00:00" },
+    { name: "Cy", next_match: "m2", next_start: "2026-12-12T18:00+00:00" },        // more than 2 hours away
+    { name: "Di", next_match: "m0", next_start: "2026-12-12T10:00+00:00" }] };     // already started
+  assert.deepEqual(await dueSoon(g, now, 2), [{ match: "m1", start: "2026-12-12T13:30+00:00", names: ["Ann", "Bo"] }]);
+});

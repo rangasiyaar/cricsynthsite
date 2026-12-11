@@ -144,6 +144,13 @@ jobs:
               FCM_ACCESS_TOKEN="$(gcloud auth print-access-token 2>/dev/null)" \
                 uv run python -m cricsim.notify timed --project "$PROJECT" --state cricsim/alerts/sent.json || echo "timed alerts failed"
             fi
+            if [ "$ALERTS" = "true" ]; then          # a player ID fixed in the admin console: update the site
+              n=$(uv run python -m cricsim.player_map pending --project "$PROJECT" 2>/dev/null | tail -1)
+              if [ "${n:-0}" -gt 0 ] 2>/dev/null; then
+                echo "$n player decisions from the admin console: updating the site"
+                gh workflow run publish-site.yml --ref "$GITHUB_REF_NAME" -f quick=true || true
+              fi
+            fi
             if [ "$SOCIAL" = "true" ]; then          # Instagram carousel emailed 20 min before each post time (each once)
               uv run python -m cricsim.social run --state cricsim/social/posted.json || echo "instagram carousel failed"
             fi

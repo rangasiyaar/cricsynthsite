@@ -8,6 +8,7 @@
 //   adminPushSubs/{id}       one phone: endpoint, token hash, admin email, preferences, waiting alerts
 // Detection runs in the 5-minute uptime cron. Money and requests are read every 15 minutes (whole collections, few docs).
 import type { Doc, Google } from "./gcp.ts";
+import { dueSoon, matchLabel } from "./players.ts";
 
 type Row = Record<string, any>;
 export type Category = "ops" | "money" | "inbox" | "digest";
@@ -126,6 +127,7 @@ export type State = {
   msgAt: string; appAt: string; reqs: Record<string, string>; bills: Record<string, string>; pays: string[];
   down: Record<string, number>; runs: Record<string, string>; digest: string; counts: Record<string, number>; countsDay: string;
   prev: Record<string, number>;                              // yesterday's counts, for the morning summary
+  players?: Record<string, string>;                          // matches already alerted for players to check (id → start)
 };
 export const freshState = (now: Date): State => ({ msgAt: now.toISOString(), appAt: now.toISOString(), reqs: {}, bills: {}, pays: [],
   down: {}, runs: {}, digest: istDay(now), counts: {}, countsDay: istDay(now), prev: {} });
@@ -282,6 +284,22 @@ export async function detect(d: DetectDeps): Promise<{ alerts: Alert[]; sent: nu
       }));
       const runs = fromRuns(latest.filter(Boolean) as any, st.runs, now); alerts.push(...runs.alerts); st.runs = runs.seen;
     }
+  }
+
+  // players still to check in a match starting within 2 hours: one alert per match (every 15 minutes, one query)
+  if (now.getUTCMinutes() % 15 < 5) {
+    const due = await dueSoon(g, now, 2).catch(() => []);
+    const seen = st.players || {};
+    for (const d of due) {
+      if (seen[d.match]) continue;
+      const n = d.names.length;
+      alerts.push(alert("ops", `${n} player${n === 1 ? "" : "s"} to check: ${matchLabel(d.match)}`,
+        `${d.names.slice(0, 4).join(", ")}${n > 4 ? ` and ${n - 4} more` : ""}: no sure Cricsheet match yet. Starts in under 2 hours.`,
+        `#/players/~${encodeURIComponent(d.match)}`, `players-${d.match}`, now));
+      seen[d.match] = d.start;
+    }
+    const cutoff = new Date(now.getTime() - 86400_000).toISOString();
+    st.players = Object.fromEntries(Object.entries(seen).filter(([, s]) => s >= cutoff));
   }
 
   // the morning summary, once a day from 9 am India time
