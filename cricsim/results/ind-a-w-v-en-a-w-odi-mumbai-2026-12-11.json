@@ -1,0 +1,459 @@
+{
+ "id": "ind-a-w-v-en-a-w-odi-mumbai-2026-12-11",
+ "innings": [
+  {
+   "team": "India A Women",
+   "runs": 343,
+   "wickets": 10,
+   "overs": "47.5",
+   "batting": [
+    {
+     "name": "Vrinda Dinesh",
+     "dismissal": "b G Ballinger",
+     "runs": 6,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Priya Punia",
+     "dismissal": "lbw b H Baker",
+     "runs": 61,
+     "balls": 58,
+     "fours": 9,
+     "sixes": 1
+    },
+    {
+     "name": "Anushka Sharma",
+     "dismissal": "c H Baker b MK Villiers",
+     "runs": 115,
+     "balls": 91,
+     "fours": 12,
+     "sixes": 5
+    },
+    {
+     "name": "Tejal Hasabnis",
+     "dismissal": "st KM Chathli b H Baker",
+     "runs": 37,
+     "balls": 37,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Gunalan Kamalini",
+     "dismissal": "c KL George b G Ballinger",
+     "runs": 68,
+     "balls": 45,
+     "fours": 9,
+     "sixes": 3
+    },
+    {
+     "name": "Nikki Prasad",
+     "dismissal": "st KM Chathli b G Scrivens",
+     "runs": 14,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Minnu Mani",
+     "dismissal": "c R Macdonald-Gay b G Ballinger",
+     "runs": 7,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kashvee Gautam",
+     "dismissal": "c G Ballinger b H Baker",
+     "runs": 7,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Akshita Bhagat",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Saima Thakor",
+     "dismissal": "c R Macdonald-Gay b G Ballinger",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Amisha Bahukhandi",
+     "dismissal": "lbw b R Macdonald-Gay",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Grace Ballinger",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ryana Macdonald-Gay",
+     "overs": "7.5",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lauren Filer",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 47,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Mady Villiers",
+     "overs": "6",
+     "maidens": 1,
+     "runs": 52,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Hannah Baker",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Grace Scrivens",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jodi Grewcock",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Vrinda Dinesh",
+     "score": 18,
+     "over": "2.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Priya Punia",
+     "score": 140,
+     "over": "19.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tejal Hasabnis",
+     "score": 220,
+     "over": "31.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Anushka Sharma",
+     "score": 232,
+     "over": "34.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nikki Prasad",
+     "score": 297,
+     "over": "40.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Minnu Mani",
+     "score": 318,
+     "over": "44.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Gunalan Kamalini",
+     "score": 329,
+     "over": "44.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Kashvee Gautam",
+     "score": 337,
+     "over": "45.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Saima Thakor",
+     "score": 340,
+     "over": "46.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Amisha Bahukhandi",
+     "score": 343,
+     "over": "47.5"
+    }
+   ],
+   "extras": {
+    "b": 8,
+    "lb": 5,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 67
+  },
+  {
+   "team": "England A Women",
+   "runs": 302,
+   "wickets": 10,
+   "overs": "47.3",
+   "batting": [
+    {
+     "name": "Kira Chathli",
+     "dismissal": "b K Gautam",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Grace Scrivens",
+     "dismissal": "c M Mani b S Thakor",
+     "runs": 9,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Jodi Grewcock",
+     "dismissal": "b S Thakor",
+     "runs": 46,
+     "balls": 67,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Katie George",
+     "dismissal": "st G Kamalini b A Bahukhandi",
+     "runs": 55,
+     "balls": 47,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Niamh Holland",
+     "dismissal": "c G Kamalini b A Bahukhandi",
+     "runs": 30,
+     "balls": 35,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Mady Villiers",
+     "dismissal": "c S Thakor b A Bhagat",
+     "runs": 7,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Emma Jones",
+     "dismissal": "runout (G Kamalini)",
+     "runs": 101,
+     "balls": 57,
+     "fours": 15,
+     "sixes": 1
+    },
+    {
+     "name": "Ryana Macdonald-Gay",
+     "dismissal": "b M Mani",
+     "runs": 20,
+     "balls": 29,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Hannah Baker",
+     "dismissal": "st G Kamalini b M Mani",
+     "runs": 9,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Grace Ballinger",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lauren Filer",
+     "dismissal": "c A Sharma b N Prasad",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kashvee Gautam",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Saima Thakor",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akshita Bhagat",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Minnu Mani",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 54,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Amisha Bahukhandi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Nikki Prasad",
+     "overs": "8.3",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Kira Chathli",
+     "score": 0,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Grace Scrivens",
+     "score": 20,
+     "over": "5.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Katie George",
+     "score": 103,
+     "over": "18.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Jodi Grewcock",
+     "score": 122,
+     "over": "22.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mady Villiers",
+     "score": 138,
+     "over": "26.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Niamh Holland",
+     "score": 170,
+     "over": "30.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Ryana Macdonald-Gay",
+     "score": 236,
+     "over": "39.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Hannah Baker",
+     "score": 268,
+     "over": "43.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Emma Jones",
+     "score": 294,
+     "over": "45.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Lauren Filer",
+     "score": 302,
+     "over": "47.3"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 3,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "India A Women won",
+ "winner": "India A Women"
+}
