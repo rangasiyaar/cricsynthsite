@@ -12,6 +12,7 @@ league-average newcomer) and reported.
 from __future__ import annotations
 
 import json
+import os
 import re
 import unicodedata
 from pathlib import Path
@@ -161,6 +162,9 @@ def find_venue(con, parquet: Path, text: str, city: str | None = None) -> tuple[
 
 
 BOWLING_ROLES = {"BOWL", "AR"}   # backtest: telling the engine who bowls, 2+ wickets Brier -0.002 to -0.003
+# The XI in usual batting order (median of each player's last 10 innings in the format, the last 5 counted twice)
+# instead of the order the match page lists. Off until the order test (cricsim.batting_order_check) shows it helps.
+BAT_ORDER = os.environ.get("CRICSIM_BAT_ORDER", "") == "1"
 
 
 @click.command()
@@ -224,6 +228,22 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
         if vid:
             fx["venue_id"], fx["venue"] = vid, fx.get("venue") or vname
     fx.pop("venue_search", None)
+    if BAT_ORDER and fx.get("date") and fx.get("format"):   # batting order from recent innings (batting_order.py)
+        from cricsim.batting_order import estimate
+        for team in fx["teams"]:
+            page = list(team["players"])
+            order, info = estimate(con, parquet, page, fx["format"], fx["date"])
+            if order != page:
+                at = {p: i for i, p in enumerate(page)}
+                if team.get("roles") and len(team["roles"]) == len(page):
+                    team["roles"] = [team["roles"][at[p]] for p in order]
+                team["page_order"], team["players"] = page, order
+            for k, p in enumerate(order):
+                i = info[p]
+                moved = f"page {page.index(p) + 1} → {k + 1}" if page.index(p) != k else f"stays {k + 1}"
+                click.echo(f"  {team['name']:12} {p:28} {moved}"
+                           + (f" (median {i['usual']:g} of {i['innings']} inns, {i['over']})" if i["usual"] is not None
+                              else f" (only {i['innings']} inns: page place kept)"))
     if fx.get("date") and fx.get("format"):    # recent real fantasy points, for the learned fantasy pick
         from datetime import date as _date
 

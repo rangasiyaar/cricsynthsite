@@ -1,0 +1,41 @@
+name: Batting order check
+
+# Read-only: on finished matches with confirmed XIs, how close the match page's batting order and the estimate from
+# recent innings (cricsim/batting_order.py) are to the real order on the scorecard. Uses the saved daily data.
+on:
+  workflow_dispatch:
+    inputs:
+      limit:
+        description: "Most recent finished matches to check"
+        default: "200"
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --all-extras
+      - name: Day key
+        id: day
+        uses: ./.github/actions/engine-key
+      - uses: actions/cache/restore@v4
+        id: cache
+        with:
+          path: |
+            data/parquet
+            data/models/latest
+          key: ${{ steps.day.outputs.key }}
+          restore-keys: |
+            ${{ steps.day.outputs.prev }}
+            ${{ steps.day.outputs.prev2 }}
+            engine-
+      - name: Check
+        env: { LIMIT: "${{ inputs.limit }}" }
+        run: |
+          [ -d data/parquet/deliveries ] || { echo "::error::no saved data (run Data refresh first)"; exit 1; }
+          uv run python -m cricsim.batting_order_check --parquet data/parquet --limit "$LIMIT" | tee -a "$GITHUB_STEP_SUMMARY"
