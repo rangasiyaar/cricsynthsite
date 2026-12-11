@@ -1,0 +1,113 @@
+{
+  "id": "ind-wu19-v-pak-wu19-t20-dubai-2026-12-13",
+  "title": "India Women Under-19s v Pakistan Women Under-19s",
+  "date": "2026-12-13",
+  "start_time": "14:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "ACC Women's U19 Asia Cup · 6th Match",
+  "comp_key": "acc-women-s-u19-asia-cup",
+  "venue": "ICC Academy Ground No 2, Dubai",
+  "venue_search": "icc academy ground no 2",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "India Women Under-19s",
+      "short": "IND-WU19",
+      "players": [
+        "Shreya Chavan",
+        "Ishawari Awasare",
+        "Palak Singh",
+        "Samaira Raghav",
+        "Ira Jadhav",
+        "Uma Kashvi",
+        "Kumari Palak",
+        "Maitri Maniar",
+        "Mahak Narwase",
+        "Anaadi Tagde",
+        "Purva Siwach"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Anaadi Tagde",
+      "squad": [
+        "Shreya Chavan",
+        "Ishawari Awasare",
+        "Palak Singh",
+        "Samaira Raghav",
+        "Ira Jadhav",
+        "Uma Kashvi",
+        "Kumari Palak",
+        "Maitri Maniar",
+        "Mahak Narwase",
+        "Anaadi Tagde",
+        "Purva Siwach"
+      ]
+    },
+    {
+      "name": "Pakistan Women Under-19s",
+      "short": "PAK-WU19",
+      "players": [
+        "Ravail Farhan",
+        "Komal Khan",
+        "Zoofishan Ayyaz",
+        "Pakeeza Shabbir",
+        "Aqsa Habib",
+        "Fizza Fiaz",
+        "Shahar Bano",
+        "Memoona Khalid",
+        "Mahnoor Zeb",
+        "Rozina Akram",
+        "Maham Nazakat"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ravail Farhan",
+      "squad": [
+        "Ravail Farhan",
+        "Komal Khan",
+        "Zoofishan Ayyaz",
+        "Pakeeza Shabbir",
+        "Aqsa Habib",
+        "Fizza Fiaz",
+        "Shahar Bano",
+        "Memoona Khalid",
+        "Mahnoor Zeb",
+        "Rozina Akram",
+        "Maham Nazakat"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42187,
+    "url": "https://khelnow.com/live-cricket-score/india-women-under-19s-vs-pakistan-women-under-19s-acc-women's-u19-asia-cup-13th-december-2026-42187",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "acc-women-s-u19-asia-cup-2026"
+}
