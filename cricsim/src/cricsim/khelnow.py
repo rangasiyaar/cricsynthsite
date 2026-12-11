@@ -419,9 +419,9 @@ def _adds_up(overs: dict[int, list], c: dict) -> bool:
 
 
 _PARTS = ("bat_run", "wide_run", "noball_run", "bye_run", "legbye_run")
-# The feed fixes are switched on with CRICSIM_BRIDGE_FIXES=1 (the read-only bridge check) until they're approved for
-# the nightly data.
-FIXES = os.environ.get("CRICSIM_BRIDGE_FIXES", "0") == "1"
+# The feed fixes (clean_balls, then scorecard_runs) are on for the nightly data since Dec 2026; each fixed innings
+# must still match its scorecard exactly. CRICSIM_BRIDGE_FIXES=0 switches them off.
+FIXES = os.environ.get("CRICSIM_BRIDGE_FIXES", "1") != "0"
 
 
 def clean_balls(balls: list[dict]) -> tuple[list[dict], list[str]]:
