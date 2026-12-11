@@ -11,6 +11,10 @@ on:
         description: "JSON feed: also check its player ids against the Cricsheet register (cricinfo keys)"
         type: boolean
         default: false
+      providers:
+        description: "Instead: which register ID column (Cricinfo, Cricbuzz, Opta ...) a slug,id CSV in the repo matches"
+        required: false
+        default: ""
 permissions:
   contents: read
 jobs:
@@ -19,6 +23,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
         if: ${{ inputs.ids }}
+      - uses: actions/checkout@v4
+        if: ${{ inputs.providers != '' }}
+      - name: Which ID provider a site's numbering matches
+        if: ${{ inputs.providers != '' }}
+        env: { PAIRS: "${{ inputs.providers }}" }
+        run: |
+          [[ "$PAIRS" =~ ^[A-Za-z0-9_./-]+\.csv$ && "$PAIRS" != *..* && -f "$PAIRS" ]] || { echo "::error::providers must be a .csv in the repo"; exit 1; }
+          curl -sS -m 60 -o "$RUNNER_TEMP/people.csv" https://cricsheet.org/register/people.csv
+          python3 scripts/id_provider_check.py "$PAIRS" "$RUNNER_TEMP/people.csv"
       - name: Player ids v the Cricsheet register
         if: ${{ inputs.ids }}
         env:
@@ -28,7 +41,7 @@ jobs:
           curl -sS -m 60 -o "$RUNNER_TEMP/people.csv" https://cricsheet.org/register/people.csv
           head -c 300 "$RUNNER_TEMP/people.csv"; echo
           python3 scripts/feed_id_check.py "$RUNNER_TEMP/feed.json" "$RUNNER_TEMP/people.csv"
-      - if: ${{ !inputs.ids }}
+      - if: ${{ !inputs.ids && inputs.providers == '' }}
         env:
           URL: ${{ inputs.url }}
         run: |
