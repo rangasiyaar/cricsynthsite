@@ -16,6 +16,7 @@ export type Alert = { cat: Category; title: string; body: string; url: string; t
 export type Prefs = { ops: boolean; money: boolean; inbox: boolean; digest: boolean; quiet: boolean };
 export const DEFAULT_PREFS: Prefs = { ops: true, money: true, inbox: true, digest: true, quiet: true };
 const QUEUE_MAX = 20;
+const CONSOLE = "https://master.cricsynthesis.in";
 const PRO_MONTHLY = 349, PRO_YEARLY = 3769;
 
 // ── small helpers ───────────────────────────────────────────────────────────────────────────────────────────────────
@@ -295,7 +296,8 @@ export async function detect(d: DetectDeps): Promise<{ alerts: Alert[]; sent: nu
       const n = d.names.length;
       alerts.push(alert("ops", `${n} player${n === 1 ? "" : "s"} to check: ${matchLabel(d.match)}`,
         `${d.names.slice(0, 4).join(", ")}${n > 4 ? ` and ${n - 4} more` : ""}: no sure Cricsheet match yet. Starts in under 2 hours.`,
-        `#/players/~${encodeURIComponent(d.match)}`, `players-${d.match}`, now));
+        // the full console (the phone app has no Players screen); an absolute link opens it from the alert
+        `${CONSOLE}/#/players/~${encodeURIComponent(d.match)}`, `players-${d.match}`, now));
       seen[d.match] = d.start;
     }
     const cutoff = new Date(now.getTime() - 86400_000).toISOString();

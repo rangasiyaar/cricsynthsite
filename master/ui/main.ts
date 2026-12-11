@@ -1400,6 +1400,7 @@ async function seriesPage() {
 const P_STATUS: Record<string, [string, "good" | "warn" | "bad" | "info" | "plain"]> = {
   review: ["To check", "warn"], auto: ["Auto", "info"], confirmed: ["Confirmed", "good"], corrected: ["Corrected", "good"], newcomer: ["Newcomer", "plain"] };
 const P_DECIDED = ["confirmed", "corrected", "newcomer"];
+const MAP_START = "2026-12-11";               // the first day the publish sent players to the map
 type Reg = Record<string, [string, string | null, string | null, string | null, number]>;
 let REGISTER: Reg | null = null;
 async function registerData(): Promise<Reg> {
@@ -1430,6 +1431,7 @@ async function playersPage(arg = "") {
   let rows = (data.players || []) as Row[];
   if (q && (match || series)) { const lq = q.toLowerCase(); rows = rows.filter((r) => `${r.name} ${r.team} ${r.cricsheet || ""}`.toLowerCase().includes(lq)); }
   rows.sort((a, b) => Number(b.status === "review") - Number(a.status === "review") || String(a.nextStart || "9").localeCompare(String(b.nextStart || "9"))
+    || Number(b.inXi) - Number(a.inXi)
     || String(a.team).localeCompare(String(b.team)));
   const count = (st: string) => rows.filter((r) => (st === "decided" ? P_DECIDED.includes(r.status) : r.status === st)).length;
   const serOpts = ((ser.series || []) as Row[]).filter((x) => x.status !== "completed")
@@ -1456,13 +1458,16 @@ async function playersPage(arg = "") {
       ${match || series || q0 ? `<a class="btn ghost sm" href="#/players/">Clear</a>` : ""}
     </div></section>
     <section class="card"><div id="pm-table"></div></section>`;
+  const recentList = (xs: string[] | undefined) => (xs || []).length
+    ? `<small class="muted">${(xs as string[]).slice(0, 3).map((x) => esc(x)).join("<br>")}</small>` : "";
   const suggestion = (r: Row) => r.cricsheet
-    ? `${esc(r.suggested || "")} <code>${esc(r.cricsheet)}</code><small>${r.n != null ? `${n(r.n)} matches` : ""}${r.last ? `, last ${esc(day(r.last))}` : ""}${r.method ? ` · ${esc(r.method)}` : ""}</small>`
+    ? `${esc(r.suggested || "")} <code>${esc(r.cricsheet)}</code><small>${r.n != null ? `${n(r.n)} matches` : ""}${r.last ? `, last ${esc(day(r.last))}` : ""}${r.method ? ` · ${esc(r.method)}` : ""}</small>${recentList(r.recent)}`
     : `<span class="muted">${r.status === "newcomer" ? "No Cricsheet record yet" : "No match"}</span>`;
   const others = (r: Row) => (r.candidates || []).length && !P_DECIDED.includes(r.status)
-    ? `<small>${(r.candidates as Row[]).map((c) => `<button class="btn ghost xs" data-use="${esc(r.key)}" data-id="${esc(c.id)}" data-nm="${esc(c.name)}">Use ${esc(c.name)} (${n(c.n)})</button>`).join(" ")}</small>` : "";
+    ? `<small>${(r.candidates as Row[]).map((c) => `<button class="btn ghost xs" data-use="${esc(r.key)}" data-id="${esc(c.id)}" data-nm="${esc(c.name)}" title="${esc((c.recent || []).join("\n") || `${c.n} matches, last ${c.last}`)}">Use ${esc(c.name)} (${n(c.n)})</button>`).join(" ")}</small>` : "";
+  const xiBadge = (r: Row) => (r.xiNamed ? ` ${badge("In XI", "info")}` : r.inXi ? ` ${badge("Probable XI", "plain")}` : ` ${badge("Squad", "plain")}`);
   table($("#pm-table")!, [
-    { key: "name", label: "Player", render: (r) => `<b>${esc(r.name)}</b>${r.inXi ? ` ${badge("In XI", "info")}` : ""}<small>${esc(r.team)}</small>` },
+    { key: "name", label: "Player", render: (r) => `<b>${esc(r.name)}</b>${xiBadge(r)}<small>${esc(r.team)}</small>${(r.seen || []).length ? `<small class="muted">Here: ${(r.seen as string[]).map(esc).join(", ")}</small>` : ""}` },
     { key: "nextStart", label: "Next match", render: (r) => (r.nextMatch ? `${esc(r.nextLabel || r.nextMatch)}<small>${r.nextStart ? esc(when(r.nextStart)) : ""}</small>` : "–") },
     { key: "cricsheet", label: "Cricsheet player", render: (r) => suggestion(r) + others(r) },
     { key: "confidence", label: "Sure", num: true, render: (r) => (r.confidence == null ? "–" : pct(r.confidence)) },
@@ -1473,7 +1478,9 @@ async function playersPage(arg = "") {
       r.status !== "newcomer" ? `<button class="btn ghost xs" data-new="${esc(r.key)}" data-who="${esc(`${r.name} (${r.team})`)}">Newcomer</button>` : "",
       r.undo ? `<button class="btn ghost xs" data-undo="${esc(r.key)}">Undo</button>` : "",
       `<button class="btn ghost xs" data-hist="${esc(r.key)}">History</button>`].join(" ") },
-  ], rows, { empty: match || series || q0 ? "No players here yet. Players appear once a match's squads are in." : "Nothing to check: every player in the coming matches has a sure Cricsheet match." });
+  ], rows, { empty: match && (((mats.matches || []) as Row[]).find((m) => m.id === match)?.date || "9") < MAP_START
+      ? "The player map starts with matches from 11 December 2026: this match has no players here."
+      : match || series || q0 ? "No players here yet. Players appear once a match's squads are in." : "Nothing to check: every player in the coming matches has a sure Cricsheet match." });
 
   const post = async (body: Row) => {
     try { const r = await api<Row>("/api/action", { method: "POST", body: JSON.stringify(body) }); toast(r.done || "Done"); route(); }

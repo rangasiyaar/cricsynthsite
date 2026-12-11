@@ -96,8 +96,9 @@ jobs:
           gh workflow run publish-site.yml --ref "$GITHUB_REF_NAME" -f quick=true -f resimulate="$(cat "$RUNNER_TEMP/rerun.txt")"
       - uses: google-github-actions/auth@v2
         id: gcp
-        if: ${{ vars.GCP_ENABLED == 'true' && vars.ALERTS_ENABLED == 'true' && !inputs.dry_run && !inputs.late && !inputs.list && !inputs.squads }}
-        continue-on-error: true            # alerts are extra: the loop runs without them
+        # Google access for the phone alerts (ALERTS_ENABLED) and for applying the admin console's player decisions
+        if: ${{ vars.GCP_ENABLED == 'true' && !inputs.dry_run && !inputs.late && !inputs.list && !inputs.squads }}
+        continue-on-error: true            # alerts and decisions are extra: the loop runs without them
         with:
           workload_identity_provider: ${{ secrets.GCP_WIF_PROVIDER }}
           service_account: ${{ secrets.GCP_DEPLOYER_SA }}
@@ -120,7 +121,8 @@ jobs:
           GH_TOKEN: "${{ github.token }}"
           MINUTES: "${{ inputs.minutes || 330 }}"
           PASS_SECONDS: "60"               # a pass starts this often; one takes a few seconds (was 300)
-          ALERTS: "${{ steps.gcp.outcome == 'success' }}"
+          ALERTS: "${{ steps.gcp.outcome == 'success' && vars.ALERTS_ENABLED == 'true' }}"
+          PLAYER_MAP: "${{ steps.gcp.outcome == 'success' }}"
           PROJECT: "${{ secrets.GCP_PROJECT_ID }}"
           SOCIAL: "${{ steps.social.outcome == 'success' }}"
           PLAYWRIGHT_DIR: "${{ runner.temp }}/pw"
@@ -144,7 +146,7 @@ jobs:
               FCM_ACCESS_TOKEN="$(gcloud auth print-access-token 2>/dev/null)" \
                 uv run python -m cricsim.notify timed --project "$PROJECT" --state cricsim/alerts/sent.json || echo "timed alerts failed"
             fi
-            if [ "$ALERTS" = "true" ]; then          # a player ID fixed in the admin console: update the site
+            if [ "$PLAYER_MAP" = "true" ]; then      # a player ID fixed in the admin console: update the site
               n=$(uv run python -m cricsim.player_map pending --project "$PROJECT" 2>/dev/null | tail -1)
               if [ "${n:-0}" -gt 0 ] 2>/dev/null; then
                 echo "$n player decisions from the admin console: updating the site"

@@ -161,6 +161,28 @@ def find_venue(con, parquet: Path, text: str, city: str | None = None) -> tuple[
     return rows[0][0], rows[0][1]
 
 
+def recent_matches(con, parquet: Path, ids: set[str], n: int = 3) -> dict[str, list[str]]:
+    """Each player's last `n` matches as "2026-12-02 Gulf Giants v MI Emirates"; {} when the data can't be read."""
+    if not ids:
+        return {}
+    mp = (parquet / "match_players" / "*.parquet").as_posix()
+    m = (parquet / "matches" / "*.parquet").as_posix()
+    try:
+        rows = con.execute(f"""
+            WITH x AS (SELECT p.player_id, p.match_id, p.team, mm.match_date FROM read_parquet('{mp}') p
+                       JOIN read_parquet('{m}') mm USING (match_id) WHERE p.player_id IN (SELECT unnest(?))),
+                 r AS (SELECT *, row_number() OVER (PARTITION BY player_id ORDER BY match_date DESC) rn FROM x),
+                 t AS (SELECT DISTINCT match_id, team FROM read_parquet('{mp}') WHERE match_id IN (SELECT match_id FROM r WHERE rn <= {n}))
+            SELECT r.player_id, r.match_date, r.team, (SELECT any_value(t.team) FROM t WHERE t.match_id = r.match_id AND t.team <> r.team)
+            FROM r WHERE rn <= {n} ORDER BY r.player_id, r.match_date DESC""", [sorted(ids)]).fetchall()
+    except Exception:                      # noqa: BLE001 (no data: the console just shows less)
+        return {}
+    out: dict[str, list[str]] = {}
+    for pid, day, team, opp in rows:
+        out.setdefault(pid, []).append(f"{day} {team}" + (f" v {opp}" if opp else ""))
+    return out
+
+
 BOWLING_ROLES = {"BOWL", "AR"}   # backtest: telling the engine who bowls, 2+ wickets Brier -0.002 to -0.003
 # The XI in usual batting order (median of each player's last 10 innings in the format, the last 5 counted twice)
 # instead of the order the match page lists. On since Dec 2026: on 200 finished matches it was closer to the real
@@ -194,13 +216,17 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
         # exact names first, so a loose match can't take a player who is named in full elsewhere in the XI
         found: dict[str, tuple[dict | None, str]] = {}
         fixed = {n: d for n in team["players"] if (d := pm.decided(pmap.get(pm.key("kn", team["name"], n))))}
+        # a decision made for the same name under another team (a national player in a league XI, say) counts here
+        # too when that player has played for this team: their record proves it's the same person
+        played = {c["id"] for c in cands}
+        elsewhere = {n: d for n in team["players"] if n not in fixed and (d := pm.decided_elsewhere(pmap, n, played))}
         for name in team["players"]:
-            if name in fixed:
+            if name in fixed or name in elsewhere:
                 continue
             c, how = match(name, cands)
             if how.startswith("exact"):
                 found[name] = (c, how)
-        taken = {c["id"] for c, _ in found.values()} | {d for d in fixed.values() if not d.startswith("new:")}
+        taken = {c["id"] for c, _ in found.values()} | {d for d in [*fixed.values(), *elsewhere.values()] if not d.startswith("new:")}
         ids = []
 
         def near(name: str, chosen: str | None) -> list[dict]:
@@ -216,6 +242,12 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
                 resolution.append({"key": k, "team": team["name"], "name": name, "id": fixed[name], "how": "admin",
                                    "confidence": 1.0})
                 click.echo(f"  {team['name']:12} {name:28} → {fixed[name]} (admin console)")
+                continue
+            if name in elsewhere:              # decided for this name under another team, and played for this one
+                ids.append(elsewhere[name])
+                resolution.append({"key": k, "team": team["name"], "name": name, "id": elsewhere[name],
+                                   "how": "admin, other team", "confidence": 0.95, "candidates": near(name, elsewhere[name])})
+                click.echo(f"  {team['name']:12} {name:28} → {elsewhere[name]} (admin console, other team)")
                 continue
             c, how = found.get(name) or match(name, cands, taken, shorter=True)
             if c is None:      # not capped for this team yet: their league / domestic record still counts
@@ -235,6 +267,22 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
                                "confidence": pm.confidence(how), "record_name": c["name"], "n": c["n"], "last": c["last"],
                                "candidates": near(name, c["id"])})
             click.echo(f"  {team['name']:12} {name:28} → {c['id']} {c['name']:24} ({how}; {c['n']} matches, last {c['last']})")
+        # the rest of the squad, for the player map only (so a bench player can be checked before the toss); nothing
+        # here changes the XI or the forecast
+        xi_ids = set(ids)
+        for name in team.get("squad") or []:
+            if name in team["players"]:
+                continue
+            k = pm.key("kn", team["name"], name)
+            if pm.decided(pmap.get(k)):
+                resolution.append({"key": k, "team": team["name"], "name": name, "id": pm.decided(pmap.get(k)),
+                                   "how": "admin", "confidence": 1.0, "squad": True})
+                continue
+            c, how = match(name, cands, xi_ids, shorter=True)
+            resolution.append({"key": k, "team": team["name"], "name": name, "squad": True,
+                               **({"id": c["id"], "how": how, "confidence": pm.confidence(how), "record_name": c["name"],
+                                   "n": c["n"], "last": c["last"], "candidates": near(name, c["id"])} if c else
+                                  {"id": f"new:{name}", "how": "unresolved", "confidence": 0.0, "candidates": near(name, None)})})
         by_name = dict(zip(team["players"], ids))
         if team.get("bowlers"):      # bowling plan, written as names from the XI
             team["bowlers"] = [by_name[b] for b in team["bowlers"]]
@@ -287,6 +335,16 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
             click.echo(f"  bowling form: {sum(f['n'] > 0 for f in fx['bowl_form'].values())}/{len(ids)} players have bowled")
     if missing:
         click.echo("  newcomers: " + "; ".join(missing))
+    # each record's last 3 matches, so the console can show at a glance whether it's the right person
+    want = {r["id"] for r in resolution if not str(r.get("id", "")).startswith("new:")} | \
+           {c["id"] for r in resolution for c in r.get("candidates") or []}
+    recent = recent_matches(con, parquet, want)
+    for r in resolution:
+        if r.get("id") in recent:
+            r["recent"] = recent[r["id"]]
+        for c in r.get("candidates") or []:
+            if c["id"] in recent:
+                c["recent"] = recent[c["id"]]
     fx["resolution"] = resolution          # for the player map (player_map.py push): how each name was matched
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(fx, indent=2))

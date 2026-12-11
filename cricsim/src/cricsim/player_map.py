@@ -8,7 +8,10 @@ name ("kn.abu-dhabi-knight-riders.andre-fletcher"); Sportzwiki's will be its own
     cricsheet_id the Cricsheet player (suggested, or decided by an admin)
     method, confidence, suggested_name, n, last   how the suggestion was made; the record's matches and last match
     candidates   the next best records, for the review screen
-    source, team, name, name_lc, gender, matches, series, next_start, next_match, in_xi, last_seen
+    check_at     the match start, on players to check only (the console's queue and the phone alert read it alone)
+    recent       the record's last 3 matches; candidates carry theirs too
+    source, team, name, name_lc, words, gender, matches, series, next_start, next_match, in_xi (in the listed eleven),
+    xi_named, last_seen
     changed_by, changed_at, pending   set by the admin console; pending = a site update should pick the change up
 
 The matcher never overwrites an admin's decision: confirmed, corrected and newcomer entries only get their matches
@@ -32,6 +35,7 @@ import click
 from cricsim.series import slug
 
 THRESHOLD = 0.85
+SUGGESTION = ("status", "cricsheet_id", "method", "confidence", "suggested_name", "n", "last", "recent", "candidates", "check_at")
 DECIDED = ("confirmed", "corrected", "newcomer")
 # how sure a name match is, from resolve.match_name's method (an alias written in the fixture counts as exact)
 CONFIDENCE = {"exact": 1.0, "surname+initial": 0.85, "shorter name": 0.7}
@@ -71,6 +75,20 @@ def decided(entry: dict | None) -> str | None:
     if entry["status"] == "newcomer":
         return f"new:{entry.get('name', '')}"
     return entry.get("cricsheet_id") or None
+
+
+def decided_elsewhere(pmap: dict[str, dict], name: str, played: set[str]) -> str | None:
+    """A Cricsheet player an admin linked to this name under another team, if that player has played for this team
+    (`played`: the team's record holders). Newcomer decisions don't carry over."""
+    want = f".{slug(name)}"
+    ids = {e.get("cricsheet_id") for k, e in pmap.items() if k.endswith(want) and e.get("status") in ("confirmed", "corrected")}
+    ids = {i for i in ids if i and i in played}
+    return ids.pop() if len(ids) == 1 else None
+
+
+def words(name: str) -> list[str]:
+    """The name's words, lower case, for the console's search on any one of them."""
+    return sorted(set(slug(name).split("-")) - {""})
 
 
 # ── Firestore ──────────────────────────────────────────────────────────────────────────────────────────────────────
@@ -158,15 +176,22 @@ def updates(resolutions: list[dict], fixture: dict, decided_map: dict[str, dict]
     xi = {(t["name"], p) for t in fixture.get("teams", []) for p in (t.get("players") or [])}
     start = utc_start(fixture)
     for r in resolutions:
+        in_team = (r["team"], r["name"]) in xi and not r.get("squad")
         d = {"source": r.get("source", "kn"), "team": r["team"], "name": r["name"], "name_lc": r["name"].lower(),
-             "gender": fixture.get("gender") or "male", "in_xi": named and (r["team"], r["name"]) in xi}
+             "words": words(r["name"]), "gender": fixture.get("gender") or "male",
+             "in_xi": in_team,                       # in the eleven listed for the match (named or probable)
+             "xi_named": named and in_team}          # and the XIs are named
         if start:
             d["next_start"], d["next_match"] = start, fixture["id"]
         if r["key"] not in decided_map and r.get("how") != "admin":   # an admin's decision is never overwritten
             found = not str(r.get("id") or "").startswith("new:")
-            d.update({"status": status_for(r["confidence"], found), "cricsheet_id": r["id"] if found else None,
+            st = status_for(r["confidence"], found)
+            d.update({"status": st, "cricsheet_id": r["id"] if found else None,
                       "method": r["how"], "confidence": r["confidence"], "suggested_name": r.get("record_name"),
-                      "n": r.get("n"), "last": r.get("last"), "candidates": r.get("candidates") or []})
+                      "n": r.get("n"), "last": r.get("last"), "recent": r.get("recent") or [],
+                      "candidates": r.get("candidates") or [],
+                      # set only on players to check: the console's queue and the phone alert read this field alone
+                      "check_at": start if st == "review" else None})
         out.append((r["key"], d, {"matches": [fixture["id"]], "series": [fixture["series_id"]] if fixture.get("series_id") else []}))
     return out
 
@@ -243,6 +268,13 @@ def push_cmd(project: str, coverage: Path, fixtures: Path, map_path: Path | None
     writes = batch(coverage, _fixtures(fixtures), decided_map, now)
     sent = load(sent_path) if sent_path else {}
     todo = changed(writes, sent)
+    # decisions made while this publish ran (a minute or two): read again just before writing, so a suggestion never
+    # lands on a player an admin has just decided
+    late = {k for k in pull(project) if k in todo and k not in decided_map}
+    for k in late:
+        d, a = todo[k]
+        todo[k] = ({f: v for f, v in d.items() if f not in SUGGESTION}, a)
+        sent.pop(k, None)
     for d, _ in todo.values():
         d["last_seen"] = now
     n = commit(project, [(k, d) for k, (d, _) in todo.items()], appends={k: a for k, (_, a) in todo.items()}) if todo else 0

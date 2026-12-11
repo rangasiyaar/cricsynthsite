@@ -151,3 +151,29 @@ def test_admin_decisions_win_over_name_matching_and_every_name_is_reported(tmp_p
     res = {r["name"]: r for r in out["resolution"]}
     assert res["Smriti Mandhana"]["how"] == "exact" and res["Smriti Mandhana"]["confidence"] == 1.0
     assert res["Kranti Gaud"]["how"] == "admin" and res["New Girl"]["how"] == "admin"
+
+
+def test_squad_players_are_mapped_without_touching_the_xi_and_decisions_carry_over_teams(tmp_path, monkeypatch):
+    import json
+
+    from cricsim import player_map as pm
+    from cricsim import resolve
+    team = [{"id": "sm", "name": "S Mandhana", "last": "2026-09-01", "n": 400, "names": {"S Mandhana", "Smriti Mandhana"}},
+            {"id": "rg", "name": "R Ghosh", "last": "2026-09-01", "n": 50, "names": {"R Ghosh", "Richa Ghosh"}},
+            {"id": "rg2", "name": "R Ghosh", "last": "2026-01-01", "n": 3, "names": {"R Ghosh"}}]
+    monkeypatch.setattr(resolve, "candidates", lambda con, parquet, t, gender: team)
+    # Richa Ghosh decided for India; she has played for this team too (rg2 is another R Ghosh), so it carries over
+    pmap = {pm.key("kn", "India Women", "Richa Ghosh"): {"status": "corrected", "cricsheet_id": "rg2"},
+            pm.key("kn", "India Women", "Nobody"): {"status": "corrected", "cricsheet_id": "zzzz9999"}}
+    (tmp_path / "map.json").write_text(json.dumps(pmap))
+    monkeypatch.setenv("CRICSIM_PLAYER_MAP", str(tmp_path / "map.json"))
+    fx = {"id": "x", "gender": "female", "teams": [
+        {"name": "Royal Challengers Women", "players": ["Smriti Mandhana", "Richa Ghosh"], "squad": ["Smriti Mandhana", "Richa Ghosh", "Nobody"]},
+        {"name": "Zimbabwe Women", "players": []}]}
+    (tmp_path / "fx.json").write_text(json.dumps(fx))
+    resolve.main.callback(tmp_path, tmp_path / "fx.json", tmp_path / "out.json")
+    out = json.loads((tmp_path / "out.json").read_text())
+    assert out["teams"][0]["players"] == ["sm", "rg2"]                     # the XI: the bench player changed nothing
+    res = {r["name"]: r for r in out["resolution"]}
+    assert res["Richa Ghosh"]["how"] == "admin, other team"
+    assert res["Nobody"]["squad"] is True and res["Nobody"]["id"] == "new:Nobody"   # zzzz9999 never played here

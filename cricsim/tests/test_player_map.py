@@ -45,3 +45,35 @@ def test_soonest_match_is_next_and_unchanged_players_are_not_written_again(tmp_p
 def test_firestore_round_trip_encoding():
     v = {"s": "x", "n": 3, "f": 0.5, "b": True, "z": None, "l": ["a", 1], "m": {"k": "v"}}
     assert {k: pm._val(pm._enc(x)) for k, x in v.items()} == v
+
+
+def test_words_and_cross_team_decisions():
+    assert pm.words("Rahmanullah Gurbaz") == ["gurbaz", "rahmanullah"]
+    m = {"kn.afghanistan.rahmanullah-gurbaz": {"status": "corrected", "cricsheet_id": "aaaa1111"},
+         "kn.kkr.rahmanullah-gurbaz": {"status": "auto", "cricsheet_id": "bbbb2222"}}
+    assert pm.decided_elsewhere(m, "Rahmanullah Gurbaz", {"aaaa1111"}) == "aaaa1111"
+    assert pm.decided_elsewhere(m, "Rahmanullah Gurbaz", {"cccc3333"}) is None      # never played for this team
+
+
+def test_check_at_only_on_players_to_check_and_squad_players_are_not_in_the_xi():
+    res = [{"key": "kn.a.ann", "team": "A", "name": "Ann", "id": "zz", "how": "exact", "confidence": 1.0},
+           {"key": "kn.a.cy", "team": "A", "name": "Cy", "id": "new:Cy", "how": "unresolved", "confidence": 0.0, "squad": True}]
+    w = {k: d for k, d, _ in pm.updates(res, FX, {})}
+    assert w["kn.a.ann"]["check_at"] is None and w["kn.a.ann"]["in_xi"] and w["kn.a.ann"]["xi_named"]
+    assert w["kn.a.cy"]["check_at"] == "2026-12-20T14:00+00:00" and not w["kn.a.cy"]["in_xi"]
+
+
+def test_a_decision_made_during_the_publish_is_not_overwritten(tmp_path, monkeypatch):
+    import json
+    (tmp_path / "matches").mkdir()
+    res = [{"key": "kn.a.ann", "team": "A", "name": "Ann", "id": "zz", "how": "exact", "confidence": 1.0}]
+    (tmp_path / "matches" / "m1.json").write_text(json.dumps({"id": "m1", "date": "2026-12-20", "resolution": res}))
+    (tmp_path / "fixtures").mkdir()
+    (tmp_path / "fixtures" / "m1.json").write_text(json.dumps(FX))
+    (tmp_path / "map.json").write_text("{}")
+    sent = []
+    monkeypatch.setattr(pm, "pull", lambda project, session=None: {"kn.a.ann": {"status": "corrected"}})   # decided meanwhile
+    monkeypatch.setattr(pm, "commit", lambda project, writes, session=None, appends=None: sent.extend(writes) or len(writes))
+    pm.push_cmd.callback("p", tmp_path, tmp_path / "fixtures", tmp_path / "map.json", tmp_path / "sent.json")
+    (k, d), = sent
+    assert k == "kn.a.ann" and "status" not in d and "cricsheet_id" not in d and d["next_match"] == "m1"

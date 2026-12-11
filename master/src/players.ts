@@ -53,7 +53,7 @@ async function log(g: Google, key: string, p: Row, after: Row, admin: string, no
 }
 
 export async function applyPlayer(g: Google, admin: string, a: PlayerAction, now = new Date()): Promise<{ done: string; detail: Row }> {
-  const stamp = { changed_by: admin, changed_at: now.toISOString(), pending: true };
+  const stamp = { changed_by: admin, changed_at: now.toISOString(), pending: true, check_at: null };
   if (a.type === "player.confirmMany") {
     let n = 0;
     for (const key of a.keys) {
@@ -72,7 +72,8 @@ export async function applyPlayer(g: Google, admin: string, a: PlayerAction, now
     if (!p.prev) throw new PlayerError("Nothing to undo", 409);
     const prev = JSON.parse(String(p.prev));
     await g.patch(`playerMap/${a.key}`, { status: prev.status || "review", cricsheet_id: prev.cricsheet_id, method: prev.method,
-      confidence: prev.confidence, prev: null, ...stamp });
+      confidence: prev.confidence, prev: null, ...stamp,
+      check_at: (prev.status || "review") === "review" && p.next_start ? String(p.next_start) : null });
     await log(g, a.key, p, prev, admin, now);
     return { done: `${who}: back to the matcher's ${prev.status === "auto" ? "link" : "suggestion"}`, detail: { key: a.key } };
   }
@@ -106,7 +107,8 @@ export function shape(d: Doc): Row {
     cricsheet: d.cricsheet_id || null, suggested: d.suggested_name || null, method: d.method || null,
     confidence: typeof d.confidence === "number" ? d.confidence : null, n: d.n ?? null, last: d.last || null,
     candidates: Array.isArray(d.candidates) ? d.candidates : [], matches: d.matches || [], series: d.series || [],
-    nextStart: d.next_start || null, nextMatch: d.next_match || null, inXi: d.in_xi === true, pending: d.pending === true,
+    nextStart: d.next_start || null, nextMatch: d.next_match || null, inXi: d.in_xi === true, xiNamed: d.xi_named === true,
+    recent: Array.isArray(d.recent) ? d.recent : [], pending: d.pending === true,
     changedBy: d.changed_by || null, changedAt: d.changed_at || null, undo: Boolean(d.prev) };
 }
 
@@ -115,25 +117,27 @@ export function shape(d: Doc): Row {
 export async function players(g: Google, f: { match?: string; series?: string; status?: string; q?: string }): Promise<Row[]> {
   const where = f.match ? contains("matches", f.match) : f.series ? contains("series", f.series)
     : f.q && CRICSHEET.test(f.q.trim().toLowerCase()) ? eq("cricsheet_id", { stringValue: f.q.trim().toLowerCase() })
+    : f.q && !/\s/.test(f.q.trim()) ? contains("words", f.q.trim().toLowerCase().replace(/[^a-z0-9]/g, ""))   // any one word
     : f.q ? { compositeFilter: { op: "AND", filters: [
         { fieldFilter: { field: { fieldPath: "name_lc" }, op: "GREATER_THAN_OR_EQUAL", value: { stringValue: f.q.trim().toLowerCase() } } },
         { fieldFilter: { field: { fieldPath: "name_lc" }, op: "LESS_THAN", value: { stringValue: `${f.q.trim().toLowerCase()}` } } }] } }
     : null;
-  if (!where) {        // the queue: players whose next match is still to come (old matches' players aren't read)
-    const rows = await upcoming(g, new Date(Date.now() - 6 * 3600_000), new Date(Date.now() + 14 * 86400_000));
-    return rows.map(shape).filter((r) => r.status === (f.status || "review"));
+  if (!where) {        // the queue: players to check whose match is still to come (check_at is set on those alone)
+    const rows = await toCheck(g, new Date(Date.now() - 6 * 3600_000), new Date(Date.now() + 14 * 86400_000));
+    return rows.map(shape).filter((r) => r.status === "review");
   }
   const rows = await g.query("", { from: [{ collectionId: "playerMap" }], where, limit: 400 });
   return rows.map(shape);
 }
 
-/** Players whose next match starts between `from` and `to` (a range on one field: no composite index). */
-function upcoming(g: Google, from: Date, to: Date): Promise<Doc[]> {
+/** Players to check whose match starts between `from` and `to`: a range on check_at, which only players to check
+ *  carry (one field: no composite index, and confident links are never read). */
+function toCheck(g: Google, from: Date, to: Date): Promise<Doc[]> {
   const iso = (d: Date) => d.toISOString().slice(0, 16);
   return g.query("", { from: [{ collectionId: "playerMap" }], where: { compositeFilter: { op: "AND", filters: [
-    { fieldFilter: { field: { fieldPath: "next_start" }, op: "GREATER_THAN_OR_EQUAL", value: { stringValue: iso(from) } } },
-    { fieldFilter: { field: { fieldPath: "next_start" }, op: "LESS_THAN_OR_EQUAL", value: { stringValue: `${iso(to)}~` } } }] } },
-    orderBy: [{ field: { fieldPath: "next_start" }, direction: "ASCENDING" }], limit: 600 });
+    { fieldFilter: { field: { fieldPath: "check_at" }, op: "GREATER_THAN_OR_EQUAL", value: { stringValue: iso(from) } } },
+    { fieldFilter: { field: { fieldPath: "check_at" }, op: "LESS_THAN_OR_EQUAL", value: { stringValue: `${iso(to)}~` } } }] } },
+    orderBy: [{ field: { fieldPath: "check_at" }, direction: "ASCENDING" }], limit: 800 });
 }
 
 /** A player's decisions, newest first. */
@@ -144,11 +148,13 @@ export async function history(g: Google, key: string): Promise<Row[]> {
 
 /** Players still to check whose next match starts within `hours`, grouped by match (for the phone alert). */
 export async function dueSoon(g: Google, now: Date, hours = 2): Promise<{ match: string; start: string; names: string[] }[]> {
-  const rows = (await upcoming(g, now, new Date(now.getTime() + hours * 3600_000))).filter((r) => (r.status || "review") === "review");
+  // players in the listed eleven only: a bench player is worth checking, not worth waking anyone for
+  const rows = (await toCheck(g, now, new Date(now.getTime() + hours * 3600_000)))
+    .filter((r) => (r.status || "review") === "review" && r.in_xi === true);
   const lo = now.toISOString(), hi = new Date(now.getTime() + hours * 3600_000).toISOString();
   const by = new Map<string, { match: string; start: string; names: string[] }>();
   for (const r of rows) {
-    const s = String(r.next_start || ""), m = String(r.next_match || "");
+    const s = String(r.check_at || r.next_start || ""), m = String(r.next_match || "");
     if (!m || s.slice(0, 16) < lo.slice(0, 16) || s.slice(0, 16) > hi.slice(0, 16)) continue;
     const e = by.get(m) || { match: m, start: s, names: [] };
     e.names.push(String(r.name));

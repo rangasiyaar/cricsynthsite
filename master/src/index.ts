@@ -152,6 +152,10 @@ async function api(req: Request, env: Env, path: string, url: URL): Promise<Resp
     if (req.headers.get("Origin") !== url.origin) return fail(403, "Bad origin");
     try {
       const a = validate((await req.json().catch(() => null)) as Record<string, unknown>);
+      if (a.type === "player.fix") {          // the ID must be a Cricsheet player we know (a text search, no parse)
+        const r = await register(env);
+        if (r.ok && !(await r.text()).includes(`"${a.cricsheet}":`)) return fail(422, "No Cricsheet player has that ID");
+      }
       const g = google(env);
       const r = await apply(g, s.email, a, new Date(), mailer(g, env.RESEND_API_KEY));
       snapStale = true;
@@ -256,7 +260,8 @@ async function api(req: Request, env: Env, path: string, url: URL): Promise<Resp
       const f = { match: q.get("match") || undefined, series: q.get("series") || undefined, status: q.get("status") || undefined,
                   q: q.get("q") || undefined };
       const rows = await playerRows(google(env), f);
-      return json({ players: rows.map((r) => ({ ...r, nextLabel: r.nextMatch ? matchLabel(r.nextMatch) : null })) });
+      return json({ players: rows.map((r) => ({ ...r, nextLabel: r.nextMatch ? matchLabel(r.nextMatch) : null,
+        seen: (r.matches as string[]).slice(-3).reverse().map(matchLabel) })) });
     }
     case "/api/players/history": return json({ history: await playerHistory(google(env), url.searchParams.get("key") || "") });
     case "/api/players/series": {                            // a series' matches, for the match picker
