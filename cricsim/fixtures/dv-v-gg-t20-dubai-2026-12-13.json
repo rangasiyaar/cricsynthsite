@@ -1,0 +1,113 @@
+{
+  "id": "dv-v-gg-t20-dubai-2026-12-13",
+  "title": "Desert Vipers v Gulf Giants",
+  "date": "2026-12-13",
+  "start_time": "18:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 29th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Dubai International Cricket Stadium, Dubai",
+  "venue_search": "dubai international cricket stadium",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Desert Vipers",
+      "short": "DV",
+      "players": [
+        "Andries Gous",
+        "Joe Clarke",
+        "Hasan Nawaz",
+        "Shimron Hetmyer",
+        "Shadab Khan",
+        "Nangeyalia kharote",
+        "Tom Curran",
+        "Sanjay Pahal",
+        "Ethan Dsouza",
+        "David Payne",
+        "Mujeeb Ur Rahman"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Shadab Khan",
+      "squad": [
+        "Andries Gous",
+        "Joe Clarke",
+        "Hasan Nawaz",
+        "Shimron Hetmyer",
+        "Shadab Khan",
+        "Nangeyalia kharote",
+        "Tom Curran",
+        "Sanjay Pahal",
+        "Ethan Dsouza",
+        "David Payne",
+        "Mujeeb Ur Rahman"
+      ]
+    },
+    {
+      "name": "Gulf Giants",
+      "short": "GG",
+      "players": [
+        "Imran Mir",
+        "Ibrahim Zadran",
+        "Sagar Kalyan",
+        "Heinrich Klaasen",
+        "Liam Livingstone",
+        "Azmatullah Omarzai",
+        "David Miller",
+        "Alzarri Joseph",
+        "Shubham Ranjane",
+        "Wahidullah Zadran",
+        "Haider Razzaq"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Heinrich Klaasen",
+      "squad": [
+        "Imran Mir",
+        "Ibrahim Zadran",
+        "Sagar Kalyan",
+        "Heinrich Klaasen",
+        "Liam Livingstone",
+        "Azmatullah Omarzai",
+        "David Miller",
+        "Alzarri Joseph",
+        "Shubham Ranjane",
+        "Wahidullah Zadran",
+        "Haider Razzaq"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41747,
+    "url": "https://khelnow.com/live-cricket-score/desert-vipers-vs-gulf-giants-international-league-t20-13th-december-2026-41747",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "international-league-t20-2026"
+}
