@@ -25,7 +25,7 @@ jobs:
       - env: { STEP: "${{ inputs.step }}", ARG: "${{ inputs.arg }}" }
         run: |
           [[ "$STEP" =~ ^[a-z-]+$ ]] || { echo "::error::bad step"; exit 1; }
-          [[ -z "$ARG" || "$ARG" == https://livescore.sportzwiki.com/* || "$ARG" == https://crex.com/* || "$ARG" == https://www.fancode.com/* || "$ARG" == https://en.dailycricket.com.bd/* || "$ARG" == https://bdcrictime.com/* ]] || { echo "::error::arg must be a page on a site this probe knows"; exit 1; }
+          [[ -z "$ARG" || "$ARG" == https://livescore.sportzwiki.com/* || "$ARG" == https://crex.com/* || "$ARG" == https://www.fancode.com/* || "$ARG" == https://en.dailycricket.com.bd/* || "$ARG" == https://bdcrictime.com/* || "$ARG" == https://cricketfastliveline.in/* ]] || { echo "::error::arg must be a page on a site this probe knows"; exit 1; }
           if [[ "$STEP" == crex-* ]]; then python3 scripts/crex_probe.py "${STEP#crex-}" "$ARG"
           elif [[ "$STEP" == fancode-* ]]; then python3 scripts/fancode_probe.py "${STEP#fancode-}" "$ARG"
           elif [[ "$STEP" == endpoints ]]; then python3 scripts/js_endpoints.py "$ARG"
