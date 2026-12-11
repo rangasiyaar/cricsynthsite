@@ -12,7 +12,7 @@
   "city": "Hamilton",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Northern Brave Women won the toss and bowl first.",
   "teams": [
     {
       "name": "Northern Brave Women",
@@ -20,24 +20,24 @@
       "players": [
         "Jess Watkin",
         "Tash Wakelin",
-        "Eve Wolland",
+        "Annie Ewart",
         "Caitlin Gurrey",
-        "Nensi Patel",
-        "Marama Downes",
+        "Marina Lamplough",
         "Holly Topp",
+        "Marama Downes",
         "Skye Elizabeth Bowden",
         "Carol Agafili",
         "Kayley Knight",
-        "Sophie Court"
+        "Lucy Boucher"
       ],
       "roles": [
         "AR",
         "AR",
-        "BOWL",
         "BAT",
-        "BOWL",
+        "BAT",
         "AR",
         "WK",
+        "AR",
         "BOWL",
         "BAT",
         "BOWL",
@@ -62,17 +62,17 @@
       "name": "Wellington Blaze",
       "short": "WB-W",
       "players": [
-        "Georgia Plimmer",
+        "Rebecca Burns",
         "Hannah Francis",
-        "Isy Parry",
-        "Jess Kerr",
+        "Xara Jetly",
         "Isla McKenzie",
-        "Neha Ramanathan",
         "Anvi Verma",
+        "Neha Ramanathan",
+        "Sam Mackinder",
+        "Isy Parry",
         "Jessica Simmons",
         "Natasha Codyre",
-        "Nicole Baird",
-        "Rachel Bryant"
+        "Nicole Baird"
       ],
       "roles": [
         "BAT",
@@ -81,13 +81,13 @@
         "BOWL",
         "BOWL",
         "WK",
-        "BOWL",
+        "BAT",
+        "AR",
         "AR",
         "BOWL",
-        "AR",
-        "BOWL"
+        "AR"
       ],
-      "captain": "Georgia Plimmer",
+      "captain": "Rebecca Burns",
       "squad": [
         "Georgia Plimmer",
         "Hannah Francis",
@@ -107,7 +107,8 @@
     "kn": 42019,
     "url": "https://khelnow.com/live-cricket-score/northern-brave-women-vs-wellington-blaze-hallyburton-johnstone-shield-11th-december-2026-42019",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "hallyburton-johnstone-shield-2026"
+  "series_id": "hallyburton-johnstone-shield-2026",
+  "batting_first": 1
 }
