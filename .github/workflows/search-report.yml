@@ -4,6 +4,11 @@ name: Search Console report
 # (scripts/search-report.ts) and prints it to the log only encrypted (the repository is public, so no plain copy is kept). Changes nothing.
 on:
   workflow_dispatch:
+    inputs:
+      check:
+        description: "Only inspect these comma-separated URLs (index and robots status, printed plainly); empty = full report"
+        required: false
+        default: ""
   push:
     branches: [claude/cricsynthesis-platform]
     paths: [".github/workflows/search-report.yml", "scripts/search-report.ts"]
@@ -19,13 +24,21 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - name: Index status of the given URLs (no traffic figures)
+        if: inputs.check != ''
+        env:
+          GOOGLE_SA: ${{ secrets.FIRESTORE_SA_KEY }}
+          URLS: ${{ inputs.check }}
+        run: node --experimental-strip-types --no-warnings scripts/index-check.ts
       - name: Pull
+        if: inputs.check == ''
         env:
           GOOGLE_SA: ${{ secrets.FIRESTORE_SA_KEY }}
         run: node --experimental-strip-types --no-warnings scripts/search-report.ts
       # the log is public: the report goes in it only encrypted (AES key wrapped with this public key; the private key
       # is held by whoever asked for the run)
       - name: Encrypted copy in the log
+        if: inputs.check == ''
         env:
           PUB: |
             -----BEGIN PUBLIC KEY-----
