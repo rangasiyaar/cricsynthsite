@@ -1,0 +1,113 @@
+{
+  "id": "kzni-v-mpr-odi-pietermaritzburg-2026-12-13",
+  "title": "KwaZulu-Natal Inland v Mpumalanga Rhinos",
+  "date": "2026-12-13",
+  "start_time": "13:30",
+  "format": "OD",
+  "gender": "male",
+  "competition": "CSA One-Day Challenge Division II · 11th Match",
+  "comp_key": "csa-one-day-challenge-division-ii",
+  "venue": "City Oval, Pietermaritzburg",
+  "venue_search": "city oval",
+  "city": "Pietermaritzburg",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "KwaZulu-Natal Inland",
+      "short": "KZNI",
+      "players": [
+        "Malcolm Nofal",
+        "Kagiso Rapulana",
+        "Ludwig Kaestner",
+        "Jack Lees",
+        "Cameron Dean Shekleton",
+        "Muhammed Bulbulia",
+        "Jesse Albanie",
+        "Gareth Dukes",
+        "Sphamandla Dzanibe",
+        "Yves Kamanzi",
+        "Ziyaad Abrahams"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Cameron Dean Shekleton",
+      "squad": [
+        "Malcolm Nofal",
+        "Kagiso Rapulana",
+        "Ludwig Kaestner",
+        "Jack Lees",
+        "Cameron Dean Shekleton",
+        "Muhammed Bulbulia",
+        "Jesse Albanie",
+        "Gareth Dukes",
+        "Sphamandla Dzanibe",
+        "Yves Kamanzi",
+        "Ziyaad Abrahams"
+      ]
+    },
+    {
+      "name": "Mpumalanga Rhinos",
+      "short": "MPR",
+      "players": [
+        "Garnett Tarr",
+        "Karabo Mogotsi",
+        "Muhammed Mayet",
+        "Ruben du Toit",
+        "Yassar Cook",
+        "Zakir Kathrada",
+        "Bryn Brokensha",
+        "Thabile Hlatuka",
+        "Smangaliso Nhlebela",
+        "Curtleigh Koetzee",
+        "Themba Maupa"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Muhammed Mayet",
+      "squad": [
+        "Garnett Tarr",
+        "Karabo Mogotsi",
+        "Muhammed Mayet",
+        "Ruben du Toit",
+        "Yassar Cook",
+        "Zakir Kathrada",
+        "Bryn Brokensha",
+        "Thabile Hlatuka",
+        "Smangaliso Nhlebela",
+        "Curtleigh Koetzee",
+        "Themba Maupa"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40955,
+    "url": "https://khelnow.com/live-cricket-score/kwazulu-natal-inland-vs-mpumalanga-rhinos-csa-one-day-challenge-division-ii-13th-december-2026-40955",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "csa-one-day-challenge-division-ii-2026"
+}

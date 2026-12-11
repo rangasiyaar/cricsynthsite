@@ -1,0 +1,113 @@
+{
+  "id": "lmp-v-ets-odi-polokwane-2026-12-13",
+  "title": "Limpopo v Eastern Storm",
+  "date": "2026-12-13",
+  "start_time": "13:30",
+  "format": "OD",
+  "gender": "male",
+  "competition": "CSA One-Day Challenge Division II · 12th Match",
+  "comp_key": "csa-one-day-challenge-division-ii",
+  "venue": "Polokwane Cricket Club Ground, Polokwane",
+  "venue_search": "polokwane cricket club ground",
+  "city": "Polokwane",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Limpopo",
+      "short": "LMP",
+      "players": [
+        "Tylor Trenoweth",
+        "Ernest Kemm",
+        "Liam Peters",
+        "Abdullah Bayoumy",
+        "Christoffel Klijnhans",
+        "Ximus du Plooy",
+        "Shelton Ngobeni",
+        "Kyle Landsberg",
+        "Marcello Piedt",
+        "Don Radebe",
+        "Lesego Kokohlabana"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Marcello Piedt",
+      "squad": [
+        "Tylor Trenoweth",
+        "Ernest Kemm",
+        "Liam Peters",
+        "Abdullah Bayoumy",
+        "Christoffel Klijnhans",
+        "Ximus du Plooy",
+        "Shelton Ngobeni",
+        "Kyle Landsberg",
+        "Marcello Piedt",
+        "Don Radebe",
+        "Lesego Kokohlabana"
+      ]
+    },
+    {
+      "name": "Eastern Storm",
+      "short": "ETS",
+      "players": [
+        "Jurie Snyman",
+        "Kabelo Sekhukhune",
+        "Christopher Britz",
+        "Ronan Hermann",
+        "Dewan Marais",
+        "Sabelo Mabanga",
+        "Amaan Khan",
+        "Tumelo Simelane",
+        "Adam Kruger",
+        "Jaden Govender",
+        "Kaylan Archary"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "WK",
+        "BAT"
+      ],
+      "captain": "Christopher Britz",
+      "squad": [
+        "Jurie Snyman",
+        "Kabelo Sekhukhune",
+        "Christopher Britz",
+        "Ronan Hermann",
+        "Dewan Marais",
+        "Sabelo Mabanga",
+        "Amaan Khan",
+        "Tumelo Simelane",
+        "Adam Kruger",
+        "Jaden Govender",
+        "Kaylan Archary"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40956,
+    "url": "https://khelnow.com/live-cricket-score/limpopo-vs-eastern-storm-csa-one-day-challenge-division-ii-13th-december-2026-40956",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "csa-one-day-challenge-division-ii-2026"
+}

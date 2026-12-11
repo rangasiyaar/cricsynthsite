@@ -1,0 +1,113 @@
+{
+  "id": "elt-v-hrw-t20-nairobi-2026-12-13",
+  "title": "Eldoret Tigers v Haryana Warriors",
+  "date": "2026-12-13",
+  "start_time": "13:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super 90 League · 20th Match",
+  "comp_key": "super-90-league",
+  "venue": "Gymkhana Club Ground, Nairobi",
+  "venue_search": "gymkhana club ground",
+  "city": "Nairobi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Eldoret Tigers",
+      "short": "ELT",
+      "players": [
+        "Kadeem Alleyne",
+        "Ajay Singh",
+        "Derval Green",
+        "Abdullah Amin",
+        "Hafeez ur Rehman",
+        "Gurpal Sidhu",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Morris Ouma",
+        "Alex Obanda",
+        "Sourav Saini"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Kadeem Alleyne",
+      "squad": [
+        "Kadeem Alleyne",
+        "Ajay Singh",
+        "Derval Green",
+        "Abdullah Amin",
+        "Hafeez ur Rehman",
+        "Gurpal Sidhu",
+        "Nicholson Gordon",
+        "Hiren Varaiya",
+        "Morris Ouma",
+        "Alex Obanda",
+        "Sourav Saini"
+      ]
+    },
+    {
+      "name": "Haryana Warriors",
+      "short": "HRW",
+      "players": [
+        "Asad Pathan",
+        "Phil Mustard",
+        "Bhanuka Rajapaksa",
+        "Pawan Negi",
+        "Dilshan Munaweera",
+        "Peter Trego",
+        "Kalim Khan",
+        "Brad Evans",
+        "Wayne Parnell",
+        "Pawan Suyal",
+        "Vikum Sanjaya"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Pawan Negi",
+      "squad": [
+        "Asad Pathan",
+        "Phil Mustard",
+        "Bhanuka Rajapaksa",
+        "Pawan Negi",
+        "Dilshan Munaweera",
+        "Peter Trego",
+        "Kalim Khan",
+        "Brad Evans",
+        "Wayne Parnell",
+        "Pawan Suyal",
+        "Vikum Sanjaya"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42119,
+    "url": "https://khelnow.com/live-cricket-score/eldoret-tigers-vs-haryana-warriors-super-90-league-13th-december-2026-42119",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "super-90-league-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "swd-v-nc-odi-oudtshoorn-2026-12-13",
+  "title": "South Western Districts v Northern Cape",
+  "date": "2026-12-13",
+  "start_time": "13:30",
+  "format": "OD",
+  "gender": "male",
+  "competition": "CSA One-Day Challenge Division II · 10th Match",
+  "comp_key": "csa-one-day-challenge-division-ii",
+  "venue": "Recreation Ground, Oudtshoorn",
+  "venue_search": "recreation ground",
+  "city": "Oudtshoorn",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "South Western Districts",
+      "short": "SWD",
+      "players": [
+        "Yaseen Vallie",
+        "Janneman Malan",
+        "Nathan Engelbrecht",
+        "Slade Van Staden",
+        "Modise Maloka",
+        "Bennie Hansen",
+        "Liam Alder",
+        "Tyrese Karelse",
+        "Jade Richter",
+        "Zack Momberg",
+        "Banele Cele"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Yaseen Vallie",
+      "squad": [
+        "Yaseen Vallie",
+        "Janneman Malan",
+        "Nathan Engelbrecht",
+        "Slade Van Staden",
+        "Modise Maloka",
+        "Bennie Hansen",
+        "Liam Alder",
+        "Tyrese Karelse",
+        "Jade Richter",
+        "Zack Momberg",
+        "Banele Cele"
+      ]
+    },
+    {
+      "name": "Northern Cape",
+      "short": "NC",
+      "players": [
+        "Steve Stolk",
+        "Gerhardus Maree",
+        "Nonelela Yikha",
+        "Kyle Jacobs",
+        "Jordan Neil",
+        "N Adams",
+        "Romano Terblanche",
+        "Sello Seing",
+        "Ruan van Rooyen",
+        "Orapeleng Motlhoaring",
+        "Johannes van Dyk"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Kyle Jacobs",
+      "squad": [
+        "Steve Stolk",
+        "Gerhardus Maree",
+        "Nonelela Yikha",
+        "Kyle Jacobs",
+        "Jordan Neil",
+        "N Adams",
+        "Romano Terblanche",
+        "Sello Seing",
+        "Ruan van Rooyen",
+        "Orapeleng Motlhoaring",
+        "Johannes van Dyk"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40954,
+    "url": "https://khelnow.com/live-cricket-score/south-western-districts-vs-northern-cape-csa-one-day-challenge-division-ii-13th-december-2026-40954",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "csa-one-day-challenge-division-ii-2026"
+}
