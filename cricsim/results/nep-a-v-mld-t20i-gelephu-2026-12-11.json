@@ -1,0 +1,402 @@
+{
+ "id": "nep-a-v-mld-t20i-gelephu-2026-12-11",
+ "innings": [
+  {
+   "team": "Nepal A",
+   "runs": 186,
+   "wickets": 6,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Deepak Bohara",
+     "dismissal": "c I Rizan b I Sheraz",
+     "runs": 5,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Arjun Gharti",
+     "dismissal": "lbw b Janaka Malinda",
+     "runs": 52,
+     "balls": 34,
+     "fours": 2,
+     "sixes": 5
+    },
+    {
+     "name": "Deepak Dumre",
+     "dismissal": "b P Gunathilake",
+     "runs": 28,
+     "balls": 17,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Bibek Kumar Yadav",
+     "dismissal": "c I Rizan b Janaka Malinda",
+     "runs": 16,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Santosh Yadav",
+     "dismissal": "c S Dinesh b I Rizan",
+     "runs": 5,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Bishal Sushling",
+     "dismissal": "c Janaka Malinda b I Rizan",
+     "runs": 13,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Yuvraj Khatri",
+     "dismissal": "not out",
+     "runs": 20,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Abhisekh Tiwari",
+     "dismissal": "not out",
+     "runs": 37,
+     "balls": 13,
+     "fours": 5,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Leem Shafeeq",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Iqbal Sheraz",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Prageeth Gunathilake",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abdulla Ibrahim Mabsar",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ibrahim Rizan",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 27,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Janaka Malinda",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 4
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Deepak Bohara",
+     "score": 14,
+     "over": "3.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Deepak Dumre",
+     "score": 78,
+     "over": "8.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Arjun Gharti",
+     "score": 96,
+     "over": "11.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Bibek Kumar Yadav",
+     "score": 111,
+     "over": "13.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Santosh Yadav",
+     "score": 111,
+     "over": "14.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Bishal Sushling",
+     "score": 134,
+     "over": "16.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 9,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 49
+  },
+  {
+   "team": "Maldives",
+   "runs": 83,
+   "wickets": 10,
+   "overs": "14.1",
+   "batting": [
+    {
+     "name": "Ismail Ali",
+     "dismissal": "b A Tiwari",
+     "runs": 41,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 5
+    },
+    {
+     "name": "Oshen Theekshana",
+     "dismissal": "runout (A Dhami)",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sampath Dinesh",
+     "dismissal": "b A Tiwari",
+     "runs": 7,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Iqbal Sheraz",
+     "dismissal": "c D Bohara b A Tiwari",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ibrahim Hassan Shaof",
+     "dismissal": "c A Gharti b S Yadav",
+     "runs": 9,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Adam Nasif Umar",
+     "dismissal": "b A Tiwari",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ibrahim Rizan",
+     "dismissal": "c Y Khatri b S Yadav",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Prageeth Gunathilake",
+     "dismissal": "lbw b S Yadav",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abdulla Ibrahim Mabsar",
+     "dismissal": "c A Gharti b Y Khatri",
+     "runs": 10,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Leem Shafeeq",
+     "dismissal": "b Bishal Sushling",
+     "runs": 3,
+     "balls": 20,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Janaka Malinda",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Prakash Jaisi",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Dipesh Kandel",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abhisekh Tiwari",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Santosh Yadav",
+     "overs": "4",
+     "maidens": 2,
+     "runs": 8,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Yuvraj Khatri",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Bishal Sushling",
+     "overs": "0.1",
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Oshen Theekshana",
+     "score": 1,
+     "over": "0.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sampath Dinesh",
+     "score": 23,
+     "over": "3.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Iqbal Sheraz",
+     "score": 25,
+     "over": "3.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ismail Ali",
+     "score": 59,
+     "over": "5.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Adam Nasif Umar",
+     "score": 59,
+     "over": "5.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ibrahim Hassan Shaof",
+     "score": 63,
+     "over": "6.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Prageeth Gunathilake",
+     "score": 63,
+     "over": "6.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Ibrahim Rizan",
+     "score": 70,
+     "over": "8.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Abdulla Ibrahim Mabsar",
+     "score": 81,
+     "over": "13.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Leem Shafeeq",
+     "score": 83,
+     "over": "14.1"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 6,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Nepal A won",
+ "winner": "Nepal A"
+}
