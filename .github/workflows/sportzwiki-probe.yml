@@ -1,0 +1,28 @@
+name: Sportzwiki probe
+
+# Read-only, by hand: what livescore.sportzwiki.com's pages and their data calls hold (scripts/sportzwiki_probe.py),
+# for the data-source switch. A handful of polite requests per run.
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "Probe step (discover)"
+        default: discover
+      arg:
+        description: "Match page URL on livescore.sportzwiki.com"
+        required: true
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - env: { STEP: "${{ inputs.step }}", ARG: "${{ inputs.arg }}" }
+        run: |
+          [[ "$STEP" =~ ^[a-z]+$ ]] || { echo "::error::bad step"; exit 1; }
+          [[ "$ARG" == https://livescore.sportzwiki.com/* ]] || { echo "::error::arg must be a Sportzwiki page"; exit 1; }
+          python3 scripts/sportzwiki_probe.py "$STEP" "$ARG"
