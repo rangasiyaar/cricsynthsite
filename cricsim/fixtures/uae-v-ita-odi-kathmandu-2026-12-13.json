@@ -1,0 +1,112 @@
+{
+  "id": "uae-v-ita-odi-kathmandu-2026-12-13",
+  "title": "United Arab Emirates v Italy",
+  "date": "2026-12-13",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 16th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "United Arab Emirates",
+      "short": "UAE",
+      "players": [
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
+        "Harpreet Singh Bhatia",
+        "Akshdeep Nath",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
+        "Muhammad Shahdad",
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Junaid Siddique"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Rahul Chopra",
+      "squad": [
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
+        "Harpreet Singh Bhatia",
+        "Akshdeep Nath",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
+        "Muhammad Shahdad",
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Junaid Siddique"
+      ]
+    },
+    {
+      "name": "Italy",
+      "short": "ITA",
+      "players": [
+        "Gian-Piero Meade",
+        "Marcus Campopiano",
+        "Wayne Madsen",
+        "Akash Senaratne",
+        "Justin Mosca",
+        "JJ Smuts",
+        "Harry Manenti",
+        "Rakibul Hasan",
+        "Ali Hasan",
+        "Grant Stewart",
+        "Crishan Kalugamage"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Harry Manenti",
+      "squad": [
+        "Gian-Piero Meade",
+        "Marcus Campopiano",
+        "Wayne Madsen",
+        "Akash Senaratne",
+        "Justin Mosca",
+        "JJ Smuts",
+        "Harry Manenti",
+        "Rakibul Hasan",
+        "Ali Hasan",
+        "Grant Stewart",
+        "Crishan Kalugamage"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42051,
+    "url": "https://khelnow.com/live-cricket-score/united-arab-emirates-vs-italy-icc-cricket-world-cup-qualifier-play-off-13th-december-2026-42051",
+    "auto": true,
+    "xis": false
+  }
+}
