@@ -464,6 +464,51 @@ def clean_balls(balls: list[dict]) -> tuple[list[dict], list[str]]:
     return out, sorted(set(fixes))
 
 
+SCORES = (0, 1, 2, 3, 4, 6)
+MAX_CORRECTION = 6            # runs a batter may be off by for the scorecard-runs fix
+
+
+def scorecard_runs(balls: list[dict], c: dict) -> tuple[list[dict] | None, list[str]]:
+    """The scorer corrected a batter's runs after the ball (a 4 that was 2, a single that was a leg bye) and the
+    commentary kept the old figure. Used only when the balls faced, wickets and extras already match the scorecard:
+    for each batter whose runs are off by a little (at most MAX_CORRECTION), one of that batter's own balls takes
+    the difference, to a real score (0-4 or 6); a boundary is preferred for a 2 or 4 run correction, else the batter's
+    last scoring ball. Returns the balls and ["scorecard runs"], or (None, []) when it can't be done exactly; the
+    caller still checks the totals and every batter against the scorecard."""
+    rows = c.get("batsmen") or []
+    if not rows or not balls:
+        return None, []
+    ex = c.get("extra_runs") or {}
+    for k, f in (("wides", "wide_run"), ("noballs", "noball_run"), ("byes", "bye_run"), ("legbyes", "legbye_run")):
+        if sum(_int(b.get(f)) for b in balls) != _int(ex.get(k)):
+            return None, []
+    if sum(1 for b in balls if b.get("event") == "wicket") != _int((c.get("equations") or {}).get("wickets")):
+        return None, []
+    out = [dict(b) for b in balls]
+    used = False
+    for r in rows:
+        pid = str(r.get("batsman_id"))
+        mine = [k for k, b in enumerate(out) if str(b.get("batsman_id")) == pid]
+        if sum(0 if out[k].get("wideball") else 1 for k in mine) != _int(r.get("balls_faced")):
+            return None, []
+        delta = _int(r.get("runs")) - sum(_int(out[k].get("bat_run")) for k in mine)
+        if not delta:
+            continue
+        if abs(delta) > MAX_CORRECTION:
+            return None, []
+        fits = [k for k in mine if not out[k].get("wideball") and _int(out[k].get("bat_run")) + delta in SCORES]
+        if not fits:
+            return None, []
+        boundary = lambda k: _int(out[k].get("bat_run")) in (4, 6) or _int(out[k].get("bat_run")) + delta in (4, 6)
+        scoring = lambda k: _int(out[k].get("bat_run")) > 0
+        pick = max(fits, key=lambda k: ((abs(delta) in (2, 4)) and boundary(k), scoring(k), k))
+        b = out[pick]
+        b["bat_run"] = str(_int(b.get("bat_run")) + delta)
+        b["run"] = sum(_int(b.get(f)) for f in _PARTS)
+        used = True
+    return (out, ["scorecard runs"]) if used else (None, [])
+
+
 def to_cricsheet(d: dict, register: dict[str, str] | None = None, fixes: bool | None = None) -> dict | None:
     """A finished limited-overs match in Cricsheet's JSON format, or None when it can't be rebuilt exactly (every
     innings' balls must add up to its scorecard). `register` maps Khel Now player ids to Cricsheet register ids;
@@ -492,6 +537,11 @@ def to_cricsheet(d: dict, register: dict[str, str] | None = None, fixes: bool | 
         if not _adds_up(built, c):
             cleaned, used = clean_balls(x["balls"]) if (FIXES if fixes is None else fixes) else (x["balls"], [])
             fixed = _build_overs(cleaned, c, names) if used else None
+            if (FIXES if fixes is None else fixes) and (fixed is None or not _adds_up(fixed, c)
+                                                        or not _batters_match(cleaned, c)):
+                again, more = scorecard_runs(cleaned, c)        # last: a batter's runs corrected on the scorecard
+                if again is not None:
+                    cleaned, used, fixed = again, used + more, _build_overs(again, c, names)
             if fixed is None or not _adds_up(fixed, c) or not _batters_match(cleaned, c):
                 eq = c.get("equations") or {}
                 log.info("match %s innings %s: balls don't add up (%s/%s v %s/%s); skipped", i["id"], x["number"],
@@ -756,11 +806,13 @@ def bridge(cricsheet_zip: Path, cache: Path, out_zip: Path, days: int = 21, page
     stats["written"] = len(written)
     stats["quality"] = {q: sum(1 for cs in written.values() if cs["meta"].get("quality") == q) for q in ("exact", "fixed")}
     stats["fixes"] = {f: sum(1 for cs in written.values() if f in cs["meta"].get("fixes", [])) for f in
-                      ("repeated ball", "republished ball", "wide without its run", "ball total")}
+                      ("repeated ball", "republished ball", "wide without its run", "ball total", "scorecard runs")}
     linked = sum(1 for cs in written.values() for rid in cs["info"]["registry"]["people"].values() if not rid.startswith("kn:"))
     total = sum(len(cs["info"]["registry"]["people"]) for cs in written.values())
     stats["players_linked_pct"] = round(100 * linked / max(1, total))
     stats["skip_causes"] = dict(sorted(causes.items(), key=lambda kv: -kv[1]))
+    stats["skipped_matches"] = [{k: r.get(k) for k in ("match", "competition", "innings", "cause", "runs", "wkts", "legal",
+                                                       "batters_off", "extras")} for r in skips]
     stats["commentary_events"] = dict(sorted(events.items(), key=lambda kv: -kv[1]))
     (cache / "skips.json").write_text(json.dumps(skips, indent=1))     # one row per innings that didn't add up
     return stats

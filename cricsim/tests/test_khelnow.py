@@ -261,3 +261,31 @@ def test_fixes_are_off_unless_switched_on():
     k = _scoring_ball(c)
     c.insert(k + 1, dict(c[k]))
     assert kn.to_cricsheet(d, fixes=False) is None and kn.to_cricsheet(d, fixes=True)
+
+
+def test_fix_scorecard_runs():
+    """A batter's runs corrected on the scorecard after the ball: one of their balls takes the difference."""
+    d = _finished()
+    k = d["matchInsights"][-1]["score_card"]["innings"][0]
+    k["batsmen"][0]["runs"] = str(int(k["batsmen"][0]["runs"]) + 2)
+    k["equations"]["runs"] = int(k["equations"]["runs"]) + 2
+    cs = kn.to_cricsheet(d, fixes=True)
+    assert cs and cs["meta"]["quality"] == "fixed" and cs["meta"]["fixes"] == ["scorecard runs"]
+    total = sum(dl["runs"]["total"] for o in cs["innings"][0]["overs"] for dl in o["deliveries"])
+    assert total == int(k["equations"]["runs"]) - int((k.get("extra_runs") or {}).get("penalty") or 0)
+    parse_match(cs, "kn1")
+    assert kn.to_cricsheet(d, fixes=False) is None                # still off unless switched on
+
+
+def test_scorecard_runs_refuses_big_or_unexplained_changes():
+    d = _finished()
+    k = d["matchInsights"][-1]["score_card"]["innings"][0]
+    k["batsmen"][0]["runs"] = str(int(k["batsmen"][0]["runs"]) + 9)          # far more than a correction
+    k["equations"]["runs"] = int(k["equations"]["runs"]) + 9
+    assert kn.to_cricsheet(d, fixes=True) is None
+    d = _finished()
+    k = d["matchInsights"][-1]["score_card"]["innings"][0]
+    k["batsmen"][0]["runs"] = str(int(k["batsmen"][0]["runs"]) + 2)
+    k["batsmen"][0]["balls_faced"] = str(int(k["batsmen"][0]["balls_faced"]) + 1)   # and a ball faced: not this case
+    k["equations"]["runs"] = int(k["equations"]["runs"]) + 2
+    assert kn.to_cricsheet(d, fixes=True) is None
