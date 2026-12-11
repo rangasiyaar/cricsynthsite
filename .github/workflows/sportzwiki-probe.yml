@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "Probe step: discover / analyse (Sportzwiki), crex-discover (CREX), fancode-discover (FanCode), endpoints (any allowed site)"
+        description: "Probe step: discover / analyse (Sportzwiki), crex-discover (CREX), fancode-discover (FanCode), endpoints / nextdata (any allowed site)"
         default: discover
       arg:
         description: "Match page URL on livescore.sportzwiki.com or crex.com (discover steps)"
@@ -29,4 +29,5 @@ jobs:
           if [[ "$STEP" == crex-* ]]; then python3 scripts/crex_probe.py "${STEP#crex-}" "$ARG"
           elif [[ "$STEP" == fancode-* ]]; then python3 scripts/fancode_probe.py "${STEP#fancode-}" "$ARG"
           elif [[ "$STEP" == endpoints ]]; then python3 scripts/js_endpoints.py "$ARG"
+          elif [[ "$STEP" == nextdata ]]; then python3 scripts/nextdata_probe.py "$ARG"
           else python3 scripts/sportzwiki_probe.py "$STEP" "$ARG"; fi
