@@ -1,5 +1,5 @@
 // One series per page (static, from series/<id>.json and the published forecasts): its live, upcoming and completed
-// matches, the table so far, how the forecast favourite fared, and the leading run scorers and wicket takers.
+// matches.
 import type { Metadata } from "next";
 import Link from "next/link";
 import { StatusTag } from "@/components/MatchCards";
@@ -23,7 +23,7 @@ const moved = (id: string) => readSeriesIndex().redirects[decodeURIComponent(id)
 function describe(s: SeriesDoc) {
   const n = s.matches.length;
   const base = `${s.name} (${seriesDates(s)}): ${n} ${n === 1 ? "match" : "matches"} with pre-match win probabilities and projected scores`;
-  return s.played ? `${base}, results so far, the table and leading run scorers and wicket takers.` : `${base}.`;
+  return s.played ? `${base}, and the results so far.` : `${base}.`;
 }
 
 export async function generateMetadata({ params }: P): Promise<Metadata> {
@@ -32,45 +32,6 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
   const s = readSeries(id);
   if (!s) return seo(seriesPath(id), "Series | CricSynthesis", "Cricket series.", { noindex: true });
   return seo(seriesPath(s.slug), `${s.name}: fixtures, forecasts and results | CricSynthesis`, describe(s));
-}
-
-function Summary({ s }: { s: SeriesDoc }) {
-  if (!s.played) return null;
-  const { called, decided } = s.forecast;
-  return (
-    <section className="match-group" aria-labelledby="summary">
-      <div className="section-head"><h2 id="summary">So far</h2></div>
-      {decided > 0 && <p className="small">The forecast favourite won <b>{called} of {decided}</b> decided {decided === 1 ? "match" : "matches"}.</p>}
-      <div style={{ display: "grid", gap: 24, gridTemplateColumns: "repeat(auto-fit, minmax(min(100%, 340px), 1fr))", marginTop: 16 }}>
-        <div style={{ gridColumn: "1 / -1" }}>
-          <h3 className="small muted" style={{ margin: "0 0 8px" }}>Table</h3>
-          <div className="table-wrap"><table>
-            <thead><tr><th>Team</th><th className="num">P</th><th className="num">W</th><th className="num">L</th><th className="num">NR</th></tr></thead>
-            <tbody>{s.table.map((t) => <tr key={t.team}><td>{t.team}</td><td className="num">{t.played}</td><td className="num">{t.won}</td>
-              <td className="num">{t.lost}</td><td className="num">{t.no_result}</td></tr>)}</tbody>
-          </table></div>
-        </div>
-        {s.batting.length > 0 && <div>
-          <h3 className="small muted" style={{ margin: "0 0 8px" }}>Most runs</h3>
-          <div className="table-wrap"><table>
-            <thead><tr><th>Batter</th><th className="num">Inns</th><th className="num">Runs</th><th className="num">SR</th></tr></thead>
-            <tbody>{s.batting.map((b) => <tr key={`${b.name}-${b.team}`}><td>{b.name}<div className="muted" style={{ fontSize: 12.5 }}>{b.team}</div></td>
-              <td className="num">{b.innings}</td><td className="num"><b>{b.runs}</b></td>
-              <td className="num">{b.balls ? (100 * b.runs / b.balls).toFixed(1) : "—"}</td></tr>)}</tbody>
-          </table></div>
-        </div>}
-        {s.bowling.length > 0 && <div>
-          <h3 className="small muted" style={{ margin: "0 0 8px" }}>Most wickets</h3>
-          <div className="table-wrap"><table>
-            <thead><tr><th>Bowler</th><th className="num">Wkts</th><th className="num">Runs</th><th className="num">Econ</th></tr></thead>
-            <tbody>{s.bowling.map((b) => <tr key={`${b.name}-${b.team}`}><td>{b.name}<div className="muted" style={{ fontSize: 12.5 }}>{b.team ?? ""}</div></td>
-              <td className="num"><b>{b.wickets}</b></td><td className="num">{b.runs}</td>
-              <td className="num">{b.balls ? (6 * b.runs / b.balls).toFixed(2) : "—"}</td></tr>)}</tbody>
-          </table></div>
-        </div>}
-      </div>
-    </section>
-  );
 }
 
 export default async function Page({ params }: P) {
@@ -103,7 +64,6 @@ export default async function Page({ params }: P) {
         <span>{s.teams.length} teams</span><span>{s.matches.length} {s.matches.length === 1 ? "match" : "matches"} forecast</span>
       </p>
       <SeriesMatches cards={cards} />
-      <Summary s={s} />
     </div>
   );
 }

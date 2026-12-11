@@ -70,22 +70,6 @@ def test_stamp_adds_only_the_series_id(tmp_path):
     assert json.loads((tmp_path / "index.json").read_text())["matches"][0]["series_id"] == "cup-2026"
 
 
-def test_summary_table_forecast_record_and_leaders():
-    row = {"id": "cup-2026", "matches": ["a", "b"]}
-    results = {"a": {"teams": [{"name": "A"}, {"name": "B"}], "winner": "A", "favourite_won": True},
-               "b": {"teams": [{"name": "A"}, {"name": "B"}], "winner": None, "favourite_won": None}}
-    cards = {"a": {"innings": [
-        {"team": "A", "batting": [{"name": "Ann", "runs": 50, "balls": 30}, {"name": "Bo", "runs": 10, "balls": 12}],
-         "bowling": [{"name": "Cy", "overs": "3.2", "runs": 20, "wickets": 2}]},
-        {"team": "B", "batting": [{"name": "Cy", "runs": 5, "balls": 4}], "bowling": [{"name": "Ann", "overs": "4", "runs": 30, "wickets": 0}]}]}}
-    s = S.summary(row, results, cards)
-    assert s["table"][0] == {"team": "A", "played": 2, "won": 1, "lost": 0, "no_result": 1}
-    assert s["table"][1]["lost"] == 1
-    assert s["forecast"] == {"called": 1, "decided": 1}
-    assert s["batting"][0] == {"name": "Ann", "team": "A", "runs": 50, "balls": 30, "innings": 1}
-    assert s["bowling"] == [{"name": "Cy", "team": "B", "wickets": 2, "runs": 20, "balls": 20}]
-
-
 def test_console_corrections_read_from_firestore():
     class R:
         def __init__(self, body): self.body = body

@@ -157,15 +157,9 @@ export type VenueFantasy = {
     fit?: { n: number; mean: number; usual: number; n_all: number; n_ground: number; mean_ground: number | null; score: number } }[];
 };
 
-// Series (cricsim/series.py): series/index.json lists every series with a published match; series/<id>.json adds the
-// page's summary (table, forecast record, leading run scorers and wicket takers from the scorecards).
+// Series (cricsim/series.py): series/index.json lists every series with a published match; series/<id>.json is one row.
 export type SeriesStatus = "live" | "upcoming" | "completed";
 export type SeriesRow = { id: string; slug: string; name: string; start: string | null; end: string | null; formats: string[];
                           gender: string; teams: string[]; matches: string[]; played: number; status: SeriesStatus };
 export type SeriesIndex = { series: SeriesRow[]; redirects: Record<string, string> };
-export type SeriesDoc = SeriesRow & {
-  table: { team: string; played: number; won: number; lost: number; no_result: number }[];
-  forecast: { called: number; decided: number };
-  batting: { name: string; team: string | null; runs: number; balls: number; innings: number }[];
-  bowling: { name: string; team: string | null; wickets: number; runs: number; balls: number }[];
-};
+export type SeriesDoc = SeriesRow;

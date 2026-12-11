@@ -14,7 +14,7 @@ cricsim/series.json (edited by hand or from the admin console) holds the correct
 
 python -m cricsim.series backfill      gives every fixture without one a series_id (written to the fixture file)
 python -m cricsim.series index --out data/publish
-                                       writes <out>/series/index.json and <out>/series/<id>.json (each page's summary)
+                                       writes <out>/series/index.json and <out>/series/<id>.json (one per page)
                                        and adds series_id to the published documents
 """
 from __future__ import annotations
@@ -217,55 +217,6 @@ def build_index(fixtures: list[dict], published: set[str], results: dict[str, di
     return {"series": ahead + past, "redirects": {a: canonical(a, cfg) for a in cfg["merged"]}}
 
 
-def _balls(overs) -> int:
-    o = str(overs or "0")
-    whole, _, part = o.partition(".")
-    return int(whole or 0) * 6 + int(part or 0)
-
-
-def summary(row: dict, results: dict[str, dict], cards: dict[str, dict], top: int = 5) -> dict:
-    """A series page's summary: the table (played, won, lost, no result per team), how often the forecast favourite
-    won, and the leading run scorers and wicket takers from the scorecards."""
-    table: dict[str, dict] = {}
-    called = decided = 0
-    bat: dict[tuple[str, str], dict] = {}
-    bowl: dict[tuple[str, str], dict] = {}
-    for mid in row["matches"]:
-        r = results.get(mid)
-        if r:
-            for t in r.get("teams", []):
-                e = table.setdefault(t["name"], {"team": t["name"], "played": 0, "won": 0, "lost": 0, "no_result": 0})
-                e["played"] += 1
-                w = r.get("winner")
-                e["won" if w == t["name"] else "lost" if w else "no_result"] += 1
-            if r.get("favourite_won") is not None:
-                decided += 1
-                called += bool(r["favourite_won"])
-        inns = (cards.get(mid) or {}).get("innings") or []
-        for k, inn in enumerate(inns):
-            other = next((x.get("team") for j, x in enumerate(inns) if j != k and x.get("team") != inn.get("team")), None)
-            for b in inn.get("batting") or []:
-                if not b.get("name") or b.get("balls") is None:
-                    continue
-                e = bat.setdefault((b["name"].lower(), inn.get("team") or ""),
-                                   {"name": b["name"], "team": inn.get("team"), "runs": 0, "balls": 0, "innings": 0})
-                e["runs"] += int(b.get("runs") or 0)
-                e["balls"] += int(b.get("balls") or 0)
-                e["innings"] += 1
-            for b in inn.get("bowling") or []:
-                if not b.get("name"):
-                    continue
-                e = bowl.setdefault((b["name"].lower(), other or ""),
-                                    {"name": b["name"], "team": other, "wickets": 0, "runs": 0, "balls": 0})
-                e["wickets"] += int(b.get("wickets") or 0)
-                e["runs"] += int(b.get("runs") or 0)
-                e["balls"] += _balls(b.get("overs"))
-    order = sorted(table.values(), key=lambda e: (-e["won"], e["lost"], e["team"]))
-    return {**row, "table": order, "forecast": {"called": called, "decided": decided},
-            "batting": sorted(bat.values(), key=lambda e: (-e["runs"], e["balls"], e["name"]))[:top],
-            "bowling": sorted((e for e in bowl.values() if e["wickets"]), key=lambda e: (-e["wickets"], e["runs"], e["name"]))[:top]}
-
-
 def _load(dir_: Path) -> list[dict]:
     return [json.loads(p.read_text()) for p in sorted(dir_.glob("*.json"))]
 
@@ -324,10 +275,9 @@ def backfill_cmd(fixtures: Path, dry_run: bool) -> None:
 
 @main.command("index")
 @click.option("--fixtures", type=click.Path(exists=True, path_type=Path), default=Path("cricsim/fixtures"))
-@click.option("--scorecards", type=click.Path(path_type=Path), default=Path("cricsim/results"))
 @click.option("--out", type=click.Path(exists=True, path_type=Path), default=Path("data/publish"))
 @click.option("--firestore", "project", default=None, help="Firestore project: also apply the admin console's corrections")
-def index_cmd(fixtures: Path, scorecards: Path, out: Path, project: str | None) -> None:
+def index_cmd(fixtures: Path, out: Path, project: str | None) -> None:
     """Write <out>/series/index.json from the fixtures and the published documents, and stamp series_id on them."""
     cfg = config()
     if project:
@@ -346,9 +296,8 @@ def index_cmd(fixtures: Path, scorecards: Path, out: Path, project: str | None) 
     idx = build_index(rows, published, results, cfg)
     (out / "series").mkdir(parents=True, exist_ok=True)
     (out / "series" / "index.json").write_text(json.dumps(idx, separators=(",", ":")))
-    cards = {c["id"]: c for c in _load(scorecards)} if scorecards.is_dir() else {}
-    for row in idx["series"]:                    # one file per series: its page's summary
-        (out / "series" / f"{row['id']}.json").write_text(json.dumps(summary(row, results, cards), separators=(",", ":")))
+    for row in idx["series"]:                    # one file per series, for its page
+        (out / "series" / f"{row['id']}.json").write_text(json.dumps(row, separators=(",", ":")))
     n = stamp(out, rows, cfg)
     by = Counter(s["status"] for s in idx["series"])
     click.echo(f"series: {len(idx['series'])} ({by['live']} live, {by['upcoming']} upcoming, {by['completed']} completed); "
