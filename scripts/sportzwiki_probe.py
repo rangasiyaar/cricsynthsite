@@ -37,7 +37,8 @@ def discover(url: str) -> None:
     url = url.rstrip("/") + "/"
     s, html = get(url)
     print(f"## {url}: {s}, {len(html)} bytes")
-    scripts = re.findall(r'<script[^>]+src="([^"]+)"', html)
+    scripts = re.findall(r'<script[^>]+(?:data-rocket-)?src=[\'"]([^\'"]+)[\'"]', html)
+    print("all script srcs:", len(scripts), *[x for x in scripts if "wp-content" in x or "entity" in x.lower()][:20], sep="\n  ")
     print("scripts:", *[x for x in scripts if "entitysport" in x or "plugins" in x], sep="\n  ")
     for name in ("wpec", "wplb", "mpnL10n"):
         m = re.search(r"var %s = (\{.*?\});" % name, html)
@@ -59,10 +60,14 @@ def discover(url: str) -> None:
     for tab in ("squads", "scorecard", "commentary"):
         s3, h = get(url + tab + "/")
         t = text(h)
-        i = max(0, t.find("Playing") if tab == "squads" else t.find("Batter") if tab == "scorecard" else t.find("Over"))
+        marks = {"squads": ["Playing"], "scorecard": ["Batsman", "Batter", "BATTING", "Batting", " R B "],
+                 "commentary": ["Over ", "over ", "FOUR", "SIX", "OUT"]}[tab]
+        i = next((t.find(m) for m in marks if t.find(m) > 0), 0)
         players = re.findall(r'/players/([a-z0-9-]+)-(\d+)/', h)
         print(f"\n### {tab}: {s3}, {len(h)} bytes, {len(set(players))} player links")
-        print("  text:", t[i:i + 900])
+        print("  text:", t[i:i + 1400])
+        if tab != "squads":
+            print("  ajax/data hints:", sorted(set(re.findall(r"(?:action|data-[a-z-]+)=[\"']?([\w-]{3,40})", h)))[:40])
 
 
 if __name__ == "__main__":
