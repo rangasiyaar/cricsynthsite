@@ -163,8 +163,9 @@ def find_venue(con, parquet: Path, text: str, city: str | None = None) -> tuple[
 
 BOWLING_ROLES = {"BOWL", "AR"}   # backtest: telling the engine who bowls, 2+ wickets Brier -0.002 to -0.003
 # The XI in usual batting order (median of each player's last 10 innings in the format, the last 5 counted twice)
-# instead of the order the match page lists. Off until the order test (cricsim.batting_order_check) shows it helps.
-BAT_ORDER = os.environ.get("CRICSIM_BAT_ORDER", "") == "1"
+# instead of the order the match page lists. On since Dec 2026: on 200 finished matches it was closer to the real
+# order (1.22 places off v 1.54; top three 1.03 v 1.54). CRICSIM_BAT_ORDER=0 switches it off.
+BAT_ORDER = os.environ.get("CRICSIM_BAT_ORDER", "1") != "0"
 
 
 @click.command()
