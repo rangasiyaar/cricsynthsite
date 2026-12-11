@@ -5,7 +5,7 @@ import Link from "next/link";
 import { Suspense, useEffect, useMemo, useState } from "react";
 import { useSearchParams } from "next/navigation";
 import { Badge, Empty, Loading, OfflineBar, PullToRefresh, TEAM, Title, TopBar, WinPill, XiTag, pct0, useFresh, useNow } from "@/components/App";
-import { loadIndex, loadResults, peekIndex, peekResults } from "@/lib/data";
+import { loadIndex, loadResults, loadSeriesIndex, peekIndex, peekResults, peekSeriesIndex } from "@/lib/data";
 import { FORMAT } from "@/lib/format";
 import { ALL_ALERTS, alertChoice, hasAlerts, setAlerts } from "@/lib/native";
 import { countdown, kickoffMs, startLabel, status, type Status } from "@/lib/schedule";
@@ -118,23 +118,28 @@ function Matches() {
     const f = params.get("f") as Filter | null;
     if (f && FILTERS.some(([x]) => x === f)) setPicked(f);
   }, [params]);
+  const [series, setSeries] = useState("");                         // "": every series
   const ix = useFresh("index", peekIndex, loadIndex);
+  const sx = useFresh("series", peekSeriesIndex, loadSeriesIndex);
   const rs = useFresh("results", peekResults, loadResults);
   const cards = useMemo(() => ix.data?.matches.filter((m) => m.published) ?? null, [ix.data]);
   const results = useMemo<ResultSummary[]>(() => rs.data?.matches ?? [], [rs.data]);
   const error = ix.error;
-  const load = () => { ix.refresh(); rs.refresh(); };
+  const load = () => { ix.refresh(); rs.refresh(); sx.refresh(); };
 
   const items = useMemo<Item[]>(() => {
     if (!cards) return [];
     const t = now ?? Date.now();
     const done = new Set(results.map((r) => r.id));
     const order: Record<Status, number> = { live: 0, upcoming: 1, finished: 2 };
-    const fc = cards.filter((m) => !done.has(m.id)).map((m) => ({ kind: "forecast" as const, m, st: status(m, t) }))
+    const inSeries = (x: { series_id?: string }) => !series || x.series_id === series;
+    const fc = cards.filter((m) => !done.has(m.id) && inSeries(m)).map((m) => ({ kind: "forecast" as const, m, st: status(m, t) }))
       .sort((x, y) => order[x.st] - order[y.st] || (kickoffMs(x.m.date, x.m.start_time) ?? 0) - (kickoffMs(y.m.date, y.m.start_time) ?? 0));
-    const rs = [...results].sort((x, y) => (y.date ?? "").localeCompare(x.date ?? "")).slice(0, 12).map((r) => ({ kind: "result" as const, r }));
+    const rs = [...results].filter(inSeries).sort((x, y) => (y.date ?? "").localeCompare(x.date ?? ""))
+      .slice(0, series ? undefined : 12).map((r) => ({ kind: "result" as const, r }));
     return [...fc, ...rs];
-  }, [cards, results, now]);
+  }, [cards, results, now, series]);
+  const options = sx.data?.series ?? [];                             // live, then upcoming, then most recently completed
 
   const count = (f: Filter) => items.filter((it) => (it.kind === "result" ? f === "finished" : it.st === f)).length;
   const filter: Filter = picked ?? (count("live") ? "live" : "upcoming");
@@ -153,6 +158,14 @@ function Matches() {
           </button>
         ))}
       </div>
+      {options.length > 0 && (
+        <label className="a-series">
+          <select value={series} onChange={(e) => setSeries(e.target.value)} aria-label="Series">
+            <option value="">All series</option>
+            {options.map((x) => <option key={x.id} value={x.id}>{x.name}</option>)}
+          </select>
+        </label>
+      )}
       <OfflineBar show={ix.offline} onRetry={load} />
       <AlertsPrompt />
       {error && <Empty title="Couldn't load matches" action={<button type="button" className="a-pill" onClick={load}>Try again</button>}>Check your connection.</Empty>}

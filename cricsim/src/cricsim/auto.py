@@ -26,6 +26,7 @@ from pathlib import Path
 import click
 
 from cricsim import khelnow as kn
+from cricsim import series as series_
 from cricsim.results import IST, kickoff
 
 CONFIG = Path(__file__).with_name("auto.json")
@@ -336,6 +337,7 @@ def run(fixtures_dir: Path, results_dir: Path, now: datetime | None = None, page
         if fx and f"{fx['id']}.json" in fixtures:
             continue                                          # the same match listed twice
         if fx:
+            fx["series_id"] = series_.assign(fx, list(fixtures.values()))     # set once; the series page's address
             save(f"{fx['id']}.json", fx, "new fixture")
             rerun.append(f"{fx['id']}.json")
         else:

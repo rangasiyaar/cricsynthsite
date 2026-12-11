@@ -2,7 +2,8 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import ResultDetail from "@/components/ResultDetail";
-import { readResult, resultParams } from "@/lib/build";
+import { readMatch, readResult, readSeriesIndex, resultParams } from "@/lib/build";
+import { seriesPath } from "@/lib/series";
 import { resultDescription, resultLd, resultPath, resultTitle } from "@/lib/matchText";
 import { seo } from "@/lib/seo";
 import { ldJson } from "@/lib/ld";
@@ -18,10 +19,12 @@ export async function generateMetadata({ params }: P): Promise<Metadata> {
 }
 
 export default async function Page({ params }: P) {
-  const r = readResult((await params).id);
+  const id = (await params).id, r = readResult(id);
+  const sid = readMatch(id)?.match.series_id;
+  const series = sid ? readSeriesIndex().series.find((x) => x.id === sid) : undefined;
   return (
     <div className="page-head" style={{ paddingBottom: 80 }}>
-      <nav className="small muted" aria-label="Breadcrumb"><Link href="/matches/">Matches</Link> / {r ? r.teams.map((t) => t.name).join(" vs ") : "Match"}</nav>
+      <nav className="small muted" aria-label="Breadcrumb"><Link href="/matches/">Matches</Link> / {series && <><Link href={seriesPath(series.slug)}>{series.name}</Link> / </>}{r ? r.teams.map((t) => t.name).join(" vs ") : "Match"}</nav>
       {r ? <>
         <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(resultLd(r)) }} />
         <div style={{ marginTop: 16 }}><ResultDetail doc={r} heading="h1" /></div>

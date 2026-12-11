@@ -5,7 +5,7 @@ export type Dist = { mean: number | null; q: Record<string, number> };
 export type MatchCard = {
   id: string; title?: string; date?: string; start_time?: string; format: string; competition?: string; venue?: string;
   teams: { name: string; short: string }[]; win: Record<string, number>; projected: (number | null)[];
-  headline?: string | null; xis?: boolean; published: boolean; generated_at: string;
+  headline?: string | null; xis?: boolean; published: boolean; generated_at: string; series_id?: string;
 };
 export type MatchIndex = { matches: MatchCard[]; generated_at?: string };
 
@@ -80,7 +80,7 @@ export type FantasyPicks = {
 
 export type MatchDoc = {
   match: { id: string; title?: string; date?: string; start_time?: string; format: string; competition?: string;
-           venue?: string; venue_id?: string; gender?: string; xis?: boolean; teams: { name: string; short: string; players: string[] }[] };
+           venue?: string; venue_id?: string; gender?: string; xis?: boolean; series_id?: string; teams: { name: string; short: string; players: string[] }[] };
   summary: Summary; insights: { kind: string; text: string }[]; generated_at: string; model: string;
   fantasy?: FantasyPicks;
   // Pro data locked (cricsim/lock.py, lib/unlock.ts): summary/fantasy hold only what the Overview shows; teaser is the
@@ -96,6 +96,7 @@ export type ResultSummary = {
   result?: string; winner?: string | null; scores: { team: string; runs: number; wickets: number; overs: string }[];
   hits: number; checks: number; accuracy: number | null; brier: number | null; tabs: Record<string, TabScore>;
   favourite_won?: boolean | null; note?: string; fantasy?: { single: number | null; best_of_teams: number | null };
+  series_id?: string;
 };
 export type FantasyResult = {
   real: Record<string, number>; names: Record<string, string>;
@@ -154,4 +155,17 @@ export type VenueFantasy = {
   players: { id: string; name: string; team: string;
     form?: { last5: number; usual: number; n: number; runs: number[]; wickets: number[] };
     fit?: { n: number; mean: number; usual: number; n_all: number; n_ground: number; mean_ground: number | null; score: number } }[];
+};
+
+// Series (cricsim/series.py): series/index.json lists every series with a published match; series/<id>.json adds the
+// page's summary (table, forecast record, leading run scorers and wicket takers from the scorecards).
+export type SeriesStatus = "live" | "upcoming" | "completed";
+export type SeriesRow = { id: string; slug: string; name: string; start: string | null; end: string | null; formats: string[];
+                          gender: string; teams: string[]; matches: string[]; played: number; status: SeriesStatus };
+export type SeriesIndex = { series: SeriesRow[]; redirects: Record<string, string> };
+export type SeriesDoc = SeriesRow & {
+  table: { team: string; played: number; won: number; lost: number; no_result: number }[];
+  forecast: { called: number; decided: number };
+  batting: { name: string; team: string | null; runs: number; balls: number; innings: number }[];
+  bowling: { name: string; team: string | null; wickets: number; runs: number; balls: number }[];
 };

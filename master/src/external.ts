@@ -195,6 +195,13 @@ export async function accuracy(env: Env) {
   return accuracyFrom(await r.json());
 }
 
+/** The site's series list (cricsim/series.py → data/series/index.json). */
+export async function seriesIndex(env: Env) {
+  const r = await fetch(`${site(env)}/data/series/index.json`, { cf: { cacheTtl: 120 } } as RequestInit);
+  if (!r.ok) throw new Error(`series index ${r.status}`);
+  return r.json() as Promise<{ series: Record<string, unknown>[]; redirects: Record<string, string> }>;
+}
+
 // ── Google Analytics 4 (website visitors who accepted analytics cookies) ──
 export const FUNNEL = [["page_view", "Visited"], ["match_view", "Opened a match"], ["sign_up", "Signed up"], ["api_key_created", "Created an API key"]];
 

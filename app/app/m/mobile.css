@@ -54,6 +54,9 @@
 /* ── chips ── */
 .a-chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 calc(-1 * var(--a-pad)) 16px; padding: 0 var(--a-pad); }
 .a-chips::-webkit-scrollbar { display: none; }
+.a-series { display: block; margin: -4px 0 16px; }
+.a-series select { width: 100%; font: inherit; font-size: 15px; padding: 10px 12px; border: 1px solid var(--cs-line); border-radius: 10px;
+  background: var(--cs-surface, transparent); color: var(--cs-ink); }
 .a-chip { flex: none; height: 36px; padding: 0 16px; border-radius: 999px; border: 0; background: var(--a-surface); color: var(--cs-ink-2);
   font-weight: 600; font-size: 14px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
 .a-chip[aria-pressed="true"] { background: var(--cs-ink); color: var(--cs-bg); }

@@ -6,6 +6,8 @@ import { Pct, WinBar } from "@/components/charts";
 import { FORMAT } from "@/lib/format";
 import type { MatchDoc } from "@/lib/types";
 import Info from "@/components/Info";
+import Link from "next/link";
+import { seriesPath } from "@/lib/series";
 
 export function kickoff(date?: string | null, time?: string | null) {
   if (!date) return null;
@@ -15,8 +17,9 @@ export function kickoff(date?: string | null, time?: string | null) {
   }) + (time ? " IST" : "");
 }
 
-/** `slim`: one short strip (badges, win chances, bar) for the match-centre tabs after the Overview. */
-export default function Scoreboard({ doc, mid, foot, slim = false }: { doc: MatchDoc; mid?: ReactNode; foot?: ReactNode; slim?: boolean }) {
+/** `slim`: one short strip (badges, win chances, bar) for the match-centre tabs after the Overview. `series`: the
+ *  competition links to its series page (not where the scoreboard is itself inside a link). */
+export default function Scoreboard({ doc, mid, foot, slim = false, series = false }: { doc: MatchDoc; mid?: ReactNode; foot?: ReactNode; slim?: boolean; series?: boolean }) {
   const { match, summary: s } = doc;
   const [a, b] = s.teams.map((t) => t.name);
   const short = match.teams.map((t) => t.short) as [string, string];
@@ -34,7 +37,8 @@ export default function Scoreboard({ doc, mid, foot, slim = false }: { doc: Matc
   return (
     <div className={`card scoreboard${slim ? " sb-slim" : ""}`}>
       <div className="sb-top">
-        <span><b>{match.competition ?? "Upcoming match"}</b></span>
+        <span><b>{series && match.series_id
+          ? <Link href={seriesPath(match.series_id)}>{match.competition}</Link> : match.competition ?? "Upcoming match"}</b></span>
         <span>{[match.venue, FORMAT[match.format] ?? match.format].filter(Boolean).join(", ")}</span>
       </div>
       <div className="sb-main">

@@ -142,6 +142,7 @@ const NAV: [string, [string, string][]][] = [
   ["Accounts", [["users", "Accounts"], ["keys", "API keys"], ["usage", "Usage"]]],
   ["Inbox", [["requests", "Requests"], ["messages", "Messages"], ["applications", "Applications"]]],
   ["Growth", [["search", "Search"], ["traffic", "Traffic"], ["product", "Product"], ["ux", "UX"], ["app", "App"]]],
+  ["Site", [["series", "Series"]]],
   ["Operations", [["health", "Health"], ["accuracy", "Accuracy"], ["log", "Audit log"]]],
 ];
 const INBOX: Record<string, true> = { requests: true, messages: true, applications: true };
@@ -194,7 +195,7 @@ async function route() {
   main().innerHTML = `<p class="loading">Loading…</p>`;
   window.scrollTo(0, 0);
   try {
-    const views: Record<string, (a: string) => Promise<void>> = { "": overview, users, user, keys, usage, requests, payments, messages, app: appPage, applications, product, ux, search, traffic, health, accuracy, log };
+    const views: Record<string, (a: string) => Promise<void>> = { "": overview, users, user, keys, usage, requests, payments, messages, app: appPage, applications, product, ux, search, traffic, health, accuracy, series: seriesPage, log };
     await (views[view] || overview)(decodeURIComponent(arg));
     wireTips(main());
   } catch (e) {
@@ -1340,6 +1341,59 @@ async function accuracy() {
   table($("#tabs")!, [{ key: "tab", label: "Tab" }, { key: "checks", label: "Checks", num: true }, { key: "accuracy", label: "Came true", num: true, render: (r) => pct(r.accuracy) }], a.tabs, { initial: { key: "checks", desc: true } });
   table($("#recent")!, [{ key: "title", label: "Match", render: (r) => `${esc(r.title || r.id)}<small>${esc(r.result || "")}</small>` },
     { key: "date", label: "Date", render: (r) => day(r.date) }, { key: "accuracy", label: "Came true", num: true, render: (r) => pct(r.accuracy) }], a.recent, { initial: { key: "date", desc: true }, limit: 10 });
+}
+
+// ── series pages on the site: rename one, or merge a series that was split in two ──
+const SERIES_STATUS: Record<string, [string, "good" | "info" | "plain"]> = { live: ["Live", "good"], upcoming: ["Upcoming", "info"], completed: ["Completed", "plain"] };
+async function seriesPage() {
+  const d = await api("/api/series");
+  const rows = (d.series || []) as Row[];
+  const fixes: Record<string, Row> = Object.fromEntries(((d.fixes || []) as Row[]).map((f) => [f.id, f]));
+  const site = (id: string) => `https://cricsynthesis.in/series/${encodeURIComponent(id)}/`;
+  // corrections for series no longer listed (merged away, or waiting for the next publish) stay visible here
+  const listed = new Set(rows.map((r) => r.id));
+  const extra: Row[] = Object.values(fixes).filter((f) => !listed.has(f.id)).map((f) => ({ id: f.id, name: f.name || f.id, status: "", matches: [], extra: true }));
+  main().innerHTML = head("Series") + `
+    <div class="tiles">
+      ${tile("Live", n(rows.filter((r) => r.status === "live").length), "series with a match under way or still to play")}
+      ${tile("Upcoming", n(rows.filter((r) => r.status === "upcoming").length), "")}
+      ${tile("Completed", n(rows.filter((r) => r.status === "completed").length), "")}
+      ${tile("Corrections", n(Object.keys(fixes).length), "names and merges")}
+    </div>
+    ${note("Each series gets a page at cricsynthesis.in/series/. Rename fixes how a series is shown; Merge joins a series that was split in two into the other one (its old page sends readers on). Changes appear on the site with the next publish.")}
+    <section class="card"><div id="series"></div></section>`;
+  table($("#series")!, [
+    { key: "name", label: "Series", render: (r) => `<a href="${esc(site(r.id))}" target="_blank" rel="noopener">${esc(r.name)}</a><small>${esc(r.id)}</small>` },
+    { key: "status", label: "Status", render: (r) => (r.extra ? badge("Not listed", "plain") : badge(SERIES_STATUS[r.status]?.[0] || r.status, SERIES_STATUS[r.status]?.[1] || "plain")) },
+    { key: "start", label: "Dates", render: (r) => (r.start ? `${day(r.start)} – ${day(r.end)}` : "–") },
+    { key: "n", label: "Matches", num: true, sort: (r) => (r.matches || []).length, render: (r) => n((r.matches || []).length) },
+    { key: "fix", label: "Correction", sort: (r) => (fixes[r.id] ? 1 : 0), render: (r) => {
+      const f = fixes[r.id];
+      return f ? `${f.name ? `Named “${esc(f.name)}”` : ""}${f.mergedInto ? `Merged into <code>${esc(f.mergedInto)}</code>` : ""}<small>${esc(f.by || "")} ${when(f.at)}</small>` : "–";
+    } },
+    { key: "act", label: "", render: (r) => `<button class="btn ghost xs" data-rename="${esc(r.id)}" data-name="${esc(r.name)}">Rename</button>
+      <button class="btn ghost xs" data-merge="${esc(r.id)}">Merge into…</button>
+      ${fixes[r.id] ? `<button class="btn ghost xs" data-reset="${esc(r.id)}">Undo</button>` : ""}` },
+  ], [...rows, ...extra], { empty: "No series published yet." });
+  const post = async (body: Row) => {
+    try { const r = await api<Row>("/api/action", { method: "POST", body: JSON.stringify(body) }); toast(r.done || "Done"); route(); }
+    catch (e) { toast((e as Error).message, true); }
+  };
+  $$<HTMLButtonElement>("button[data-rename]", main()).forEach((b) => b.addEventListener("click", () => {
+    const name = prompt(`New name for ${b.dataset.rename}:`, b.dataset.name || "");
+    if (name && name.trim() && name.trim() !== b.dataset.name) post({ type: "series.rename", id: b.dataset.rename, name: name.trim() });
+  }));
+  $$<HTMLButtonElement>("button[data-merge]", main()).forEach((b) => b.addEventListener("click", () => {
+    const id = b.dataset.merge!;
+    const others = rows.filter((r) => r.id !== id).map((r) => r.id);
+    const into = prompt(`Merge ${id} into which series? Paste its id (for example ${others[0] || "series-id-2026"}).`, "");
+    if (!into || !into.trim()) return;
+    if (!others.includes(into.trim()) && !confirm(`${into.trim()} isn't in the list. Merge into it anyway?`)) return;
+    if (confirm(`Show ${id} as part of ${into.trim()}? Its page will send readers to ${into.trim()}.`)) post({ type: "series.merge", id, into: into.trim() });
+  }));
+  $$<HTMLButtonElement>("button[data-reset]", main()).forEach((b) => b.addEventListener("click", () => {
+    if (confirm(`Clear the name and merge for ${b.dataset.reset}?`)) post({ type: "series.reset", id: b.dataset.reset });
+  }));
 }
 
 // ── boot ──

@@ -4,7 +4,7 @@
 // read; a user's profile is read live. Never writes anything about users.
 import { daysAgo, profile, snapshot, type Snapshot } from "./data.ts";
 import { type Env, project } from "./env.ts";
-import { accuracy, analytics, appStats, bing, CLARITY_TTL_MS, clarityFetch, clarityShape, health, meters, search, traffic } from "./external.ts";
+import { accuracy, seriesIndex, analytics, appStats, bing, CLARITY_TTL_MS, clarityFetch, clarityShape, health, meters, search, traffic } from "./external.ts";
 import { type AuthUser, Google } from "./gcp.ts";
 import { current, seal, setCookie, signIn } from "./session.ts";
 import { check, summarize } from "./uptime.ts";
@@ -250,6 +250,10 @@ async function api(req: Request, env: Env, path: string, url: URL): Promise<Resp
     case "/api/search": return json(await cached("search", 3 * 3600, () => search(env, google(env))));
     case "/api/ux": return json(await clarity(env));
     case "/api/accuracy": return json(await cached("accuracy", 1800, () => accuracy(env)));
+    case "/api/series": {                                    // the site's series and the corrections waiting to publish
+      const [idx, fixes] = await Promise.all([seriesIndex(env).catch(() => ({ series: [], redirects: {} })), google(env).list("seriesFix")]);
+      return json({ ...idx, fixes: fixes.map((f) => ({ id: f._id, name: f.name || null, mergedInto: f.mergedInto || null, by: f.by || null, at: f.at || null })) });
+    }
   }
   return fail(404, "Not found");
 }

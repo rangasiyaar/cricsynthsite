@@ -48,7 +48,7 @@ def load_coverage(coverage: Path) -> list[dict]:
 SIM_FIELDS = ("format", "gender", "venue_id", "comp_key", "team_type", "batting_first", "target", "start", "scenario")
 TEAM_FIELDS = ("players", "bowlers", "bowling_xi", "roles")
 MATCH_FIELDS = ("id", "title", "date", "start_time", "format", "gender", "competition", "comp_key", "venue", "venue_id",
-                "status", "xis")
+                "status", "xis", "series_id")
 
 
 def xis_confirmed(fx: dict) -> bool:
@@ -105,7 +105,7 @@ def xi_locked(previous: tuple[dict, dict] | None, cov: dict) -> bool:
 def _card(doc: dict, match: dict) -> dict:
     summary = doc["summary"]
     t = summary["teams"]
-    return {**{k: match.get(k) for k in ("id", "title", "date", "start_time", "format", "competition", "venue")},
+    return {**{k: match.get(k) for k in ("id", "title", "date", "start_time", "format", "competition", "venue", "series_id")},
             "teams": [{"name": x["name"], "short": x["short"]} for x in match["teams"]],
             "win": summary["result"]["win"],
             "projected": [x["batting"]["score"]["q"].get("50") for x in t],

@@ -485,3 +485,29 @@ test("a deleted account's leftover record (no sign-in, profile, keys or usage) s
     activity: [doc("users/gone/activity/recent", { lastWeb: "2026-11-28T07:47:00Z" })] });
   assert.equal(s.users.length, 0);
 });
+
+test("series: rename, merge and undo are written to seriesFix and logged; bad input refused", async () => {
+  const { validate, apply, ActionError } = await import("../src/actions.ts");
+  assert.throws(() => validate({ type: "series.rename", id: "../x", name: "A" }), ActionError);
+  assert.throws(() => validate({ type: "series.rename", id: "cup-2026", name: "  " }), ActionError);
+  assert.throws(() => validate({ type: "series.merge", id: "cup-2026", into: "cup-2026" }), ActionError);
+  assert.throws(() => validate({ type: "series.merge", id: "cup-2026", into: "Bad Id" }), ActionError);
+  const docs: Record<string, any> = { "seriesFix/big-cup-2026": { mergedInto: "other-2026" } };
+  const writes: [string, any][] = [], removed: string[] = [];
+  const g: any = {
+    get: async (p: string) => docs[p] ?? null,
+    patch: async (p: string, d: any) => { writes.push([p, d]); docs[p] = { ...docs[p], ...d }; },
+    put: async (p: string, d: any) => { writes.push([p, d]); },
+    remove: async (p: string) => { removed.push(p); delete docs[p]; },
+  };
+  const r = await apply(g, "boss@example.com", validate({ type: "series.rename", id: "cup-2026", name: " Cup   2026 " }), new Date(2000));
+  assert.match(r.done, /renamed to "Cup 2026"/);
+  assert.equal(docs["seriesFix/cup-2026"].name, "Cup 2026");
+  await apply(g, "boss@example.com", validate({ type: "series.merge", id: "wbbl-2026", into: "cup-2026" }), new Date(2000));
+  assert.equal(docs["seriesFix/wbbl-2026"].mergedInto, "cup-2026");
+  // no chains: merging into a series that is itself merged is refused
+  await assert.rejects(apply(g, "boss@example.com", validate({ type: "series.merge", id: "x-2026", into: "big-cup-2026" })), /itself merged/);
+  await apply(g, "boss@example.com", validate({ type: "series.reset", id: "cup-2026" }), new Date(2000));
+  assert.deepEqual(removed, ["seriesFix/cup-2026"]);
+  assert.ok(writes.some(([p, d]) => p.startsWith("adminLog/") && d.what === "series.merge"));
+});

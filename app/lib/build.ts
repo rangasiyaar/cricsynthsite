@@ -3,7 +3,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { description, facts, faq, jsonLd, title, type Kind } from "./matchText.ts";
-import type { MatchDoc, ResultDoc, ResultIndex, VenueIntel } from "./types.ts";
+import type { MatchDoc, ResultDoc, ResultIndex, SeriesDoc, SeriesIndex, VenueIntel } from "./types.ts";
 
 const DATA = path.join(process.cwd(), "public", "data");
 const PLACEHOLDER = "_";               // a static export needs one param even with no data (dev, tests)
@@ -44,6 +44,14 @@ export function readResult(id: string): ResultDoc | null {
 
 export const readVenue = (id: string) => (id === PLACEHOLDER ? null : read<VenueIntel>(`venue/${decodeURIComponent(id)}.json`));
 export const readResults = () => read<ResultIndex>("results/index.json");
+
+/** Series (cricsim/series.py). A merged series keeps a page at its old address that sends readers on. */
+export const readSeriesIndex = (): SeriesIndex => read<SeriesIndex>("series/index.json") ?? { series: [], redirects: {} };
+export const readSeries = (id: string) => (id === PLACEHOLDER ? null : read<SeriesDoc>(`series/${decodeURIComponent(id)}.json`));
+export const seriesParams = () => {
+  const idx = readSeriesIndex();
+  return params([...idx.series.map((s) => s.slug), ...Object.keys(idx.redirects)]);
+};
 
 /** Not yet played: no result, and no more than 8 hours past its start (IST; a day's end when no time is set). A match
  *  abandoned or never scored drops out on its own. */

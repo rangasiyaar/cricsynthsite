@@ -151,7 +151,7 @@ export default function MatchCentre({ doc, initialTab, heading = true }: { doc: 
   return (
     <div className="page-head" style={{ paddingTop: 40, paddingBottom: 80 }}>
       {heading && <h1 className="sr-only">{a} v {b}</h1>}
-      <Scoreboard doc={doc} slim={tab !== "Overview"} foot={tab === "Overview" && s.result.tie > 0.002 ? <span className="sb-note">Tie {pct(s.result.tie, 1)}</span> : undefined} />
+      <Scoreboard doc={doc} series slim={tab !== "Overview"} foot={tab === "Overview" && s.result.tie > 0.002 ? <span className="sb-note">Tie {pct(s.result.tie, 1)}</span> : undefined} />
 
       <ForecastTabs doc={doc} initial={initialTab} onTab={setTab} labHref={`/lab/?id=${encodeURIComponent(match.id)}`} extra={
         <Link role="tab" className="tab-link" href={`/lab/?id=${encodeURIComponent(match.id)}`}>

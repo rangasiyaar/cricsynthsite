@@ -26,7 +26,15 @@ export type Action =
   | { type: "contact.read"; uid: ""; id: string; read: boolean }
   | { type: "contact.delete"; uid: ""; id: string }
   | { type: "application.status"; uid: ""; id: string; status: AppStatus; note?: string }
-  | { type: "application.delete"; uid: ""; id: string };
+  | { type: "application.delete"; uid: ""; id: string }
+  | { type: "series.rename"; uid: ""; id: string; name: string }
+  | { type: "series.merge"; uid: ""; id: string; into: string }
+  | { type: "series.reset"; uid: ""; id: string };
+
+/** Series corrections (seriesFix/{series id}): a display name, or "shown as part of" another series. The site's
+ *  publish run reads them (cricsim/series.py --firestore); a merged series' page redirects to the one it joined. */
+const SERIES_ID = /^[a-z0-9][a-z0-9-]{2,119}$/;
+const SERIES_NAME_MAX = 120;
 
 /** Job applications (applications/{id} + resume/{n} chunks, written by the API Worker's POST /apply). Moving one to
  *  Shortlisted or Declined emails the applicant (once per outcome), with the optional note. */
@@ -69,6 +77,22 @@ export function validate(a: Row | null): Action {
       return { type: a.type, uid: "", id: a.id, status: a.status, ...(note ? { note } : {}) };
     }
     if (a.type === "application.delete") return { type: a.type, uid: "", id: a.id };
+    throw new ActionError("Unknown action");
+  }
+  if (typeof a?.type === "string" && a.type.startsWith("series.")) {      // a series on the site, not an account
+    if (!SERIES_ID.test(String(a.id || ""))) throw new ActionError("Bad series");
+    if (a.type === "series.rename") {
+      const name = String(a.name ?? "").replace(/\s+/g, " ").trim();
+      if (!name || name.length > SERIES_NAME_MAX) throw new ActionError(`A name of 1 to ${SERIES_NAME_MAX} characters`);
+      return { type: a.type, uid: "", id: a.id, name };
+    }
+    if (a.type === "series.merge") {
+      const into = String(a.into ?? "").trim();
+      if (!SERIES_ID.test(into)) throw new ActionError("Bad series to merge into");
+      if (into === a.id) throw new ActionError("A series can't be merged into itself");
+      return { type: a.type, uid: "", id: a.id, into };
+    }
+    if (a.type === "series.reset") return { type: a.type, uid: "", id: a.id };
     throw new ActionError("Unknown action");
   }
   if (typeof a?.type === "string" && a.type.startsWith("contact.")) {     // a message, not an account
@@ -235,6 +259,23 @@ export async function apply(g: Google, admin: string, a: Action, now = new Date(
       done = `Account data deleted (${removed.length + 1} documents); ${signIn}; ${emailed ? "confirmation emailed" : "no email sent"}`;
       break;
     }
+  }
+  if (a.type === "series.rename" || a.type === "series.merge" || a.type === "series.reset") {
+    if (a.type === "series.merge") {
+      const target = await g.get(`seriesFix/${a.into}`);
+      if (target?.mergedInto) throw new ActionError(`${a.into} is itself merged into ${target.mergedInto}: merge into that one`, 409);
+    }
+    if (a.type === "series.reset") {
+      await g.remove(`seriesFix/${a.id}`);
+      done = `${a.id}: name and merge cleared (from the next site publish)`;
+    } else if (a.type === "series.rename") {
+      await g.patch(`seriesFix/${a.id}`, { name: a.name, by: admin, at: now.toISOString() }, false);
+      done = `${a.id} renamed to "${a.name}" (from the next site publish)`;
+    } else {
+      await g.patch(`seriesFix/${a.id}`, { mergedInto: a.into, by: admin, at: now.toISOString() }, false);
+      done = `${a.id} merged into ${a.into} (from the next site publish)`;
+    }
+    detail = { ...a };
   }
   if (a.type === "contact.status" || a.type === "contact.read" || a.type === "contact.delete") {
     const m = await g.get(`contactMessages/${a.id}`);

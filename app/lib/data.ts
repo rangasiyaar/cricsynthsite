@@ -4,7 +4,7 @@
 // In the Android app (and its screens under /m/) every file that loads is also kept on the phone (Cache Storage):
 // screens open straight away from the last copy (`peek…`) while the network copy loads, and still open offline.
 import type { Pack } from "./engine/sim.ts";
-import type { MatchDoc, MatchIndex, ResultDoc, ResultIndex, VenueIntel } from "./types.ts";
+import type { MatchDoc, MatchIndex, ResultDoc, ResultIndex, SeriesIndex, VenueIntel } from "./types.ts";
 import { unlockMatch, unlockVenue } from "./unlock.ts";
 
 const BASE = process.env.NEXT_PUBLIC_DATA_URL || "/data";
@@ -50,8 +50,10 @@ export const loadMatch = (id: string) => get<MatchDoc>(matchPath(id)).then(unloc
 export const loadPack = (id: string) => get<Pack>(`matches/${encodeURIComponent(id)}.pack.json`, true);
 export const loadVenue = (id: string) => get<VenueIntel>(`venue/${encodeURIComponent(id)}.json`, true).then((v) => unlockVenue(v, id));
 export const loadResults = () => get<ResultIndex>("results/index.json");
+export const loadSeriesIndex = () => get<SeriesIndex>("series/index.json");
 export const loadResult = (id: string) => get<ResultDoc>(`results/${encodeURIComponent(id)}.json`);
 
 export const peekIndex = () => peek<MatchIndex>("index.json");
 export const peekMatch = (id: string) => peek<MatchDoc>(matchPath(id)).then((d) => (d ? unlockMatch(d) : d));
 export const peekResults = () => peek<ResultIndex>("results/index.json");
+export const peekSeriesIndex = () => peek<SeriesIndex>("series/index.json");

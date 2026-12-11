@@ -1,0 +1,10 @@
+{
+  "_about": "Series corrections, read by cricsim/series.py. aliases: base slug -> base slug (two names for one series). names: series id -> display name. merged: series id -> series id (the first is shown as the second; its page redirects).",
+  "aliases": {
+    "wbbl": "women-s-big-bash-league",
+    "icc-cwc-league-two": "icc-cricket-world-cup-league-two",
+    "t20i-ekana-stadium-lucknow": "west-indies-tour-of-india"
+  },
+  "names": {},
+  "merged": {}
+}
