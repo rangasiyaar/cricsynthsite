@@ -6,11 +6,12 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "Probe step (discover)"
+        description: "Probe step (discover, analyse)"
         default: discover
       arg:
-        description: "Match page URL on livescore.sportzwiki.com"
-        required: true
+        description: "Match page URL on livescore.sportzwiki.com (discover only)"
+        required: false
+        default: ""
 
 permissions:
   contents: read
@@ -24,5 +25,5 @@ jobs:
       - env: { STEP: "${{ inputs.step }}", ARG: "${{ inputs.arg }}" }
         run: |
           [[ "$STEP" =~ ^[a-z]+$ ]] || { echo "::error::bad step"; exit 1; }
-          [[ "$ARG" == https://livescore.sportzwiki.com/* ]] || { echo "::error::arg must be a Sportzwiki page"; exit 1; }
+          [[ -z "$ARG" || "$ARG" == https://livescore.sportzwiki.com/* ]] || { echo "::error::arg must be a Sportzwiki page"; exit 1; }
           python3 scripts/sportzwiki_probe.py "$STEP" "$ARG"

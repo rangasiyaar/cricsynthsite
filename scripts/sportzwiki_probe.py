@@ -70,5 +70,86 @@ def discover(url: str) -> None:
             print("  ajax/data hints:", sorted(set(re.findall(r"(?:action|data-[a-z-]+)=[\"']?([\w-]{3,40})", h)))[:40])
 
 
+def day_matches(day: str) -> list[str]:
+    s, h = get(f"{BASE}/fixtures/{day}/")
+    out = []
+    for m in re.findall(r'href="(https://livescore\.sportzwiki\.com/matches/[a-z0-9-]+-\d+)/?"', h):
+        if m not in out:
+            out.append(m)
+    print(f"  fixtures {day}: {s}, {len(out)} matches")
+    return out
+
+
+def teams_of(slug: str) -> tuple[set, set]:
+    a, _, b = re.sub(r"-\d+$", "", slug.rsplit("/", 1)[-1]).partition("-vs-")
+    noise = {"women", "men", "the", "cricket", "club", "team", "cc", "u19", "under", "19s"}
+    return set(a.split("-")) - noise, set(b.split("-")) - noise
+
+
+def analyse(_arg: str = "") -> None:
+    """Coverage against our own fixtures (today and the next 2 days), and for finished matches of the last 3 days:
+    squads with player ids, scorecard totals, and whether the commentary covers every over up to the final score."""
+    import glob
+    from datetime import date, timedelta
+    today = date.today()
+    days = [today + timedelta(d) for d in range(-3, 3)]
+    print("## Fixtures by day")
+    by_day = {d.isoformat(): day_matches(d.isoformat()) for d in days}
+
+    print("\n## Coverage v our fixtures (today, next 2 days)")
+    ours = {}
+    for p in glob.glob("cricsim/fixtures/*.json"):
+        f = json.load(open(p))
+        if f.get("date") in {d.isoformat() for d in days[3:]}:
+            ours.setdefault(f["date"], []).append(f)
+    tok = lambda n: set(re.sub(r"[^a-z0-9 ]", " ", n.lower()).split()) - {"women", "men", "the", "cricket", "club", "team", "cc"}  # noqa: E731
+    for d in [x.isoformat() for x in days[3:]]:
+        sw = [teams_of(u) for u in by_day[d]]
+        mine = ours.get(d, [])
+        found = sum(1 for f in mine if any((tok(f["teams"][0]["name"]) & (a | b)) and (tok(f["teams"][1]["name"]) & (a | b)) for a, b in sw))
+        print(f"  {d}: ours {len(mine)}, Sportzwiki {len(sw)}, ours also on Sportzwiki {found}")
+        for f in mine:
+            if not any((tok(f["teams"][0]["name"]) & (a | b)) and (tok(f["teams"][1]["name"]) & (a | b)) for a, b in sw):
+                print(f"     not on Sportzwiki: {f['title']} ({f.get('competition')})")
+
+    print("\n## Finished matches: squads, scorecard, commentary")
+    ids: dict[str, set] = {}
+    checked = 0
+    for d in [x.isoformat() for x in days[:3]][::-1]:
+        for url in by_day[d]:
+            if checked >= 12:
+                break
+            s, h = get(url + "/")
+            t = text(h)
+            if not re.search(r"won by|Finished|tied|No result", t):
+                continue
+            checked += 1
+            _, sq = get(url + "/squads/")
+            for slug, pid in re.findall(r'/players/([a-z0-9-]+)-(\d+)/', sq):
+                ids.setdefault(slug, set()).add(pid)
+            sqt = text(sq)
+            xi = re.findall(r"\(C\)|\(WK\)", sqt)
+            _, sc = get(url + "/scorecard/")
+            totals = re.findall(r"Total (\d+)/(\d+) \(([\d.]+)\)", text(sc))
+            _, cm = get(url + "/commentary/")
+            ct = text(cm)
+            balls = re.findall(r"(\d+)\.(\d+) ([A-Z][^,]{1,40}?) to ([A-Z][^,]{1,40}?), ", ct)
+            ends = re.findall(r"End of over (\d+) \((\d+) runs?\)", ct)
+            scores = re.findall(r"End of over \d+ \(\d+ runs?\) .{0,160}? (\d+)/(\d+) ", ct)
+            print(f"\n- {url.rsplit('/', 1)[-1]}")
+            nplayers = len(set(re.findall(r"/players/([a-z0-9-]+-\d+)/", sq)))
+            print(f"    squads: {nplayers} player links, captain/keeper marks {len(xi)}")
+            print(f"    scorecard totals: {totals}")
+            print(f"    commentary: {len(balls)} ball lines, {len(ends)} end-of-over summaries, over numbers seen "
+                  f"{sorted({int(o) for o, _ in ends})[:3]}..{sorted({int(o) for o, _ in ends})[-3:] if ends else ''}, "
+                  f"highest score in summaries {max((int(r) for r, _ in scores), default=None)}")
+            more = re.findall(r"(?i)load more|show more|view more|older", ct)
+            print(f"    'load more' style links: {len(more)}")
+        if checked >= 12:
+            break
+    clash = {k: v for k, v in ids.items() if len(v) > 1}
+    print(f"\n## Player ids: {len(ids)} players seen, {len(clash)} with more than one id {list(clash.items())[:5]}")
+
+
 if __name__ == "__main__":
-    {"discover": discover}[sys.argv[1]](*sys.argv[2:])
+    {"discover": discover, "analyse": analyse}[sys.argv[1]](*sys.argv[2:])
