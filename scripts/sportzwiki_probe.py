@@ -73,10 +73,12 @@ def discover(url: str) -> None:
 def day_matches(day: str) -> list[str]:
     s, h = get(f"{BASE}/fixtures/{day}/")
     out = []
-    for m in re.findall(r'href="(https://livescore\.sportzwiki\.com/matches/[a-z0-9-]+-\d+)/?"', h):
-        if m not in out:
-            out.append(m)
-    print(f"  fixtures {day}: {s}, {len(out)} matches")
+    for m in re.findall(r'(?:https://livescore\.sportzwiki\.com)?(/matches/[a-z0-9-]+-\d+)/?["\'#?]', h):
+        if BASE + m not in out:
+            out.append(BASE + m)
+    hints = sorted(set(re.findall(r"action[=:]\s*[\"']?([a-z_]{4,40})", h)))[:10]
+    print(f"  fixtures {day}: {s}, {len(h)} bytes, '/matches/' appears {h.count('/matches/')}x, {len(out)} matches"
+          + ("" if out else f"; ajax hints {hints}"))
     return out
 
 
