@@ -39,7 +39,7 @@ export default function SeriesList({ series }: { series: SeriesRow[] }) {
             <p className="fixture-comp" style={{ fontSize: 18, color: "var(--cs-ink)", whiteSpace: "normal", overflow: "visible" }}><b>{s.name}</b></p>
             <div className="fixture-foot">
               <span>{s.formats.map((f) => FORMAT[f] ?? f).join(", ")}</span>
-              <span className="mono">{s.matches.length} {s.matches.length === 1 ? "match" : "matches"}</span>
+              <span className="mono">{(s.fixtures ?? s.matches).length} {(s.fixtures ?? s.matches).length === 1 ? "match" : "matches"}</span>
             </div>
           </Link>
         ))}

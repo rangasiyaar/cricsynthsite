@@ -80,3 +80,34 @@ def test_console_corrections_read_from_firestore():
     class Sess:
         def get(self, url, params=None, timeout=None): return R(pages.pop(0))
     assert S.firestore_fixes("proj", Sess()) == {"names": {"cup-2026": "The Cup 2026"}, "merged": {"wbbl-2026": "cup-2026"}}
+
+
+def test_a_match_with_no_series_name_joins_the_series_its_teams_are_playing():
+    rows = [fx("a", "West Indies tour of India 2026/27 · 3rd T20I", "2026-10-11",
+               teams=[{"name": "India"}, {"name": "West Indies"}])]
+    S.backfill(rows, CFG)
+    junk = fx("b", "T20I, Ekana Stadium, Lucknow", "2026-10-07", teams=[{"name": "West Indies"}, {"name": "India"}])
+    assert S.junk_name(junk["competition"]) and not S.junk_name(rows[0]["competition"])
+    assert S.assign(junk, rows, CFG) == "west-indies-tour-of-india-2026"
+
+
+def test_womens_series_by_name_team_or_any_fixture():
+    rows = [fx("a", "Hallyburton Johnstone Shield · 13th", "2026-12-12", gender="female"),
+            fx("b", "Hallyburton Johnstone Shield · 14th", "2026-12-12")]
+    S.backfill(rows, CFG)
+    idx = S.build_index(rows, {"a", "b"}, {}, CFG, today="2026-12-11")
+    assert idx["series"][0]["gender"] == "female"
+
+
+def test_every_fixture_is_listed_and_matches_without_a_forecast_carry_their_scores():
+    rows = [fx("a", "Cup · 1st", "2026-11-01"), fx("b", "Cup · 2nd", "2026-11-03")]
+    S.backfill(rows, CFG)
+    idx = S.build_index(rows, {"b"}, {}, CFG, today="2026-12-11")      # only b has a published forecast
+    row = idx["series"][0]
+    assert row["fixtures"] == ["a", "b"] and row["matches"] == ["b"]
+    cards = {"a": {"innings": [{"team": "A", "runs": 150, "wickets": 6, "overs": "20"}]}}
+    pg = S.page(row, {r["id"]: r for r in rows}, cards)
+    assert [o["id"] for o in pg["others"]] == ["a"]
+    assert pg["others"][0]["scores"] == [{"team": "A", "runs": 150, "wickets": 6, "overs": "20"}]
+    # a series with no published forecast at all still gets a page
+    assert S.build_index(rows, set(), {}, CFG, today="2026-12-11")["series"][0]["matches"] == []

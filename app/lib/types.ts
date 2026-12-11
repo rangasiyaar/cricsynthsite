@@ -160,6 +160,10 @@ export type VenueFantasy = {
 // Series (cricsim/series.py): series/index.json lists every series with a published match; series/<id>.json is one row.
 export type SeriesStatus = "live" | "upcoming" | "completed";
 export type SeriesRow = { id: string; slug: string; name: string; start: string | null; end: string | null; formats: string[];
-                          gender: string; teams: string[]; matches: string[]; played: number; status: SeriesStatus };
+                          gender: string; teams: string[]; matches: string[]; played: number; status: SeriesStatus;
+                          fixtures?: string[] };          // every match; `matches`: the ones with a published forecast
 export type SeriesIndex = { series: SeriesRow[]; redirects: Record<string, string> };
-export type SeriesDoc = SeriesRow;
+/** A match in the series with no published forecast (an older match, or one whose forecast didn't publish). */
+export type SeriesOther = { id: string; title?: string; date?: string; start_time?: string; competition?: string; format?: string;
+                            teams: { name: string; short: string }[]; scores: { team: string; runs: number; wickets: number; overs: string }[] | null };
+export type SeriesDoc = SeriesRow & { others?: SeriesOther[] };

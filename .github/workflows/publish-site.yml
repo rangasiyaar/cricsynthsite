@@ -193,7 +193,7 @@ jobs:
         if: env.GCP == 'true'
       - name: Series (each published match's series, with the admin console's names and merges; data/publish/series/)
         run: |
-          uv run python -m cricsim.series index --fixtures cricsim/fixtures --out data/publish \
+          uv run python -m cricsim.series index --fixtures cricsim/fixtures --scorecards cricsim/results --out data/publish \
             $([ "$GCP" = true ] && echo "--firestore $PROJECT") | tee -a "$GITHUB_STEP_SUMMARY"
       - name: Pattern Lab report (latest weekly run) for the patterns page
         env: { GH_TOKEN: "${{ github.token }}" }

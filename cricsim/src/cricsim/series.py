@@ -14,7 +14,8 @@ cricsim/series.json (edited by hand or from the admin console) holds the correct
 
 python -m cricsim.series backfill      gives every fixture without one a series_id (written to the fixture file)
 python -m cricsim.series index --out data/publish
-                                       writes <out>/series/index.json and <out>/series/<id>.json (one per page)
+                                       writes <out>/series/index.json and <out>/series/<id>.json (one per page, with scores for matches
+                                       that have no published forecast)
                                        and adds series_id to the published documents
 """
 from __future__ import annotations
@@ -92,6 +93,19 @@ def firestore_fixes(project: str, session=None) -> dict:
             return out
 
 
+_JUNK = re.compile(r"^(?:T20Is?|ODIs?|T20|T10|Tests?|One-?Day)\b\s*,", re.I)
+
+
+def junk_name(competition: str | None) -> bool:
+    """A competition the source left out and filled with the match's format and ground ("T20I, Ekana Stadium,
+    Lucknow"): no series name to go on."""
+    return bool(_JUNK.match(raw_name(competition))) or not base_name(competition)
+
+
+def _teams(fx: dict) -> frozenset[str]:
+    return frozenset(t.get("name", "").lower() for t in fx.get("teams", []) if t.get("name"))
+
+
 def base_key(fx: dict, cfg: dict) -> str | None:
     """The series' key without its edition (women's series carry "Women" in their names; the gender field is not
     reliable enough to split by)."""
@@ -119,6 +133,12 @@ def assign(fx: dict, others: list[dict], cfg: dict | None = None) -> str | None:
         return fx["series_id"]
     cfg = cfg or config()
     b, d = base_key(fx, cfg), _day(fx)
+    if junk_name(fx.get("competition")) and d:
+        # no series name: the series the same two teams are playing within GAP_DAYS, if there is one
+        same = Counter(o["series_id"] for o in others if o.get("series_id") and _teams(o) == _teams(fx)
+                       and (od := _day(o)) and abs((od - d).days) <= GAP_DAYS)
+        if same:
+            return same.most_common(1)[0][0]
     if not b:
         return None
     near: Counter[str] = Counter()
@@ -179,9 +199,17 @@ def display_name(rows: list[dict], sid: str, cfg: dict) -> str:
     return f"{longest} {label}".strip()
 
 
+def is_women(rows: list[dict], name: str) -> bool:
+    """Women's if the name or a team says so, or any fixture is marked women's (the source marks some women's
+    matches as men's, never the other way round)."""
+    return "women" in name.lower() or any(r.get("gender") == "female" for r in rows) or \
+        any("women" in (t.get("name") or "").lower() for r in rows for t in r.get("teams", []))
+
+
 def build_index(fixtures: list[dict], published: set[str], results: dict[str, dict], cfg: dict | None = None,
                 today: str | None = None) -> dict:
-    """One row per series with at least one published match: name, dates, formats, teams, match ids and status."""
+    """One row per series: name, dates, formats, teams, status, every match (`fixtures`) and the ones with a
+    published forecast (`matches`)."""
     cfg = cfg or config()
     today = today or date.today().isoformat()
     groups: dict[str, list[dict]] = {}
@@ -191,11 +219,7 @@ def build_index(fixtures: list[dict], published: set[str], results: dict[str, di
             groups.setdefault(sid, []).append(fx)
     out = []
     for sid, every in groups.items():
-        # dates and status from every fixture; the page lists only the published ones
         every.sort(key=lambda f: (f.get("date") or "", f.get("start_time") or "", f["id"]))
-        rows = [r for r in every if r["id"] in published]
-        if not rows:
-            continue
         dates = [r["date"] for r in every if r.get("date")]
         done = [r for r in every if r["id"] in results]
         # by date: a match that is never scored (abandoned) must not keep its series live for good. A series stays
@@ -203,18 +227,38 @@ def build_index(fixtures: list[dict], published: set[str], results: dict[str, di
         after_last = dates and (date.fromisoformat(dates[-1]) + timedelta(days=1)).isoformat()
         status = "upcoming" if dates and dates[0] > today else \
                  "completed" if dates and (after_last < today or (len(done) == len(every) and dates[-1] <= today)) else "live"
-        teams = Counter(t["name"] for r in rows for t in r.get("teams", []) if t.get("name"))
-        out.append({"id": sid, "slug": sid, "name": display_name(rows, sid, cfg),
+        teams = Counter(t["name"] for r in every for t in r.get("teams", []) if t.get("name"))
+        name = display_name(every, sid, cfg)
+        out.append({"id": sid, "slug": sid, "name": name,
                     "start": dates[0] if dates else None, "end": dates[-1] if dates else None,
-                    "formats": sorted({r.get("format") for r in rows if r.get("format")}),
-                    "gender": "female" if sum(r.get("gender") == "female" for r in rows) * 2 > len(rows) else "male",
-                    "teams": [t for t, _ in teams.most_common()], "matches": [r["id"] for r in rows],
+                    "formats": sorted({r.get("format") for r in every if r.get("format")}),
+                    "gender": "female" if is_women(every, name) else "male",
+                    "teams": [t for t, _ in teams.most_common()], "fixtures": [r["id"] for r in every],
+                    "matches": [r["id"] for r in every if r["id"] in published],
                     "played": len(done), "status": status})
     # live and upcoming: soonest first; completed: most recently finished first
     ahead = sorted((s for s in out if s["status"] != "completed"),
                    key=lambda s: (s["status"] != "live", s["start"] or "", s["name"]))
     past = sorted((s for s in out if s["status"] == "completed"), key=lambda s: (s["end"] or "", s["name"]), reverse=True)
     return {"series": ahead + past, "redirects": {a: canonical(a, cfg) for a in cfg["merged"]}}
+
+
+def page(row: dict, fixtures: dict[str, dict], cards: dict[str, dict]) -> dict:
+    """A series page's file: the index row, plus the matches with no published forecast (an older match, or one
+    whose forecast didn't publish), each with its scores when we have the scorecard."""
+    others = []
+    for mid in row["fixtures"]:
+        if mid in row["matches"] or mid not in fixtures:
+            continue
+        fx = fixtures[mid]
+        inns = (cards.get(mid) or {}).get("innings") or []
+        others.append({"id": mid, "title": fx.get("title"), "date": fx.get("date"), "start_time": fx.get("start_time"),
+                       "competition": fx.get("competition"), "format": fx.get("format"),
+                       "teams": [{"name": t.get("name"), "short": t.get("short") or (t.get("name") or "")[:3].upper()}
+                                 for t in fx.get("teams", [])],
+                       "scores": [{"team": i.get("team"), "runs": i.get("runs"), "wickets": i.get("wickets"),
+                                   "overs": str(i.get("overs") or "")} for i in inns if i.get("team")] or None})
+    return {**row, "others": others}
 
 
 def _load(dir_: Path) -> list[dict]:
@@ -275,9 +319,10 @@ def backfill_cmd(fixtures: Path, dry_run: bool) -> None:
 
 @main.command("index")
 @click.option("--fixtures", type=click.Path(exists=True, path_type=Path), default=Path("cricsim/fixtures"))
+@click.option("--scorecards", type=click.Path(path_type=Path), default=Path("cricsim/results"))
 @click.option("--out", type=click.Path(exists=True, path_type=Path), default=Path("data/publish"))
 @click.option("--firestore", "project", default=None, help="Firestore project: also apply the admin console's corrections")
-def index_cmd(fixtures: Path, out: Path, project: str | None) -> None:
+def index_cmd(fixtures: Path, scorecards: Path, out: Path, project: str | None) -> None:
     """Write <out>/series/index.json from the fixtures and the published documents, and stamp series_id on them."""
     cfg = config()
     if project:
@@ -296,8 +341,10 @@ def index_cmd(fixtures: Path, out: Path, project: str | None) -> None:
     idx = build_index(rows, published, results, cfg)
     (out / "series").mkdir(parents=True, exist_ok=True)
     (out / "series" / "index.json").write_text(json.dumps(idx, separators=(",", ":")))
+    by_id = {f["id"]: f for f in rows}
+    cards = {c["id"]: c for c in _load(scorecards)} if scorecards.is_dir() else {}
     for row in idx["series"]:                    # one file per series, for its page
-        (out / "series" / f"{row['id']}.json").write_text(json.dumps(row, separators=(",", ":")))
+        (out / "series" / f"{row['id']}.json").write_text(json.dumps(page(row, by_id, cards), separators=(",", ":")))
     n = stamp(out, rows, cfg)
     by = Counter(s["status"] for s in idx["series"])
     click.echo(f"series: {len(idx['series'])} ({by['live']} live, {by['upcoming']} upcoming, {by['completed']} completed); "

@@ -2,8 +2,8 @@
 // matches.
 import type { Metadata } from "next";
 import Link from "next/link";
-import { StatusTag } from "@/components/MatchCards";
 import SeriesMatches from "@/components/SeriesMatches";
+import SeriesStatusTag from "@/components/SeriesStatusTag";
 import { readMatch, readSeries, readSeriesIndex, seriesParams } from "@/lib/build";
 import { FORMAT } from "@/lib/format";
 import { ldJson } from "@/lib/ld";
@@ -16,12 +16,11 @@ type P = { params: Promise<{ id: string }> };
 export const dynamicParams = false;
 export const generateStaticParams = seriesParams;
 
-const TAG = { live: "live", upcoming: "upcoming", completed: "result" } as const;
 const formats = (s: SeriesDoc) => s.formats.map((f) => FORMAT[f] ?? f).join(", ");
 const moved = (id: string) => readSeriesIndex().redirects[decodeURIComponent(id)];
 
 function describe(s: SeriesDoc) {
-  const n = s.matches.length;
+  const n = (s.fixtures ?? s.matches).length;
   const base = `${s.name} (${seriesDates(s)}): ${n} ${n === 1 ? "match" : "matches"} with pre-match win probabilities and projected scores`;
   return s.played ? `${base}, and the results so far.` : `${base}.`;
 }
@@ -48,6 +47,7 @@ export default async function Page({ params }: P) {
   if (!s) return <div className="page-head"><p className="notice">No such series. <Link href="/series/">All series</Link></p></div>;
   const docs = s.matches.map((m) => readMatch(m)).filter((d) => !!d);
   const cards: MatchCard[] = docs.map(cardOf);
+  const count = (s.fixtures ?? s.matches).length;
   const ld = { "@context": "https://schema.org", "@type": "SportsEvent", name: s.name, sport: "Cricket",
     url: `${SITE}${seriesPath(s.slug)}`, startDate: s.start, endDate: s.end, description: describe(s),
     competitor: s.teams.map((t) => ({ "@type": "SportsTeam", name: t })),
@@ -60,10 +60,10 @@ export default async function Page({ params }: P) {
       <nav className="small muted" aria-label="Breadcrumb"><Link href="/series/">Series</Link> / {s.name}</nav>
       <h1 style={{ marginTop: 16 }}><span>{s.name}</span></h1>
       <p className="small muted" style={{ display: "flex", gap: 12, alignItems: "center", flexWrap: "wrap", marginTop: 12 }}>
-        <StatusTag s={TAG[s.status]} /><span>{seriesDates(s)}</span><span>{formats(s)}</span>
-        <span>{s.teams.length} teams</span><span>{s.matches.length} {s.matches.length === 1 ? "match" : "matches"} forecast</span>
+        <SeriesStatusTag s={s} /><span>{seriesDates(s)}</span><span>{formats(s)}</span>
+        <span>{s.teams.length} teams</span><span>{count} {count === 1 ? "match" : "matches"}</span>
       </p>
-      <SeriesMatches cards={cards} />
+      <SeriesMatches cards={cards} others={s.others ?? []} />
     </div>
   );
 }

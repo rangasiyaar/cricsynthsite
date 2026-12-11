@@ -293,6 +293,13 @@ def run(fixtures_dir: Path, results_dir: Path, now: datetime | None = None, page
     fixtures = {n: json.loads(p.read_text()) for n, p in paths.items()}
     rerun: list[str] = []
     index = Index(page, cache)
+    # fixtures added by hand have no series yet: give them one now, kept in the file like Auto's own
+    for fx in series_.backfill(list(fixtures.values())):
+        name = f"{fx['id']}.json"
+        if name in paths:
+            click.echo(f"series {fx['series_id']}: {name}")
+            if write:
+                paths[name].write_text(json.dumps(fx, indent=2, ensure_ascii=False) + "\n")
 
     def save(name: str, fx: dict, why: str) -> None:
         click.echo(f"{why}: {name}")
