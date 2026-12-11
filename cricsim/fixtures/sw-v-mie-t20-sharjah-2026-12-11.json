@@ -12,7 +12,7 @@
   "city": "Sharjah",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sharjah Warriorz won the toss and bowl first.",
   "teams": [
     {
       "name": "Sharjah Warriorz",
@@ -20,24 +20,24 @@
       "players": [
         "Tim Seifert",
         "Paul Walter",
-        "James Rew",
-        "Farhan Khan",
+        "Tom Banton",
         "Brandon McMullen",
         "Sikandar Raza",
         "Mohammad Nabi",
         "Luqman Faisal",
+        "Adam Milne",
+        "Farhan Khan",
         "Adil Rashid",
-        "Waqar Salamkheil",
-        "Adam Milne"
+        "Waqar Salamkheil"
       ],
       "roles": [
         "WK",
         "AR",
         "BAT",
+        "AR",
+        "AR",
+        "AR",
         "BOWL",
-        "AR",
-        "AR",
-        "AR",
         "BOWL",
         "BOWL",
         "BOWL",
@@ -62,30 +62,30 @@
       "name": "MI Emirates",
       "short": "MIE",
       "players": [
-        "Wasim Akram",
         "Muhammad Waseem",
-        "Tajinder Singh",
-        "Fazalhaq Farooqi",
-        "Rashid Khan",
-        "Jordan Thompson",
         "Kusal Perera",
+        "Sanjay Krishnamurthy",
         "Nicholas Pooran",
         "Sherfane Rutherford",
-        "Romario Shepherd",
-        "Kieron Pollard"
+        "Kieron Pollard",
+        "Rashid Khan",
+        "Chris Jordan",
+        "Jordan Thompson",
+        "Allah Mohammad Ghazanfar",
+        "Zahoor Khan"
       ],
       "roles": [
-        "AR",
         "BAT",
         "BAT",
-        "BOWL",
         "AR",
-        "AR",
-        "BAT",
         "WK",
         "BAT",
         "AR",
-        "AR"
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
       ],
       "captain": "Kieron Pollard",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 41744,
     "url": "https://khelnow.com/live-cricket-score/sharjah-warriorz-vs-mi-emirates-international-league-t20-11th-december-2026-41744",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "international-league-t20-2026"
+  "series_id": "international-league-t20-2026",
+  "batting_first": 1
 }
