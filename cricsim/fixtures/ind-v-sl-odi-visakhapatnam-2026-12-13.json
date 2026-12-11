@@ -1,0 +1,112 @@
+{
+  "id": "ind-v-sl-odi-visakhapatnam-2026-12-13",
+  "title": "India v Sri Lanka",
+  "date": "2026-12-13",
+  "start_time": "14:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Sri Lanka tour of India · 1st Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium, Visakhapatnam",
+  "venue_search": "dr. y.s. rajasekhara reddy aca-vdca cricket stadium",
+  "city": "Visakhapatnam",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "India",
+      "short": "IND",
+      "players": [
+        "Rohit Sharma",
+        "Ruturaj Gaikwad",
+        "Virat Kohli",
+        "Shreyas Iyer",
+        "Ishan Kishan",
+        "Axar Patel",
+        "Naman Dhir",
+        "Auqib Nabi Dar",
+        "Mohammed Siraj",
+        "Arshdeep Singh",
+        "Yash Thakur"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Rohit Sharma",
+        "Ruturaj Gaikwad",
+        "Virat Kohli",
+        "Shreyas Iyer",
+        "Ishan Kishan",
+        "Axar Patel",
+        "Naman Dhir",
+        "Auqib Nabi Dar",
+        "Mohammed Siraj",
+        "Arshdeep Singh",
+        "Yash Thakur"
+      ]
+    },
+    {
+      "name": "Sri Lanka",
+      "short": "SL",
+      "players": [
+        "Lahiru Udara",
+        "Pasindu Sooriyabandara",
+        "Dinesh Chandimal",
+        "Kamindu Mendis",
+        "Dhananjaya de Silva",
+        "Kusal Mendis",
+        "Sonal Dinusha",
+        "Milan Rathnayake",
+        "Lahiru Kumara",
+        "Asitha Fernando",
+        "Prabath Jayasuriya"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kusal Mendis",
+      "squad": [
+        "Lahiru Udara",
+        "Pasindu Sooriyabandara",
+        "Dinesh Chandimal",
+        "Kamindu Mendis",
+        "Dhananjaya de Silva",
+        "Kusal Mendis",
+        "Sonal Dinusha",
+        "Milan Rathnayake",
+        "Lahiru Kumara",
+        "Asitha Fernando",
+        "Prabath Jayasuriya"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 38219,
+    "url": "https://khelnow.com/live-cricket-score/india-vs-sri-lanka-sri-lanka-tour-of-india-13th-december-2026-38219",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "sri-lanka-tour-of-india-2026"
+}
