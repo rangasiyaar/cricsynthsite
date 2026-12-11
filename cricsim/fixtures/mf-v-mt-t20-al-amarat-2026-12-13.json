@@ -1,0 +1,113 @@
+{
+  "id": "mf-v-mt-t20-al-amarat-2026-12-13",
+  "title": "Mustafa Fragrance v Muscat Thunders",
+  "date": "2026-12-13",
+  "start_time": "20:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 18th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Mustafa Fragrance",
+      "short": "MF",
+      "players": [
+        "Imran Ali",
+        "Azmat Ullah Qazi",
+        "Mainuddin Monir",
+        "Maurya Sanket",
+        "Narayana Satish",
+        "Jabir Khan",
+        "Syed Ghouse Hussaini",
+        "Sohail Ahmad",
+        "Usman Ali",
+        "Rana Muhammad Naeem",
+        "Muhammad Umar Muhammad Jamil"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Usman Ali",
+      "squad": [
+        "Imran Ali",
+        "Azmat Ullah Qazi",
+        "Mainuddin Monir",
+        "Maurya Sanket",
+        "Narayana Satish",
+        "Jabir Khan",
+        "Syed Ghouse Hussaini",
+        "Sohail Ahmad",
+        "Usman Ali",
+        "Rana Muhammad Naeem",
+        "Muhammad Umar Muhammad Jamil"
+      ]
+    },
+    {
+      "name": "Muscat Thunders",
+      "short": "MT",
+      "players": [
+        "Afriedh KT",
+        "Aryadevsinh Vaghela",
+        "Ganesh Chandrashekhar",
+        "Hashir Anwar Dafedar",
+        "Jatinder Singh",
+        "Jeet Vrajesh Shah",
+        "Samay Shrivastava",
+        "Sandeep Goud",
+        "Saumya Bhavin Sampat",
+        "Siddharth Bukkapatnam",
+        "Usama Aqeel Ahmad"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Jatinder Singh",
+      "squad": [
+        "Afriedh KT",
+        "Aryadevsinh Vaghela",
+        "Ganesh Chandrashekhar",
+        "Hashir Anwar Dafedar",
+        "Jatinder Singh",
+        "Jeet Vrajesh Shah",
+        "Samay Shrivastava",
+        "Sandeep Goud",
+        "Saumya Bhavin Sampat",
+        "Siddharth Bukkapatnam",
+        "Usama Aqeel Ahmad"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42086,
+    "url": "https://khelnow.com/live-cricket-score/mustafa-fragrance-vs-muscat-thunders-oman-d20-league-13th-december-2026-42086",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
