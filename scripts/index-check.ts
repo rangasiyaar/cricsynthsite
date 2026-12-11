@@ -6,8 +6,8 @@ import { Google } from "../master/src/gcp.ts";
 const env = process.env;
 if (!env.GOOGLE_SA) throw new Error("Needs GOOGLE_SA");
 const SITE = env.SC_SITE || "sc-domain:cricsynthesis.in";
-const urls = (env.URLS || "").split(",").map((u) => u.trim()).filter((u) => u.startsWith("https://cricsynthesis.in/")
-  || u.startsWith("https://www.cricsynthesis.in/"));
+const urls = (env.URLS || "").split(",").map((u) => u.trim())
+  .filter((u) => /^https:\/\/([a-z0-9-]+\.)?cricsynthesis\.in\//.test(u));          // our own domain and its subdomains only
 const g = new Google(env.GOOGLE_SA);
 for (const u of urls.slice(0, 40)) {
   try {
