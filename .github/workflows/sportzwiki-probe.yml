@@ -1,4 +1,4 @@
-name: Sportzwiki probe
+name: Source probe
 
 # Read-only, by hand: what livescore.sportzwiki.com's pages and their data calls hold (scripts/sportzwiki_probe.py),
 # for the data-source switch. A handful of polite requests per run.
@@ -6,10 +6,10 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "Probe step (discover, analyse)"
+        description: "Probe step: discover / analyse (Sportzwiki), crex-discover / crex-analyse (CREX)"
         default: discover
       arg:
-        description: "Match page URL on livescore.sportzwiki.com (discover only)"
+        description: "Match page URL on livescore.sportzwiki.com or crex.com (discover steps)"
         required: false
         default: ""
 
@@ -24,6 +24,6 @@ jobs:
       - uses: actions/checkout@v4
       - env: { STEP: "${{ inputs.step }}", ARG: "${{ inputs.arg }}" }
         run: |
-          [[ "$STEP" =~ ^[a-z]+$ ]] || { echo "::error::bad step"; exit 1; }
-          [[ -z "$ARG" || "$ARG" == https://livescore.sportzwiki.com/* ]] || { echo "::error::arg must be a Sportzwiki page"; exit 1; }
-          python3 scripts/sportzwiki_probe.py "$STEP" "$ARG"
+          [[ "$STEP" =~ ^[a-z-]+$ ]] || { echo "::error::bad step"; exit 1; }
+          [[ -z "$ARG" || "$ARG" == https://livescore.sportzwiki.com/* || "$ARG" == https://crex.com/* ]] || { echo "::error::arg must be a Sportzwiki or CREX page"; exit 1; }
+          if [[ "$STEP" == crex-* ]]; then python3 scripts/crex_probe.py "${STEP#crex-}" "$ARG"; else python3 scripts/sportzwiki_probe.py "$STEP" "$ARG"; fi
