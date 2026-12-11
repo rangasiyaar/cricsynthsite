@@ -1,0 +1,439 @@
+{
+ "id": "wi-w-v-pak-w-t20-roseau-2026-12-11",
+ "innings": [
+  {
+   "team": "Pakistan Women",
+   "runs": 176,
+   "wickets": 8,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Sadaf Shamas",
+     "dismissal": "c J Claxton b DJS Dottin",
+     "runs": 53,
+     "balls": 35,
+     "fours": 9,
+     "sixes": 0
+    },
+    {
+     "name": "Shawaal Zulfiqar",
+     "dismissal": "c J Glasgow b A Alleyne",
+     "runs": 14,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Sidra Ameen",
+     "dismissal": "runout (A Alleyne / E Brathwaite)",
+     "runs": 34,
+     "balls": 29,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Muneeba Ali",
+     "dismissal": "c S Taylor b K Ramharack",
+     "runs": 30,
+     "balls": 19,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Fatima Sana",
+     "dismissal": "c J Glasgow b J Claxton",
+     "runs": 19,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ayesha Zafar",
+     "dismissal": "runout (J Claxton / A Fletcher)",
+     "runs": 3,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Najiha Alvi",
+     "dismissal": "c DJS Dottin b J Claxton",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tuba Hassan",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tasmia Rubab",
+     "dismissal": "b A Alleyne",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Umm e Hani",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 1,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chinelle Henry",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Hayley Matthews",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Aaliyah Alleyne",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Deandra Dottin",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Karishma Ramharack",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Afy Fletcher",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jahzara Claxton",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shawaal Zulfiqar",
+     "score": 36,
+     "over": "4.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sadaf Shamas",
+     "score": 84,
+     "over": "9.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sidra Ameen",
+     "score": 128,
+     "over": "14.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Muneeba Ali",
+     "score": 138,
+     "over": "15.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ayesha Zafar",
+     "score": 144,
+     "over": "16.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Najiha Alvi",
+     "score": 163,
+     "over": "18.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Fatima Sana",
+     "score": 165,
+     "over": "18.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Tasmia Rubab",
+     "score": 172,
+     "over": "19.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 8,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 50
+  },
+  {
+   "team": "West Indies Women",
+   "runs": 173,
+   "wickets": 10,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Eboni Brathwaite",
+     "dismissal": "c T Hassan b F Sana",
+     "runs": 22,
+     "balls": 16,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Hayley Matthews",
+     "dismissal": "c S Zulfiqar b A Zafar",
+     "runs": 6,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Jahzara Claxton",
+     "dismissal": "c F Sana b T Rubab",
+     "runs": 22,
+     "balls": 13,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Shemaine Campbelle",
+     "dismissal": "runout (F Sana / S Ameen)",
+     "runs": 69,
+     "balls": 40,
+     "fours": 6,
+     "sixes": 3
+    },
+    {
+     "name": "Chinelle Henry",
+     "dismissal": "b T Hassan",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Deandra Dottin",
+     "dismissal": "st N Alvi b M Riasat",
+     "runs": 5,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Stafanie Taylor",
+     "dismissal": "c S Shamas b U e Hani",
+     "runs": 19,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Jannillea Glasgow",
+     "dismissal": "runout (U e Hani)",
+     "runs": 8,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aaliyah Alleyne",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Afy Fletcher",
+     "dismissal": "runout (N Alvi / S Ameen)",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Karishma Ramharack",
+     "dismissal": "b U e Hani",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ayesha Zafar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Fatima Sana",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Umm e Hani",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Tasmia Rubab",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Tuba Hassan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Momina Riasat",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Hayley Matthews",
+     "score": 18,
+     "over": "2.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Jahzara Claxton",
+     "score": 46,
+     "over": "4.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Eboni Brathwaite",
+     "score": 52,
+     "over": "5.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Chinelle Henry",
+     "score": 61,
+     "over": "7.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Deandra Dottin",
+     "score": 75,
+     "over": "10.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Stafanie Taylor",
+     "score": 139,
+     "over": "15.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shemaine Campbelle",
+     "score": 159,
+     "over": "18.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Jannillea Glasgow",
+     "score": 172,
+     "over": "19.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Afy Fletcher",
+     "score": 173,
+     "over": "19.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Karishma Ramharack",
+     "score": 173,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 10,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Pakistan Women won",
+ "winner": "Pakistan Women"
+}
