@@ -12,7 +12,7 @@
   "city": "Gelephu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Nepal A won the toss and bat first.",
   "teams": [
     {
       "name": "Nepal A",
@@ -20,28 +20,28 @@
       "players": [
         "Abhisekh Tiwari",
         "Arjun Gharti",
-        "Ashok Dhami",
-        "Bibek Kumar Yadav",
         "Bishal Sushling",
-        "Deepak Bohara",
+        "Bibek Kumar Yadav",
         "Deepak Dumre",
-        "Dipesh Kandel",
-        "Prakash Jaisi",
+        "Deepak Bohara",
+        "Pratis GC",
+        "Rupesh Singh",
         "Santosh Yadav",
-        "Yuvraj Khatri"
+        "Yuvraj Khatri",
+        "Dipesh Kandel"
       ],
       "roles": [
         "AR",
+        "BAT",
+        "BAT",
+        "AR",
         "WK",
+        "BAT",
         "BOWL",
         "AR",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
         "BOWL",
-        "AR",
-        "BOWL"
+        "AR"
       ],
       "captain": "Santosh Yadav",
       "squad": [
@@ -62,28 +62,28 @@
       "name": "Bhutan",
       "short": "BHU",
       "players": [
-        "Sonam Chophel",
         "Gakul Ghalley",
         "Namgang Chojay",
         "Namgay Thinley",
-        "Tashi Phuntsho",
         "Ranjung Mikyo Dorji",
-        "Tashi Dorji",
+        "Sonam Chophel",
         "Sonam Yeshey",
         "Tashi Chophel",
+        "Tashi Dorji",
+        "Tashi Phuntsho",
         "Tenjin Rabgey",
         "Thinley Jamtsho"
       ],
       "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
         "WK",
-        "BAT",
-        "BAT",
-        "AR",
-        "BAT",
-        "AR",
-        "BOWL",
         "BOWL",
         "AR",
+        "BOWL",
+        "BAT",
         "BAT",
         "AR"
       ],
@@ -107,7 +107,8 @@
     "kn": 42136,
     "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-gelephu-men's-t20i-series-12th-december-2026-42136",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "gelephu-men-s-t20i-series-2026"
+  "series_id": "gelephu-men-s-t20i-series-2026",
+  "batting_first": 0
 }
