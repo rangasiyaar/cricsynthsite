@@ -1,0 +1,113 @@
+{
+  "id": "jer-v-nam-odi-kathmandu-2026-12-14",
+  "title": "Jersey v Namibia",
+  "date": "2026-12-14",
+  "start_time": "09:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 18th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Jersey",
+      "short": "JER",
+      "players": [
+        "Julius Sumerauer",
+        "Patrick Gouge",
+        "Josh Lawrenson",
+        "Zak Tribe",
+        "Jonty Jenner",
+        "Harrison Carlyon",
+        "Charlie Brennan",
+        "Benjamin Ward",
+        "Scott van Breda",
+        "Jake Dunford",
+        "Charles Perchard"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL"
+      ],
+      "captain": "Charles Perchard",
+      "squad": [
+        "Julius Sumerauer",
+        "Patrick Gouge",
+        "Josh Lawrenson",
+        "Zak Tribe",
+        "Jonty Jenner",
+        "Harrison Carlyon",
+        "Charlie Brennan",
+        "Benjamin Ward",
+        "Scott van Breda",
+        "Jake Dunford",
+        "Charles Perchard"
+      ]
+    },
+    {
+      "name": "Namibia",
+      "short": "NAM",
+      "players": [
+        "Michael van Lingen",
+        "Louren Steenkamp",
+        "Jan Frylinck",
+        "Gerhard Erasmus",
+        "Malan Kruger",
+        "Jonathan Smit",
+        "Zane Green",
+        "Bernard Scholtz",
+        "Max Heingo",
+        "Jack Brassell",
+        "Waldo Smith"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Gerhard Erasmus",
+      "squad": [
+        "Michael van Lingen",
+        "Louren Steenkamp",
+        "Jan Frylinck",
+        "Gerhard Erasmus",
+        "Malan Kruger",
+        "Jonathan Smit",
+        "Zane Green",
+        "Bernard Scholtz",
+        "Max Heingo",
+        "Jack Brassell",
+        "Waldo Smith"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42053,
+    "url": "https://khelnow.com/live-cricket-score/jersey-vs-namibia-icc-cricket-world-cup-qualifier-play-off-14th-december-2026-42053",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+}

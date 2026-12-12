@@ -1,0 +1,113 @@
+{
+  "id": "nep-v-can-odi-kirtipur-2026-12-14",
+  "title": "Nepal v Canada",
+  "date": "2026-12-14",
+  "start_time": "09:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 17th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+  "venue_search": "tribhuvan university international cricket ground",
+  "city": "Kirtipur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nepal",
+      "short": "NEP",
+      "players": [
+        "Kushal Bhurtel",
+        "Aasif Sheikh",
+        "Ishan Pandey",
+        "Rohit Paudel",
+        "Dev Khanal",
+        "Basir Ahamad",
+        "Nandan Yadav",
+        "KC Karan",
+        "Abhishek Gautam",
+        "Sandeep Lamichhane",
+        "Lalit Rajbanshi"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sandeep Lamichhane",
+      "squad": [
+        "Kushal Bhurtel",
+        "Aasif Sheikh",
+        "Ishan Pandey",
+        "Rohit Paudel",
+        "Dev Khanal",
+        "Basir Ahamad",
+        "Nandan Yadav",
+        "KC Karan",
+        "Abhishek Gautam",
+        "Sandeep Lamichhane",
+        "Lalit Rajbanshi"
+      ]
+    },
+    {
+      "name": "Canada",
+      "short": "CAN",
+      "players": [
+        "Ali Nadeem Abbasi",
+        "Yuvraj Samra",
+        "Toby Albert",
+        "Harsh Thaker",
+        "Nicholas Kirton",
+        "Shivam Sharma",
+        "Sheel Patel",
+        "Hamza Tariq",
+        "Sukhjinder Singh",
+        "Kaleem Sana",
+        "Zahid Shirzad"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ali Nadeem Abbasi",
+      "squad": [
+        "Ali Nadeem Abbasi",
+        "Yuvraj Samra",
+        "Toby Albert",
+        "Harsh Thaker",
+        "Nicholas Kirton",
+        "Shivam Sharma",
+        "Sheel Patel",
+        "Hamza Tariq",
+        "Sukhjinder Singh",
+        "Kaleem Sana",
+        "Zahid Shirzad"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42052,
+    "url": "https://khelnow.com/live-cricket-score/nepal-vs-canada-icc-cricket-world-cup-qualifier-play-off-14th-december-2026-42052",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+}
