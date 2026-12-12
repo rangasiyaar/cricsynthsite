@@ -12,34 +12,34 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Jersey won the toss and bat first.",
   "teams": [
     {
       "name": "Nepal",
       "short": "NEP",
       "players": [
-        "Aasif Sheikh",
         "Kushal Bhurtel",
-        "Dev Khanal",
-        "Abhishek Gautam",
+        "Aasif Sheikh",
         "Ishan Pandey",
-        "KC Karan",
-        "Gulshan Jha",
         "Rohit Paudel",
+        "Dev Khanal",
+        "Basir Ahamad",
+        "Nandan Yadav",
+        "KC Karan",
+        "Abhishek Gautam",
         "Sandeep Lamichhane",
-        "Lalit Rajbanshi",
-        "Basir Ahamad"
+        "Lalit Rajbanshi"
       ],
       "roles": [
+        "BAT",
         "WK",
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
-        "AR",
-        "AR",
+        "BAT",
         "BOWL",
+        "AR",
+        "AR",
+        "BAT",
         "BOWL",
         "BOWL"
       ],
@@ -66,25 +66,25 @@
         "Patrick Gouge",
         "Josh Lawrenson",
         "Zak Tribe",
-        "Harrison Carlyon",
         "Jonty Jenner",
+        "Harrison Carlyon",
         "Charlie Brennan",
         "Benjamin Ward",
+        "Scott van Breda",
         "Jake Dunford",
-        "Charles Perchard",
-        "George Richardson"
+        "Charles Perchard"
       ],
       "roles": [
         "AR",
         "BAT",
         "BAT",
         "BAT",
-        "AR",
-        "BAT",
         "BAT",
         "AR",
+        "BAT",
+        "AR",
+        "BAT",
         "WK",
-        "BOWL",
         "BOWL"
       ],
       "captain": "Charles Perchard",
@@ -107,7 +107,8 @@
     "kn": 42048,
     "url": "https://khelnow.com/live-cricket-score/nepal-vs-jersey-icc-cricket-world-cup-qualifier-play-off-12th-december-2026-42048",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026",
+  "batting_first": 1
 }

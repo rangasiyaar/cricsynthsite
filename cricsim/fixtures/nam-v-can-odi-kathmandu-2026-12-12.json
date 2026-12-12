@@ -12,33 +12,33 @@
   "city": "Kathmandu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Canada won the toss and bowl first.",
   "teams": [
     {
       "name": "Namibia",
       "short": "NAM",
       "players": [
-        "Zane Green",
-        "Malan Kruger",
-        "Louren Steenkamp",
-        "Gerhard Erasmus",
-        "Jan Frylinck",
         "Michael van Lingen",
+        "Louren Steenkamp",
+        "Jan Frylinck",
+        "Gerhard Erasmus",
+        "Malan Kruger",
         "Jonathan Smit",
-        "Jan Balt",
+        "Zane Green",
         "Bernard Scholtz",
+        "Max Heingo",
         "Jack Brassell",
-        "Max Heingo"
+        "Waldo Smith"
       ],
       "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
         "WK",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
-        "AR",
-        "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -62,21 +62,19 @@
       "name": "Canada",
       "short": "CAN",
       "players": [
-        "Hamza Tariq",
-        "Toby Albert",
         "Ali Nadeem Abbasi",
-        "Aaditya  Varadharajan",
         "Yuvraj Samra",
+        "Toby Albert",
         "Harsh Thaker",
         "Nicholas Kirton",
+        "Shivam Sharma",
+        "Sheel Patel",
+        "Hamza Tariq",
         "Sukhjinder Singh",
         "Kaleem Sana",
-        "Zahid Shirzad",
-        "Sheel Patel"
+        "Zahid Shirzad"
       ],
       "roles": [
-        "WK",
-        "BAT",
         "BAT",
         "BAT",
         "BAT",
@@ -84,10 +82,12 @@
         "AR",
         "AR",
         "BOWL",
+        "WK",
+        "AR",
         "BOWL",
         "BOWL"
       ],
-      "captain": "Hamza Tariq",
+      "captain": "Ali Nadeem Abbasi",
       "squad": [
         "Hamza Tariq",
         "Toby Albert",
@@ -107,7 +107,8 @@
     "kn": 42049,
     "url": "https://khelnow.com/live-cricket-score/namibia-vs-canada-icc-cricket-world-cup-qualifier-play-off-12th-december-2026-42049",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026",
+  "batting_first": 0
 }
