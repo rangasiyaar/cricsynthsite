@@ -1,0 +1,113 @@
+{
+  "id": "ind-a-w-v-en-a-w-odi-mumbai-2026-12-14",
+  "title": "India A Women v England A Women",
+  "date": "2026-12-14",
+  "start_time": "14:00",
+  "format": "OD",
+  "gender": "female",
+  "competition": "England A Women tour of India · 3rd Match",
+  "comp_key": "england-a-women-tour-of-india",
+  "venue": "Wankhede Stadium, Mumbai",
+  "venue_search": "wankhede stadium",
+  "city": "Mumbai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "India A Women",
+      "short": "IND-A-W",
+      "players": [
+        "Vrinda Dinesh",
+        "Priya Punia",
+        "Anushka Sharma",
+        "Tejal Hasabnis",
+        "Gunalan Kamalini",
+        "Nikki Prasad",
+        "Minnu Mani",
+        "Akshita Bhagat",
+        "Kashvee Gautam",
+        "Amisha Bahukhandi",
+        "Saima Thakor"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR"
+      ],
+      "captain": "Anushka Sharma",
+      "squad": [
+        "Vrinda Dinesh",
+        "Priya Punia",
+        "Anushka Sharma",
+        "Tejal Hasabnis",
+        "Gunalan Kamalini",
+        "Nikki Prasad",
+        "Minnu Mani",
+        "Akshita Bhagat",
+        "Kashvee Gautam",
+        "Amisha Bahukhandi",
+        "Saima Thakor"
+      ]
+    },
+    {
+      "name": "England A Women",
+      "short": "EN-A-W",
+      "players": [
+        "Grace Scrivens",
+        "Kira Chathli",
+        "Jodi Grewcock",
+        "Katie George",
+        "Mady Villiers",
+        "Niamh Holland",
+        "Emma Jones",
+        "Hannah Baker",
+        "Grace Ballinger",
+        "Lauren Filer",
+        "Ryana Macdonald-Gay"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Kira Chathli",
+      "squad": [
+        "Grace Scrivens",
+        "Kira Chathli",
+        "Jodi Grewcock",
+        "Katie George",
+        "Mady Villiers",
+        "Niamh Holland",
+        "Emma Jones",
+        "Hannah Baker",
+        "Grace Ballinger",
+        "Lauren Filer",
+        "Ryana Macdonald-Gay"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41432,
+    "url": "https://khelnow.com/live-cricket-score/india-a-women-vs-england-a-women-england-a-women-tour-of-india-14th-december-2026-41432",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "england-a-women-tour-of-india-2026"
+}
