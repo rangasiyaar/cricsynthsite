@@ -1,0 +1,326 @@
+{
+ "id": "nam-v-can-odi-kathmandu-2026-12-12",
+ "innings": [
+  {
+   "team": "Namibia",
+   "runs": 209,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Michael van Lingen",
+     "dismissal": "c N Kirton b Z Shirzad",
+     "runs": 26,
+     "balls": 43,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Louren Steenkamp",
+     "dismissal": "c AN Abbasi b S Sharma",
+     "runs": 26,
+     "balls": 39,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Jan Frylinck",
+     "dismissal": "c AN Abbasi b S Sharma",
+     "runs": 29,
+     "balls": 47,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Gerhard Erasmus",
+     "dismissal": "c AN Abbasi b S Singh",
+     "runs": 12,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Malan Kruger",
+     "dismissal": "c T Albert b S Patel",
+     "runs": 1,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Zane Green",
+     "dismissal": "c N Kirton b S Patel",
+     "runs": 9,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Jonathan Smit",
+     "dismissal": "not out",
+     "runs": 56,
+     "balls": 68,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Waldo Smith",
+     "dismissal": "not out",
+     "runs": 35,
+     "balls": 49,
+     "fours": 6,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kaleem Sana",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 7
+    },
+    {
+     "name": "Zahid Shirzad",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 57,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Shivam Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sukhjinder Singh",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 26,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Harsh Thaker",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sheel Patel",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Michael van Lingen",
+     "score": 50,
+     "over": "11.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Louren Steenkamp",
+     "score": 69,
+     "over": "16.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jan Frylinck",
+     "score": 103,
+     "over": "24.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Malan Kruger",
+     "score": 105,
+     "over": "26.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Gerhard Erasmus",
+     "score": 105,
+     "over": "27.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Zane Green",
+     "score": 119,
+     "over": "34.4"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 3,
+    "w": 11,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 46
+  },
+  {
+   "team": "Canada",
+   "runs": 211,
+   "wickets": 4,
+   "overs": "39.5",
+   "batting": [
+    {
+     "name": "Toby Albert",
+     "dismissal": "b JT Brassell",
+     "runs": 6,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Yuvraj Samra",
+     "dismissal": "c Z Green b J Smit",
+     "runs": 31,
+     "balls": 34,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Ali Nadeem Abbasi",
+     "dismissal": "b G Erasmus",
+     "runs": 86,
+     "balls": 105,
+     "fours": 11,
+     "sixes": 0
+    },
+    {
+     "name": "Harsh Thaker",
+     "dismissal": "c Z Green b JT Brassell",
+     "runs": 12,
+     "balls": 31,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nicholas Kirton",
+     "dismissal": "not out",
+     "runs": 50,
+     "balls": 52,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Hamza Tariq",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jonathan Smit",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Jack Brassell",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 3
+    },
+    {
+     "name": "Bernard Scholtz",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Max Heingo",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Gerhard Erasmus",
+     "overs": "3.5",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Waldo Smith",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Toby Albert",
+     "score": 39,
+     "over": "7.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yuvraj Samra",
+     "score": 44,
+     "over": "8.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Harsh Thaker",
+     "score": 76,
+     "over": "21.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ali Nadeem Abbasi",
+     "score": 200,
+     "over": "39.1"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 2,
+    "w": 8,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Canada won",
+ "winner": "Canada"
+}
