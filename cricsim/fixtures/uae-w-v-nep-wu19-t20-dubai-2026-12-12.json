@@ -12,36 +12,36 @@
   "city": "Dubai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Nepal Women Under-19s won the toss and bat first.",
   "teams": [
     {
       "name": "United Arab Emirates Women Under-19s",
       "short": "UAE-W",
       "players": [
-        "Emily Thomas",
-        "Mehul Pranav Kulkarni",
-        "Neha Kumari",
-        "Sai Thite",
-        "Merlin Abraham",
-        "Uttara Iyer",
-        "Subaneetha Saravanan",
-        "Malavika Rajeev",
         "Mehak Thakur",
-        "Fiza Ayub",
-        "Janani Thirukkumaran"
+        "Merlin Abraham",
+        "Malavika Rajeev",
+        "Neha Kumari",
+        "Emily Thomas",
+        "Janani Thirukkumaran",
+        "Mehul Pranav Kulkarni",
+        "Simran Sheth",
+        "Sai Thite",
+        "Al Maseera Jahangir",
+        "Fiza Ayub"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
+        "BOWL",
         "AR",
         "BOWL",
-        "BOWL",
         "BAT",
-        "AR"
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT"
       ],
       "squad": [
         "Emily Thomas",
@@ -59,36 +59,37 @@
         "Simran Sheth",
         "Malavika Rajeev",
         "Mehak Thakur"
-      ]
+      ],
+      "captain": "Mehak Thakur"
     },
     {
       "name": "Nepal Women Under-19s",
       "short": "NEP-WU19",
       "players": [
-        "Prinsha Magar",
-        "Pratha Shrestha",
-        "Purnima Rajbanshi",
-        "Tika Shah",
-        "Anju Parki",
-        "Sakshi Yadav",
-        "Sabitri Dhami",
-        "Rachana Chaudhary",
+        "Sony Pakhrin",
         "Anjila Pathak",
+        "Trisana Bishwokarma",
+        "Sabitri Dhami",
+        "Prinsha Magar",
+        "Rachana Chaudhary",
+        "Riya Sharma",
         "Manisha Chaudhary",
-        "Ashna Chaudhary"
+        "Sakshi Yadav",
+        "Tika Shah",
+        "Aashika Mahara"
       ],
       "roles": [
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
+        "BOWL",
         "AR",
         "AR",
-        "AR",
+        "WK",
         "BOWL",
         "BOWL",
         "BOWL",
-        "BAT"
+        "AR",
+        "BAT",
+        "BOWL"
       ],
       "squad": [
         "Prinsha Magar",
@@ -113,7 +114,8 @@
     "kn": 42184,
     "url": "https://khelnow.com/live-cricket-score/united-arab-emirates-women-under-19s-vs-nepal-women-under-19s-acc-women's-u19-asia-cup-12th-december-2026-42184",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "acc-women-s-u19-asia-cup-2026"
+  "series_id": "acc-women-s-u19-asia-cup-2026",
+  "batting_first": 1
 }
