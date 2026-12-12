@@ -1,0 +1,113 @@
+{
+  "id": "ban-wu19-v-nep-wu19-t20-dubai-2026-12-14",
+  "title": "Bangladesh Women Under-19s v Nepal Women Under-19s",
+  "date": "2026-12-14",
+  "start_time": "14:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "ACC Women's U19 Asia Cup · 8th Match",
+  "comp_key": "acc-women-s-u19-asia-cup",
+  "venue": "ICC Academy Ground No 2, Dubai",
+  "venue_search": "icc academy ground no 2",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Bangladesh Women Under-19s",
+      "short": "BAN-WU19",
+      "players": [
+        "Shamiha Saba",
+        "Achena Jannat",
+        "Nishita Akter Nishi",
+        "Sadia Islam",
+        "Sadia Akter",
+        "Shirina Khatun",
+        "Mymuna Naher",
+        "Farjana Easmin",
+        "Tithi Das",
+        "Afrin Akter Mim",
+        "Lima Khatun"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sadia Islam",
+      "squad": [
+        "Shamiha Saba",
+        "Achena Jannat",
+        "Nishita Akter Nishi",
+        "Sadia Islam",
+        "Sadia Akter",
+        "Shirina Khatun",
+        "Mymuna Naher",
+        "Farjana Easmin",
+        "Tithi Das",
+        "Afrin Akter Mim",
+        "Lima Khatun"
+      ]
+    },
+    {
+      "name": "Nepal Women Under-19s",
+      "short": "NEP-WU19",
+      "players": [
+        "Sony Pakhrin",
+        "Anjila Pathak",
+        "Trisana Bishwokarma",
+        "Sabitri Dhami",
+        "Prinsha Magar",
+        "Rachana Chaudhary",
+        "Riya Sharma",
+        "Manisha Chaudhary",
+        "Sakshi Yadav",
+        "Tika Shah",
+        "Aashika Mahara"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Sony Pakhrin",
+      "squad": [
+        "Sony Pakhrin",
+        "Anjila Pathak",
+        "Trisana Bishwokarma",
+        "Sabitri Dhami",
+        "Prinsha Magar",
+        "Rachana Chaudhary",
+        "Riya Sharma",
+        "Manisha Chaudhary",
+        "Sakshi Yadav",
+        "Tika Shah",
+        "Aashika Mahara"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42189,
+    "url": "https://khelnow.com/live-cricket-score/bangladesh-women-under-19s-vs-nepal-women-under-19s-acc-women's-u19-asia-cup-14th-december-2026-42189",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "acc-women-s-u19-asia-cup-2026"
+}
