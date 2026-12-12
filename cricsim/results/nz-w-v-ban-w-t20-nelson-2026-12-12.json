@@ -1,0 +1,315 @@
+{
+ "id": "nz-w-v-ban-w-t20-nelson-2026-12-12",
+ "innings": [
+  {
+   "team": "New Zealand Women",
+   "runs": 169,
+   "wickets": 3,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Amelia Kerr",
+     "dismissal": "c D Biswas b R Khan",
+     "runs": 35,
+     "balls": 27,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Georgia Plimmer",
+     "dismissal": "c R Moni b A Ashima",
+     "runs": 47,
+     "balls": 36,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Izzy Sharp",
+     "dismissal": "c R Khan b R Moni",
+     "runs": 11,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Maddy Green",
+     "dismissal": "not out",
+     "runs": 54,
+     "balls": 26,
+     "fours": 5,
+     "sixes": 2
+    },
+    {
+     "name": "Brooke Halliday",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sanjida Akter Meghla",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Disha Biswas",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rabeya Khan",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ritu Moni",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nahida Akter",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Afia Ashima",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Amelia Kerr",
+     "score": 71,
+     "over": "7.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Izzy Sharp",
+     "score": 91,
+     "over": "11.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Georgia Plimmer",
+     "score": 104,
+     "over": "13.4"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 0,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 52
+  },
+  {
+   "team": "Bangladesh Women",
+   "runs": 104,
+   "wickets": 7,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Dilara Akter",
+     "dismissal": "c G Plimmer b NH Patel",
+     "runs": 8,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Juairiya Ferdous",
+     "dismissal": "c & b J Kerr",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sathi Rani",
+     "dismissal": "runout (Izzy Sharp / PM Inglis)",
+     "runs": 8,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nigar Sultana",
+     "dismissal": "lbw b R Mair",
+     "runs": 22,
+     "balls": 24,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Sobhana Mostary",
+     "dismissal": "c PM Inglis b J Kerr",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Afia Ashima",
+     "dismissal": "not out",
+     "runs": 25,
+     "balls": 26,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Ritu Moni",
+     "dismissal": "c F Devonshire b NH Patel",
+     "runs": 11,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rabeya Khan",
+     "dismissal": "c AC Kerr b R Mair",
+     "runs": 21,
+     "balls": 16,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Nahida Akter",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Bree Illing",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Jess Kerr",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 14,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nensi Patel",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rosemary Mair",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Amelia Kerr",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Juairiya Ferdous",
+     "score": 8,
+     "over": "1.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Dilara Akter",
+     "score": 8,
+     "over": "2.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sathi Rani",
+     "score": 35,
+     "over": "8.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nigar Sultana",
+     "score": 42,
+     "over": "10.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sobhana Mostary",
+     "score": 48,
+     "over": "11.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ritu Moni",
+     "score": 70,
+     "over": "15.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Rabeya Khan",
+     "score": 103,
+     "over": "19.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
