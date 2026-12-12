@@ -12,38 +12,38 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Mustafa Fragrance won the toss and bowl first.",
   "teams": [
     {
       "name": "Mustafa Fragrance",
       "short": "MF",
       "players": [
         "Imran Ali",
-        "Azmat Ullah Qazi",
         "Mainuddin Monir",
+        "Jabir Khan",
         "Maurya Sanket",
         "Narayana Satish",
-        "Jabir Khan",
+        "Shahbaz Shah Hussain",
+        "Shazaf Ali",
+        "Shehbaz Nasar",
         "Syed Ghouse Hussaini",
-        "Sohail Ahmad",
-        "Usman Ali",
-        "Rana Muhammad Naeem",
-        "Muhammad Umar Muhammad Jamil"
+        "Muhammad Umar Muhammad Jamil",
+        "Usman Ali"
       ],
       "roles": [
         "BOWL",
+        "BAT",
+        "BAT",
         "WK",
         "BAT",
         "BAT",
         "BAT",
         "BAT",
         "BAT",
-        "AR",
-        "AR",
-        "AR",
-        "BOWL"
+        "BOWL",
+        "AR"
       ],
-      "captain": "Usman Ali",
+      "captain": "Shehbaz Nasar",
       "squad": [
         "Imran Ali",
         "Azmat Ullah Qazi",
@@ -62,13 +62,13 @@
       "name": "Royal Oman Stallions",
       "short": "ROS",
       "players": [
-        "Adarsh Ramesh Manure",
         "Hasnain Ul Wahab",
         "Hassnain Ali Shah",
         "Junaid Ahmad",
         "Karan Sonavale",
         "Sami Khan",
         "Madhav Nagulluri",
+        "Mujibur Ali",
         "Mohammed Nadeem",
         "Sabin Raj",
         "Sagar Parmar",
@@ -76,12 +76,12 @@
       ],
       "roles": [
         "BAT",
-        "BAT",
         "BOWL",
         "BAT",
         "AR",
         "WK",
         "BAT",
+        "AR",
         "BAT",
         "AR",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 42083,
     "url": "https://khelnow.com/live-cricket-score/mustafa-fragrance-vs-royal-oman-stallions-oman-d20-league-12th-december-2026-42083",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "oman-d20-league-2026"
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 1
 }
