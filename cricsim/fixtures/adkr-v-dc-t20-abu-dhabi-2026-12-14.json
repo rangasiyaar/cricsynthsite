@@ -1,0 +1,113 @@
+{
+  "id": "adkr-v-dc-t20-abu-dhabi-2026-12-14",
+  "title": "Abu Dhabi Knight Riders v Dubai Capitals",
+  "date": "2026-12-14",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · 30th Match",
+  "comp_key": "international-league-t20",
+  "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+  "venue_search": "sheikh zayed stadium",
+  "city": "Abu Dhabi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Abu Dhabi Knight Riders",
+      "short": "ADKR",
+      "players": [
+        "Andre Fletcher",
+        "Colin Munro",
+        "Jason Holder",
+        "Moeen Ali",
+        "Andre Russell",
+        "Arab Gul",
+        "Gulbadin Naib",
+        "Amshi de Silva",
+        "Alishan Sharafu",
+        "Tahir Zaman",
+        "Sunil Narine"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Jason Holder",
+      "squad": [
+        "Andre Fletcher",
+        "Colin Munro",
+        "Jason Holder",
+        "Moeen Ali",
+        "Andre Russell",
+        "Arab Gul",
+        "Gulbadin Naib",
+        "Amshi de Silva",
+        "Alishan Sharafu",
+        "Tahir Zaman",
+        "Sunil Narine"
+      ]
+    },
+    {
+      "name": "Dubai Capitals",
+      "short": "DC",
+      "players": [
+        "Phil Salt",
+        "Faf du Plessis",
+        "Marcus Stoinis",
+        "Sam Billings",
+        "Rovman Powell",
+        "Rehan Ahmed",
+        "Hassan Khan",
+        "Karim Janat",
+        "Muhammad Arfan",
+        "Noor Ahmad",
+        "Muhammad Zuhaib Zubair"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sam Billings",
+      "squad": [
+        "Phil Salt",
+        "Faf du Plessis",
+        "Marcus Stoinis",
+        "Sam Billings",
+        "Rovman Powell",
+        "Rehan Ahmed",
+        "Hassan Khan",
+        "Karim Janat",
+        "Muhammad Arfan",
+        "Noor Ahmad",
+        "Muhammad Zuhaib Zubair"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41748,
+    "url": "https://khelnow.com/live-cricket-score/abu-dhabi-knight-riders-vs-dubai-capitals-international-league-t20-14th-december-2026-41748",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "international-league-t20-2026"
+}
