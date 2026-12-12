@@ -12,38 +12,38 @@
   "city": "Palmerston North",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Canterbury Magicians won the toss and bat first.",
   "teams": [
     {
       "name": "Central Hinds",
       "short": "CH-W",
       "players": [
-        "Georgia Kate Atkinson",
         "Emma McLeod",
+        "Georgia Kate Atkinson",
         "Cate Pedersen",
-        "Flora Devonshire",
         "Yasmeen Kareem",
         "Kerry-Anne Tomlinson",
-        "Hannah Rowe",
-        "Rosemary Mair",
         "Kate Gaging",
         "Ashtuti Kumar",
-        "Aniela Apperley"
+        "Aniela Apperley",
+        "Elizabeth Cohr",
+        "Grace Foreman",
+        "Jessica Ogden"
       ],
       "roles": [
-        "AR",
-        "BAT",
         "BAT",
         "AR",
+        "BAT",
         "BOWL",
         "BAT",
-        "AR",
-        "BOWL",
         "WK",
         "BOWL",
-        "BOWL"
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
       ],
-      "captain": "Hannah Rowe",
+      "captain": "Emma McLeod",
       "squad": [
         "Georgia Kate Atkinson",
         "Emma McLeod",
@@ -64,25 +64,25 @@
       "players": [
         "Kate Anderson",
         "Olivia Gain",
+        "Kate Chandler",
         "Hannah Ryan",
-        "Izzy Sharp",
         "Abigale Gerken",
-        "Darcy Rose Prasad",
+        "Kate Irwin",
         "Ciara Hartland",
         "Samantha Borcoski",
-        "Gabby Sullivan",
+        "Abby McKissock",
         "Sarah Asmussen",
-        "Stella Cornelius"
+        "Gabby Sullivan"
       ],
       "roles": [
         "BAT",
+        "WK",
         "BAT",
         "BOWL",
         "BAT",
-        "BAT",
-        "WK",
         "AR",
         "AR",
+        "BOWL",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -107,7 +107,8 @@
     "kn": 42021,
     "url": "https://khelnow.com/live-cricket-score/central-hinds-vs-canterbury-magicians-hallyburton-johnstone-shield-12th-december-2026-42021",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "hallyburton-johnstone-shield-2026"
+  "series_id": "hallyburton-johnstone-shield-2026",
+  "batting_first": 1
 }
