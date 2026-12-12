@@ -1,0 +1,353 @@
+{
+ "id": "ch-w-v-can-w-odi-palmerston-north-2026-12-12",
+ "innings": [
+  {
+   "team": "Central Hinds",
+   "runs": 269,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Emma McLeod",
+     "dismissal": "c O Gain b Ciara Hartland",
+     "runs": 25,
+     "balls": 33,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Georgia Kate Atkinson",
+     "dismissal": "c KG Anderson b Samantha Borcoski",
+     "runs": 15,
+     "balls": 17,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Cate Pedersen",
+     "dismissal": "runout (Samantha Borcoski)",
+     "runs": 93,
+     "balls": 123,
+     "fours": 9,
+     "sixes": 0
+    },
+    {
+     "name": "Yasmeen Kareem",
+     "dismissal": "lbw b Samantha Borcoski",
+     "runs": 29,
+     "balls": 44,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Kerry-Anne Tomlinson",
+     "dismissal": "b A McKissock",
+     "runs": 39,
+     "balls": 35,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Kate Gaging",
+     "dismissal": "c O Gain b SR Asmussen",
+     "runs": 22,
+     "balls": 30,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ashtuti Kumar",
+     "dismissal": "not out",
+     "runs": 16,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aniela Apperley",
+     "dismissal": "runout (A Gerken)",
+     "runs": 4,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Elizabeth Cohr",
+     "dismissal": "c H Ryan b SR Asmussen",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Grace Foreman",
+     "dismissal": "st O Gain b GES Sullivan",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gabby Sullivan",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Samantha Borcoski",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 46,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ciara Hartland",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sarah Asmussen",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 4
+    },
+    {
+     "name": "Abby McKissock",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Kate Chandler",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Georgia Kate Atkinson",
+     "score": 23,
+     "over": "3.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Emma McLeod",
+     "score": 53,
+     "over": "12.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Yasmeen Kareem",
+     "score": 124,
+     "over": "25.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Kerry-Anne Tomlinson",
+     "score": 197,
+     "over": "37.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Cate Pedersen",
+     "score": 237,
+     "over": "45.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Kate Gaging",
+     "score": 253,
+     "over": "48.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Aniela Apperley",
+     "score": 258,
+     "over": "48.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Elizabeth Cohr",
+     "score": 258,
+     "over": "48.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Grace Foreman",
+     "score": 269,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 11,
+    "w": 13,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 45
+  },
+  {
+   "team": "Canterbury Magicians",
+   "runs": 273,
+   "wickets": 3,
+   "overs": "46.2",
+   "batting": [
+    {
+     "name": "Kate Anderson",
+     "dismissal": "not out",
+     "runs": 138,
+     "balls": 126,
+     "fours": 16,
+     "sixes": 1
+    },
+    {
+     "name": "Olivia Gain",
+     "dismissal": "b E Cohr",
+     "runs": 13,
+     "balls": 40,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kate Chandler",
+     "dismissal": "c KA Tomlinson b A Kumar",
+     "runs": 32,
+     "balls": 35,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Hannah Ryan",
+     "dismissal": "c A Kumar b Y Kareem",
+     "runs": 19,
+     "balls": 26,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Abigale Gerken",
+     "dismissal": "not out",
+     "runs": 50,
+     "balls": 52,
+     "fours": 5,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Aniela Apperley",
+     "overs": "7.2",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Grace Foreman",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Elizabeth Cohr",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 4
+    },
+    {
+     "name": "Ashtuti Kumar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Jessica Ogden",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Yasmeen Kareem",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Georgia Kate Atkinson",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Olivia Gain",
+     "score": 62,
+     "over": "12.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kate Chandler",
+     "score": 116,
+     "over": "21.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Hannah Ryan",
+     "score": 163,
+     "over": "28.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 18,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
