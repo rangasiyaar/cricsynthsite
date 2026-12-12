@@ -12,7 +12,7 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Yalla Shabab Giants won the toss and bowl first.",
   "teams": [
     {
       "name": "IAS Invincibles",
@@ -24,11 +24,11 @@
         "Mehran Khan",
         "Muzahir Raza",
         "Nadeem Khan",
-        "Pasindu Ushettige",
         "Sadeep Kavishka Fernando",
         "Savindu Parera",
         "Shehzad Rahim",
-        "Sufyan Yousaf"
+        "Shivansh Kapoor",
+        "Sufyan Mehmood"
       ],
       "roles": [
         "WK",
@@ -37,11 +37,11 @@
         "BAT",
         "AR",
         "AR",
-        "AR",
         "BAT",
         "BAT",
         "AR",
-        "BAT"
+        "BAT",
+        "AR"
       ],
       "captain": "Savindu Parera",
       "squad": [
@@ -63,31 +63,31 @@
       "short": "YSG",
       "players": [
         "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
         "Alevur Anshuman Guruprasanna",
         "Shah Faisal",
-        "Farman Ullah",
         "Kamaleeshwaran Ambikapathy",
-        "Zohaib Amanat",
         "Narayan Saishiv",
         "Sanju Sanjeev",
         "Shakeel Ahmed",
         "Usman Afridi",
-        "Yashas GL"
+        "Guransh Singh",
+        "Zohaib Amanat"
       ],
       "roles": [
         "WK",
         "BAT",
-        "BOWL",
-        "BOWL",
-        "AR",
-        "BAT",
-        "AR",
         "BAT",
         "BOWL",
         "AR",
-        "BOWL"
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BAT"
       ],
-      "captain": "Zohaib Amanat",
+      "captain": "Ameer Zeeshan Nazar",
       "squad": [
         "Aashish Mahesh",
         "Alevur Anshuman Guruprasanna",
@@ -107,7 +107,8 @@
     "kn": 42082,
     "url": "https://khelnow.com/live-cricket-score/ias-invincibles-vs-yalla-shabab-giants-oman-d20-league-12th-december-2026-42082",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "oman-d20-league-2026"
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 0
 }
