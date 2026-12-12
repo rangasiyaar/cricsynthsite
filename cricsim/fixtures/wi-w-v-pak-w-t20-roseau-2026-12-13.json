@@ -12,35 +12,35 @@
   "city": "Roseau",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. West Indies Women won the toss and bowl first.",
   "teams": [
     {
       "name": "West Indies Women",
       "short": "WI-W",
       "players": [
         "Eboni Brathwaite",
+        "Hayley Matthews",
         "Jahzara Claxton",
         "Shemaine Campbelle",
-        "Hayley Matthews",
-        "Stafanie Taylor",
         "Chinelle Henry",
         "Deandra Dottin",
-        "Aaliyah Alleyne",
         "Jannillea Glasgow",
-        "Afy Fletcher",
-        "Karishma Ramharack"
+        "Zaida James",
+        "Aaliyah Alleyne",
+        "Realeanna Grimmond",
+        "Afy Fletcher"
       ],
       "roles": [
         "BAT",
         "AR",
+        "AR",
         "WK",
         "AR",
-        "BAT",
         "AR",
         "AR",
-        "BOWL",
         "AR",
         "BOWL",
+        "AR",
         "BOWL"
       ],
       "captain": "Hayley Matthews",
@@ -64,24 +64,24 @@
       "players": [
         "Sadaf Shamas",
         "Shawaal Zulfiqar",
-        "Sidra Ameen",
-        "Ayesha Zafar",
-        "Fatima Sana",
         "Muneeba Ali",
-        "Najiha Alvi",
+        "Gull Feroza",
+        "Fatima Sana",
+        "Ayesha Zafar",
+        "Syeda Aroob Shah",
         "Tuba Hassan",
-        "Tasmia Rubab",
         "Umm e Hani",
-        "Momina Riasat"
+        "Momina Riasat",
+        "Waheeda Akhtar"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "BAT",
+        "WK",
         "BAT",
         "AR",
         "BAT",
-        "WK",
+        "AR",
         "BOWL",
         "BOWL",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 42002,
     "url": "https://khelnow.com/live-cricket-score/west-indies-women-vs-pakistan-women-pakistan-women-tour-of-west-indies-12th-december-2026-42002",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "pakistan-women-tour-of-west-indies-2026"
+  "series_id": "pakistan-women-tour-of-west-indies-2026",
+  "batting_first": 1
 }
