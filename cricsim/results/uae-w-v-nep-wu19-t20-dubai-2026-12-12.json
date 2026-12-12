@@ -1,0 +1,347 @@
+{
+ "id": "uae-w-v-nep-wu19-t20-dubai-2026-12-12",
+ "innings": [
+  {
+   "team": "Nepal Women Under-19s",
+   "runs": 107,
+   "wickets": 5,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Sabitri Dhami",
+     "dismissal": "runout (Mehul Pranav Kulkarni / E Thomas)",
+     "runs": 53,
+     "balls": 55,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Trisana Bishwokarma",
+     "dismissal": "b Simran Sheth",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sony Pakhrin",
+     "dismissal": "c A M Jahangir b F Ayub",
+     "runs": 7,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tika Shah",
+     "dismissal": "c Mehak Thakur b Sai Thite",
+     "runs": 15,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Anjila Pathak",
+     "dismissal": "c M Rajeev b Simran Sheth",
+     "runs": 20,
+     "balls": 28,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Prinsha Magar",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rachana Chaudhary",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Simran Sheth",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Fiza Ayub",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Janani Thirukkumaran",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sai Thite",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Al Maseera Jahangir",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Malavika Rajeev",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Trisana Bishwokarma",
+     "score": 1,
+     "over": "0.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sony Pakhrin",
+     "score": 15,
+     "over": "3.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tika Shah",
+     "score": 35,
+     "over": "7.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Anjila Pathak",
+     "score": 100,
+     "over": "17.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sabitri Dhami",
+     "score": 100,
+     "over": "18.2"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 3,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 26
+  },
+  {
+   "team": "United Arab Emirates Women Under-19s",
+   "runs": 110,
+   "wickets": 6,
+   "overs": "17.5",
+   "batting": [
+    {
+     "name": "Al Maseera Jahangir",
+     "dismissal": "c Rachana Chaudhary b M Chaudhary",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Merlin Abraham",
+     "dismissal": "runout (T Bishwokarma)",
+     "runs": 5,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Janani Thirukkumaran",
+     "dismissal": "c A Pathak b T Shah",
+     "runs": 7,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Malavika Rajeev",
+     "dismissal": "lbw b S Yadav",
+     "runs": 32,
+     "balls": 40,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Mehul Pranav Kulkarni",
+     "dismissal": "runout (A Pathak)",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Emily Thomas",
+     "dismissal": "c A Mahara b Rachana Chaudhary",
+     "runs": 11,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Mehak Thakur",
+     "dismissal": "not out",
+     "runs": 27,
+     "balls": 23,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Neha Kumari",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Aashika Mahara",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Manisha Chaudhary",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Tika Shah",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 3
+    },
+    {
+     "name": "Riya Sharma",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Rachana Chaudhary",
+     "overs": "2.5",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sony Pakhrin",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sakshi Yadav",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Merlin Abraham",
+     "score": 6,
+     "over": "1.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Al Maseera Jahangir",
+     "score": 6,
+     "over": "1.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Janani Thirukkumaran",
+     "score": 17,
+     "over": "4.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Mehul Pranav Kulkarni",
+     "score": 26,
+     "over": "5.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Emily Thomas",
+     "score": 60,
+     "over": "11.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Malavika Rajeev",
+     "score": 73,
+     "over": "13.6"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 0,
+    "w": 11,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}
