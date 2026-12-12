@@ -1,0 +1,113 @@
+{
+  "id": "mld-v-thi-t20i-gelephu-2026-12-13",
+  "title": "Maldives v Thailand",
+  "date": "2026-12-13",
+  "start_time": "09:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Gelephu Men's T20I Series · 4th Place Play-off",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Maldives",
+      "short": "MLD",
+      "players": [
+        "Adam Nasif Umar",
+        "Ibrahim Rizan",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Janaka Malinda",
+        "Oshen Theekshana",
+        "Prageeth Gunathilake",
+        "Sampath Dinesh",
+        "Iqbal Sheraz"
+      ],
+      "roles": [
+        "AR",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Adam Nasif Umar",
+      "squad": [
+        "Adam Nasif Umar",
+        "Ibrahim Rizan",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Janaka Malinda",
+        "Oshen Theekshana",
+        "Prageeth Gunathilake",
+        "Sampath Dinesh",
+        "Iqbal Sheraz"
+      ]
+    },
+    {
+      "name": "Thailand",
+      "short": "THI",
+      "players": [
+        "Phiriyapong Suanchuai",
+        "Akshay Yadav",
+        "Satarut Rungrueang",
+        "Anucha Kalasi",
+        "Austin Lazarus",
+        "Pattarapol Jirapatananukul",
+        "Chaloemwong Chatphaisan",
+        "Nopphon Senamontree",
+        "Phanuphong Thongsa",
+        "Thanadon Buree",
+        "Wiraphan Ngowhuad"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Austin Lazarus",
+      "squad": [
+        "Phiriyapong Suanchuai",
+        "Akshay Yadav",
+        "Satarut Rungrueang",
+        "Anucha Kalasi",
+        "Austin Lazarus",
+        "Pattarapol Jirapatananukul",
+        "Chaloemwong Chatphaisan",
+        "Nopphon Senamontree",
+        "Phanuphong Thongsa",
+        "Thanadon Buree",
+        "Wiraphan Ngowhuad"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42137,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-gelephu-men's-t20i-series-13th-december-2026-42137",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "gelephu-men-s-t20i-series-2026"
+}
