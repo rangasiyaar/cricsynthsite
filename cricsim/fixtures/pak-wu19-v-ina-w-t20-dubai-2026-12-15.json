@@ -1,0 +1,113 @@
+{
+  "id": "pak-wu19-v-ina-w-t20-dubai-2026-12-15",
+  "title": "Pakistan Women Under-19s v Indonesia Women Under-19s",
+  "date": "2026-12-15",
+  "start_time": "14:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "ACC Women's U19 Asia Cup · 10th Match",
+  "comp_key": "acc-women-s-u19-asia-cup",
+  "venue": "ICC Academy Ground No 2, Dubai",
+  "venue_search": "icc academy ground no 2",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Pakistan Women Under-19s",
+      "short": "PAK-WU19",
+      "players": [
+        "Ravail Farhan",
+        "Komal Khan",
+        "Zoofishan Ayyaz",
+        "Pakeeza Shabbir",
+        "Aqsa Habib",
+        "Fizza Fiaz",
+        "Shahar Bano",
+        "Memoona Khalid",
+        "Mahnoor Zeb",
+        "Rozina Akram",
+        "Maham Nazakat"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ravail Farhan",
+      "squad": [
+        "Ravail Farhan",
+        "Komal Khan",
+        "Zoofishan Ayyaz",
+        "Pakeeza Shabbir",
+        "Aqsa Habib",
+        "Fizza Fiaz",
+        "Shahar Bano",
+        "Memoona Khalid",
+        "Mahnoor Zeb",
+        "Rozina Akram",
+        "Maham Nazakat"
+      ]
+    },
+    {
+      "name": "Indonesia Women Under-19s",
+      "short": "INA-W",
+      "players": [
+        "Ni Putu Elyn Novita Dewi",
+        "Anace Elna Elizabeth Yaung",
+        "Intan Berlian",
+        "Kadek Ayu Risnia Emitarianti",
+        "Hilva Noor",
+        "Ni Kadek Dwi Aprillia Putri",
+        "Constance Lee Worle",
+        "Isabella Sirs",
+        "Gusti Ayu Disri Pradnya",
+        "Sofia Velic",
+        "Riska Indah Agustina"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Hilva Noor",
+      "squad": [
+        "Ni Putu Elyn Novita Dewi",
+        "Anace Elna Elizabeth Yaung",
+        "Intan Berlian",
+        "Kadek Ayu Risnia Emitarianti",
+        "Hilva Noor",
+        "Ni Kadek Dwi Aprillia Putri",
+        "Constance Lee Worle",
+        "Isabella Sirs",
+        "Gusti Ayu Disri Pradnya",
+        "Sofia Velic",
+        "Riska Indah Agustina"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42191,
+    "url": "https://khelnow.com/live-cricket-score/pakistan-women-under-19s-vs-indonesia-women-under-19s-acc-women's-u19-asia-cup-15th-december-2026-42191",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "acc-women-s-u19-asia-cup-2026"
+}
