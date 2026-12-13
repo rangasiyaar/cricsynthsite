@@ -12,34 +12,34 @@
   "city": "Gelephu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Thailand won the toss and bowl first.",
   "teams": [
     {
       "name": "Maldives",
       "short": "MLD",
       "players": [
         "Adam Nasif Umar",
-        "Ibrahim Rizan",
         "Ibrahim Hassan Shaof",
-        "Ismail Ali",
         "Leem Shafeeq",
-        "Abdulla Ibrahim Mabsar",
         "Janaka Malinda",
-        "Oshen Theekshana",
         "Prageeth Gunathilake",
-        "Sampath Dinesh",
-        "Iqbal Sheraz"
+        "Iqbal Sheraz",
+        "Ibrahim Rizan",
+        "Ismail Ali",
+        "Abdulla Ibrahim Mabsar",
+        "Oshen Theekshana",
+        "Sampath Dinesh"
       ],
       "roles": [
         "AR",
-        "BOWL",
         "WK",
-        "BAT",
         "BOWL",
-        "BAT",
         "AR",
+        "BOWL",
         "BAT",
         "BOWL",
+        "BAT",
+        "BAT",
         "BAT",
         "BAT"
       ],
@@ -62,30 +62,30 @@
       "name": "Thailand",
       "short": "THI",
       "players": [
-        "Phiriyapong Suanchuai",
         "Akshay Yadav",
-        "Satarut Rungrueang",
-        "Anucha Kalasi",
         "Austin Lazarus",
-        "Pattarapol Jirapatananukul",
         "Chaloemwong Chatphaisan",
         "Nopphon Senamontree",
+        "Pattarapol Jirapatananukul",
         "Phanuphong Thongsa",
+        "Phiriyapong Suanchuai",
+        "Sarawut Maliwan",
         "Thanadon Buree",
-        "Wiraphan Ngowhuad"
+        "Wiraphan Ngowhuad",
+        "Yodsak Saranonnakkun"
       ],
       "roles": [
-        "WK",
-        "BAT",
-        "BAT",
-        "AR",
         "BAT",
         "BAT",
         "AR",
         "BOWL",
+        "BAT",
         "AR",
+        "WK",
+        "BOWL",
         "AR",
-        "BOWL"
+        "BOWL",
+        "BAT"
       ],
       "captain": "Austin Lazarus",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42137,
     "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-gelephu-men's-t20i-series-13th-december-2026-42137",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "gelephu-men-s-t20i-series-2026"
+  "series_id": "gelephu-men-s-t20i-series-2026",
+  "batting_first": 0
 }
