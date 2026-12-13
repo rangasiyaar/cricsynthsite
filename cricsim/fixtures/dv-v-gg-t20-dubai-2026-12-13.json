@@ -12,22 +12,22 @@
   "city": "Dubai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Gulf Giants won the toss and bowl first.",
   "teams": [
     {
       "name": "Desert Vipers",
       "short": "DV",
       "players": [
         "Andries Gous",
-        "Joe Clarke",
+        "Babar Azam",
+        "Harry Tector",
         "Hasan Nawaz",
         "Shimron Hetmyer",
         "Shadab Khan",
-        "Nangeyalia kharote",
         "Tom Curran",
-        "Sanjay Pahal",
         "Ethan Dsouza",
-        "David Payne",
+        "Sanjay Pahal",
+        "Nangeyalia kharote",
         "Mujeeb Ur Rahman"
       ],
       "roles": [
@@ -35,12 +35,12 @@
         "BAT",
         "BAT",
         "BAT",
-        "AR",
-        "AR",
+        "BAT",
         "AR",
         "AR",
         "BAT",
-        "BOWL",
+        "AR",
+        "AR",
         "BOWL"
       ],
       "captain": "Shadab Khan",
@@ -63,27 +63,27 @@
       "short": "GG",
       "players": [
         "Imran Mir",
-        "Ibrahim Zadran",
-        "Sagar Kalyan",
         "Heinrich Klaasen",
         "Liam Livingstone",
-        "Azmatullah Omarzai",
+        "Sagar Kalyan",
         "David Miller",
-        "Alzarri Joseph",
+        "Curtis Campher",
         "Shubham Ranjane",
-        "Wahidullah Zadran",
-        "Haider Razzaq"
+        "Akeal Hosein",
+        "Alzarri Joseph",
+        "Haider Razzaq",
+        "Wahidullah Zadran"
       ],
       "roles": [
         "BAT",
         "BAT",
+        "AR",
         "WK",
         "BAT",
         "AR",
         "AR",
-        "BAT",
         "BOWL",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -107,7 +107,8 @@
     "kn": 41747,
     "url": "https://khelnow.com/live-cricket-score/desert-vipers-vs-gulf-giants-international-league-t20-13th-december-2026-41747",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "international-league-t20-2026"
+  "series_id": "international-league-t20-2026",
+  "batting_first": 0
 }
