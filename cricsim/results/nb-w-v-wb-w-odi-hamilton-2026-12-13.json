@@ -1,0 +1,433 @@
+{
+ "id": "nb-w-v-wb-w-odi-hamilton-2026-12-13",
+ "innings": [
+  {
+   "team": "Northern Brave Women",
+   "runs": 281,
+   "wickets": 7,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Jess Watkin",
+     "dismissal": "c I McKenzie b N Codyre",
+     "runs": 28,
+     "balls": 48,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Tash Wakelin",
+     "dismissal": "c XA Jetly b J Simmons",
+     "runs": 1,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Annie Ewart",
+     "dismissal": "c I Parry b N Baird",
+     "runs": 49,
+     "balls": 58,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Caitlin Gurrey",
+     "dismissal": "b R Bryant",
+     "runs": 93,
+     "balls": 83,
+     "fours": 11,
+     "sixes": 2
+    },
+    {
+     "name": "Marina Lamplough",
+     "dismissal": "b N Baird",
+     "runs": 19,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Holly Topp",
+     "dismissal": "lbw b XA Jetly",
+     "runs": 35,
+     "balls": 39,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Marama Downes",
+     "dismissal": "runout (J Simmons)",
+     "runs": 27,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Skye Elizabeth Bowden",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jessica Simmons",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Xara Jetly",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Hannah Francis",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Natasha Codyre",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nicole Baird",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rachel Bryant",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Isy Parry",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Tash Wakelin",
+     "score": 7,
+     "over": "2.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Jess Watkin",
+     "score": 92,
+     "over": "16.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Annie Ewart",
+     "score": 98,
+     "over": "21.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Marina Lamplough",
+     "score": 138,
+     "over": "29.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Holly Topp",
+     "score": 230,
+     "over": "43.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Caitlin Gurrey",
+     "score": 246,
+     "over": "44.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Marama Downes",
+     "score": 281,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 9,
+    "w": 12,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 48
+  },
+  {
+   "team": "Wellington Blaze",
+   "runs": 252,
+   "wickets": 10,
+   "overs": "48.3",
+   "batting": [
+    {
+     "name": "Rebecca Burns",
+     "dismissal": "b M Downes",
+     "runs": 109,
+     "balls": 137,
+     "fours": 13,
+     "sixes": 1
+    },
+    {
+     "name": "Hannah Francis",
+     "dismissal": "c A Ewart b K Knight",
+     "runs": 26,
+     "balls": 27,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Isy Parry",
+     "dismissal": "c & b JM Watkin",
+     "runs": 21,
+     "balls": 29,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Isla McKenzie",
+     "dismissal": "b K Knight",
+     "runs": 14,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Xara Jetly",
+     "dismissal": "lbw b T Wakelin",
+     "runs": 13,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Neha Ramanathan",
+     "dismissal": "st H Topp b M Downes",
+     "runs": 17,
+     "balls": 33,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Sam Mackinder",
+     "dismissal": "st H Topp b M Lamplough",
+     "runs": 11,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jessica Simmons",
+     "dismissal": "c A Ewart b M Downes",
+     "runs": 8,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Natasha Codyre",
+     "dismissal": "c & b JM Watkin",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rachel Bryant",
+     "dismissal": "b M Downes",
+     "runs": 10,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Nicole Baird",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Marama Downes",
+     "overs": "11",
+     "maidens": 2,
+     "runs": 53,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sophie Court",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Kayley Knight",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Tash Wakelin",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Jess Watkin",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Carol Agafili",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Skye Elizabeth Bowden",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Marina Lamplough",
+     "overs": "5.3",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Hannah Francis",
+     "score": 65,
+     "over": "11.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Isy Parry",
+     "score": 120,
+     "over": "22.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Isla McKenzie",
+     "score": 152,
+     "over": "27.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Xara Jetly",
+     "score": 183,
+     "over": "33.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rebecca Burns",
+     "score": 217,
+     "over": "41.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Neha Ramanathan",
+     "score": 220,
+     "over": "43.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jessica Simmons",
+     "score": 232,
+     "over": "45.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Natasha Codyre",
+     "score": 237,
+     "over": "46.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Rachel Bryant",
+     "score": 250,
+     "over": "47.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Sam Mackinder",
+     "score": 252,
+     "over": "48.3"
+    }
+   ],
+   "extras": {
+    "b": 7,
+    "lb": 5,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
