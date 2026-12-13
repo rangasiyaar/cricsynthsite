@@ -12,18 +12,18 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. IAS Invincibles won the toss and bowl first.",
   "teams": [
     {
       "name": "IAS Invincibles",
       "short": "IAI",
       "players": [
-        "Abdul Rauf",
         "Amanullah Rafiqi",
+        "Asif Khan III",
         "Muhammad Imran",
-        "Mehran Khan",
+        "Sufyan Yousaf",
         "Nadeem Khan",
-        "Pasindu Ushettige",
+        "Mehran Khan",
         "Sadeep Kavishka Fernando",
         "Savindu Parera",
         "Shehzad Rahim",
@@ -31,12 +31,12 @@
         "Sufyan Mehmood"
       ],
       "roles": [
-        "WK",
         "BAT",
+        "AR",
         "BOWL",
+        "WK",
+        "AR",
         "BAT",
-        "AR",
-        "AR",
         "BAT",
         "BAT",
         "AR",
@@ -62,13 +62,13 @@
       "name": "Royal Oman Stallions",
       "short": "ROS",
       "players": [
-        "Adarsh Ramesh Manure",
         "Hasnain Ul Wahab",
-        "Hassnain Ali Shah",
         "Junaid Ahmad",
+        "Hassnain Ali Shah",
         "Karan Sonavale",
         "Sami Khan",
         "Madhav Nagulluri",
+        "Mujibur Ali",
         "Mohammed Nadeem",
         "Sabin Raj",
         "Sagar Parmar",
@@ -78,10 +78,10 @@
         "BAT",
         "BAT",
         "BOWL",
-        "BAT",
         "AR",
         "WK",
         "BAT",
+        "AR",
         "BAT",
         "AR",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 42085,
     "url": "https://khelnow.com/live-cricket-score/ias-invincibles-vs-royal-oman-stallions-oman-d20-league-13th-december-2026-42085",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "oman-d20-league-2026"
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 1
 }
