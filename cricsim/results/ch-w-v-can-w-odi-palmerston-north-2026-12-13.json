@@ -1,0 +1,326 @@
+{
+ "id": "ch-w-v-can-w-odi-palmerston-north-2026-12-13",
+ "innings": [
+  {
+   "team": "Canterbury Magicians",
+   "runs": 330,
+   "wickets": 3,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Kate Anderson",
+     "dismissal": "not out",
+     "runs": 167,
+     "balls": 145,
+     "fours": 21,
+     "sixes": 0
+    },
+    {
+     "name": "Olivia Gain",
+     "dismissal": "b A Apperley",
+     "runs": 76,
+     "balls": 72,
+     "fours": 8,
+     "sixes": 2
+    },
+    {
+     "name": "Kate Chandler",
+     "dismissal": "b A Kumar",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hannah Ryan",
+     "dismissal": "lbw b E Cohr",
+     "runs": 28,
+     "balls": 35,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Abigale Gerken",
+     "dismissal": "not out",
+     "runs": 40,
+     "balls": 46,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Grace Foreman",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 72,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Aniela Apperley",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Elizabeth Cohr",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ashtuti Kumar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Emma McLeod",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Jessica Ogden",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Olivia Gain",
+     "score": 174,
+     "over": "23.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kate Chandler",
+     "score": 176,
+     "over": "25.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Hannah Ryan",
+     "score": 230,
+     "over": "35.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 6,
+    "w": 11,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 72
+  },
+  {
+   "team": "Central Hinds",
+   "runs": 331,
+   "wickets": 7,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Emma McLeod",
+     "dismissal": "runout (S Borcoski)",
+     "runs": 39,
+     "balls": 40,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Georgia Kate Atkinson",
+     "dismissal": "b A McKissock",
+     "runs": 84,
+     "balls": 84,
+     "fours": 6,
+     "sixes": 4
+    },
+    {
+     "name": "Cate Pedersen",
+     "dismissal": "c K Chandler b S Borcoski",
+     "runs": 14,
+     "balls": 27,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Yasmeen Kareem",
+     "dismissal": "c K Chandler b GES Sullivan",
+     "runs": 86,
+     "balls": 75,
+     "fours": 9,
+     "sixes": 0
+    },
+    {
+     "name": "Kerry-Anne Tomlinson",
+     "dismissal": "b A McKissock",
+     "runs": 27,
+     "balls": 25,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Kate Gaging",
+     "dismissal": "lbw b S Borcoski",
+     "runs": 25,
+     "balls": 19,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Ashtuti Kumar",
+     "dismissal": "st O Gain b S Borcoski",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aniela Apperley",
+     "dismissal": "not out",
+     "runs": 26,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Elizabeth Cohr",
+     "dismissal": "not out",
+     "runs": 15,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gabby Sullivan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Stella Stewart",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abby McKissock",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 80,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ciara Hartland",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Samantha Borcoski",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sarah Asmussen",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Emma McLeod",
+     "score": 81,
+     "over": "11.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Cate Pedersen",
+     "score": 129,
+     "over": "21.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Georgia Kate Atkinson",
+     "score": 170,
+     "over": "31.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Kerry-Anne Tomlinson",
+     "score": 217,
+     "over": "37.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Kate Gaging",
+     "score": 253,
+     "over": "41.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ashtuti Kumar",
+     "score": 270,
+     "over": "43.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Yasmeen Kareem",
+     "score": 300,
+     "over": "47.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Central Hinds won",
+ "winner": "Central Hinds"
+}
