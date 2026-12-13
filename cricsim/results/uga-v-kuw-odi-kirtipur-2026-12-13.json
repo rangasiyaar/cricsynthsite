@@ -1,0 +1,468 @@
+{
+ "id": "uga-v-kuw-odi-kirtipur-2026-12-13",
+ "innings": [
+  {
+   "team": "Uganda",
+   "runs": 246,
+   "wickets": 10,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Charles Musemeza",
+     "dismissal": "c Clinto Anto b M Shafeeq",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Raghav Dhawan",
+     "dismissal": "c M Bhavsar b Bilal Tahir",
+     "runs": 115,
+     "balls": 139,
+     "fours": 8,
+     "sixes": 3
+    },
+    {
+     "name": "Sumeet Verma",
+     "dismissal": "b M Bhavsar",
+     "runs": 26,
+     "balls": 30,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Alpesh Ramjani",
+     "dismissal": "lbw b M Aslam Nawfer",
+     "runs": 11,
+     "balls": 30,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Olipa Gerald",
+     "dismissal": "lbw b M Aslam Nawfer",
+     "runs": 27,
+     "balls": 36,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Riazat Ali Shah",
+     "dismissal": "b M Bhavsar",
+     "runs": 12,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Dinesh Nakrani",
+     "dismissal": "c (sub A Zaheer) b Y Patel",
+     "runs": 23,
+     "balls": 23,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Kenneth Waiswa",
+     "dismissal": "not out",
+     "runs": 18,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Joseph Baguma",
+     "dismissal": "b Y Patel",
+     "runs": 3,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Juma Miyagi",
+     "dismissal": "c M Bhavsar b Y Patel",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Matthew Musinguzi",
+     "dismissal": "c M Shafeeq b Y Patel",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Yasin Patel",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 36,
+     "wickets": 4,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Mohamed Shafeeq",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Meet Bhavsar",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 45,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ansal Nazzar",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Bilal Tahir",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mohammed Aslam Nawfer",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shiraz Khan Shereef",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ali Zaheer",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Charles Musemeza",
+     "score": 9,
+     "over": "3.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sumeet Verma",
+     "score": 48,
+     "over": "11.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Alpesh Ramjani",
+     "score": 97,
+     "over": "23.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Olipa Gerald",
+     "score": 154,
+     "over": "34.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Riazat Ali Shah",
+     "score": 189,
+     "over": "39.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Raghav Dhawan",
+     "score": 211,
+     "over": "44.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Dinesh Nakrani",
+     "score": 228,
+     "over": "47.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Joseph Baguma",
+     "score": 242,
+     "over": "49.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Juma Miyagi",
+     "score": 246,
+     "over": "49.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Matthew Musinguzi",
+     "score": 246,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 2,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 44
+  },
+  {
+   "team": "Kuwait",
+   "runs": 231,
+   "wickets": 10,
+   "overs": "48.3",
+   "batting": [
+    {
+     "name": "Ravija Sandaruwan",
+     "dismissal": "c DM Nakrani b J Miyagi",
+     "runs": 30,
+     "balls": 33,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Clinto Anto",
+     "dismissal": "runout (A Ramjani / C Musemeza)",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Meet Bhavsar",
+     "dismissal": "b Sumeet Verma",
+     "runs": 38,
+     "balls": 54,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Mohammed Aslam Nawfer",
+     "dismissal": "runout (C Musemeza)",
+     "runs": 86,
+     "balls": 97,
+     "fours": 10,
+     "sixes": 1
+    },
+    {
+     "name": "Ali Zaheer",
+     "dismissal": "c C Musemeza b Sumeet Verma",
+     "runs": 14,
+     "balls": 21,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Muhammad Umar",
+     "dismissal": "c & b Matthew Musinguzi",
+     "runs": 6,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Yasin Patel",
+     "dismissal": "c C Musemeza b J Miyagi",
+     "runs": 8,
+     "balls": 18,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shiraz Khan Shereef",
+     "dismissal": "runout (Riazat Ali Shah)",
+     "runs": 2,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Bilal Tahir",
+     "dismissal": "lbw b DM Nakrani",
+     "runs": 8,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Ansal Nazzar",
+     "dismissal": "not out",
+     "runs": 23,
+     "balls": 25,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Mohamed Shafeeq",
+     "dismissal": "b DM Nakrani",
+     "runs": 4,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Alpesh Ramjani",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Juma Miyagi",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 32,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Joseph Baguma",
+     "overs": "6",
+     "maidens": 1,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Matthew Musinguzi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Dinesh Nakrani",
+     "overs": "9.3",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Sumeet Verma",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Clinto Anto",
+     "score": 1,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ravija Sandaruwan",
+     "score": 42,
+     "over": "9.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Meet Bhavsar",
+     "score": 124,
+     "over": "23.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ali Zaheer",
+     "score": 150,
+     "over": "29.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Muhammad Umar",
+     "score": 157,
+     "over": "30.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Yasin Patel",
+     "score": 182,
+     "over": "35.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shiraz Khan Shereef",
+     "score": 192,
+     "over": "38.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Mohammed Aslam Nawfer",
+     "score": 203,
+     "over": "40.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Bilal Tahir",
+     "score": 203,
+     "over": "40.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Mohamed Shafeeq",
+     "score": 231,
+     "over": "48.3"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 6,
+    "w": 3,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Uganda won",
+ "winner": "Uganda"
+}
