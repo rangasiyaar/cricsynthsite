@@ -12,7 +12,7 @@
   "city": "Centurion",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. South Africa won the toss and bowl first.",
   "teams": [
     {
       "name": "South Africa",
@@ -20,7 +20,7 @@
       "players": [
         "Sinethemba Qeshile",
         "Jordan Hermann",
-        "Connor Esterhuizen",
+        "Matthew Breetzke",
         "Dewald Brevis",
         "Tristan Stubbs",
         "Donovan Ferreira",
@@ -62,24 +62,24 @@
       "name": "Bangladesh",
       "short": "BAN",
       "players": [
-        "Litton Das",
-        "Tanzid Hasan Tamim",
-        "Parvez Hossain Emon",
-        "Towhid Hridoy",
-        "Shamim Hossain Patwari",
         "Saif Hassan",
+        "Tanzid Hasan Tamim",
+        "Litton Das",
+        "Towhid Hridoy",
+        "Parvez Hossain Emon",
+        "Shamim Hossain Patwari",
         "Nasum Ahmed",
         "Rishad Hossain",
         "Mustafizur Rahman",
-        "Khaled Ahmed",
-        "Ripon Mondol"
+        "Ripon Mondol",
+        "Khaled Ahmed"
       ],
       "roles": [
+        "AR",
+        "BAT",
         "WK",
         "BAT",
         "BAT",
-        "BAT",
-        "AR",
         "AR",
         "BOWL",
         "AR",
@@ -107,7 +107,8 @@
     "kn": 41718,
     "url": "https://khelnow.com/live-cricket-score/south-africa-vs-bangladesh-bangladesh-tour-of-south-africa-13th-december-2026-41718",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "bangladesh-tour-of-south-africa-2026"
+  "series_id": "bangladesh-tour-of-south-africa-2026",
+  "batting_first": 1
 }
