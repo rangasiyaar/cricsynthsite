@@ -12,23 +12,23 @@
   "city": "Visakhapatnam",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sri Lanka won the toss and bowl first.",
   "teams": [
     {
       "name": "India",
       "short": "IND",
       "players": [
+        "Shubman Gill",
         "Rohit Sharma",
-        "Ruturaj Gaikwad",
         "Virat Kohli",
-        "Shreyas Iyer",
         "Ishan Kishan",
-        "Axar Patel",
-        "Naman Dhir",
-        "Auqib Nabi Dar",
-        "Mohammed Siraj",
-        "Arshdeep Singh",
-        "Yash Thakur"
+        "KL Rahul",
+        "Ravindra Jadeja",
+        "Nitish Kumar Reddy",
+        "Kuldeep Yadav",
+        "Gurnoor Singh Brar",
+        "Jasprit Bumrah",
+        "Arshdeep Singh"
       ],
       "roles": [
         "BAT",
@@ -37,7 +37,7 @@
         "BAT",
         "WK",
         "AR",
-        "BAT",
+        "AR",
         "BOWL",
         "BOWL",
         "BOWL",
@@ -55,34 +55,35 @@
         "Mohammed Siraj",
         "Arshdeep Singh",
         "Yash Thakur"
-      ]
+      ],
+      "captain": "Shubman Gill"
     },
     {
       "name": "Sri Lanka",
       "short": "SL",
       "players": [
-        "Lahiru Udara",
-        "Pasindu Sooriyabandara",
-        "Dinesh Chandimal",
-        "Kamindu Mendis",
-        "Dhananjaya de Silva",
+        "Avishka Fernando",
+        "Pathum Nissanka",
         "Kusal Mendis",
-        "Sonal Dinusha",
-        "Milan Rathnayake",
-        "Lahiru Kumara",
+        "Pavan Rathnayake",
+        "Janith Liyanage",
+        "Dasun Shanaka",
+        "Wanindu Hasaranga",
+        "Dushmantha Chameera",
+        "Dunith Wellalage",
         "Asitha Fernando",
-        "Prabath Jayasuriya"
+        "Dilshan Madushanka"
       ],
       "roles": [
         "BAT",
         "BAT",
+        "WK",
         "BAT",
         "AR",
         "AR",
-        "WK",
-        "AR",
         "AR",
         "BOWL",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -106,7 +107,8 @@
     "kn": 38219,
     "url": "https://khelnow.com/live-cricket-score/india-vs-sri-lanka-sri-lanka-tour-of-india-13th-december-2026-38219",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "sri-lanka-tour-of-india-2026"
+  "series_id": "sri-lanka-tour-of-india-2026",
+  "batting_first": 0
 }
