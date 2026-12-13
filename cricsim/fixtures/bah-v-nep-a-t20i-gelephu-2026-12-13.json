@@ -12,38 +12,38 @@
   "city": "Gelephu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Nepal A won the toss and bat first.",
   "teams": [
     {
       "name": "Bahrain",
       "short": "BAH",
       "players": [
-        "Abdul Majid",
         "Ahmer Bin Nasir",
-        "Amaish Rana",
-        "Asif Ali",
         "Asif Javed Basher Ahmed",
+        "Amaish Rana",
         "Asif Shaikh",
-        "Imran Khan",
         "Imran Javed Anwar",
         "Junaid Aziz",
+        "Imran Khan",
         "Prashanth Kurup",
-        "Sohail Ahmed"
+        "Shujaat Rasool",
+        "Sohail Ahmed",
+        "Asif Ali"
       ],
       "roles": [
+        "BAT",
         "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
         "BAT",
         "AR",
-        "AR",
-        "BOWL",
-        "BOWL",
-        "AR",
-        "AR",
-        "BAT",
         "WK",
-        "BAT"
+        "AR",
+        "BAT",
+        "AR"
       ],
-      "captain": "Asif Ali",
+      "captain": "Amaish Rana",
       "squad": [
         "Abdul Majid",
         "Ahmer Bin Nasir",
@@ -64,28 +64,28 @@
       "players": [
         "Abhisekh Tiwari",
         "Arjun Gharti",
-        "Bishal Sushling",
         "Bibek Kumar Yadav",
-        "Deepak Dumre",
+        "Bishal Sushling",
         "Deepak Bohara",
+        "Deepak Dumre",
+        "Dipesh Kandel",
         "Pratis GC",
         "Rupesh Singh",
         "Santosh Yadav",
-        "Yuvraj Khatri",
-        "Dipesh Kandel"
+        "Yuvraj Khatri"
       ],
       "roles": [
         "AR",
-        "BAT",
-        "BAT",
-        "AR",
         "WK",
+        "AR",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
         "BOWL",
         "AR",
         "AR",
-        "BOWL",
-        "AR"
+        "BOWL"
       ],
       "captain": "Santosh Yadav",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42138,
     "url": "https://khelnow.com/live-cricket-score/bahrain-vs-tba-gelephu-men's-t20i-series-13th-december-2026-42138",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "gelephu-men-s-t20i-series-2026"
+  "series_id": "gelephu-men-s-t20i-series-2026",
+  "batting_first": 1
 }
