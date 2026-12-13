@@ -1,0 +1,392 @@
+{
+ "id": "mld-v-thi-t20i-gelephu-2026-12-13",
+ "innings": [
+  {
+   "team": "Maldives",
+   "runs": 174,
+   "wickets": 6,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Ismail Ali",
+     "dismissal": "c P Thongsa b W Ngowhuad",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Oshen Theekshana",
+     "dismissal": "c P Jirapatananukul b A Lazarus",
+     "runs": 58,
+     "balls": 44,
+     "fours": 4,
+     "sixes": 4
+    },
+    {
+     "name": "Iqbal Sheraz",
+     "dismissal": "b P Thongsa",
+     "runs": 45,
+     "balls": 34,
+     "fours": 2,
+     "sixes": 4
+    },
+    {
+     "name": "Sampath Dinesh",
+     "dismissal": "b P Thongsa",
+     "runs": 16,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Ibrahim Hassan Shaof",
+     "dismissal": "b Nopphon Senamontree",
+     "runs": 24,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Adam Nasif Umar",
+     "dismissal": "runout (P Suanchuai / P Jirapatananukul)",
+     "runs": 8,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ibrahim Rizan",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Wiraphan Ngowhuad",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Thanadon Buree",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Nopphon Senamontree",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Austin Lazarus",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sarawut Maliwan",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Phanuphong Thongsa",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ismail Ali",
+     "score": 1,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Iqbal Sheraz",
+     "score": 90,
+     "over": "9.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sampath Dinesh",
+     "score": 120,
+     "over": "11.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Oshen Theekshana",
+     "score": 137,
+     "over": "15.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ibrahim Hassan Shaof",
+     "score": 161,
+     "over": "18.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Adam Nasif Umar",
+     "score": 174,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 8,
+    "lb": 1,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 60
+  },
+  {
+   "team": "Thailand",
+   "runs": 56,
+   "wickets": 10,
+   "overs": "13.1",
+   "batting": [
+    {
+     "name": "Akshay Yadav",
+     "dismissal": "c A  Nasif b L Shafeeq",
+     "runs": 6,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Phiriyapong Suanchuai",
+     "dismissal": "c A  Nasif b L Shafeeq",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Austin Lazarus",
+     "dismissal": "b P Gunathilake",
+     "runs": 19,
+     "balls": 19,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Chaloemwong Chatphaisan",
+     "dismissal": "c A  Nasif b I Sheraz",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Yodsak Saranonnakkun",
+     "dismissal": "c P Gunathilake b A Mabsar",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Pattarapol Jirapatananukul",
+     "dismissal": "c I H Shaof b A Mabsar",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nopphon Senamontree",
+     "dismissal": "b I Rizan",
+     "runs": 10,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Phanuphong Thongsa",
+     "dismissal": "c I H Shaof b P Gunathilake",
+     "runs": 4,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Wiraphan Ngowhuad",
+     "dismissal": "lbw b P Gunathilake",
+     "runs": 1,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sarawut Maliwan",
+     "dismissal": "b Janaka Malinda",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Thanadon Buree",
+     "dismissal": "not out",
+     "runs": 12,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Leem Shafeeq",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Iqbal Sheraz",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abdulla Ibrahim Mabsar",
+     "overs": "3",
+     "maidens": 1,
+     "runs": 10,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Prageeth Gunathilake",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Janaka Malinda",
+     "overs": "2",
+     "maidens": 1,
+     "runs": 3,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ibrahim Rizan",
+     "overs": "0.1",
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Phiriyapong Suanchuai",
+     "score": 1,
+     "over": "0.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Akshay Yadav",
+     "score": 14,
+     "over": "2.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Chaloemwong Chatphaisan",
+     "score": 19,
+     "over": "3.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Yodsak Saranonnakkun",
+     "score": 22,
+     "over": "4.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Austin Lazarus",
+     "score": 28,
+     "over": "5.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Pattarapol Jirapatananukul",
+     "score": 28,
+     "over": "6.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Phanuphong Thongsa",
+     "score": 33,
+     "over": "7.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Wiraphan Ngowhuad",
+     "score": 37,
+     "over": "9.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Sarawut Maliwan",
+     "score": 40,
+     "over": "10.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Nopphon Senamontree",
+     "score": 56,
+     "over": "13.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 0,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
