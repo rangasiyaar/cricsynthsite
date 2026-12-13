@@ -1,0 +1,383 @@
+{
+ "id": "ind-wu19-v-pak-wu19-t20-dubai-2026-12-13",
+ "innings": [
+  {
+   "team": "India Women Under-19s",
+   "runs": 188,
+   "wickets": 4,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Ira Jadhav",
+     "dismissal": "c S Bano b M Zeb",
+     "runs": 8,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Deeya Yadav",
+     "dismissal": "c M Zeb b S Bano",
+     "runs": 14,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Nidhi Mahto",
+     "dismissal": "c A Habib b M Zeb",
+     "runs": 1,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Bhavika Ahire",
+     "dismissal": "not out",
+     "runs": 86,
+     "balls": 47,
+     "fours": 10,
+     "sixes": 2
+    },
+    {
+     "name": "Achsah S Parmar",
+     "dismissal": "c S Bano b R Akram",
+     "runs": 45,
+     "balls": 30,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Uma Kashvi",
+     "dismissal": "not out",
+     "runs": 26,
+     "balls": 14,
+     "fours": 3,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mahnoor Zeb",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 16,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rozina Akram",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shahar Bano",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Maham Nazakat",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mah Noor",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ira Jadhav",
+     "score": 10,
+     "over": "2.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Nidhi Mahto",
+     "score": 19,
+     "over": "4.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Deeya Yadav",
+     "score": 33,
+     "over": "5.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Achsah S Parmar",
+     "score": 125,
+     "over": "15.1"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 2,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 34
+  },
+  {
+   "team": "Pakistan Women Under-19s",
+   "runs": 89,
+   "wickets": 10,
+   "overs": "19.2",
+   "batting": [
+    {
+     "name": "Komal Khan",
+     "dismissal": "c U Kashvi b Purva Siwach",
+     "runs": 7,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ravail Farhan",
+     "dismissal": "c AD Tagde b N Mahto",
+     "runs": 32,
+     "balls": 44,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Pakeeza Shabbir",
+     "dismissal": "b M Maniar",
+     "runs": 9,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Zoofishan Ayyaz",
+     "dismissal": "b M Maniar",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aqsa Habib",
+     "dismissal": "b M Narwase",
+     "runs": 6,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Fizza Fiaz",
+     "dismissal": "c I Jadhav b N Mahto",
+     "runs": 1,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shahar Bano",
+     "dismissal": "st B Ahire b K Palak",
+     "runs": 17,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mah Noor",
+     "dismissal": "b K Palak",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Mahnoor Zeb",
+     "dismissal": "runout (K Palak / A S Parmar)",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rozina Akram",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Maham Nazakat",
+     "dismissal": "c Purva Siwach b AD Tagde",
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anaadi Tagde",
+     "overs": "2.2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Purva Siwach",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Uma Kashvi",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Maitri Maniar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nidhi Mahto",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 11,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Achsah S Parmar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mahak Narwase",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kumari Palak",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Komal Khan",
+     "score": 26,
+     "over": "3.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Pakeeza Shabbir",
+     "score": 38,
+     "over": "5.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Zoofishan Ayyaz",
+     "score": 42,
+     "over": "5.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Aqsa Habib",
+     "score": 52,
+     "over": "9.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Fizza Fiaz",
+     "score": 55,
+     "over": "11.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ravail Farhan",
+     "score": 66,
+     "over": "15.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Mah Noor",
+     "score": 73,
+     "over": "16.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Mahnoor Zeb",
+     "score": 73,
+     "over": "16.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Shahar Bano",
+     "score": 83,
+     "over": "18.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Maham Nazakat",
+     "score": 89,
+     "over": "19.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 2,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "India Women Under-19s won",
+ "winner": "India Women Under-19s"
+}
