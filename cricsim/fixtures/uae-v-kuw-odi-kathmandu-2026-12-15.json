@@ -1,0 +1,113 @@
+{
+  "id": "uae-v-kuw-odi-kathmandu-2026-12-15",
+  "title": "United Arab Emirates v Kuwait",
+  "date": "2026-12-15",
+  "start_time": "09:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 20th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "United Arab Emirates",
+      "short": "UAE",
+      "players": [
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
+        "Harpreet Singh Bhatia",
+        "Akshdeep Nath",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
+        "Muhammad Shahdad",
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Junaid Siddique"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Rahul Chopra",
+      "squad": [
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
+        "Harpreet Singh Bhatia",
+        "Akshdeep Nath",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
+        "Muhammad Shahdad",
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Junaid Siddique"
+      ]
+    },
+    {
+      "name": "Kuwait",
+      "short": "KUW",
+      "players": [
+        "Ravija Sandaruwan",
+        "Clinto Anto",
+        "Meet Bhavsar",
+        "Mohammed Aslam Nawfer",
+        "Ali Zaheer",
+        "Bilal Tahir",
+        "Shiraz Khan Shereef",
+        "Muhammad Umar",
+        "Yasin Patel",
+        "Ansal Nazzar",
+        "Mohamed Shafeeq"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Mohammed Aslam Nawfer",
+      "squad": [
+        "Ravija Sandaruwan",
+        "Clinto Anto",
+        "Meet Bhavsar",
+        "Mohammed Aslam Nawfer",
+        "Ali Zaheer",
+        "Bilal Tahir",
+        "Shiraz Khan Shereef",
+        "Muhammad Umar",
+        "Yasin Patel",
+        "Ansal Nazzar",
+        "Mohamed Shafeeq"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42055,
+    "url": "https://khelnow.com/live-cricket-score/united-arab-emirates-vs-kuwait-icc-cricket-world-cup-qualifier-play-off-15th-december-2026-42055",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+}
