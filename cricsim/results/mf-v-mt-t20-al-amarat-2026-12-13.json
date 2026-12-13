@@ -1,0 +1,363 @@
+{
+ "id": "mf-v-mt-t20-al-amarat-2026-12-13",
+ "innings": [
+  {
+   "team": "Muscat Thunders",
+   "runs": 192,
+   "wickets": 4,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Jatinder Singh",
+     "dismissal": "b N Satish",
+     "runs": 78,
+     "balls": 37,
+     "fours": 12,
+     "sixes": 3
+    },
+    {
+     "name": "Aryadevsinh Vaghela",
+     "dismissal": "c N Satish b I Ali",
+     "runs": 53,
+     "balls": 43,
+     "fours": 5,
+     "sixes": 3
+    },
+    {
+     "name": "Jeet Vrajesh Shah",
+     "dismissal": "c S Ahmad b Us Ali",
+     "runs": 3,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hashir Anwar Dafedar",
+     "dismissal": "st M Sanket b I Ali",
+     "runs": 28,
+     "balls": 16,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Usama Aqeel Ahmad",
+     "dismissal": "not out",
+     "runs": 25,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Sandeep Goud",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Muhammed Qaloob",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Usman Ali",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Muhammad Umar Muhammad Jamil",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shazaf Ali",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Imran Ali",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Narayana Satish",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sohail Ahmad",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jatinder Singh",
+     "score": 125,
+     "over": "11.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Aryadevsinh Vaghela",
+     "score": 138,
+     "over": "13.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jeet Vrajesh Shah",
+     "score": 144,
+     "over": "14.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Hashir Anwar Dafedar",
+     "score": 192,
+     "over": "19.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 3,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 73
+  },
+  {
+   "team": "Mustafa Fragrance",
+   "runs": 66,
+   "wickets": 10,
+   "overs": "10.5",
+   "batting": [
+    {
+     "name": "Jabir Khan",
+     "dismissal": "c A Vaghela b Afriedh KT",
+     "runs": 7,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Maurya Sanket",
+     "dismissal": "c J Singh b G Chandrashekhar",
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Narayana Satish",
+     "dismissal": "b G Chandrashekhar",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Syed Ghouse Hussaini",
+     "dismissal": "b SB Sampat",
+     "runs": 10,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Shehbaz Nasar",
+     "dismissal": "lbw b S Shrivastava",
+     "runs": 16,
+     "balls": 12,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Shazaf Ali",
+     "dismissal": "b S Shrivastava",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sohail Ahmad",
+     "dismissal": "c S Bukkapatnam b S Shrivastava",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Imran Ali",
+     "dismissal": "b S Shrivastava",
+     "runs": 16,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Usman Ali",
+     "dismissal": "b SB Sampat",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Muhammad Umar Muhammad Jamil",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Muhammed Qaloob",
+     "dismissal": "c A Vaghela b S Shrivastava",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Afriedh KT",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ganesh Chandrashekhar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Saumya Bhavin Sampat",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Samay Shrivastava",
+     "overs": "2.5",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Maurya Sanket",
+     "score": 6,
+     "over": "1.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Narayana Satish",
+     "score": 6,
+     "over": "1.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jabir Khan",
+     "score": 16,
+     "over": "2.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Syed Ghouse Hussaini",
+     "score": 39,
+     "over": "5.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Shehbaz Nasar",
+     "score": 41,
+     "over": "6.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shazaf Ali",
+     "score": 44,
+     "over": "6.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sohail Ahmad",
+     "score": 53,
+     "over": "8.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Usman Ali",
+     "score": 60,
+     "over": "9.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Imran Ali",
+     "score": 66,
+     "over": "10.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Muhammed Qaloob",
+     "score": 66,
+     "over": "10.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 0,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
