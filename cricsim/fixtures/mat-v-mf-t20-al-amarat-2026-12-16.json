@@ -1,0 +1,113 @@
+{
+  "id": "mat-v-mf-t20-al-amarat-2026-12-16",
+  "title": "Majees Titans v Mustafa Fragrance",
+  "date": "2026-12-16",
+  "start_time": "16:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 20th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Majees Titans",
+      "short": "MAT",
+      "players": [
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Jan Shafiq",
+        "Pruthvikumar Macchi",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "AR"
+      ],
+      "captain": "Wasim Ali",
+      "squad": [
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Jan Shafiq",
+        "Pruthvikumar Macchi",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ]
+    },
+    {
+      "name": "Mustafa Fragrance",
+      "short": "MF",
+      "players": [
+        "Jabir Khan",
+        "Imran Ali",
+        "Maurya Sanket",
+        "Narayana Satish",
+        "Muhammed Qaloob",
+        "Shazaf Ali",
+        "Shehbaz Nasar",
+        "Sohail Ahmad",
+        "Syed Ghouse Hussaini",
+        "Muhammad Umar Muhammad Jamil",
+        "Usman Ali"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Shehbaz Nasar",
+      "squad": [
+        "Jabir Khan",
+        "Imran Ali",
+        "Maurya Sanket",
+        "Narayana Satish",
+        "Muhammed Qaloob",
+        "Shazaf Ali",
+        "Shehbaz Nasar",
+        "Sohail Ahmad",
+        "Syed Ghouse Hussaini",
+        "Muhammad Umar Muhammad Jamil",
+        "Usman Ali"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42088,
+    "url": "https://khelnow.com/live-cricket-score/majees-titans-vs-mustafa-fragrance-oman-d20-league-16th-december-2026-42088",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
