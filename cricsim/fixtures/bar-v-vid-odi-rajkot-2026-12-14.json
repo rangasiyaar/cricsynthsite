@@ -12,34 +12,34 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Baroda won the toss and bowl first.",
   "teams": [
     {
       "name": "Baroda",
       "short": "BAR",
       "players": [
-        "Shivalik Sharma",
-        "Vishnu Solanki",
-        "Shashwat Rawat",
         "Jitesh Sharma",
+        "Vishnu Solanki",
+        "Priyanshu Moliya",
         "Bhanu Pania",
-        "Rasikh Salam Dar",
+        "Shashwat Rawat",
         "Krunal Pandya",
-        "Atit Sheth",
-        "Dhruv Patel",
+        "Shivalik Sharma",
         "Raj Limbani",
-        "Safvan Patel"
+        "Atit Sheth",
+        "Parikshit Patidar",
+        "Rasikh Salam Dar"
       ],
       "roles": [
-        "AR",
-        "BAT",
-        "BAT",
         "WK",
         "BAT",
-        "BOWL",
-        "AR",
-        "AR",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
         "AR",
         "BOWL"
       ],
@@ -62,32 +62,32 @@
       "name": "Vidarbha",
       "short": "VID",
       "players": [
+        "Vaibhav Chouksey",
+        "Ravikumar Samarth",
         "Atharva Taide",
-        "Danish Malewar",
-        "Shubham Dubey",
-        "Adhyayan Daga",
-        "Varun Bisht",
-        "Yash Kadam",
-        "Vedant Jajoo",
-        "Yash Thakur",
-        "Harsh Dubey",
+        "Dhruv Shorey",
+        "Yash Rathod",
+        "Aman Mokhade",
+        "Darshan Nalkande",
         "Nachiket Bhute",
-        "Saurabh Dubey"
+        "Harsh Dubey",
+        "Yash Thakur",
+        "Yash Kadam"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
-        "AR",
         "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "AR",
         "AR",
         "AR",
-        "BOWL"
+        "AR",
+        "AR"
       ],
-      "captain": "Atharva Taide",
+      "captain": "Harsh Dubey",
       "squad": [
         "Atharva Taide",
         "Danish Malewar",
@@ -107,7 +107,8 @@
     "kn": 42199,
     "url": "https://khelnow.com/live-cricket-score/baroda-vs-vidarbha-vijay-hazare-trophy-elite-14th-december-2026-42199",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
