@@ -1,0 +1,382 @@
+{
+ "id": "tn-v-bir-odi-rajkot-2026-12-14",
+ "innings": [
+  {
+   "team": "Tamil Nadu",
+   "runs": 422,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Sai Sudharsan",
+     "dismissal": "c S Hussain b Prashant K Singh",
+     "runs": 231,
+     "balls": 153,
+     "fours": 26,
+     "sixes": 9
+    },
+    {
+     "name": "Narayan Jagadeesan",
+     "dismissal": "c A Loharuka b MS Izhar",
+     "runs": 114,
+     "balls": 116,
+     "fours": 8,
+     "sixes": 3
+    },
+    {
+     "name": "Andre Siddarth",
+     "dismissal": "b S Hussain",
+     "runs": 5,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Guruswamy Ajitesh",
+     "dismissal": "c A Loharuka b MS Izhar",
+     "runs": 8,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Balasubramaniam Sachin",
+     "dismissal": "c A Ashraf b MS Izhar",
+     "runs": 13,
+     "balls": 5,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Sonu Yadav",
+     "dismissal": "c A Loharuka b S Hussain",
+     "runs": 16,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Pradosh Ranjan Paul",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Varun Chakaravarthy",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Prashant Singh",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 66,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mohammed Salahuddin Izhar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 102,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Sakib Hussain",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 76,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Suraj Kashyap",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 68,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Himanshu Singh",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 68,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vaibhav Sooryavanshi",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Narayan Jagadeesan",
+     "score": 350,
+     "over": "43.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Andre Siddarth",
+     "score": 359,
+     "over": "44.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sai Sudharsan",
+     "score": 370,
+     "over": "46.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Guruswamy Ajitesh",
+     "score": 380,
+     "over": "47.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Balasubramaniam Sachin",
+     "score": 385,
+     "over": "47.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sonu Yadav",
+     "score": 415,
+     "over": "49.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 8,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 58
+  },
+  {
+   "team": "Bihar",
+   "runs": 418,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Vaibhav Sooryavanshi",
+     "dismissal": "c S Yadav b P Ranjan Paul",
+     "runs": 102,
+     "balls": 42,
+     "fours": 3,
+     "sixes": 13
+    },
+    {
+     "name": "Ashish Kumar",
+     "dismissal": "c D Devendran b R Sai Kishore",
+     "runs": 57,
+     "balls": 62,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Piyush Singh",
+     "dismissal": "not out",
+     "runs": 123,
+     "balls": 92,
+     "fours": 11,
+     "sixes": 5
+    },
+    {
+     "name": "Ayush Loharuka",
+     "dismissal": "c G Singh b V Chakaravarthy",
+     "runs": 6,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Bipin Saurav",
+     "dismissal": "b V Chakaravarthy",
+     "runs": 54,
+     "balls": 42,
+     "fours": 6,
+     "sixes": 3
+    },
+    {
+     "name": "Altamish Ashraf",
+     "dismissal": "b S Yadav",
+     "runs": 16,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Suraj Kashyap",
+     "dismissal": "c G Ajitesh b V Chakaravarthy",
+     "runs": 32,
+     "balls": 27,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Himanshu Singh",
+     "dismissal": "runout (A Siddarth)",
+     "runs": 4,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Prashant Singh",
+     "dismissal": "c A Siddarth b G Singh",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mohammed Salahuddin Izhar",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 1,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gurjapneet Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 83,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Sonu Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 86,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Deepesh Devendran",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Varun Chakaravarthy",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 62,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Pradosh Ranjan Paul",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sai Kishore",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 81,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Vaibhav Sooryavanshi",
+     "score": 152,
+     "over": "15.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ashish Kumar",
+     "score": 166,
+     "over": "18.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ayush Loharuka",
+     "score": 173,
+     "over": "19.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Altamish Ashraf",
+     "score": 228,
+     "over": "28.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Bipin Saurav",
+     "score": 299,
+     "over": "35.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Suraj Kashyap",
+     "score": 383,
+     "over": "45.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Himanshu Singh",
+     "score": 396,
+     "over": "47.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Prashant Singh",
+     "score": 408,
+     "over": "48.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 6,
+    "w": 11,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Tamil Nadu won",
+ "winner": "Tamil Nadu"
+}
