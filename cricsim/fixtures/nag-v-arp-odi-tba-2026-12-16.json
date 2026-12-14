@@ -1,0 +1,113 @@
+{
+  "id": "nag-v-arp-odi-tba-2026-12-16",
+  "title": "Nagaland v Arunachal Pradesh",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 4th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nagaland",
+      "short": "NAG",
+      "players": [
+        "Tohuka Zhimo",
+        "Hokaito Zhimomi",
+        "Rongsen Jonathan",
+        "Joshua Ozukum",
+        "Chetan Bist",
+        "Anil Gupta",
+        "Imliwati Lemtur",
+        "Nagaho Chishi",
+        "Neizekho Rupreo",
+        "Akavi Yeptho",
+        "Sedezhalie Rupero"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Hokaito Zhimomi",
+      "squad": [
+        "Tohuka Zhimo",
+        "Hokaito Zhimomi",
+        "Rongsen Jonathan",
+        "Joshua Ozukum",
+        "Chetan Bist",
+        "Anil Gupta",
+        "Imliwati Lemtur",
+        "Nagaho Chishi",
+        "Neizekho Rupreo",
+        "Akavi Yeptho",
+        "Sedezhalie Rupero"
+      ]
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "short": "ARP",
+      "players": [
+        "Neelam Obi",
+        "Kamsha Yangfo",
+        "Techi Doria",
+        "Techi Neri",
+        "Salil Malhotra",
+        "Likha Sonia",
+        "Techi Sania",
+        "Akhilesh Sahani",
+        "Darge Bagra",
+        "Yab Niya",
+        "Nabam Tempol"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Neelam Obi",
+      "squad": [
+        "Neelam Obi",
+        "Kamsha Yangfo",
+        "Techi Doria",
+        "Techi Neri",
+        "Salil Malhotra",
+        "Likha Sonia",
+        "Techi Sania",
+        "Akhilesh Sahani",
+        "Darge Bagra",
+        "Yab Niya",
+        "Nabam Tempol"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42202,
+    "url": "https://khelnow.com/live-cricket-score/nagaland-vs-arunachal-pradesh-vijay-hazare-trophy-plate-16th-december-2026-42202",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "mah-v-raj-odi-tba-2026-12-16",
+  "title": "Maharashtra v Rajasthan",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Maharashtra",
+      "short": "MAH",
+      "players": [
+        "Prithvi Shaw",
+        "Sahil Parakh",
+        "Ranjeet Nikam",
+        "Arshin Kulkarni",
+        "Rushikesh Sonavne",
+        "Siddhesh Veer",
+        "Vicky Ostwal",
+        "Prashant Solanki",
+        "Pradeep Dadhe",
+        "Mukesh Choudhary",
+        "Vivek Shelar"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Prithvi Shaw",
+      "squad": [
+        "Prithvi Shaw",
+        "Sahil Parakh",
+        "Ranjeet Nikam",
+        "Arshin Kulkarni",
+        "Rushikesh Sonavne",
+        "Siddhesh Veer",
+        "Vicky Ostwal",
+        "Prashant Solanki",
+        "Pradeep Dadhe",
+        "Mukesh Choudhary",
+        "Vivek Shelar"
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Abhijeet Tomar",
+        "Ajayraj Singh",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Kunal Singh Rathore",
+        "Mukul Choudhary",
+        "Himanshu Nehra",
+        "Manav Suthar",
+        "Nilesh Tank",
+        "Kukna Ajay Singh",
+        "Arafat Khan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Manav Suthar",
+      "squad": [
+        "Abhijeet Tomar",
+        "Ajayraj Singh",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Kunal Singh Rathore",
+        "Mukul Choudhary",
+        "Himanshu Nehra",
+        "Manav Suthar",
+        "Nilesh Tank",
+        "Kukna Ajay Singh",
+        "Arafat Khan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42231,
+    "url": "https://khelnow.com/live-cricket-score/maharashtra-vs-rajasthan-vijay-hazare-trophy-elite-16th-december-2026-42231",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

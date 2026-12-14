@@ -1,0 +1,113 @@
+{
+  "id": "ga-v-cha-odi-tba-2026-12-16",
+  "title": "Goa v Chhattisgarh",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Goa",
+      "short": "GA",
+      "players": [
+        "Abhinav Tejrana",
+        "Azaan Thota",
+        "Suyash Prabhudessai",
+        "Lalit Yadav",
+        "Rajashekhar Harikant",
+        "Deepraj Gaonkar",
+        "Darshan Misal",
+        "Yash Kasvankar",
+        "Felix Alemao",
+        "V Koushik",
+        "Shubham Tari"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Abhinav Tejrana",
+      "squad": [
+        "Abhinav Tejrana",
+        "Azaan Thota",
+        "Suyash Prabhudessai",
+        "Lalit Yadav",
+        "Rajashekhar Harikant",
+        "Deepraj Gaonkar",
+        "Darshan Misal",
+        "Yash Kasvankar",
+        "Felix Alemao",
+        "V Koushik",
+        "Shubham Tari"
+      ]
+    },
+    {
+      "name": "Chhattisgarh",
+      "short": "CHA",
+      "players": [
+        "Vikalp Tiwari",
+        "Amandeep Khare",
+        "Rahul Pradhan",
+        "Sangeet Santoshprasad Soni",
+        "Ajay Mandal",
+        "Shashank Chandrakar",
+        "Dharmendrasinh Jadeja",
+        "Jayant Yadav",
+        "Dev Aditya Singh",
+        "Vijay Yadav",
+        "Sourabh Majumdar"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Vikalp Tiwari",
+      "squad": [
+        "Vikalp Tiwari",
+        "Amandeep Khare",
+        "Rahul Pradhan",
+        "Sangeet Santoshprasad Soni",
+        "Ajay Mandal",
+        "Shashank Chandrakar",
+        "Dharmendrasinh Jadeja",
+        "Jayant Yadav",
+        "Dev Aditya Singh",
+        "Vijay Yadav",
+        "Sourabh Majumdar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42230,
+    "url": "https://khelnow.com/live-cricket-score/goa-vs-chhattisgarh-vijay-hazare-trophy-elite-16th-december-2026-42230",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

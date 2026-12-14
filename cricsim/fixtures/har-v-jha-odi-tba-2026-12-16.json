@@ -1,0 +1,112 @@
+{
+  "id": "har-v-jha-odi-tba-2026-12-16",
+  "title": "Haryana v Jharkhand",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Haryana",
+      "short": "HAR",
+      "players": [
+        "Yashvardhan Dalal",
+        "Ankit Kumar",
+        "Samant Jakhar",
+        "Yuvraj Singh",
+        "Nishant Sindhu",
+        "Sumit Kumar",
+        "Vivek Naresh Kumar",
+        "Kanishk Chouhan",
+        "Rahul Tewatia",
+        "Yuzvendra Chahal",
+        "Anuj Thakral"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Yashvardhan Dalal",
+        "Ankit Kumar",
+        "Samant Jakhar",
+        "Yuvraj Singh",
+        "Nishant Sindhu",
+        "Sumit Kumar",
+        "Vivek Naresh Kumar",
+        "Kanishk Chouhan",
+        "Rahul Tewatia",
+        "Yuzvendra Chahal",
+        "Anuj Thakral"
+      ]
+    },
+    {
+      "name": "Jharkhand",
+      "short": "JHA",
+      "players": [
+        "Anukul Roy",
+        "Shikhar Mohan",
+        "Virat Singh",
+        "Utkarsh Singh",
+        "Md Kounain Quraishi",
+        "Shubh Sharma",
+        "Pankaj Kumar ll",
+        "Saurabh Shekhar",
+        "Amit Kumar",
+        "Pratik Ranjan",
+        "Nazim Siddiqui"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "WK"
+      ],
+      "captain": "Anukul Roy",
+      "squad": [
+        "Anukul Roy",
+        "Shikhar Mohan",
+        "Virat Singh",
+        "Utkarsh Singh",
+        "Md Kounain Quraishi",
+        "Shubh Sharma",
+        "Pankaj Kumar ll",
+        "Saurabh Shekhar",
+        "Amit Kumar",
+        "Pratik Ranjan",
+        "Nazim Siddiqui"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42237,
+    "url": "https://khelnow.com/live-cricket-score/haryana-vs-jharkhand-vijay-hazare-trophy-elite-16th-december-2026-42237",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "asm-v-odi-odi-tba-2026-12-16",
+  "title": "Assam v Odisha",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Assam",
+      "short": "ASM",
+      "players": [
+        "Denish Das",
+        "Pradyun Saikia",
+        "Rohit Mihir Sen",
+        "Saahil Jain",
+        "Akash Sengupta",
+        "Roshan Alam",
+        "Bishal Saha",
+        "Jitumoni Kalita",
+        "Mrinmoy Dutta",
+        "Mukhtar Hussain",
+        "Jitu Ali"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Denish Das",
+      "squad": [
+        "Denish Das",
+        "Pradyun Saikia",
+        "Rohit Mihir Sen",
+        "Saahil Jain",
+        "Akash Sengupta",
+        "Roshan Alam",
+        "Bishal Saha",
+        "Jitumoni Kalita",
+        "Mrinmoy Dutta",
+        "Mukhtar Hussain",
+        "Jitu Ali"
+      ]
+    },
+    {
+      "name": "Odisha",
+      "short": "ODI",
+      "players": [
+        "Swastik Samal",
+        "Gourav Choudhury",
+        "Kartik Biswal",
+        "Subhranshu Senapati",
+        "Aditya Rout",
+        "Soumya Biswal",
+        "Aasirwad Swain",
+        "Lalit Yadav",
+        "Pradeep Pradhan",
+        "Badal Biswal",
+        "Vimal Kumar"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Swastik Samal",
+      "squad": [
+        "Swastik Samal",
+        "Gourav Choudhury",
+        "Kartik Biswal",
+        "Subhranshu Senapati",
+        "Aditya Rout",
+        "Soumya Biswal",
+        "Aasirwad Swain",
+        "Lalit Yadav",
+        "Pradeep Pradhan",
+        "Badal Biswal",
+        "Vimal Kumar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42235,
+    "url": "https://khelnow.com/live-cricket-score/assam-vs-odisha-vijay-hazare-trophy-elite-16th-december-2026-42235",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

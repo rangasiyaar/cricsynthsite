@@ -12,38 +12,38 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Bengal won the toss and bowl first.",
   "teams": [
     {
       "name": "Uttar Pradesh",
       "short": "UP",
       "players": [
-        "Karan Sharma",
+        "Madhav Kaushik",
         "Aryan Juyal",
-        "Aaradhya Yadav",
-        "Priyam Garg",
-        "Sameer Rizvi",
-        "Arnav Baliyan",
         "Prashant Veer",
-        "Kartik Tyagi",
-        "Kuldeep Yadav",
+        "Priyam Garg",
+        "Rinku Singh",
+        "Sameer Rizvi",
+        "Vipraj Nigam",
         "Kartik Yadav",
-        "Abhinandan Singh"
+        "Karan Chaudhary",
+        "Bhuvneshwar Kumar",
+        "Kartik Tyagi"
       ],
       "roles": [
-        "AR",
+        "BAT",
         "WK",
+        "AR",
         "BAT",
         "BAT",
         "BAT",
         "AR",
         "AR",
+        "BAT",
         "BOWL",
-        "BOWL",
-        "AR",
         "BOWL"
       ],
-      "captain": "Karan Sharma",
+      "captain": "Priyam Garg",
       "squad": [
         "Karan Sharma",
         "Aryan Juyal",
@@ -62,26 +62,26 @@
       "name": "Bengal",
       "short": "BGL",
       "players": [
-        "Abishek Porel",
-        "Shakir Habib Gandhi",
         "Abhimanyu Easwaran",
-        "Aditya Purohit",
+        "Abishek Porel",
+        "Sudip Kumar Gharami",
+        "Shahbaz Ahamad",
         "Shashank Singh",
+        "Shakir Habib Gandhi",
         "Karan Lal",
-        "Rishabh Chaudhary",
-        "Sayan Ghosh",
-        "Mohammad Shami",
+        "Pradipta Pramanik",
+        "Akash Deep",
         "Mukesh Kumar",
-        "Pradipta Pramanik"
+        "Sayan Ghosh"
       ],
       "roles": [
+        "BAT",
         "WK",
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
+        "BAT",
+        "BAT",
+        "BAT",
         "BOWL",
         "BOWL",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 42201,
     "url": "https://khelnow.com/live-cricket-score/uttar-pradesh-vs-bengal-vijay-hazare-trophy-elite-14th-december-2026-42201",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }

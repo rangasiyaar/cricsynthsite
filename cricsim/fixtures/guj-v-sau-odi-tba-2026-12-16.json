@@ -1,0 +1,113 @@
+{
+  "id": "guj-v-sau-odi-tba-2026-12-16",
+  "title": "Gujarat v Saurashtra",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Gujarat",
+      "short": "GUJ",
+      "players": [
+        "Aarya Desai",
+        "Urvil Patel",
+        "Umang Kumar",
+        "Saurav Chauhan",
+        "Priyesh Patel",
+        "Ashutosh Sharma",
+        "Japgyana Bhatt",
+        "Amit Desai",
+        "Yash Doshi",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Urvil Patel",
+      "squad": [
+        "Aarya Desai",
+        "Urvil Patel",
+        "Umang Kumar",
+        "Saurav Chauhan",
+        "Priyesh Patel",
+        "Ashutosh Sharma",
+        "Japgyana Bhatt",
+        "Amit Desai",
+        "Yash Doshi",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla"
+      ]
+    },
+    {
+      "name": "Saurashtra",
+      "short": "SAU",
+      "players": [
+        "Jaydev Unadkat",
+        "Vishvaraj Jadeja",
+        "Harvik Desai",
+        "Prerak Mankad",
+        "Samar Gajjar",
+        "Ruchit Ahir",
+        "Chetan Sakariya",
+        "Siddhant Rana",
+        "Krains Fuletra",
+        "Harvansh Singh Pangalia",
+        "Mohit Ulva"
+      ],
+      "roles": [
+        "BOWL",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Jaydev Unadkat",
+      "squad": [
+        "Jaydev Unadkat",
+        "Vishvaraj Jadeja",
+        "Harvik Desai",
+        "Prerak Mankad",
+        "Samar Gajjar",
+        "Ruchit Ahir",
+        "Chetan Sakariya",
+        "Siddhant Rana",
+        "Krains Fuletra",
+        "Harvansh Singh Pangalia",
+        "Mohit Ulva"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42243,
+    "url": "https://khelnow.com/live-cricket-score/gujarat-vs-saurashtra-vijay-hazare-trophy-elite-16th-december-2026-42243",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

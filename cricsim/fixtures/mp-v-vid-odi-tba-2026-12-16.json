@@ -1,0 +1,113 @@
+{
+  "id": "mp-v-vid-odi-tba-2026-12-16",
+  "title": "Madhya Pradesh v Vidarbha",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Madhya Pradesh",
+      "short": "MP",
+      "players": [
+        "Harsh Gawli",
+        "Rajat Patidar",
+        "Ankush Singh",
+        "Shivam Shukla",
+        "Ritik Tada",
+        "Shivang Kumar",
+        "Rahul Batham",
+        "Avesh Khan",
+        "Saransh Jain",
+        "Kumar Kartikeya",
+        "Mangesh Yadav"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Rajat Patidar",
+      "squad": [
+        "Harsh Gawli",
+        "Rajat Patidar",
+        "Ankush Singh",
+        "Shivam Shukla",
+        "Ritik Tada",
+        "Shivang Kumar",
+        "Rahul Batham",
+        "Avesh Khan",
+        "Saransh Jain",
+        "Kumar Kartikeya",
+        "Mangesh Yadav"
+      ]
+    },
+    {
+      "name": "Vidarbha",
+      "short": "VID",
+      "players": [
+        "Atharva Taide",
+        "Danish Malewar",
+        "Shubham Dubey",
+        "Adhyayan Daga",
+        "Varun Bisht",
+        "Yash Kadam",
+        "Vedant Jajoo",
+        "Yash Thakur",
+        "Harsh Dubey",
+        "Nachiket Bhute",
+        "Saurabh Dubey"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Atharva Taide",
+      "squad": [
+        "Atharva Taide",
+        "Danish Malewar",
+        "Shubham Dubey",
+        "Adhyayan Daga",
+        "Varun Bisht",
+        "Yash Kadam",
+        "Vedant Jajoo",
+        "Yash Thakur",
+        "Harsh Dubey",
+        "Nachiket Bhute",
+        "Saurabh Dubey"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42240,
+    "url": "https://khelnow.com/live-cricket-score/madhya-pradesh-vs-vidarbha-vijay-hazare-trophy-elite-16th-december-2026-42240",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

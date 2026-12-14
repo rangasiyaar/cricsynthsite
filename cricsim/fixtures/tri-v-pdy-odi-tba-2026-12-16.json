@@ -1,0 +1,113 @@
+{
+  "id": "tri-v-pdy-odi-tba-2026-12-16",
+  "title": "Tripura v Puducherry",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tripura",
+      "short": "TRI",
+      "players": [
+        "Mandeep Singh",
+        "Arkaprabha Sinha",
+        "Sridam Paul",
+        "Lakshay Thareja",
+        "Saptajit Das",
+        "Manisankar  Murasingh",
+        "Saurabh Das",
+        "Arindam Barman",
+        "Chiranjit Paul",
+        "Sandip Sarkar",
+        "Abhijit Sarkar"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Manisankar  Murasingh",
+      "squad": [
+        "Mandeep Singh",
+        "Arkaprabha Sinha",
+        "Sridam Paul",
+        "Lakshay Thareja",
+        "Saptajit Das",
+        "Manisankar  Murasingh",
+        "Saurabh Das",
+        "Arindam Barman",
+        "Chiranjit Paul",
+        "Sandip Sarkar",
+        "Abhijit Sarkar"
+      ]
+    },
+    {
+      "name": "Puducherry",
+      "short": "PDY",
+      "players": [
+        "Badal Rawat",
+        "Vedant Bhardwaj",
+        "Sagar Trivedi",
+        "Aman Hakim Khan",
+        "Vijai Raja",
+        "Gautam Dileep Shastry",
+        "Pranay Singh",
+        "Raghav Goyal",
+        "S Parameeswaran",
+        "Pougajendy Akash",
+        "Ramamoorthy Ragavan"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Aman Hakim Khan",
+      "squad": [
+        "Badal Rawat",
+        "Vedant Bhardwaj",
+        "Sagar Trivedi",
+        "Aman Hakim Khan",
+        "Vijai Raja",
+        "Gautam Dileep Shastry",
+        "Pranay Singh",
+        "Raghav Goyal",
+        "S Parameeswaran",
+        "Pougajendy Akash",
+        "Ramamoorthy Ragavan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42233,
+    "url": "https://khelnow.com/live-cricket-score/tripura-vs-puducherry-vijay-hazare-trophy-elite-16th-december-2026-42233",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "kar-v-bgl-odi-tba-2026-12-16",
+  "title": "Karnataka v Bengal",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Karnataka",
+      "short": "KAR",
+      "players": [
+        "Smaran-R",
+        "Shikhar shetty",
+        "Manvanth Kumar",
+        "Manish Pandey",
+        "Karun Nair",
+        "Rithesh Bhatkal",
+        "Aneeshwar Gautam",
+        "Shrijith Krishnan",
+        "Vidhwath Kaverappa",
+        "Rohan Patil",
+        "Shreesha Achar"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Smaran-R",
+      "squad": [
+        "Smaran-R",
+        "Shikhar shetty",
+        "Manvanth Kumar",
+        "Manish Pandey",
+        "Karun Nair",
+        "Rithesh Bhatkal",
+        "Aneeshwar Gautam",
+        "Shrijith Krishnan",
+        "Vidhwath Kaverappa",
+        "Rohan Patil",
+        "Shreesha Achar"
+      ]
+    },
+    {
+      "name": "Bengal",
+      "short": "BGL",
+      "players": [
+        "Abhimanyu Easwaran",
+        "Abishek Porel",
+        "Sudip Kumar Gharami",
+        "Shahbaz Ahamad",
+        "Shashank Singh",
+        "Shakir Habib Gandhi",
+        "Karan Lal",
+        "Pradipta Pramanik",
+        "Akash Deep",
+        "Mukesh Kumar",
+        "Sayan Ghosh"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Abhimanyu Easwaran",
+      "squad": [
+        "Abhimanyu Easwaran",
+        "Abishek Porel",
+        "Sudip Kumar Gharami",
+        "Shahbaz Ahamad",
+        "Shashank Singh",
+        "Shakir Habib Gandhi",
+        "Karan Lal",
+        "Pradipta Pramanik",
+        "Akash Deep",
+        "Mukesh Kumar",
+        "Sayan Ghosh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42232,
+    "url": "https://khelnow.com/live-cricket-score/karnataka-vs-bengal-vijay-hazare-trophy-elite-16th-december-2026-42232",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

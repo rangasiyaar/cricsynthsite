@@ -1,0 +1,111 @@
+{
+  "id": "pun-v-del-odi-tba-2026-12-16",
+  "title": "Punjab v Delhi",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Abhishek Sharma",
+        "Prabhsimran Singh",
+        "Naman Dhir",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Salil Arora",
+        "Sukhdeep Singh Bajwa",
+        "Umesh Yadav",
+        "Emanjot Singh Chahal",
+        "Raghu Sharma"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Abhishek Sharma",
+        "Prabhsimran Singh",
+        "Naman Dhir",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Salil Arora",
+        "Sukhdeep Singh Bajwa",
+        "Umesh Yadav",
+        "Emanjot Singh Chahal",
+        "Raghu Sharma"
+      ]
+    },
+    {
+      "name": "Delhi",
+      "short": "DEL",
+      "players": [
+        "Ayush Badoni",
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Ayush Doseja",
+        "Himmat Singh",
+        "Tejasvi Dahiya",
+        "Prince Yadav",
+        "Harshit Rana",
+        "Keshav Dabas",
+        "Digvesh Singh Rathi",
+        "Suyash Sharma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Ayush Badoni",
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Ayush Doseja",
+        "Himmat Singh",
+        "Tejasvi Dahiya",
+        "Prince Yadav",
+        "Harshit Rana",
+        "Keshav Dabas",
+        "Digvesh Singh Rathi",
+        "Suyash Sharma"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42236,
+    "url": "https://khelnow.com/live-cricket-score/punjab-vs-delhi-vijay-hazare-trophy-elite-16th-december-2026-42236",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

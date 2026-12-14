@@ -1,0 +1,113 @@
+{
+  "id": "bar-v-bir-odi-tba-2026-12-16",
+  "title": "Baroda v Bihar",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Baroda",
+      "short": "BAR",
+      "players": [
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Shashwat Rawat",
+        "Jitesh Sharma",
+        "Bhanu Pania",
+        "Rasikh Salam Dar",
+        "Krunal Pandya",
+        "Atit Sheth",
+        "Dhruv Patel",
+        "Raj Limbani",
+        "Safvan Patel"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Krunal Pandya",
+      "squad": [
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Shashwat Rawat",
+        "Jitesh Sharma",
+        "Bhanu Pania",
+        "Rasikh Salam Dar",
+        "Krunal Pandya",
+        "Atit Sheth",
+        "Dhruv Patel",
+        "Raj Limbani",
+        "Safvan Patel"
+      ]
+    },
+    {
+      "name": "Bihar",
+      "short": "BIR",
+      "players": [
+        "Ayush Loharuka",
+        "Ashish Kumar",
+        "Suraj Kashyap",
+        "Bipin Saurav",
+        "Mayank Kumar",
+        "Altamish Ashraf",
+        "Prashant Singh",
+        "Raghuvendra Pratap Singh",
+        "Piyush Singh",
+        "Vasudev Prasad Singh",
+        "Suyash Kumar"
+      ],
+      "roles": [
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Suraj Kashyap",
+      "squad": [
+        "Ayush Loharuka",
+        "Ashish Kumar",
+        "Suraj Kashyap",
+        "Bipin Saurav",
+        "Mayank Kumar",
+        "Altamish Ashraf",
+        "Prashant Singh",
+        "Raghuvendra Pratap Singh",
+        "Piyush Singh",
+        "Vasudev Prasad Singh",
+        "Suyash Kumar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42241,
+    "url": "https://khelnow.com/live-cricket-score/baroda-vs-bihar-vijay-hazare-trophy-elite-16th-december-2026-42241",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "rai-v-and-odi-tba-2026-12-16",
+  "title": "Railways v Andhra",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Railways",
+      "short": "RAI",
+      "players": [
+        "Jayant Lakhan",
+        "Mohammad Saif",
+        "Ravi Singh",
+        "Upendra Yadav",
+        "Jamshed Alam",
+        "Shivam Chaudhary",
+        "Eshaan Goyal",
+        "Mohit Raut",
+        "Garv Sangwan",
+        "Zubair Ali",
+        "Rahul Sharma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Mohammad Saif",
+      "squad": [
+        "Jayant Lakhan",
+        "Mohammad Saif",
+        "Ravi Singh",
+        "Upendra Yadav",
+        "Jamshed Alam",
+        "Shivam Chaudhary",
+        "Eshaan Goyal",
+        "Mohit Raut",
+        "Garv Sangwan",
+        "Zubair Ali",
+        "Rahul Sharma"
+      ]
+    },
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "Shaik Rasheed",
+        "Maramreddy Hemanth Reddy",
+        "Ricky Bhui",
+        "Seeram Rahul",
+        "Nitish Kumar Reddy",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "Satyanarayana Raju",
+        "Tripurana Vijay",
+        "Bailapudi Yeswanth"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Ricky Bhui",
+      "squad": [
+        "Shaik Rasheed",
+        "Maramreddy Hemanth Reddy",
+        "Ricky Bhui",
+        "Seeram Rahul",
+        "Nitish Kumar Reddy",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "Satyanarayana Raju",
+        "Tripurana Vijay",
+        "Bailapudi Yeswanth"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42238,
+    "url": "https://khelnow.com/live-cricket-score/railways-vs-andhra-vijay-hazare-trophy-elite-16th-december-2026-42238",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "meg-v-miz-odi-tba-2026-12-16",
+  "title": "Meghalaya v Mizoram",
+  "date": "2026-12-16",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 5th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Meghalaya",
+      "short": "MEG",
+      "players": [
+        "Srinivas Sharath",
+        "Josiah Momin",
+        "Arien Sangma",
+        "Manish Sharma",
+        "Swarajeet Das",
+        "Jiwanjot Singh",
+        "Chengkam Sangma",
+        "Nishanta Chakrabaty",
+        "Raj Biswa",
+        "Akshay Karnewar",
+        "Akash Choudhary"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Srinivas Sharath",
+      "squad": [
+        "Srinivas Sharath",
+        "Josiah Momin",
+        "Arien Sangma",
+        "Manish Sharma",
+        "Swarajeet Das",
+        "Jiwanjot Singh",
+        "Chengkam Sangma",
+        "Nishanta Chakrabaty",
+        "Raj Biswa",
+        "Akshay Karnewar",
+        "Akash Choudhary"
+      ]
+    },
+    {
+      "name": "Mizoram",
+      "short": "MIZ",
+      "players": [
+        "Jehu Anderson",
+        "Manender Singh",
+        "J Biakthanpuia",
+        "Lalhruaizela-M",
+        "Marty Lalrinhlua",
+        "Joseph Lalthankhuma",
+        "Chinmay Sutar",
+        "Khiangte Vanrotlinga",
+        "Lalthianawma",
+        "Sumit Lama",
+        "Kuldip Yadav"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Joseph Lalthankhuma",
+      "squad": [
+        "Jehu Anderson",
+        "Manender Singh",
+        "J Biakthanpuia",
+        "Lalhruaizela-M",
+        "Marty Lalrinhlua",
+        "Joseph Lalthankhuma",
+        "Chinmay Sutar",
+        "Khiangte Vanrotlinga",
+        "Lalthianawma",
+        "Sumit Lama",
+        "Kuldip Yadav"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42204,
+    "url": "https://khelnow.com/live-cricket-score/meghalaya-vs-mizoram-vijay-hazare-trophy-plate-16th-december-2026-42204",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

@@ -12,38 +12,38 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Odisha won the toss and bowl first.",
   "teams": [
     {
       "name": "Puducherry",
       "short": "PDY",
       "players": [
-        "Badal Rawat",
-        "Vedant Bhardwaj",
-        "Sagar Trivedi",
-        "Aman Hakim Khan",
-        "Vijai Raja",
-        "Gautam Dileep Shastry",
-        "Pranay Singh",
-        "Raghav Goyal",
+        "Neyan Shyam Kangayan",
+        "Mohit Kale",
+        "Prasad Pawar",
         "S Parameeswaran",
-        "Pougajendy Akash",
-        "Ramamoorthy Ragavan"
+        "Shashank Singh",
+        "Aman Hakim Khan",
+        "Ankit Sharma",
+        "Badal Rawat",
+        "Gaurav Yadav",
+        "Adil Ayub Tunda",
+        "Pougajendy Akash"
       ],
       "roles": [
-        "AR",
+        "BOWL",
+        "BAT",
+        "BAT",
         "BAT",
         "AR",
         "AR",
         "BOWL",
-        "WK",
-        "BOWL",
-        "BOWL",
+        "AR",
         "BAT",
-        "BAT",
+        "BOWL",
         "BAT"
       ],
-      "captain": "Aman Hakim Khan",
+      "captain": "Badal Rawat",
       "squad": [
         "Badal Rawat",
         "Vedant Bhardwaj",
@@ -64,27 +64,27 @@
       "players": [
         "Swastik Samal",
         "Gourav Choudhury",
-        "Kartik Biswal",
+        "Om T Munde",
         "Subhranshu Senapati",
-        "Aditya Rout",
-        "Soumya Biswal",
-        "Aasirwad Swain",
+        "Kartik Biswal",
+        "Rajesh Dhuper",
+        "Sambit Baral",
         "Lalit Yadav",
-        "Pradeep Pradhan",
-        "Badal Biswal",
-        "Vimal Kumar"
+        "Rajesh Mohanty",
+        "Debabrata Pradhan",
+        "Badal Biswal"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "AR",
-        "BAT",
-        "BAT",
         "BAT",
         "WK",
+        "AR",
+        "BAT",
+        "AR",
         "BOWL",
         "BOWL",
-        "BOWL",
+        "AR",
         "BOWL"
       ],
       "captain": "Swastik Samal",
@@ -107,7 +107,8 @@
     "kn": 42203,
     "url": "https://khelnow.com/live-cricket-score/puducherry-vs-odisha-vijay-hazare-trophy-elite-14th-december-2026-42203",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
