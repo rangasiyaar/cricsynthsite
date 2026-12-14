@@ -12,38 +12,38 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Railways won the toss and bowl first.",
   "teams": [
     {
       "name": "Railways",
       "short": "RAI",
       "players": [
         "Jayant Lakhan",
-        "Mohammad Saif",
         "Ravi Singh",
-        "Upendra Yadav",
-        "Jamshed Alam",
-        "Shivam Chaudhary",
         "Eshaan Goyal",
+        "Shivam Chaudhary",
         "Mohit Raut",
-        "Garv Sangwan",
+        "Pradhyumn Parikh",
+        "Rahul Sharma",
         "Zubair Ali",
-        "Rahul Sharma"
+        "Jamshed Alam",
+        "Suraj Ahuja",
+        "Sahab Yuvraj Singh"
       ],
       "roles": [
         "BAT",
-        "BAT",
         "WK",
-        "BAT",
         "BAT",
         "AR",
         "BAT",
         "AR",
         "BOWL",
         "BAT",
-        "BOWL"
+        "BOWL",
+        "BAT",
+        "AR"
       ],
-      "captain": "Mohammad Saif",
+      "captain": "Jayant Lakhan",
       "squad": [
         "Jayant Lakhan",
         "Mohammad Saif",
@@ -62,30 +62,30 @@
       "name": "Uttarakhand",
       "short": "UT",
       "players": [
-        "Kunal Chandela",
+        "Lakshya Raichandani",
         "Yuvraj Chaudhary",
-        "Shashwat Dangwal",
-        "Aarav Mahajan",
-        "Sanskar Rawat",
+        "Kunal Chandela",
+        "Aanjaneya Suryavanshi",
+        "Saurabh Rawat",
+        "Vaibhav Kandpal",
         "Jagadeesha Suchith",
+        "Abhay Negi",
         "Anmol Shah",
-        "Ravinder Negi",
-        "Janmejay Joshi",
-        "Agnivesh Ayachi",
-        "Rahul Raj Namala"
+        "Devendra Singh Bora",
+        "Janmejay Joshi"
       ],
       "roles": [
         "BAT",
         "AR",
-        "BAT",
+        "AR",
         "BAT",
         "WK",
+        "BAT",
         "BOWL",
-        "AR",
+        "BAT",
         "AR",
         "BOWL",
-        "AR",
-        "BAT"
+        "BOWL"
       ],
       "captain": "Kunal Chandela",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42219,
     "url": "https://khelnow.com/live-cricket-score/railways-vs-uttarakhand-vijay-hazare-trophy-elite-14th-december-2026-42219",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
