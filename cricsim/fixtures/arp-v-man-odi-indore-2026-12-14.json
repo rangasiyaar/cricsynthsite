@@ -1,0 +1,113 @@
+{
+  "id": "arp-v-man-odi-indore-2026-12-14",
+  "title": "Arunachal Pradesh v Manipur",
+  "date": "2026-12-14",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 3rd Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Neena Vinod Agarwal Sports Academy, Indore",
+  "venue_search": "neena vinod agarwal sports academy",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Arunachal Pradesh",
+      "short": "ARP",
+      "players": [
+        "Neelam Obi",
+        "Kamsha Yangfo",
+        "Techi Doria",
+        "Techi Neri",
+        "Salil Malhotra",
+        "Likha Sonia",
+        "Techi Sania",
+        "Akhilesh Sahani",
+        "Darge Bagra",
+        "Yab Niya",
+        "Nabam Tempol"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Neelam Obi",
+      "squad": [
+        "Neelam Obi",
+        "Kamsha Yangfo",
+        "Techi Doria",
+        "Techi Neri",
+        "Salil Malhotra",
+        "Likha Sonia",
+        "Techi Sania",
+        "Akhilesh Sahani",
+        "Darge Bagra",
+        "Yab Niya",
+        "Nabam Tempol"
+      ]
+    },
+    {
+      "name": "Manipur",
+      "short": "MAN",
+      "players": [
+        "Langlonyamba Keishangbam",
+        "Pheiroijam Jotin Singh",
+        "Chingakham Bidash",
+        "L Kishan Singha",
+        "Aqeel Ahamed",
+        "Prafullomani Singh",
+        "Ulenyai Khwairakpam",
+        "Yumnam Chingkhei Nganba",
+        "Karnajit Yumnam",
+        "Ahmed Shah",
+        "Ringku Kangujam"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "WK",
+        "BOWL"
+      ],
+      "captain": "Langlonyamba Keishangbam",
+      "squad": [
+        "Langlonyamba Keishangbam",
+        "Pheiroijam Jotin Singh",
+        "Chingakham Bidash",
+        "L Kishan Singha",
+        "Aqeel Ahamed",
+        "Prafullomani Singh",
+        "Ulenyai Khwairakpam",
+        "Yumnam Chingkhei Nganba",
+        "Karnajit Yumnam",
+        "Ahmed Shah",
+        "Ringku Kangujam"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42200,
+    "url": "https://khelnow.com/live-cricket-score/arunachal-pradesh-vs-manipur-vijay-hazare-trophy-plate-14th-december-2026-42200",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

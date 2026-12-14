@@ -1,0 +1,113 @@
+{
+  "id": "asm-v-ker-odi-ranchi-2026-12-14",
+  "title": "Assam v Kerala",
+  "date": "2026-12-14",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "JSCA International Stadium Complex, Ranchi",
+  "venue_search": "jsca international stadium complex",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Assam",
+      "short": "ASM",
+      "players": [
+        "Denish Das",
+        "Pradyun Saikia",
+        "Rohit Mihir Sen",
+        "Saahil Jain",
+        "Akash Sengupta",
+        "Roshan Alam",
+        "Bishal Saha",
+        "Jitumoni Kalita",
+        "Mrinmoy Dutta",
+        "Mukhtar Hussain",
+        "Jitu Ali"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Denish Das",
+      "squad": [
+        "Denish Das",
+        "Pradyun Saikia",
+        "Rohit Mihir Sen",
+        "Saahil Jain",
+        "Akash Sengupta",
+        "Roshan Alam",
+        "Bishal Saha",
+        "Jitumoni Kalita",
+        "Mrinmoy Dutta",
+        "Mukhtar Hussain",
+        "Jitu Ali"
+      ]
+    },
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Vishnu Vinod",
+        "Mohammed Azharuddeen",
+        "Krishna Devan",
+        "Sanju Samson",
+        "Abdul Basith",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Vaisakh Chandran",
+        "Akhil Scaria",
+        "MD Nidheesh",
+        "KM Asif"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sanju Samson",
+      "squad": [
+        "Vishnu Vinod",
+        "Mohammed Azharuddeen",
+        "Krishna Devan",
+        "Sanju Samson",
+        "Abdul Basith",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Vaisakh Chandran",
+        "Akhil Scaria",
+        "MD Nidheesh",
+        "KM Asif"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42207,
+    "url": "https://khelnow.com/live-cricket-score/assam-vs-kerala-vijay-hazare-trophy-elite-14th-december-2026-42207",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

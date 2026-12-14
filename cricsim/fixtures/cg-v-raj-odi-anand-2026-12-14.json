@@ -1,0 +1,113 @@
+{
+  "id": "cg-v-raj-odi-anand-2026-12-14",
+  "title": "Chandigarh v Rajasthan",
+  "date": "2026-12-14",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "ADSA Railways Cricket Ground, Anand",
+  "venue_search": "adsa railways cricket ground",
+  "city": "Anand",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Chandigarh",
+      "short": "CG",
+      "players": [
+        "Nehal Pajni",
+        "Arjun Azad",
+        "Shivam Bhambri",
+        "Manan Vohra",
+        "Sanyam Saini",
+        "Nikhil Thakur",
+        "Bhagmender Lather",
+        "Chiragvir Dhindsa",
+        "Hardik Choudhary",
+        "Rohit Dhanda",
+        "Karthik Sandil"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Shivam Bhambri",
+      "squad": [
+        "Nehal Pajni",
+        "Arjun Azad",
+        "Shivam Bhambri",
+        "Manan Vohra",
+        "Sanyam Saini",
+        "Nikhil Thakur",
+        "Bhagmender Lather",
+        "Chiragvir Dhindsa",
+        "Hardik Choudhary",
+        "Rohit Dhanda",
+        "Karthik Sandil"
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Abhijeet Tomar",
+        "Ajayraj Singh",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Kunal Singh Rathore",
+        "Mukul Choudhary",
+        "Himanshu Nehra",
+        "Manav Suthar",
+        "Nilesh Tank",
+        "Kukna Ajay Singh",
+        "Arafat Khan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Manav Suthar",
+      "squad": [
+        "Abhijeet Tomar",
+        "Ajayraj Singh",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Kunal Singh Rathore",
+        "Mukul Choudhary",
+        "Himanshu Nehra",
+        "Manav Suthar",
+        "Nilesh Tank",
+        "Kukna Ajay Singh",
+        "Arafat Khan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42211,
+    "url": "https://khelnow.com/live-cricket-score/chandigarh-vs-rajasthan-vijay-hazare-trophy-elite-14th-december-2026-42211",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

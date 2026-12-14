@@ -1,0 +1,113 @@
+{
+  "id": "tn-v-bir-odi-rajkot-2026-12-14",
+  "title": "Tamil Nadu v Bihar",
+  "date": "2026-12-14",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground A, Rajkot",
+  "venue_search": "sanosara cricket ground a",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tamil Nadu",
+      "short": "TN",
+      "players": [
+        "Sai Kishore",
+        "Tushar Raheja",
+        "Amith Sathvik",
+        "Balasubramaniam Sachin",
+        "Andre Siddarth",
+        "Rithik Easwaran",
+        "Ravi Rajkumar",
+        "Sunny Sandhu",
+        "Gurjapneet Singh",
+        "Kishoor G",
+        "Jhatavedh Subramanyan"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Sai Kishore",
+      "squad": [
+        "Sai Kishore",
+        "Tushar Raheja",
+        "Amith Sathvik",
+        "Balasubramaniam Sachin",
+        "Andre Siddarth",
+        "Rithik Easwaran",
+        "Ravi Rajkumar",
+        "Sunny Sandhu",
+        "Gurjapneet Singh",
+        "Kishoor G",
+        "Jhatavedh Subramanyan"
+      ]
+    },
+    {
+      "name": "Bihar",
+      "short": "BIR",
+      "players": [
+        "Ayush Loharuka",
+        "Ashish Kumar",
+        "Suraj Kashyap",
+        "Bipin Saurav",
+        "Mayank Kumar",
+        "Altamish Ashraf",
+        "Prashant Singh",
+        "Raghuvendra Pratap Singh",
+        "Piyush Singh",
+        "Vasudev Prasad Singh",
+        "Suyash Kumar"
+      ],
+      "roles": [
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Suraj Kashyap",
+      "squad": [
+        "Ayush Loharuka",
+        "Ashish Kumar",
+        "Suraj Kashyap",
+        "Bipin Saurav",
+        "Mayank Kumar",
+        "Altamish Ashraf",
+        "Prashant Singh",
+        "Raghuvendra Pratap Singh",
+        "Piyush Singh",
+        "Vasudev Prasad Singh",
+        "Suyash Kumar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42221,
+    "url": "https://khelnow.com/live-cricket-score/tamil-nadu-vs-bihar-vijay-hazare-trophy-elite-14th-december-2026-42221",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

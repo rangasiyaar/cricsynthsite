@@ -1,0 +1,113 @@
+{
+  "id": "mp-v-and-odi-rajkot-2026-12-14",
+  "title": "Madhya Pradesh v Andhra",
+  "date": "2026-12-14",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground B, Rajkot",
+  "venue_search": "sanosara cricket ground b",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Madhya Pradesh",
+      "short": "MP",
+      "players": [
+        "Harsh Gawli",
+        "Rajat Patidar",
+        "Ankush Singh",
+        "Shivam Shukla",
+        "Ritik Tada",
+        "Shivang Kumar",
+        "Rahul Batham",
+        "Avesh Khan",
+        "Saransh Jain",
+        "Kumar Kartikeya",
+        "Mangesh Yadav"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Rajat Patidar",
+      "squad": [
+        "Harsh Gawli",
+        "Rajat Patidar",
+        "Ankush Singh",
+        "Shivam Shukla",
+        "Ritik Tada",
+        "Shivang Kumar",
+        "Rahul Batham",
+        "Avesh Khan",
+        "Saransh Jain",
+        "Kumar Kartikeya",
+        "Mangesh Yadav"
+      ]
+    },
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "Shaik Rasheed",
+        "Maramreddy Hemanth Reddy",
+        "Ricky Bhui",
+        "Seeram Rahul",
+        "Nitish Kumar Reddy",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "Satyanarayana Raju",
+        "Tripurana Vijay",
+        "Bailapudi Yeswanth"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Ricky Bhui",
+      "squad": [
+        "Shaik Rasheed",
+        "Maramreddy Hemanth Reddy",
+        "Ricky Bhui",
+        "Seeram Rahul",
+        "Nitish Kumar Reddy",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KV Sasikanth",
+        "Satyanarayana Raju",
+        "Tripurana Vijay",
+        "Bailapudi Yeswanth"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42224,
+    "url": "https://khelnow.com/live-cricket-score/madhya-pradesh-vs-andhra-vijay-hazare-trophy-elite-14th-december-2026-42224",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

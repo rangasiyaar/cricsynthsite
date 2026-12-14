@@ -1,0 +1,113 @@
+{
+  "id": "kar-v-tri-odi-ranchi-2026-12-14",
+  "title": "Karnataka v Tripura",
+  "date": "2026-12-14",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "JSCA Oval Ground, Ranchi",
+  "venue_search": "jsca oval ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Karnataka",
+      "short": "KAR",
+      "players": [
+        "Smaran-R",
+        "Shikhar shetty",
+        "Manvanth Kumar",
+        "Manish Pandey",
+        "Karun Nair",
+        "Rithesh Bhatkal",
+        "Aneeshwar Gautam",
+        "Shrijith Krishnan",
+        "Vidhwath Kaverappa",
+        "Rohan Patil",
+        "Shreesha Achar"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Smaran-R",
+      "squad": [
+        "Smaran-R",
+        "Shikhar shetty",
+        "Manvanth Kumar",
+        "Manish Pandey",
+        "Karun Nair",
+        "Rithesh Bhatkal",
+        "Aneeshwar Gautam",
+        "Shrijith Krishnan",
+        "Vidhwath Kaverappa",
+        "Rohan Patil",
+        "Shreesha Achar"
+      ]
+    },
+    {
+      "name": "Tripura",
+      "short": "TRI",
+      "players": [
+        "Mandeep Singh",
+        "Arkaprabha Sinha",
+        "Sridam Paul",
+        "Lakshay Thareja",
+        "Saptajit Das",
+        "Manisankar  Murasingh",
+        "Saurabh Das",
+        "Arindam Barman",
+        "Chiranjit Paul",
+        "Sandip Sarkar",
+        "Abhijit Sarkar"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Manisankar  Murasingh",
+      "squad": [
+        "Mandeep Singh",
+        "Arkaprabha Sinha",
+        "Sridam Paul",
+        "Lakshay Thareja",
+        "Saptajit Das",
+        "Manisankar  Murasingh",
+        "Saurabh Das",
+        "Arindam Barman",
+        "Chiranjit Paul",
+        "Sandip Sarkar",
+        "Abhijit Sarkar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42205,
+    "url": "https://khelnow.com/live-cricket-score/karnataka-vs-tripura-vijay-hazare-trophy-elite-14th-december-2026-42205",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

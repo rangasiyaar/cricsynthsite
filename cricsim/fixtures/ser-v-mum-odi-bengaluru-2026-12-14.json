@@ -1,0 +1,113 @@
+{
+  "id": "ser-v-mum-odi-bengaluru-2026-12-14",
+  "title": "Services v Mumbai",
+  "date": "2026-12-14",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "KSCA Cricket (3) Ground, Alur, Bengaluru",
+  "venue_search": "ksca cricket (3) ground, alur",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Services",
+      "short": "SER",
+      "players": [
+        "Kunwar Pathak",
+        "Suraj Vashisht",
+        "Mohit Ahlawat",
+        "Arun Bamal",
+        "Nakul Sharma",
+        "Amit Shukla",
+        "Mohit Jangra",
+        "Raj Bahadur",
+        "Arjun Sharma",
+        "Irfan Khan",
+        "Shivam Tiwari"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Nakul Sharma",
+      "squad": [
+        "Kunwar Pathak",
+        "Suraj Vashisht",
+        "Mohit Ahlawat",
+        "Arun Bamal",
+        "Nakul Sharma",
+        "Amit Shukla",
+        "Mohit Jangra",
+        "Raj Bahadur",
+        "Arjun Sharma",
+        "Irfan Khan",
+        "Shivam Tiwari"
+      ]
+    },
+    {
+      "name": "Mumbai",
+      "short": "MUM",
+      "players": [
+        "Surya Kumar Yadav",
+        "Sarfaraz Khan",
+        "Shivam Dube",
+        "Tushar Deshpande",
+        "Angkrish Raghuvanshi",
+        "Suryansh Shedge",
+        "Musheer Khan",
+        "Hardik Tamore",
+        "Sairaj Patil",
+        "Maxwell Swaminathan",
+        "Shardul Thakur"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "AR"
+      ],
+      "captain": "Surya Kumar Yadav",
+      "squad": [
+        "Surya Kumar Yadav",
+        "Sarfaraz Khan",
+        "Shivam Dube",
+        "Tushar Deshpande",
+        "Angkrish Raghuvanshi",
+        "Suryansh Shedge",
+        "Musheer Khan",
+        "Hardik Tamore",
+        "Sairaj Patil",
+        "Maxwell Swaminathan",
+        "Shardul Thakur"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42218,
+    "url": "https://khelnow.com/live-cricket-score/services-vs-mumbai-vijay-hazare-trophy-elite-14th-december-2026-42218",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "ga-v-del-odi-nadiad-2026-12-14",
+  "title": "Goa v Delhi",
+  "date": "2026-12-14",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+  "venue_search": "gokulbhai somabhai patel stadium",
+  "city": "Nadiad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Goa",
+      "short": "GA",
+      "players": [
+        "Abhinav Tejrana",
+        "Azaan Thota",
+        "Suyash Prabhudessai",
+        "Lalit Yadav",
+        "Rajashekhar Harikant",
+        "Deepraj Gaonkar",
+        "Darshan Misal",
+        "Yash Kasvankar",
+        "Felix Alemao",
+        "V Koushik",
+        "Shubham Tari"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Abhinav Tejrana",
+      "squad": [
+        "Abhinav Tejrana",
+        "Azaan Thota",
+        "Suyash Prabhudessai",
+        "Lalit Yadav",
+        "Rajashekhar Harikant",
+        "Deepraj Gaonkar",
+        "Darshan Misal",
+        "Yash Kasvankar",
+        "Felix Alemao",
+        "V Koushik",
+        "Shubham Tari"
+      ]
+    },
+    {
+      "name": "Delhi",
+      "short": "DEL",
+      "players": [
+        "Ayush Badoni",
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Ayush Doseja",
+        "Himmat Singh",
+        "Tejasvi Dahiya",
+        "Prince Yadav",
+        "Harshit Rana",
+        "Keshav Dabas",
+        "Digvesh Singh Rathi",
+        "Suyash Sharma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ayush Badoni",
+      "squad": [
+        "Ayush Badoni",
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Ayush Doseja",
+        "Himmat Singh",
+        "Tejasvi Dahiya",
+        "Prince Yadav",
+        "Harshit Rana",
+        "Keshav Dabas",
+        "Digvesh Singh Rathi",
+        "Suyash Sharma"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42209,
+    "url": "https://khelnow.com/live-cricket-score/goa-vs-delhi-vijay-hazare-trophy-elite-14th-december-2026-42209",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

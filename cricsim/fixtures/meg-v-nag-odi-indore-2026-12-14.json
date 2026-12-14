@@ -1,0 +1,113 @@
+{
+  "id": "meg-v-nag-odi-indore-2026-12-14",
+  "title": "Meghalaya v Nagaland",
+  "date": "2026-12-14",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 2nd Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Emerald High School Ground, Indore",
+  "venue_search": "emerald high school ground",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Meghalaya",
+      "short": "MEG",
+      "players": [
+        "Srinivas Sharath",
+        "Josiah Momin",
+        "Arien Sangma",
+        "Manish Sharma",
+        "Swarajeet Das",
+        "Jiwanjot Singh",
+        "Chengkam Sangma",
+        "Nishanta Chakrabaty",
+        "Raj Biswa",
+        "Akshay Karnewar",
+        "Akash Choudhary"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Srinivas Sharath",
+      "squad": [
+        "Srinivas Sharath",
+        "Josiah Momin",
+        "Arien Sangma",
+        "Manish Sharma",
+        "Swarajeet Das",
+        "Jiwanjot Singh",
+        "Chengkam Sangma",
+        "Nishanta Chakrabaty",
+        "Raj Biswa",
+        "Akshay Karnewar",
+        "Akash Choudhary"
+      ]
+    },
+    {
+      "name": "Nagaland",
+      "short": "NAG",
+      "players": [
+        "Tohuka Zhimo",
+        "Hokaito Zhimomi",
+        "Rongsen Jonathan",
+        "Joshua Ozukum",
+        "Chetan Bist",
+        "Anil Gupta",
+        "Imliwati Lemtur",
+        "Nagaho Chishi",
+        "Neizekho Rupreo",
+        "Akavi Yeptho",
+        "Sedezhalie Rupero"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Hokaito Zhimomi",
+      "squad": [
+        "Tohuka Zhimo",
+        "Hokaito Zhimomi",
+        "Rongsen Jonathan",
+        "Joshua Ozukum",
+        "Chetan Bist",
+        "Anil Gupta",
+        "Imliwati Lemtur",
+        "Nagaho Chishi",
+        "Neizekho Rupreo",
+        "Akavi Yeptho",
+        "Sedezhalie Rupero"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42198,
+    "url": "https://khelnow.com/live-cricket-score/meghalaya-vs-nagaland-vijay-hazare-trophy-plate-14th-december-2026-42198",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}
