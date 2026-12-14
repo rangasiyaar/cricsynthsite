@@ -1,0 +1,113 @@
+{
+  "id": "sa-w-v-wa-w-odi-adelaide-2026-12-16",
+  "title": "South Australia Women v Western Australia Women",
+  "date": "2026-12-16",
+  "start_time": "06:00",
+  "format": "OD",
+  "gender": "female",
+  "competition": "Women's National Cricket League · Match 9",
+  "comp_key": "women-s-national-cricket-league",
+  "venue": "Karen Rolton Oval, Adelaide",
+  "venue_search": "karen rolton oval",
+  "city": "Adelaide",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "South Australia Women",
+      "short": "SA-W",
+      "players": [
+        "Emma de Broughe",
+        "Bridget Patterson",
+        "Courtney Webb",
+        "Hollie Armitage",
+        "Madeline Penna",
+        "Kate Peterson",
+        "Jemma Barsby",
+        "Eleanor Larosa",
+        "Amanda Wellington",
+        "Ella Wilson",
+        "Maggie Clark"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Jemma Barsby",
+      "squad": [
+        "Emma de Broughe",
+        "Bridget Patterson",
+        "Courtney Webb",
+        "Hollie Armitage",
+        "Madeline Penna",
+        "Kate Peterson",
+        "Jemma Barsby",
+        "Eleanor Larosa",
+        "Amanda Wellington",
+        "Ella Wilson",
+        "Maggie Clark"
+      ]
+    },
+    {
+      "name": "Western Australia Women",
+      "short": "WA-W",
+      "players": [
+        "Chloe Piparo",
+        "Ines Mckeon",
+        "Mikayla Hinkley",
+        "Mathilda Carmichael",
+        "Bhavi Devchand",
+        "Chloe Ainsworth",
+        "Taneale Peschel",
+        "Lilly Mills",
+        "Ruby Strange",
+        "Amy Edgar",
+        "Zoe Britcliffe"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Chloe Piparo",
+      "squad": [
+        "Chloe Piparo",
+        "Ines Mckeon",
+        "Mikayla Hinkley",
+        "Mathilda Carmichael",
+        "Bhavi Devchand",
+        "Chloe Ainsworth",
+        "Taneale Peschel",
+        "Lilly Mills",
+        "Ruby Strange",
+        "Amy Edgar",
+        "Zoe Britcliffe"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41094,
+    "url": "https://khelnow.com/live-cricket-score/south-australia-women-vs-western-australia-women-women's-national-cricket-league-16th-december-2026-41094",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "women-s-national-cricket-league-2026"
+}
