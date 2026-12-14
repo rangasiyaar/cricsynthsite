@@ -1,0 +1,343 @@
+{
+ "id": "rai-v-ut-odi-rajkot-2026-12-14",
+ "innings": [
+  {
+   "team": "Uttarakhand",
+   "runs": 313,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Lakshya Raichandani",
+     "dismissal": "c S Ahuja b Z Ali",
+     "runs": 37,
+     "balls": 40,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Yuvraj Chaudhary",
+     "dismissal": "lbw b J Alam",
+     "runs": 6,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kunal Chandela",
+     "dismissal": "c J Lakhan b Z Ali",
+     "runs": 125,
+     "balls": 127,
+     "fours": 13,
+     "sixes": 2
+    },
+    {
+     "name": "Vaibhav Kandpal",
+     "dismissal": "c J Lakhan b M Raut",
+     "runs": 92,
+     "balls": 76,
+     "fours": 10,
+     "sixes": 0
+    },
+    {
+     "name": "Saurabh Rawat",
+     "dismissal": "c R Singh b Z Ali",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aanjaneya Suryavanshi",
+     "dismissal": "b M Raut",
+     "runs": 7,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jagadeesha Suchith",
+     "dismissal": "not out",
+     "runs": 17,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abhay Negi",
+     "dismissal": "c S Ahuja b R Sharma",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anmol Shah",
+     "dismissal": "c S Ahuja b J Alam",
+     "runs": 16,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Rahul Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Jamshed Alam",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Zubair Ali",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Pradhyumn Parikh",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Mohit Raut",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shivam Chaudhary",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Sahab Yuvraj Singh",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Yuvraj Chaudhary",
+     "score": 26,
+     "over": "5.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Lakshya Raichandani",
+     "score": 75,
+     "over": "14.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kunal Chandela",
+     "score": 256,
+     "over": "41.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Saurabh Rawat",
+     "score": 256,
+     "over": "41.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Vaibhav Kandpal",
+     "score": 274,
+     "over": "44.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Aanjaneya Suryavanshi",
+     "score": 275,
+     "over": "44.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Abhay Negi",
+     "score": 283,
+     "over": "46.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Anmol Shah",
+     "score": 313,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 6,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 48
+  },
+  {
+   "team": "Railways",
+   "runs": 317,
+   "wickets": 2,
+   "overs": "49.3",
+   "batting": [
+    {
+     "name": "Sahab Yuvraj Singh",
+     "dismissal": "b DS Bora",
+     "runs": 66,
+     "balls": 84,
+     "fours": 8,
+     "sixes": 1
+    },
+    {
+     "name": "Jayant Lakhan",
+     "dismissal": "not out",
+     "runs": 152,
+     "balls": 147,
+     "fours": 15,
+     "sixes": 3
+    },
+    {
+     "name": "Ravi Singh",
+     "dismissal": "c DS Bora b J Joshi",
+     "runs": 38,
+     "balls": 31,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Suraj Ahuja",
+     "dismissal": "not out",
+     "runs": 46,
+     "balls": 35,
+     "fours": 5,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Janmejay Joshi",
+     "overs": "9.3",
+     "maidens": 1,
+     "runs": 55,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Devendra Singh Bora",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Abhay Negi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Jagadeesha Suchith",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Anmol Shah",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Yuvraj Chaudhary",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lakshya Raichandani",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vaibhav Kandpal",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sahab Yuvraj Singh",
+     "score": 161,
+     "over": "28.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ravi Singh",
+     "score": 212,
+     "over": "36.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 13,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
