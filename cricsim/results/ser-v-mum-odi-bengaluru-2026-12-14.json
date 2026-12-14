@@ -1,0 +1,408 @@
+{
+ "id": "ser-v-mum-odi-bengaluru-2026-12-14",
+ "innings": [
+  {
+   "team": "Mumbai",
+   "runs": 387,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Yashasvi Jaiswal",
+     "dismissal": "c M Ahlawat b S Pandey",
+     "runs": 93,
+     "balls": 92,
+     "fours": 10,
+     "sixes": 3
+    },
+    {
+     "name": "Angkrish Raghuvanshi",
+     "dismissal": "c M Ahlawat b PS Poonia",
+     "runs": 68,
+     "balls": 73,
+     "fours": 7,
+     "sixes": 3
+    },
+    {
+     "name": "Musheer Khan",
+     "dismissal": "c S Rohilla b PS Poonia",
+     "runs": 79,
+     "balls": 55,
+     "fours": 11,
+     "sixes": 1
+    },
+    {
+     "name": "Suved Parkar",
+     "dismissal": "b S Pandey",
+     "runs": 35,
+     "balls": 27,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Shivam Dube",
+     "dismissal": "c AP Sharma b M Kumar",
+     "runs": 38,
+     "balls": 26,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Sarfaraz Khan",
+     "dismissal": "c M Ahlawat b S Pandey",
+     "runs": 16,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Shardul Thakur",
+     "dismissal": "b PS Poonia",
+     "runs": 15,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Tanush Kotian",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tushar Deshpande",
+     "dismissal": "c & b PS Poonia",
+     "runs": 17,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Shams Mulani",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohit Kumar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 69,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Sachidanand Pandey",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 73,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Poonam Poonia",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 110,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 6
+    },
+    {
+     "name": "Pulkit Narang",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Arjun Sharma",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vineet Dhankhar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Angkrish Raghuvanshi",
+     "score": 141,
+     "over": "22.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yashasvi Jaiswal",
+     "score": 206,
+     "over": "31.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Suved Parkar",
+     "score": 274,
+     "over": "40.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Musheer Khan",
+     "score": 291,
+     "over": "41.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sarfaraz Khan",
+     "score": 320,
+     "over": "44.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shardul Thakur",
+     "score": 355,
+     "over": "47.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shivam Dube",
+     "score": 369,
+     "over": "48.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Tushar Deshpande",
+     "score": 386,
+     "over": "49.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 16,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 70
+  },
+  {
+   "team": "Services",
+   "runs": 285,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Mudda Abhishek Reddy",
+     "dismissal": "c A Anand b S Thakur",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shubham Rohilla",
+     "dismissal": "c Y Jaiswal b S Thakur",
+     "runs": 101,
+     "balls": 119,
+     "fours": 9,
+     "sixes": 0
+    },
+    {
+     "name": "Shivam Tiwari",
+     "dismissal": "c S Khan b TK Kotian",
+     "runs": 32,
+     "balls": 48,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Mohit Ahlawat",
+     "dismissal": "c A  Raghuvanshi b M Khan",
+     "runs": 62,
+     "balls": 37,
+     "fours": 5,
+     "sixes": 4
+    },
+    {
+     "name": "Vineet Dhankhar",
+     "dismissal": "c SZ Mulani b S Thakur",
+     "runs": 23,
+     "balls": 23,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Suraj Vashisht",
+     "dismissal": "not out",
+     "runs": 27,
+     "balls": 34,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Arjun Sharma",
+     "dismissal": "c (sub D Saxena) b SZ Mulani",
+     "runs": 8,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Pulkit Narang",
+     "dismissal": "c A Anand b S Dube",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Poonam Poonia",
+     "dismissal": "c (sub D Saxena) b S Thakur",
+     "runs": 7,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mohit Kumar",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Shardul Thakur",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Tushar Deshpande",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Shivam Dube",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Tanush Kotian",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Shams Mulani",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Musheer Khan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Mudda Abhishek Reddy",
+     "score": 6,
+     "over": "0.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Shivam Tiwari",
+     "score": 85,
+     "over": "17.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mohit Ahlawat",
+     "score": 186,
+     "over": "29.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vineet Dhankhar",
+     "score": 225,
+     "over": "36.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Shubham Rohilla",
+     "score": 240,
+     "over": "40.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Arjun Sharma",
+     "score": 256,
+     "over": "43.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Pulkit Narang",
+     "score": 259,
+     "over": "44.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Poonam Poonia",
+     "score": 278,
+     "over": "49.1"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 4,
+    "w": 12,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
