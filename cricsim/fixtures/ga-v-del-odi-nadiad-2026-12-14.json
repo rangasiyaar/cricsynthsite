@@ -12,28 +12,28 @@
   "city": "Nadiad",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Delhi won the toss and bowl first.",
   "teams": [
     {
       "name": "Goa",
       "short": "GA",
       "players": [
         "Abhinav Tejrana",
-        "Azaan Thota",
-        "Suyash Prabhudessai",
+        "Snehal Kauthankar",
+        "Manthan Khutkar",
         "Lalit Yadav",
         "Rajashekhar Harikant",
         "Deepraj Gaonkar",
         "Darshan Misal",
-        "Yash Kasvankar",
-        "Felix Alemao",
+        "Amulya Pandrekar",
         "V Koushik",
-        "Shubham Tari"
+        "Ruthvik Naik",
+        "Aryan Narvekar"
       ],
       "roles": [
         "AR",
-        "AR",
-        "AR",
+        "BAT",
+        "BAT",
         "AR",
         "WK",
         "BAT",
@@ -43,7 +43,7 @@
         "BOWL",
         "BAT"
       ],
-      "captain": "Abhinav Tejrana",
+      "captain": "Lalit Yadav",
       "squad": [
         "Abhinav Tejrana",
         "Azaan Thota",
@@ -62,32 +62,32 @@
       "name": "Delhi",
       "short": "DEL",
       "players": [
+        "Rishabh Pant",
         "Ayush Badoni",
         "Priyansh Arya",
         "Yash Dhull",
-        "Ayush Doseja",
-        "Himmat Singh",
         "Tejasvi Dahiya",
+        "Himmat Singh",
+        "Navdeep Saini",
+        "Harsh Tyagi",
         "Prince Yadav",
-        "Harshit Rana",
-        "Keshav Dabas",
         "Digvesh Singh Rathi",
-        "Suyash Sharma"
+        "Money Grewal"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "WK",
-        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "BOWL",
         "AR",
         "BOWL",
+        "BOWL",
         "BOWL"
       ],
-      "captain": "Ayush Badoni",
+      "captain": "Rishabh Pant",
       "squad": [
         "Ayush Badoni",
         "Priyansh Arya",
@@ -107,7 +107,8 @@
     "kn": 42209,
     "url": "https://khelnow.com/live-cricket-score/goa-vs-delhi-vijay-hazare-trophy-elite-14th-december-2026-42209",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
