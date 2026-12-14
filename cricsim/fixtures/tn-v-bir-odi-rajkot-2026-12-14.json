@@ -12,38 +12,38 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Bihar won the toss and bowl first.",
   "teams": [
     {
       "name": "Tamil Nadu",
       "short": "TN",
       "players": [
-        "Sai Kishore",
-        "Tushar Raheja",
-        "Amith Sathvik",
-        "Balasubramaniam Sachin",
+        "Sai Sudharsan",
+        "Narayan Jagadeesan",
+        "Pradosh Ranjan Paul",
         "Andre Siddarth",
-        "Rithik Easwaran",
-        "Ravi Rajkumar",
-        "Sunny Sandhu",
+        "Guruswamy Ajitesh",
+        "Sonu Yadav",
+        "Sai Kishore",
+        "Varun Chakaravarthy",
         "Gurjapneet Singh",
-        "Kishoor G",
-        "Jhatavedh Subramanyan"
+        "Deepesh Devendran",
+        "Balasubramaniam Sachin"
       ],
       "roles": [
-        "BOWL",
+        "BAT",
         "WK",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "AR",
         "AR",
         "BOWL",
-        "AR",
-        "BOWL"
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
       ],
-      "captain": "Sai Kishore",
+      "captain": "Sai Sudharsan",
       "squad": [
         "Sai Kishore",
         "Tushar Raheja",
@@ -62,32 +62,32 @@
       "name": "Bihar",
       "short": "BIR",
       "players": [
+        "Vaibhav Sooryavanshi",
+        "Suraj Kashyap",
         "Ayush Loharuka",
         "Ashish Kumar",
-        "Suraj Kashyap",
         "Bipin Saurav",
-        "Mayank Kumar",
         "Altamish Ashraf",
-        "Prashant Singh",
-        "Raghuvendra Pratap Singh",
         "Piyush Singh",
-        "Vasudev Prasad Singh",
-        "Suyash Kumar"
+        "Sakib Hussain",
+        "Mohammed Salahuddin Izhar",
+        "Prashant Singh",
+        "Himanshu Singh"
       ],
       "roles": [
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
         "WK",
-        "BOWL",
-        "BOWL",
-        "BAT",
-        "BOWL",
         "AR",
-        "BAT",
-        "BAT",
         "BOWL",
-        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
         "BAT"
       ],
-      "captain": "Suraj Kashyap",
+      "captain": "Ayush Loharuka",
       "squad": [
         "Ayush Loharuka",
         "Ashish Kumar",
@@ -107,7 +107,8 @@
     "kn": 42221,
     "url": "https://khelnow.com/live-cricket-score/tamil-nadu-vs-bihar-vijay-hazare-trophy-elite-14th-december-2026-42221",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
