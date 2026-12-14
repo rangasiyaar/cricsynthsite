@@ -1,0 +1,439 @@
+{
+ "id": "asm-v-ker-odi-ranchi-2026-12-14",
+ "innings": [
+  {
+   "team": "Kerala",
+   "runs": 283,
+   "wickets": 10,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Krishna Prasad",
+     "dismissal": "c D Das b A Das",
+     "runs": 61,
+     "balls": 70,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Mohammed Azharuddeen",
+     "dismissal": "b MK Dutta",
+     "runs": 96,
+     "balls": 97,
+     "fours": 9,
+     "sixes": 1
+    },
+    {
+     "name": "Rohan Nair",
+     "dismissal": "c S Ghadigaonkar b A Das",
+     "runs": 4,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Salman Nizar",
+     "dismissal": "c (sub JN Kalita) b A Das",
+     "runs": 4,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abhishek Pratap Nair",
+     "dismissal": "b MK Dutta",
+     "runs": 13,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Krishna Devan",
+     "dismissal": "b MK Dutta",
+     "runs": 1,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Akhil Scaria",
+     "dismissal": "b Akash Sengupta",
+     "runs": 17,
+     "balls": 26,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Jalaj Saxena",
+     "dismissal": "c S Ghadigaonkar b H Deka",
+     "runs": 12,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sijomon Joseph",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Nikhil Muraleedharan",
+     "dismissal": "c S Ghadigaonkar b Akash Sengupta",
+     "runs": 34,
+     "balls": 22,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Anand Joseph",
+     "dismissal": "runout (S Ghadigaonkar)",
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mrinmoy Dutta",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 30,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Hridip Deka",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akash Sengupta",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Reshabh Dipok",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Denish Das",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Amlanjyoti Das",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Krishna Prasad",
+     "score": 143,
+     "over": "24.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Rohan Nair",
+     "score": 155,
+     "over": "26.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Salman Nizar",
+     "score": 167,
+     "over": "28.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Mohammed Azharuddeen",
+     "score": 183,
+     "over": "31.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Abhishek Pratap Nair",
+     "score": 186,
+     "over": "33.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Krishna Devan",
+     "score": 187,
+     "over": "33.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jalaj Saxena",
+     "score": 212,
+     "over": "39.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Akhil Scaria",
+     "score": 224,
+     "over": "42.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Nikhil Muraleedharan",
+     "score": 272,
+     "over": "48.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Anand Joseph",
+     "score": 283,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 5,
+    "w": 9,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 53
+  },
+  {
+   "team": "Assam",
+   "runs": 256,
+   "wickets": 10,
+   "overs": "49.3",
+   "batting": [
+    {
+     "name": "Nihar Deka",
+     "dismissal": "c R Nair b A Joseph",
+     "runs": 5,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rishav Das",
+     "dismissal": "lbw b A Scaria",
+     "runs": 26,
+     "balls": 42,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rituraj Biswas",
+     "dismissal": "c & b A Scaria",
+     "runs": 29,
+     "balls": 47,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Sumit Ghadigaonkar",
+     "dismissal": "c K Prasad b A Scaria",
+     "runs": 43,
+     "balls": 55,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Denish Das",
+     "dismissal": "c S Nizar b N Muraleedharan",
+     "runs": 9,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Saahil Jain",
+     "dismissal": "c Krishna Devan b A Joseph",
+     "runs": 64,
+     "balls": 61,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Reshabh Dipok",
+     "dismissal": "c S Nizar b S Joseph",
+     "runs": 7,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Akash Sengupta",
+     "dismissal": "runout (Mohammed Azharuddeen)",
+     "runs": 49,
+     "balls": 37,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Amlanjyoti Das",
+     "dismissal": "c A P Nair b A Joseph",
+     "runs": 6,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Mrinmoy Dutta",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hridip Deka",
+     "dismissal": "c (sub Harikrishnan MU) b N Muraleedharan",
+     "runs": 0,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anand Joseph",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Nikhil Muraleedharan",
+     "overs": "9.3",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Jalaj Saxena",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akhil Scaria",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Sijomon Joseph",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Nihar Deka",
+     "score": 11,
+     "over": "2.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Rituraj Biswas",
+     "score": 62,
+     "over": "15.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Rishav Das",
+     "score": 77,
+     "over": "17.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Denish Das",
+     "score": 98,
+     "over": "23.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sumit Ghadigaonkar",
+     "score": 158,
+     "over": "34.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Reshabh Dipok",
+     "score": 171,
+     "over": "37.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Saahil Jain",
+     "score": 210,
+     "over": "43.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Amlanjyoti Das",
+     "score": 245,
+     "over": "46.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Akash Sengupta",
+     "score": 255,
+     "over": "48.2"
+    },
+    {
+     "wicket": 10,
+     "batter": "Hridip Deka",
+     "score": 256,
+     "over": "49.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 10,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
