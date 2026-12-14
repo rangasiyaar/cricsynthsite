@@ -1,0 +1,360 @@
+{
+ "id": "ban-wu19-v-nep-wu19-t20-dubai-2026-12-14",
+ "innings": [
+  {
+   "team": "Nepal Women Under-19s",
+   "runs": 85,
+   "wickets": 9,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Sabitri Dhami",
+     "dismissal": "c N A Nishi b T Das",
+     "runs": 11,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Trisana Bishwokarma",
+     "dismissal": "b A Mim",
+     "runs": 11,
+     "balls": 24,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sony Pakhrin",
+     "dismissal": "runout (F Easmin / S Islam)",
+     "runs": 24,
+     "balls": 25,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Tika Shah",
+     "dismissal": "b L Khatun",
+     "runs": 9,
+     "balls": 23,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anjila Pathak",
+     "dismissal": "c F Easmin b L Khatun",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Prinsha Magar",
+     "dismissal": "b N A Nishi",
+     "runs": 7,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Purnima Rajbanshi",
+     "dismissal": "c L Khatun b N A Nishi",
+     "runs": 7,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rachana Chaudhary",
+     "dismissal": "runout (S Khatun)",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Riya Sharma",
+     "dismissal": "b F Easmin",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Manisha Chaudhary",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Farjana Easmin",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Lima Khatun",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Afrin Akter Mim",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nishita Akter Nishi",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tithi Das",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shamiha Saba",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Trisana Bishwokarma",
+     "score": 22,
+     "over": "6.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sabitri Dhami",
+     "score": 24,
+     "over": "7.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tika Shah",
+     "score": 57,
+     "over": "14.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sony Pakhrin",
+     "score": 60,
+     "over": "15.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Anjila Pathak",
+     "score": 61,
+     "over": "16.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Prinsha Magar",
+     "score": 74,
+     "over": "18.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Purnima Rajbanshi",
+     "score": 79,
+     "over": "18.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Rachana Chaudhary",
+     "score": 80,
+     "over": "19.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Riya Sharma",
+     "score": 85,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 0,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 22
+  },
+  {
+   "team": "Bangladesh Women Under-19s",
+   "runs": 86,
+   "wickets": 4,
+   "overs": "15.4",
+   "batting": [
+    {
+     "name": "Shamiha Saba",
+     "dismissal": "c P Magar b A Mahara",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Achena Jannat",
+     "dismissal": "st P Magar b Rachana Chaudhary",
+     "runs": 35,
+     "balls": 32,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Shirina Khatun",
+     "dismissal": "c & b Riya Sharma",
+     "runs": 27,
+     "balls": 37,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Bibi Ayesha",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sadia Islam",
+     "dismissal": "c M Chaudhary b Rachana Chaudhary",
+     "runs": 10,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Nishita Akter Nishi",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Aashika Mahara",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Manisha Chaudhary",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Riya Sharma",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Tika Shah",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rachana Chaudhary",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Purnima Rajbanshi",
+     "overs": "0.4",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shamiha Saba",
+     "score": 0,
+     "over": "0.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Achena Jannat",
+     "score": 62,
+     "over": "10.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Shirina Khatun",
+     "score": 67,
+     "over": "11.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sadia Islam",
+     "score": 78,
+     "over": "14.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Bangladesh Women Under-19s won",
+ "winner": "Bangladesh Women Under-19s"
+}
