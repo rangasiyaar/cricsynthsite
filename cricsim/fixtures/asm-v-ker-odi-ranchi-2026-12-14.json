@@ -12,23 +12,23 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Assam won the toss and bowl first.",
   "teams": [
     {
       "name": "Assam",
       "short": "ASM",
       "players": [
+        "Sumit Ghadigaonkar",
+        "Rishav Das",
+        "Nihar Deka",
         "Denish Das",
-        "Pradyun Saikia",
-        "Rohit Mihir Sen",
+        "Reshabh Dipok",
+        "Rituraj Biswas",
         "Saahil Jain",
-        "Akash Sengupta",
-        "Roshan Alam",
-        "Bishal Saha",
-        "Jitumoni Kalita",
+        "Amlanjyoti Das",
         "Mrinmoy Dutta",
-        "Mukhtar Hussain",
-        "Jitu Ali"
+        "Akash Sengupta",
+        "Hridip Deka"
       ],
       "roles": [
         "BAT",
@@ -38,12 +38,12 @@
         "AR",
         "BOWL",
         "BAT",
-        "AR",
         "BOWL",
-        "AR",
-        "BAT"
+        "BOWL",
+        "BAT",
+        "BOWL"
       ],
-      "captain": "Denish Das",
+      "captain": "Rishav Das",
       "squad": [
         "Denish Das",
         "Pradyun Saikia",
@@ -62,32 +62,32 @@
       "name": "Kerala",
       "short": "KER",
       "players": [
-        "Vishnu Vinod",
+        "Krishna Prasad",
         "Mohammed Azharuddeen",
-        "Krishna Devan",
-        "Sanju Samson",
-        "Abdul Basith",
+        "Rohan Nair",
         "Salman Nizar",
-        "Karthik B Nair",
-        "Vaisakh Chandran",
+        "Abhishek Pratap Nair",
+        "Krishna Devan",
+        "Sijomon Joseph",
         "Akhil Scaria",
-        "MD Nidheesh",
-        "KM Asif"
+        "Jalaj Saxena",
+        "Nikhil Muraleedharan",
+        "Anand Joseph"
       ],
       "roles": [
         "BAT",
         "WK",
         "BAT",
         "BAT",
-        "AR",
         "BAT",
-        "BAT",
-        "AR",
         "BAT",
         "BOWL",
-        "BOWL"
+        "BAT",
+        "AR",
+        "AR",
+        "AR"
       ],
-      "captain": "Sanju Samson",
+      "captain": "Krishna Prasad",
       "squad": [
         "Vishnu Vinod",
         "Mohammed Azharuddeen",
@@ -107,7 +107,8 @@
     "kn": 42207,
     "url": "https://khelnow.com/live-cricket-score/assam-vs-kerala-vijay-hazare-trophy-elite-14th-december-2026-42207",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
