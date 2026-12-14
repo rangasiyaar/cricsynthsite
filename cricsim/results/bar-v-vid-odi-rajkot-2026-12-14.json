@@ -1,0 +1,377 @@
+{
+ "id": "bar-v-vid-odi-rajkot-2026-12-14",
+ "innings": [
+  {
+   "team": "Vidarbha",
+   "runs": 373,
+   "wickets": 5,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Atharva Taide",
+     "dismissal": "b A Sheth",
+     "runs": 22,
+     "balls": 28,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Aman Mokhade",
+     "dismissal": "c S Sharma b RD Salam",
+     "runs": 3,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Dhruv Shorey",
+     "dismissal": "c K Pandya b A Sheth",
+     "runs": 70,
+     "balls": 73,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Yash Rathod",
+     "dismissal": "c P Patidar b R Limbani",
+     "runs": 184,
+     "balls": 134,
+     "fours": 20,
+     "sixes": 4
+    },
+    {
+     "name": "Ravikumar Samarth",
+     "dismissal": "c P Moliya b P Patidar",
+     "runs": 74,
+     "balls": 43,
+     "fours": 6,
+     "sixes": 4
+    },
+    {
+     "name": "Harsh Dubey",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Nachiket Bhute",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Atit Sheth",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 61,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rasikh Salam Dar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 72,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Raj Limbani",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 93,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Krunal Pandya",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Parikshit Patidar",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 62,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Priyanshu Moliya",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aman Mokhade",
+     "score": 26,
+     "over": "5.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Atharva Taide",
+     "score": 26,
+     "over": "6.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Dhruv Shorey",
+     "score": 201,
+     "over": "33.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Yash Rathod",
+     "score": 322,
+     "over": "45.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ravikumar Samarth",
+     "score": 370,
+     "over": "49.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 1,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 42
+  },
+  {
+   "team": "Baroda",
+   "runs": 180,
+   "wickets": 10,
+   "overs": "36",
+   "batting": [
+    {
+     "name": "Shivalik Sharma",
+     "dismissal": "c D Shorey b N Bhute",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shashwat Rawat",
+     "dismissal": "b N Bhute",
+     "runs": 24,
+     "balls": 27,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Priyanshu Moliya",
+     "dismissal": "c & b H Dubey",
+     "runs": 53,
+     "balls": 61,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Bhanu Pania",
+     "dismissal": "lbw b H Dubey",
+     "runs": 3,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Atit Sheth",
+     "dismissal": "c D Shorey b DG Nalkande",
+     "runs": 28,
+     "balls": 37,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Jitesh Sharma",
+     "dismissal": "c DG Nalkande b H Dubey",
+     "runs": 13,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Krunal Pandya",
+     "dismissal": "c D Shorey b N Bhute",
+     "runs": 11,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Vishnu Solanki",
+     "dismissal": "c V Chouksey b YS Thakur",
+     "runs": 7,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Parikshit Patidar",
+     "dismissal": "c H Dubey b DG Nalkande",
+     "runs": 26,
+     "balls": 31,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Rasikh Salam Dar",
+     "dismissal": "c (sub P Rekhade) b H Dubey",
+     "runs": 10,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Raj Limbani",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Yash Thakur",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Nachiket Bhute",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Darshan Nalkande",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Harsh Dubey",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 42,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Yash Kadam",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shivalik Sharma",
+     "score": 3,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Shashwat Rawat",
+     "score": 40,
+     "over": "7.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Bhanu Pania",
+     "score": 49,
+     "over": "10.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Atit Sheth",
+     "score": 105,
+     "over": "21.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Priyanshu Moliya",
+     "score": 113,
+     "over": "22.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Krunal Pandya",
+     "score": 134,
+     "over": "25.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jitesh Sharma",
+     "score": 136,
+     "over": "26.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Vishnu Solanki",
+     "score": 159,
+     "over": "31.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Rasikh Salam Dar",
+     "score": 178,
+     "over": "34.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Parikshit Patidar",
+     "score": 180,
+     "over": "35.6"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 0,
+    "w": 1,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
