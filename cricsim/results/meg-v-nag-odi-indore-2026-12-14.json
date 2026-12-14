@@ -1,0 +1,477 @@
+{
+ "id": "meg-v-nag-odi-indore-2026-12-14",
+ "innings": [
+  {
+   "team": "Meghalaya",
+   "runs": 262,
+   "wickets": 10,
+   "overs": "49.4",
+   "batting": [
+    {
+     "name": "Raj Biswa",
+     "dismissal": "c C Bist b N Chishi",
+     "runs": 20,
+     "balls": 45,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Nishanta Chakrabaty",
+     "dismissal": "c JB Ozukum b H Chetri",
+     "runs": 50,
+     "balls": 76,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Jiwanjot Singh",
+     "dismissal": "c N Chishi b I Lemtur",
+     "runs": 44,
+     "balls": 61,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Josiah Momin",
+     "dismissal": "b I Lemtur",
+     "runs": 56,
+     "balls": 54,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Manish Sharma",
+     "dismissal": "c S Rupero b H Chetri",
+     "runs": 5,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Srinivas Sharath",
+     "dismissal": "c A Gupta b H Chetri",
+     "runs": 32,
+     "balls": 31,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Swarajeet Das",
+     "dismissal": "lbw b I Lemtur",
+     "runs": 9,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Amiangshu Sen",
+     "dismissal": "c JB Ozukum b I Lemtur",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Akash Choudhary",
+     "dismissal": "c JB Ozukum b I Lemtur",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Agreas Sangma",
+     "dismissal": "st C Bist b I Lemtur",
+     "runs": 4,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chengkam Sangma",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anil Gupta",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 7
+    },
+    {
+     "name": "Nagaho Chishi",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Imliwati Lemtur",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 35,
+     "wickets": 6,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Kelhousilie Zaputou",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Hokaito Zhimomi",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Hem Chetri",
+     "overs": "7.4",
+     "maidens": 1,
+     "runs": 37,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Joshua Ozukum",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Raj Biswa",
+     "score": 67,
+     "over": "17.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Nishanta Chakrabaty",
+     "score": 95,
+     "over": "23.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jiwanjot Singh",
+     "score": 194,
+     "over": "38.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Manish Sharma",
+     "score": 200,
+     "over": "39.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Josiah Momin",
+     "score": 200,
+     "over": "40.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Swarajeet Das",
+     "score": 237,
+     "over": "44.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Amiangshu Sen",
+     "score": 237,
+     "over": "44.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Akash Choudhary",
+     "score": 246,
+     "over": "46.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Agreas Sangma",
+     "score": 256,
+     "over": "48.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Srinivas Sharath",
+     "score": 262,
+     "over": "49.4"
+    }
+   ],
+   "extras": {
+    "b": 9,
+    "lb": 3,
+    "w": 25,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 42
+  },
+  {
+   "team": "Nagaland",
+   "runs": 139,
+   "wickets": 10,
+   "overs": "37.5",
+   "batting": [
+    {
+     "name": "Joshua Ozukum",
+     "dismissal": "lbw b Manish Sharma",
+     "runs": 36,
+     "balls": 50,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Mughavi Sumi",
+     "dismissal": "lbw b S Das",
+     "runs": 10,
+     "balls": 18,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Sedezhalie Rupero",
+     "dismissal": "runout (Agreas Sangma)",
+     "runs": 19,
+     "balls": 43,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "dismissal": "st Srinivas Sharath b Manish Sharma",
+     "runs": 6,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hem Chetri",
+     "dismissal": "c Manish Sharma b RR Biswa",
+     "runs": 6,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hokaito Zhimomi",
+     "dismissal": "b Agreas Sangma",
+     "runs": 10,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Chetan Bist",
+     "dismissal": "c Josiah Momin b RR Biswa",
+     "runs": 25,
+     "balls": 34,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Imliwati Lemtur",
+     "dismissal": "c Srinivas Sharath b RR Biswa",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nagaho Chishi",
+     "dismissal": "c S Das b A Chowdhary",
+     "runs": 17,
+     "balls": 19,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Kelhousilie Zaputou",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anil Gupta",
+     "dismissal": "c Manish Sharma b RR Biswa",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Swarajeet Das",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Chengkam Sangma",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amiangshu Sen",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akash Choudhary",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Agreas Sangma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Manish Sharma",
+     "overs": "8",
+     "maidens": 2,
+     "runs": 24,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Raj Biswa",
+     "overs": "4.5",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Mughavi Sumi",
+     "score": 24,
+     "over": "6.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Joshua Ozukum",
+     "score": 58,
+     "over": "15.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Rongsen Jonathan",
+     "score": 78,
+     "over": "21.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sedezhalie Rupero",
+     "score": 78,
+     "over": "22.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Hokaito Zhimomi",
+     "score": 90,
+     "over": "26.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Hem Chetri",
+     "score": 103,
+     "over": "29.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Imliwati Lemtur",
+     "score": 103,
+     "over": "29.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Nagaho Chishi",
+     "score": 137,
+     "over": "36.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Chetan Bist",
+     "score": 139,
+     "over": "37.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Anil Gupta",
+     "score": 139,
+     "over": "37.5"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 0,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Meghalaya won",
+ "winner": "Meghalaya"
+}
