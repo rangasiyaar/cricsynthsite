@@ -1,0 +1,439 @@
+{
+ "id": "har-v-hyd-odi-bengaluru-2026-12-14",
+ "innings": [
+  {
+   "team": "Hyderabad (India)",
+   "runs": 283,
+   "wickets": 10,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Abhirath Reddy",
+     "dismissal": "c K Chouhan b A Kamboj",
+     "runs": 10,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "P Nitesh Reddy",
+     "dismissal": "c R Tewatia b S Kumar",
+     "runs": 4,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "N. Tilak Varma",
+     "dismissal": "c PR Vats b A Kamboj",
+     "runs": 51,
+     "balls": 70,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kodimela Himateja",
+     "dismissal": "c (sub L Dalal) b G Suthar",
+     "runs": 135,
+     "balls": 129,
+     "fours": 14,
+     "sixes": 7
+    },
+    {
+     "name": "Rahul Buddhi",
+     "dismissal": "c Y Dalal b Y Chahal",
+     "runs": 30,
+     "balls": 30,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Rahul Radesh",
+     "dismissal": "c PR Vats b Y Chahal",
+     "runs": 14,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "T Ravi Teja",
+     "dismissal": "runout (Y Chahal / A Kumar)",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "dismissal": "c Y Dalal b A Kamboj",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aniketh Reddy",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "dismissal": "c Y Dalal b A Kamboj",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "dismissal": "c Y Dalal b A Kamboj",
+     "runs": 10,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anshul Kamboj",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Sumit Kumar",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ganesh Suthar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kanishk Chouhan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Yuzvendra Chahal",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 76,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Ankit Kumar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhirath Reddy",
+     "score": 18,
+     "over": "4.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "P Nitesh Reddy",
+     "score": 18,
+     "over": "5.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "N. Tilak Varma",
+     "score": 182,
+     "over": "35.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Kodimela Himateja",
+     "score": 229,
+     "over": "41.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rahul Buddhi",
+     "score": 245,
+     "over": "44.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "T Ravi Teja",
+     "score": 246,
+     "over": "44.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Ajay Dev Goud",
+     "score": 255,
+     "over": "45.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Rahul Radesh",
+     "score": 257,
+     "over": "46.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Nitin Sai Yadav",
+     "score": 260,
+     "over": "47.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Chinntla Rakshann Readdi",
+     "score": 283,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 5,
+    "w": 7,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 43
+  },
+  {
+   "team": "Haryana",
+   "runs": 279,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Yashvardhan Dalal",
+     "dismissal": "c R Radesh b A Dev Goud",
+     "runs": 11,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Himanshu Rana",
+     "dismissal": "c & b A Reddy",
+     "runs": 113,
+     "balls": 117,
+     "fours": 15,
+     "sixes": 0
+    },
+    {
+     "name": "Ankit Kumar",
+     "dismissal": "c R Radesh b A Reddy",
+     "runs": 52,
+     "balls": 58,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Nishant Sindhu",
+     "dismissal": "c P Nitesh Reddy b K Himateja",
+     "runs": 38,
+     "balls": 51,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Parth Vats",
+     "dismissal": "c R Radesh b N Sai",
+     "runs": 9,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rahul Tewatia",
+     "dismissal": "not out",
+     "runs": 27,
+     "balls": 21,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Kanishk Chouhan",
+     "dismissal": "c A Reddy b A Dev Goud",
+     "runs": 13,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Sumit Kumar",
+     "dismissal": "c K Himateja b A Dev Goud",
+     "runs": 6,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Anshul Kamboj",
+     "dismissal": "c A Dev Goud b T Ravi Teja",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ganesh Suthar",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 59,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "T Ravi Teja",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aniketh Reddy",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 48,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "N. Tilak Varma",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kodimela Himateja",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Yashvardhan Dalal",
+     "score": 11,
+     "over": "3.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ankit Kumar",
+     "score": 92,
+     "over": "20.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Nishant Sindhu",
+     "score": 192,
+     "over": "36.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Parth Vats",
+     "score": 219,
+     "over": "41.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Himanshu Rana",
+     "score": 235,
+     "over": "43.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Kanishk Chouhan",
+     "score": 253,
+     "over": "45.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sumit Kumar",
+     "score": 261,
+     "over": "47.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Anshul Kamboj",
+     "score": 266,
+     "over": "48.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Hyderabad (India) won",
+ "winner": "Hyderabad (India)"
+}
