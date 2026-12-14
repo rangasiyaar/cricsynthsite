@@ -1,0 +1,446 @@
+{
+ "id": "pun-v-him-odi-ahmedabad-2026-12-14",
+ "innings": [
+  {
+   "team": "Himachal Pradesh",
+   "runs": 317,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Vaibhav Sharma",
+     "dismissal": "c P Singh b A Kumar",
+     "runs": 10,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Shubham Arora",
+     "dismissal": "c A Kumar b RM Singh",
+     "runs": 90,
+     "balls": 101,
+     "fours": 9,
+     "sixes": 2
+    },
+    {
+     "name": "Pukhraj Mann",
+     "dismissal": "c SS Bajwa b Naman Dhir",
+     "runs": 63,
+     "balls": 64,
+     "fours": 8,
+     "sixes": 1
+    },
+    {
+     "name": "Nehal Wadhera",
+     "dismissal": "c AP Singh b A Kumar",
+     "runs": 70,
+     "balls": 59,
+     "fours": 5,
+     "sixes": 3
+    },
+    {
+     "name": "Vaibhav Kalta",
+     "dismissal": "runout (AP Singh)",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Akash Vashist",
+     "dismissal": "c H Brar b A Kumar",
+     "runs": 3,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mukul Negi",
+     "dismissal": "runout ( (sub H Singh ))",
+     "runs": 37,
+     "balls": 37,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Aryaman Singh-I",
+     "dismissal": "lbw b H Brar",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Arpit Guleria",
+     "dismissal": "c RM Singh b A Kumar",
+     "runs": 23,
+     "balls": 14,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Rohit Kumar",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sukhdeep Singh Bajwa",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ashwani Kumar",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Naman Dhir",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Sanvir Singh",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Harpreet Brar",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Uday Saharan",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ramandeep Singh",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Abhishek Sharma",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Vaibhav Sharma",
+     "score": 11,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Pukhraj Mann",
+     "score": 126,
+     "over": "21.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Shubham Arora",
+     "score": 218,
+     "over": "35.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vaibhav Kalta",
+     "score": 237,
+     "over": "37.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Akash Vashist",
+     "score": 246,
+     "over": "40.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Nehal Wadhera",
+     "score": 258,
+     "over": "42.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Aryaman Singh-I",
+     "score": 265,
+     "over": "43.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Arpit Guleria",
+     "score": 310,
+     "over": "48.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Mukul Negi",
+     "score": 317,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 6,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 62
+  },
+  {
+   "team": "Punjab",
+   "runs": 259,
+   "wickets": 10,
+   "overs": "42.4",
+   "batting": [
+    {
+     "name": "Abhishek Sharma",
+     "dismissal": "c R Kumar b V Sharma",
+     "runs": 34,
+     "balls": 25,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Prabhsimran Singh",
+     "dismissal": "c A Singh-I b R Kumar",
+     "runs": 9,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Anmolpreet Singh",
+     "dismissal": "b M Negi",
+     "runs": 80,
+     "balls": 71,
+     "fours": 9,
+     "sixes": 1
+    },
+    {
+     "name": "Uday Saharan",
+     "dismissal": "c R Kumar b A Vashist",
+     "runs": 85,
+     "balls": 91,
+     "fours": 6,
+     "sixes": 3
+    },
+    {
+     "name": "Naman Dhir",
+     "dismissal": "c V Kalta b A Guleria",
+     "runs": 10,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Salil Arora",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sanvir Singh",
+     "dismissal": "c A Singh-I b A Vashist",
+     "runs": 29,
+     "balls": 25,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Ramandeep Singh",
+     "dismissal": "lbw b A Vashist",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Harpreet Brar",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sukhdeep Singh Bajwa",
+     "dismissal": "b A Guleria",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ashwani Kumar",
+     "dismissal": "c S Arora b A Guleria",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Rohit Kumar",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Vipin Sharma",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akash Vashist",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Arpit Guleria",
+     "overs": "9.4",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Aryaman Singh-I",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mukul Negi",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Prabhsimran Singh",
+     "score": 19,
+     "over": "2.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Abhishek Sharma",
+     "score": 62,
+     "over": "9.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Anmolpreet Singh",
+     "score": 178,
+     "over": "27.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Naman Dhir",
+     "score": 213,
+     "over": "32.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Uday Saharan",
+     "score": 238,
+     "over": "37.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ramandeep Singh",
+     "score": 238,
+     "over": "37.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sanvir Singh",
+     "score": 257,
+     "over": "41.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sukhdeep Singh Bajwa",
+     "score": 258,
+     "over": "42.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Ashwani Kumar",
+     "score": 259,
+     "over": "42.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
