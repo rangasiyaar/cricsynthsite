@@ -12,38 +12,38 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Saurashtra won the toss and bowl first.",
   "teams": [
     {
       "name": "Saurashtra",
       "short": "SAU",
       "players": [
-        "Jaydev Unadkat",
-        "Vishvaraj Jadeja",
         "Harvik Desai",
-        "Prerak Mankad",
-        "Samar Gajjar",
+        "Chirag Jani",
         "Ruchit Ahir",
+        "Vishvaraj Jadeja",
+        "Parth Bhut",
+        "Prerak Mankad",
+        "Pranav Karia",
         "Chetan Sakariya",
-        "Siddhant Rana",
-        "Krains Fuletra",
-        "Harvansh Singh Pangalia",
-        "Mohit Ulva"
+        "Samar Gajjar",
+        "Hetvik Kotak",
+        "Ansh Gosai"
       ],
       "roles": [
-        "BOWL",
-        "BAT",
         "WK",
         "AR",
+        "BAT",
+        "BAT",
         "AR",
-        "BAT",
+        "AR",
         "BOWL",
-        "BAT",
         "BOWL",
+        "AR",
         "BAT",
         "BAT"
       ],
-      "captain": "Jaydev Unadkat",
+      "captain": "Harvik Desai",
       "squad": [
         "Jaydev Unadkat",
         "Vishvaraj Jadeja",
@@ -62,32 +62,32 @@
       "name": "Jharkhand",
       "short": "JHA",
       "players": [
-        "Anukul Roy",
         "Shikhar Mohan",
-        "Virat Singh",
         "Utkarsh Singh",
+        "Sharandeep Singh",
+        "Kumar Kushagra",
+        "Virat Singh",
+        "Nazim Siddiqui",
         "Md Kounain Quraishi",
+        "Sahil Raj",
         "Shubh Sharma",
-        "Pankaj Kumar ll",
-        "Saurabh Shekhar",
         "Amit Kumar",
-        "Pratik Ranjan",
-        "Nazim Siddiqui"
+        "Harsh Raj"
       ],
       "roles": [
-        "AR",
-        "AR",
         "BAT",
         "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
         "AR",
-        "BOWL",
         "BAT",
         "BOWL",
         "BOWL",
-        "BOWL",
-        "WK"
+        "BAT"
       ],
-      "captain": "Anukul Roy",
+      "captain": "Kumar Kushagra",
       "squad": [
         "Anukul Roy",
         "Shikhar Mohan",
@@ -107,7 +107,8 @@
     "kn": 42228,
     "url": "https://khelnow.com/live-cricket-score/saurashtra-vs-jharkhand-vijay-hazare-trophy-elite-14th-december-2026-42228",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
