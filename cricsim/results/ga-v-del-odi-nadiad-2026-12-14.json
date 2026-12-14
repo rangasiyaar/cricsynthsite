@@ -1,0 +1,439 @@
+{
+ "id": "ga-v-del-odi-nadiad-2026-12-14",
+ "innings": [
+  {
+   "team": "Goa",
+   "runs": 267,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Abhinav Tejrana",
+     "dismissal": "c R Pant b M Grewal",
+     "runs": 26,
+     "balls": 31,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Snehal Kauthankar",
+     "dismissal": "b DS Rathi",
+     "runs": 63,
+     "balls": 76,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Manthan Khutkar",
+     "dismissal": "c R Pant b M Grewal",
+     "runs": 94,
+     "balls": 100,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Aryan Narvekar",
+     "dismissal": "lbw b DS Rathi",
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Lalit Yadav",
+     "dismissal": "lbw b P Yadav",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Darshan Misal",
+     "dismissal": "not out",
+     "runs": 53,
+     "balls": 71,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Deepraj Gaonkar",
+     "dismissal": "c Y Dhull b P Yadav",
+     "runs": 6,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rajashekhar Harikant",
+     "dismissal": "c Tejasvi Dahiya b M Grewal",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ruthvik Naik",
+     "dismissal": "lbw b P Yadav",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Amulya Pandrekar",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Prince Yadav",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 3,
+     "no_balls": 2,
+     "wides": 2
+    },
+    {
+     "name": "Navdeep Saini",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Money Grewal",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 51,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 4
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Harsh Tyagi",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ayush Badoni",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 31,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Priyansh Arya",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhinav Tejrana",
+     "score": 52,
+     "over": "8.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Snehal Kauthankar",
+     "score": 151,
+     "over": "27.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aryan Narvekar",
+     "score": 155,
+     "over": "27.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Lalit Yadav",
+     "score": 156,
+     "over": "28.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Manthan Khutkar",
+     "score": 237,
+     "over": "43.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Deepraj Gaonkar",
+     "score": 252,
+     "over": "46.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Rajashekhar Harikant",
+     "score": 255,
+     "over": "47.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Ruthvik Naik",
+     "score": 258,
+     "over": "48.2"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 0,
+    "w": 7,
+    "nb": 3,
+    "p": 0
+   },
+   "powerplay_runs": 68
+  },
+  {
+   "team": "Delhi",
+   "runs": 243,
+   "wickets": 10,
+   "overs": "49.1",
+   "batting": [
+    {
+     "name": "Priyansh Arya",
+     "dismissal": "runout (Abhinav Tejrana)",
+     "runs": 15,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Yash Dhull",
+     "dismissal": "c (sub H Parab) b DW Misal",
+     "runs": 81,
+     "balls": 105,
+     "fours": 7,
+     "sixes": 3
+    },
+    {
+     "name": "Himmat Singh",
+     "dismissal": "lbw b R Naik",
+     "runs": 10,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Rishabh Pant",
+     "dismissal": "c R Harikant b R Naik",
+     "runs": 4,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ayush Badoni",
+     "dismissal": "b DW Misal",
+     "runs": 64,
+     "balls": 93,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tejasvi Dahiya",
+     "dismissal": "runout (D Gaonkar)",
+     "runs": 26,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 3
+    },
+    {
+     "name": "Harsh Tyagi",
+     "dismissal": "c D Gaonkar b L Yadav",
+     "runs": 16,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Money Grewal",
+     "dismissal": "st R Harikant b L Yadav",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Navdeep Saini",
+     "dismissal": "c M Khutkar b L Yadav",
+     "runs": 6,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "dismissal": "c R Harikant b R Naik",
+     "runs": 13,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Prince Yadav",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "V Koushik",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 62,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ruthvik Naik",
+     "overs": "8.1",
+     "maidens": 2,
+     "runs": 27,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Deepraj Gaonkar",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amulya Pandrekar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Darshan Misal",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lalit Yadav",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Priyansh Arya",
+     "score": 20,
+     "over": "4.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Himmat Singh",
+     "score": 37,
+     "over": "9.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Rishabh Pant",
+     "score": 53,
+     "over": "11.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Yash Dhull",
+     "score": 159,
+     "over": "36.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Tejasvi Dahiya",
+     "score": 199,
+     "over": "42.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ayush Badoni",
+     "score": 207,
+     "over": "44.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Money Grewal",
+     "score": 216,
+     "over": "45.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Harsh Tyagi",
+     "score": 226,
+     "over": "47.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Navdeep Saini",
+     "score": 236,
+     "over": "47.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Digvesh Singh Rathi",
+     "score": 243,
+     "over": "49.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Goa won",
+ "winner": "Goa"
+}
