@@ -1,0 +1,113 @@
+{
+  "id": "ysg-v-ros-t20-al-amarat-2026-12-16",
+  "title": "Yalla Shabab Giants v Royal Oman Stallions",
+  "date": "2026-12-16",
+  "start_time": "11:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 19th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Yalla Shabab Giants",
+      "short": "YSG",
+      "players": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Alevur Anshuman Guruprasanna",
+        "Shah Faisal",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Ameer Zeeshan Nazar",
+      "squad": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Alevur Anshuman Guruprasanna",
+        "Shah Faisal",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat"
+      ]
+    },
+    {
+      "name": "Royal Oman Stallions",
+      "short": "ROS",
+      "players": [
+        "Hasnain Ul Wahab",
+        "Junaid Ahmad",
+        "Hassnain Ali Shah",
+        "Karan Sonavale",
+        "Sami Khan",
+        "Madhav Nagulluri",
+        "Mujibur Ali",
+        "Mohammed Nadeem",
+        "Sabin Raj",
+        "Sagar Parmar",
+        "Usman Shah"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Sami Khan",
+      "squad": [
+        "Hasnain Ul Wahab",
+        "Junaid Ahmad",
+        "Hassnain Ali Shah",
+        "Karan Sonavale",
+        "Sami Khan",
+        "Madhav Nagulluri",
+        "Mujibur Ali",
+        "Mohammed Nadeem",
+        "Sabin Raj",
+        "Sagar Parmar",
+        "Usman Shah"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42087,
+    "url": "https://khelnow.com/live-cricket-score/yalla-shabab-giants-vs-royal-oman-stallions-oman-d20-league-16th-december-2026-42087",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
