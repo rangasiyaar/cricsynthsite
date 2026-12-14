@@ -12,7 +12,7 @@
   "city": "Kathmandu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Namibia won the toss and bowl first.",
   "teams": [
     {
       "name": "Jersey",
@@ -21,29 +21,29 @@
         "Julius Sumerauer",
         "Patrick Gouge",
         "Josh Lawrenson",
+        "Harrison Carlyon",
         "Zak Tribe",
         "Jonty Jenner",
-        "Harrison Carlyon",
         "Charlie Brennan",
         "Benjamin Ward",
         "Scott van Breda",
         "Jake Dunford",
-        "Charles Perchard"
+        "George Richardson"
       ],
       "roles": [
         "AR",
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
         "AR",
+        "BAT",
+        "BAT",
         "BAT",
         "AR",
         "BAT",
         "WK",
         "BOWL"
       ],
-      "captain": "Charles Perchard",
+      "captain": "Harrison Carlyon",
       "squad": [
         "Julius Sumerauer",
         "Patrick Gouge",
@@ -69,10 +69,10 @@
         "Malan Kruger",
         "Jonathan Smit",
         "Zane Green",
+        "Willem Myburgh",
         "Bernard Scholtz",
         "Max Heingo",
-        "Jack Brassell",
-        "Waldo Smith"
+        "Jack Brassell"
       ],
       "roles": [
         "AR",
@@ -107,7 +107,8 @@
     "kn": 42053,
     "url": "https://khelnow.com/live-cricket-score/jersey-vs-namibia-icc-cricket-world-cup-qualifier-play-off-14th-december-2026-42053",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026",
+  "batting_first": 0
 }
