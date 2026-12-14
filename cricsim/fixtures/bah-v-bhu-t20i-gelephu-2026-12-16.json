@@ -1,0 +1,112 @@
+{
+  "id": "bah-v-bhu-t20i-gelephu-2026-12-16",
+  "title": "Bahrain v Bhutan",
+  "date": "2026-12-16",
+  "start_time": "13:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Bhutan T20I Tri Series · 4th Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Bahrain",
+      "short": "BAH",
+      "players": [
+        "Abdul Majid",
+        "Ahmer Bin Nasir",
+        "Amaish Rana",
+        "Asif Ali",
+        "Asif Javed Basher Ahmed",
+        "Asif Shaikh",
+        "Imran Khan",
+        "Imran Javed Anwar",
+        "Junaid Aziz",
+        "Prashanth Kurup",
+        "Sohail Ahmed"
+      ],
+      "roles": [
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT"
+      ],
+      "squad": [
+        "Abdul Majid",
+        "Ahmer Bin Nasir",
+        "Amaish Rana",
+        "Asif Ali",
+        "Asif Javed Basher Ahmed",
+        "Asif Shaikh",
+        "Imran Khan",
+        "Imran Javed Anwar",
+        "Junaid Aziz",
+        "Prashanth Kurup",
+        "Sohail Ahmed"
+      ]
+    },
+    {
+      "name": "Bhutan",
+      "short": "BHU",
+      "players": [
+        "Gakul Ghalley",
+        "Namgang Chojay",
+        "Namgay Thinley",
+        "Ranjung Mikyo Dorji",
+        "Sonam Chophel",
+        "Sonam Yeshey",
+        "Tashi Chophel",
+        "Tashi Dorji",
+        "Tashi Phuntsho",
+        "Tenjin Rabgey",
+        "Thinley Jamtsho"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Ranjung Mikyo Dorji",
+      "squad": [
+        "Gakul Ghalley",
+        "Namgang Chojay",
+        "Namgay Thinley",
+        "Ranjung Mikyo Dorji",
+        "Sonam Chophel",
+        "Sonam Yeshey",
+        "Tashi Chophel",
+        "Tashi Dorji",
+        "Tashi Phuntsho",
+        "Tenjin Rabgey",
+        "Thinley Jamtsho"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42179,
+    "url": "https://khelnow.com/live-cricket-score/bahrain-vs-bhutan-bhutan-t20i-tri-series-16th-december-2026-42179",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "bhutan-t20i-tri-series-2026"
+}
