@@ -1,0 +1,347 @@
+{
+ "id": "sau-v-jha-odi-bengaluru-2026-12-14",
+ "innings": [
+  {
+   "team": "Jharkhand",
+   "runs": 284,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Shikhar Mohan",
+     "dismissal": "c PN Mankad b CS Jani",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Utkarsh Singh",
+     "dismissal": "b CS Jani",
+     "runs": 65,
+     "balls": 97,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Sharandeep Singh",
+     "dismissal": "lbw b C Sakariya",
+     "runs": 2,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kumar Kushagra",
+     "dismissal": "b PR Bhut",
+     "runs": 31,
+     "balls": 38,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Virat Singh",
+     "dismissal": "not out",
+     "runs": 125,
+     "balls": 105,
+     "fours": 11,
+     "sixes": 4
+    },
+    {
+     "name": "Anukul Roy",
+     "dismissal": "c S Gajjar b C Sakariya",
+     "runs": 47,
+     "balls": 40,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Md Kounain Quraishi",
+     "dismissal": "c S Gajjar b A Panwar",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sushant Mishra",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chetan Sakariya",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chirag Jani",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 51,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ankur Panwar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Prerak Mankad",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Parth Bhut",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Pranav Karia",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shikhar Mohan",
+     "score": 1,
+     "over": "1.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sharandeep Singh",
+     "score": 8,
+     "over": "6.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kumar Kushagra",
+     "score": 74,
+     "over": "18.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Utkarsh Singh",
+     "score": 171,
+     "over": "33.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Anukul Roy",
+     "score": 257,
+     "over": "46.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Md Kounain Quraishi",
+     "score": 264,
+     "over": "47.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 7,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 27
+  },
+  {
+   "team": "Saurashtra",
+   "runs": 289,
+   "wickets": 5,
+   "overs": "47.2",
+   "batting": [
+    {
+     "name": "Vishvaraj Jadeja",
+     "dismissal": "c S Mohan b SK Singh",
+     "runs": 10,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Harvik Desai",
+     "dismissal": "c K Kushagra b S Mishra",
+     "runs": 103,
+     "balls": 97,
+     "fours": 12,
+     "sixes": 4
+    },
+    {
+     "name": "Prerak Mankad",
+     "dismissal": "c K Kushagra b H Raj",
+     "runs": 3,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Samar Gajjar",
+     "dismissal": "c Virat Singh b H Raj",
+     "runs": 40,
+     "balls": 56,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Chirag Jani",
+     "dismissal": "runout (S Mohan)",
+     "runs": 10,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Ruchit Ahir",
+     "dismissal": "not out",
+     "runs": 54,
+     "balls": 44,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Hetvik Kotak",
+     "dismissal": "not out",
+     "runs": 64,
+     "balls": 49,
+     "fours": 7,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sushant Mishra",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shubham Kumar Singh",
+     "overs": "9.2",
+     "maidens": 1,
+     "runs": 51,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Harsh Raj",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Utkarsh Singh",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Anukul Roy",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 68,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amit Kumar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Md Kounain Quraishi",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Vishvaraj Jadeja",
+     "score": 15,
+     "over": "3.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Prerak Mankad",
+     "score": 36,
+     "over": "8.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Harvik Desai",
+     "score": 147,
+     "over": "26.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Chirag Jani",
+     "score": 165,
+     "over": "30.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Samar Gajjar",
+     "score": 170,
+     "over": "32.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
