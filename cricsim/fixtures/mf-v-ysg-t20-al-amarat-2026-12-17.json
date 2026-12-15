@@ -1,0 +1,113 @@
+{
+  "id": "mf-v-ysg-t20-al-amarat-2026-12-17",
+  "title": "Mustafa Fragrance v Yalla Shabab Giants",
+  "date": "2026-12-17",
+  "start_time": "11:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 22nd Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Mustafa Fragrance",
+      "short": "MF",
+      "players": [
+        "Jabir Khan",
+        "Imran Ali",
+        "Maurya Sanket",
+        "Narayana Satish",
+        "Muhammed Qaloob",
+        "Shazaf Ali",
+        "Shehbaz Nasar",
+        "Sohail Ahmad",
+        "Syed Ghouse Hussaini",
+        "Muhammad Umar Muhammad Jamil",
+        "Usman Ali"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Shehbaz Nasar",
+      "squad": [
+        "Jabir Khan",
+        "Imran Ali",
+        "Maurya Sanket",
+        "Narayana Satish",
+        "Muhammed Qaloob",
+        "Shazaf Ali",
+        "Shehbaz Nasar",
+        "Sohail Ahmad",
+        "Syed Ghouse Hussaini",
+        "Muhammad Umar Muhammad Jamil",
+        "Usman Ali"
+      ]
+    },
+    {
+      "name": "Yalla Shabab Giants",
+      "short": "YSG",
+      "players": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Alevur Anshuman Guruprasanna",
+        "Shah Faisal",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Ameer Zeeshan Nazar",
+      "squad": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Alevur Anshuman Guruprasanna",
+        "Shah Faisal",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42090,
+    "url": "https://khelnow.com/live-cricket-score/mustafa-fragrance-vs-yalla-shabab-giants-oman-d20-league-17th-december-2026-42090",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
