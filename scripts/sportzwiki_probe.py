@@ -168,30 +168,29 @@ def dump(path: str, html: str) -> None:
 
 
 def capture(day: str = "") -> None:
-    """Pages for the adapter's tests. Upcoming, live and finished are told apart from the page text."""
+    """Pages for the adapter's tests. A match's state comes from its fixture row (match-status-1 upcoming, 2 finished,
+    3 live); live and the soonest upcoming first, as they show the XI and toss as they're announced."""
     from datetime import date, timedelta
     d = date.fromisoformat(day) if day else date.today()
-    urls = []
+    rows = []
     for x in (d - timedelta(1), d, d + timedelta(1)):
         s, h = get(f"{BASE}/fixtures/{x.isoformat()}/")
         dump(f"fixtures/{x.isoformat()}.html", h)
-        urls += [BASE + m for m in re.findall(r'(?:https://livescore\.sportzwiki\.com)?(/matches/[a-z0-9-]+-\d+)/?["\'#?]', h)]
-    want = {"upcoming": 2, "live": 2, "finished": 3}
-    for url in dict.fromkeys(urls):
-        if not any(want.values()):
-            break
-        s, h = get(url + "/")
-        t = text(h)
-        kind = ("finished" if re.search(r"won by|tied|No result|abandoned", t, re.I)
-                else "live" if re.search(r"\bLive\b|need \d+ runs|opt(?:ed)? to|elected to|chose to", t, re.I) else "upcoming")
-        if not want[kind]:
-            continue
-        want[kind] -= 1
-        slug = url.rstrip("/").rsplit("/", 1)[-1]
-        dump(f"matches/{kind}/{slug}/index.html", h)
-        for tab in ("squads", "scorecard"):
-            s2, h2 = get(f"{url}/{tab}/")
-            dump(f"matches/{kind}/{slug}/{tab}.html", h2)
+        rows += re.findall(r'class="match-row match-status-(\d)[^"]*" href= ?"(https://livescore\.sportzwiki\.com/matches/[a-z0-9-]+-\d+)', h)
+    kinds = {"1": "upcoming", "2": "finished", "3": "live"}
+    want = {"live": 3, "upcoming": 3, "finished": 1}
+    seen = set()
+    for status in ("3", "1", "2"):
+        for st, url in rows:
+            if st != status or url in seen or not want[kinds[st]]:
+                continue
+            seen.add(url)
+            want[kinds[st]] -= 1
+            slug = url.rstrip("/").rsplit("/", 1)[-1]
+            s, h = get(url + "/")
+            dump(f"matches/{kinds[st]}/{slug}/index.html", h)
+            s2, h2 = get(f"{url}/squads/")
+            dump(f"matches/{kinds[st]}/{slug}/squads.html", h2)
     print(f"capture done; still wanted: {want}")
 
 
