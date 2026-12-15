@@ -1,0 +1,113 @@
+{
+  "id": "mat-v-iai-t20-al-amarat-2026-12-17",
+  "title": "Majees Titans v IAS Invincibles",
+  "date": "2026-12-17",
+  "start_time": "16:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 23rd Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Majees Titans",
+      "short": "MAT",
+      "players": [
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Jan Shafiq",
+        "Pruthvikumar Macchi",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "AR"
+      ],
+      "captain": "Wasim Ali",
+      "squad": [
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Jan Shafiq",
+        "Pruthvikumar Macchi",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ]
+    },
+    {
+      "name": "IAS Invincibles",
+      "short": "IAI",
+      "players": [
+        "Amanullah Rafiqi",
+        "Asif Khan III",
+        "Muhammad Imran",
+        "Sufyan Yousaf",
+        "Nadeem Khan",
+        "Mehran Khan",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Shivansh Kapoor",
+        "Sufyan Mehmood"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Savindu Parera",
+      "squad": [
+        "Amanullah Rafiqi",
+        "Asif Khan III",
+        "Muhammad Imran",
+        "Sufyan Yousaf",
+        "Nadeem Khan",
+        "Mehran Khan",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Shivansh Kapoor",
+        "Sufyan Mehmood"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42091,
+    "url": "https://khelnow.com/live-cricket-score/majees-titans-vs-ias-invincibles-oman-d20-league-17th-december-2026-42091",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
