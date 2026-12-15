@@ -1,0 +1,423 @@
+{
+ "id": "bah-v-mld-t20i-gelephu-2026-12-15",
+ "innings": [
+  {
+   "team": "Maldives",
+   "runs": 177,
+   "wickets": 7,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Ismail Ali",
+     "dismissal": "c S Chophel b S Yeshey",
+     "runs": 67,
+     "balls": 35,
+     "fours": 5,
+     "sixes": 7
+    },
+    {
+     "name": "Oshen Theekshana",
+     "dismissal": "c N Chojay b T Phuntsho",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Iqbal Sheraz",
+     "dismissal": "b G Ghalley",
+     "runs": 46,
+     "balls": 36,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Sampath Dinesh",
+     "dismissal": "c T Rabgey b S Yeshey",
+     "runs": 12,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Ibrahim Hassan Shaof",
+     "dismissal": "b N Thinley",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abdulla Ibrahim Mabsar",
+     "dismissal": "c & b S Yeshey",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Adam Nasif Umar",
+     "dismissal": "b T Chophel",
+     "runs": 16,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Ibrahim Rizan",
+     "dismissal": "not out",
+     "runs": 14,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Prageeth Gunathilake",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tashi Phuntsho",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tashi Chophel",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 8
+    },
+    {
+     "name": "Namgay Thinley",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 10,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sonam Yeshey",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tashi Dorji",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Anand Mongar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Gakul Ghalley",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Oshen Theekshana",
+     "score": 5,
+     "over": "0.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ismail Ali",
+     "score": 82,
+     "over": "8.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sampath Dinesh",
+     "score": 96,
+     "over": "10.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ibrahim Hassan Shaof",
+     "score": 99,
+     "over": "11.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Abdulla Ibrahim Mabsar",
+     "score": 111,
+     "over": "13.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Iqbal Sheraz",
+     "score": 153,
+     "over": "16.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Adam Nasif Umar",
+     "score": 157,
+     "over": "17.3"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 11,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 42
+  },
+  {
+   "team": "Bhutan",
+   "runs": 153,
+   "wickets": 10,
+   "overs": "19.2",
+   "batting": [
+    {
+     "name": "Namgay Thinley",
+     "dismissal": "c A  Nasif b I Rizan",
+     "runs": 32,
+     "balls": 31,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Sonam Chophel",
+     "dismissal": "b I Sheraz",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ranjung Mikyo Dorji",
+     "dismissal": "b P Gunathilake",
+     "runs": 32,
+     "balls": 21,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Tenjin Rabgey",
+     "dismissal": "c S Dinesh b I Rizan",
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tashi Dorji",
+     "dismissal": "c A Mabsar b Janaka Malinda",
+     "runs": 22,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Namgang Chojay",
+     "dismissal": "b Janaka Malinda",
+     "runs": 11,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Gakul Ghalley",
+     "dismissal": "c & b I Rizan",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tashi Phuntsho",
+     "dismissal": "b I Sheraz",
+     "runs": 15,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Karma Dorji",
+     "dismissal": "b L Shafeeq",
+     "runs": 8,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sonam Yeshey",
+     "dismissal": "b I Sheraz",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tashi Chophel",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Leem Shafeeq",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Iqbal Sheraz",
+     "overs": "3.2",
+     "maidens": 1,
+     "runs": 12,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Prageeth Gunathilake",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Abdulla Ibrahim Mabsar",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ibrahim Rizan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Janaka Malinda",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 5
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sonam Chophel",
+     "score": 6,
+     "over": "1.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ranjung Mikyo Dorji",
+     "score": 52,
+     "over": "6.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tenjin Rabgey",
+     "score": 55,
+     "over": "7.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Tashi Dorji",
+     "score": 95,
+     "over": "11.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Namgang Chojay",
+     "score": 115,
+     "over": "13.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Namgay Thinley",
+     "score": 115,
+     "over": "14.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Gakul Ghalley",
+     "score": 118,
+     "over": "14.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Karma Dorji",
+     "score": 133,
+     "over": "16.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Sonam Yeshey",
+     "score": 140,
+     "over": "17.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Tashi Phuntsho",
+     "score": 153,
+     "over": "19.2"
+    }
+   ],
+   "extras": {
+    "b": 3,
+    "lb": 2,
+    "w": 19,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
