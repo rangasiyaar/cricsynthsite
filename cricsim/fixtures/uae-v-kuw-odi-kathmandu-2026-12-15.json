@@ -12,7 +12,7 @@
   "city": "Kathmandu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Kuwait won the toss and bowl first.",
   "teams": [
     {
       "name": "United Arab Emirates",
@@ -26,8 +26,8 @@
         "Ali Naseer",
         "Aayan Afzal Khan",
         "Muhammad Shahdad",
-        "Awais Ali Shah",
         "Muhammad Rohid Khan",
+        "Khuzaima Bin Tanvir",
         "Junaid Siddique"
       ],
       "roles": [
@@ -39,7 +39,7 @@
         "AR",
         "BOWL",
         "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -62,27 +62,27 @@
       "name": "Kuwait",
       "short": "KUW",
       "players": [
-        "Ravija Sandaruwan",
-        "Clinto Anto",
         "Meet Bhavsar",
-        "Mohammed Aslam Nawfer",
-        "Ali Zaheer",
+        "Clinto Anto",
         "Bilal Tahir",
-        "Shiraz Khan Shereef",
+        "Ali Zaheer",
+        "Ravija Sandaruwan",
         "Muhammad Umar",
+        "Mohammed Aslam Nawfer",
         "Yasin Patel",
         "Ansal Nazzar",
-        "Mohamed Shafeeq"
+        "Mohamed Shafeeq",
+        "Muhammad Aqif Farooq"
       ],
       "roles": [
         "BAT",
         "WK",
         "BAT",
+        "BAT",
+        "BAT",
         "AR",
-        "BAT",
-        "BAT",
+        "AR",
         "BOWL",
-        "AR",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -107,7 +107,8 @@
     "kn": 42055,
     "url": "https://khelnow.com/live-cricket-score/united-arab-emirates-vs-kuwait-icc-cricket-world-cup-qualifier-play-off-15th-december-2026-42055",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026",
+  "batting_first": 0
 }

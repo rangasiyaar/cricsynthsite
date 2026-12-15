@@ -12,38 +12,38 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Italy won the toss and bowl first.",
   "teams": [
     {
       "name": "Uganda",
       "short": "UGA",
       "players": [
         "Charles Musemeza",
-        "Raghav Dhawan",
-        "Dinesh Nakrani",
+        "Matthew Musinguzi",
         "Sumeet Verma",
         "Alpesh Ramjani",
         "Riazat Ali Shah",
         "Kenneth Waiswa",
-        "Joseph Baguma",
+        "Raghav Dhawan",
+        "Dinesh Nakrani",
+        "Olipa Gerald",
         "Juma Miyagi",
-        "Matthew Musinguzi",
-        "Olipa Gerald"
+        "Joseph Baguma"
       ],
       "roles": [
         "WK",
-        "AR",
-        "AR",
         "BAT",
+        "BAT",
+        "AR",
+        "AR",
         "AR",
         "AR",
         "AR",
         "BOWL",
         "BOWL",
-        "BAT",
         "BOWL"
       ],
-      "captain": "Raghav Dhawan",
+      "captain": "Riazat Ali Shah",
       "squad": [
         "Charles Musemeza",
         "Raghav Dhawan",
@@ -69,7 +69,7 @@
         "Justin Mosca",
         "JJ Smuts",
         "Harry Manenti",
-        "Zain Ali",
+        "Rakibul Hasan",
         "Ali Hasan",
         "Grant Stewart",
         "Crishan Kalugamage"
@@ -82,7 +82,7 @@
         "BAT",
         "AR",
         "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -107,7 +107,8 @@
     "kn": 42054,
     "url": "https://khelnow.com/live-cricket-score/uganda-vs-italy-icc-cricket-world-cup-qualifier-play-off-15th-december-2026-42054",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026",
+  "batting_first": 0
 }
