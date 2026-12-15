@@ -12,33 +12,33 @@
   "city": "Dambulla",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Australia Women won the toss and bowl first.",
   "teams": [
     {
       "name": "Sri Lanka Women",
       "short": "SL-W",
       "players": [
         "Vishmi Rajapaksha Gunaratne",
-        "Sanjana Kavindi",
+        "Chamari Athapaththu",
         "Imesha Dulani",
         "Harshitha Samarawickrama",
         "Kavisha Dilhari",
-        "Sathya Sandeepani",
-        "Kaushani Nuthyangana",
         "Nilakshi de Silva",
+        "Kaushani Nuthyangana",
+        "Chethana Vimukthi",
+        "Kawya Kavindi",
         "Sugandika Kumari",
-        "Nimasha Madushani Meepage",
-        "Chethana Vimukthi"
+        "Nimasha Madushani Meepage"
       ],
       "roles": [
         "BAT",
-        "BAT",
+        "AR",
         "BAT",
         "BAT",
         "AR",
         "AR",
         "WK",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -62,26 +62,26 @@
       "name": "Australia Women",
       "short": "AUS-W",
       "players": [
-        "Beth Mooney",
-        "Georgia Voll",
         "Phoebe Litchfield",
+        "Georgia Voll",
+        "Beth Mooney",
         "Ellyse Perry",
+        "Tahlia McGrath",
         "Ashleigh Gardner",
-        "Georgia Wareham",
-        "Annabel Sutherland",
-        "Nicola Carey",
         "Sophie Molineux",
+        "Georgia Wareham",
+        "Alana King",
         "Kim Garth",
-        "Lucy Hamilton"
+        "Megan Schutt"
       ],
       "roles": [
+        "BAT",
+        "BAT",
         "WK",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
         "AR",
         "AR",
+        "BOWL",
         "AR",
         "BOWL",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 41997,
     "url": "https://khelnow.com/live-cricket-score/sri-lanka-women-vs-australia-women-australia-women-tour-of-sri-lanka-15th-december-2026-41997",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "australia-women-tour-of-sri-lanka-2026"
+  "series_id": "australia-women-tour-of-sri-lanka-2026",
+  "batting_first": 0
 }
