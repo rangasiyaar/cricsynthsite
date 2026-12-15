@@ -1,0 +1,113 @@
+{
+  "id": "jer-v-can-odi-kathmandu-2026-12-17",
+  "title": "Jersey v Canada",
+  "date": "2026-12-17",
+  "start_time": "09:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 22nd Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Jersey",
+      "short": "JER",
+      "players": [
+        "Julius Sumerauer",
+        "Patrick Gouge",
+        "Josh Lawrenson",
+        "Harrison Carlyon",
+        "Zak Tribe",
+        "Jonty Jenner",
+        "Charlie Brennan",
+        "Benjamin Ward",
+        "Scott van Breda",
+        "Jake Dunford",
+        "George Richardson"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BOWL"
+      ],
+      "captain": "Harrison Carlyon",
+      "squad": [
+        "Julius Sumerauer",
+        "Patrick Gouge",
+        "Josh Lawrenson",
+        "Harrison Carlyon",
+        "Zak Tribe",
+        "Jonty Jenner",
+        "Charlie Brennan",
+        "Benjamin Ward",
+        "Scott van Breda",
+        "Jake Dunford",
+        "George Richardson"
+      ]
+    },
+    {
+      "name": "Canada",
+      "short": "CAN",
+      "players": [
+        "Samit Gohel",
+        "Yuvraj Samra",
+        "Ali Nadeem Abbasi",
+        "Harsh Thaker",
+        "Nicholas Kirton",
+        "Hamza Tariq",
+        "Shivam Sharma",
+        "Sukhjinder Singh",
+        "Kaleem Sana",
+        "Saad Bin Zafar",
+        "Sheel Patel"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Hamza Tariq",
+      "squad": [
+        "Samit Gohel",
+        "Yuvraj Samra",
+        "Ali Nadeem Abbasi",
+        "Harsh Thaker",
+        "Nicholas Kirton",
+        "Hamza Tariq",
+        "Shivam Sharma",
+        "Sukhjinder Singh",
+        "Kaleem Sana",
+        "Saad Bin Zafar",
+        "Sheel Patel"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42057,
+    "url": "https://khelnow.com/live-cricket-score/jersey-vs-canada-icc-cricket-world-cup-qualifier-play-off-17th-december-2026-42057",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+}
