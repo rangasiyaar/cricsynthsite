@@ -374,7 +374,12 @@ def main(parquet: Path, publish: Path, model_dir: Path | None, memory: str, reus
         except Exception:
             log.exception("venue intel failed for %s", f.stem)
             continue
-        if v and fd and doc.get("fantasy"):
+        if v is None and sd:
+            # no known ground: no Venue tab (the match centre shows it only with a venue_id), but the Lab still gets the
+            # suggestions that need no ground (batting, bowling, match scripts from the players' recent form)
+            m = doc.get("match") or {}
+            v = {"venue": None, "format": m.get("format") or "T20", "gender": m.get("gender") or "male"}
+        if v and v.get("venue") and fd and doc.get("fantasy"):
             try:
                 v["fantasy"] = fantasy_reads(fd, doc)
             except Exception:
@@ -386,7 +391,7 @@ def main(parquet: Path, publish: Path, model_dir: Path | None, memory: str, reus
                 v["suggest"] = suggest(sd, doc, json.loads(pf.read_text()) if pf.exists() else None)
             except Exception:
                 log.exception("Lab suggestions failed for %s", mid)
-        if v:
+        if v and (v.get("venue") or v.get("suggest")):
             v["key"] = keys[mid]
             (out / f.name).write_text(json.dumps(v, separators=(",", ":")))
             n += 1

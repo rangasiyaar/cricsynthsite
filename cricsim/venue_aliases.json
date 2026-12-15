@@ -1,0 +1,14 @@
+{
+  "_comment": "Ground names the fixture feeds use → the names our match records (Cricsheet) know the ground by. Tried in order; used only to find the fixture's ground, never to rename it.",
+  "The Gabba": ["Brisbane Cricket Ground"],
+  "Gabba": ["Brisbane Cricket Ground"],
+  "Optus Stadium": ["Perth Stadium"],
+  "Blundstone Arena": ["Bellerive Oval"],
+  "Ninja Stadium": ["Bellerive Oval"],
+  "Marvel Stadium": ["Docklands Stadium"],
+  "Hnry Stadium": ["Sky Stadium", "Westpac Stadium"],
+  "Sky Stadium": ["Sky Stadium", "Westpac Stadium"],
+  "Cello Basin Reserve": ["Basin Reserve"],
+  "Chepauk": ["MA Chidambaram Stadium"],
+  "Kotla": ["Arun Jaitley Stadium"]
+}

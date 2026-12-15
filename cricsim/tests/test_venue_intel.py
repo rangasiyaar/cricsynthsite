@@ -132,3 +132,49 @@ def test_venue_tab_reused_when_nothing_changed(parquet, tmp_path, monkeypatch):
     doc["summary"]["teams"][0]["players"] = doc["summary"]["teams"][0]["players"][1:]   # a changed XI
     (pub / "matches" / "x.json").write_text(json.dumps(doc))
     assert CliRunner().invoke(V.main, args).exit_code == 0 and built == [1, 1]
+
+
+def test_no_known_ground_still_gets_lab_suggestions(parquet, tmp_path, monkeypatch):
+    """A match whose ground isn't matched gets no Venue tab, but its file still carries the Lab's suggestions that need no
+    ground (batting, bowling, match scripts); without a Lab pack there is nothing to suggest, so no file."""
+    from click.testing import CliRunner
+
+    from cricsim import results, venue_intel as V
+    w = parquet["world"]
+    xis = [pick_xi(w["teams"][n]) for n in ("Premier 0", "Premier 1")]
+    kinds = {"pace": "pace_right", "off_spin": "off_spin", "leg_spin": "leg_spin", "left_arm_orthodox": "left_arm_orthodox"}
+    pack = {"teams": [{"name": f"Premier {k}", "players": [p.pid for p in xi]} for k, xi in enumerate(xis)],
+            "players": {p.pid: {"name": p.name} for xi in xis for p in xi},
+            "batting": [{"team": k, "order": [p.pid for p in xis[k]], "bowlers": [p.pid for p in xis[1 - k] if p.role == "bowl"],
+                         "bowlerKinds": [kinds[p.kind] for p in xis[1 - k] if p.role == "bowl"],
+                         "bowlWeights": [[1.0, 1.0] for p in xis[1 - k] if p.role == "bowl"]} for k in (0, 1)]}
+    pub = tmp_path / "publish"
+    (pub / "matches").mkdir(parents=True)
+    (pub / "matches" / "x.json").write_text(json.dumps(_doc(w, None)))
+    (pub / "matches" / "x.pack.json").write_text(json.dumps(pack))
+    (pub / "matches" / "y.json").write_text(json.dumps({**_doc(w, None), "match": {**_doc(w, None)["match"], "id": "y"}}))
+    monkeypatch.setattr(results, "_fetch", lambda path, sites=None: None)
+    res = CliRunner().invoke(V.main, ["--parquet", str(parquet["parquet"]), "--publish", str(pub)])
+    assert res.exit_code == 0, res.output
+    v = json.loads((pub / "venue" / "x.json").read_text())
+    assert v["venue"] is None and v["key"] and "history" not in v
+    groups = {i["group"] for i in v["suggest"]["items"]}
+    assert groups and not groups & {"Pitch", "Weather", "Toss"}
+    assert not (pub / "venue" / "y.json").exists()                     # no pack: nothing to suggest, no file
+
+
+def test_a_full_stop_in_a_ground_name_matches_either_way(tmp_path):
+    """"M.Chinnaswamy Stadium" is Cricsheet's "M Chinnaswamy Stadium"; "Dr. Y.S. Rajasekhara" still finds "Dr YS"."""
+    import duckdb
+
+    from cricsim.resolve import find_ground
+    m = tmp_path / "matches"
+    m.mkdir()
+    rows = [("m-chinnaswamy-stadium", "M Chinnaswamy Stadium", "M Chinnaswamy Stadium, Bengaluru", "Bengaluru"),
+            ("dr-ys-rajasekhara-reddy", "Dr YS Rajasekhara Reddy ACA-VDCA Cricket Stadium", "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium", "Visakhapatnam")]
+    pq.write_table(pa.table({"venue_id": [r[0] for r in rows], "venue": [r[1] for r in rows], "venue_raw": [r[2] for r in rows],
+                             "city": [r[3] for r in rows]}), m / "m.parquet")
+    con = duckdb.connect()
+    assert find_ground(con, tmp_path, "M.Chinnaswamy Stadium", "Bengaluru")[0] == "m-chinnaswamy-stadium"
+    assert find_ground(con, tmp_path, "Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium", "Visakhapatnam")[0] == "dr-ys-rajasekhara-reddy"
+    assert find_ground(con, tmp_path, "Cello Basin Reserve", "Bengaluru") == (None, None)

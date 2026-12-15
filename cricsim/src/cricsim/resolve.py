@@ -97,27 +97,81 @@ def match_name(name: str, cands: list[dict], taken: set[str] = frozenset(), shor
     return None, "unresolved"
 
 
-def _words(s: str) -> set[str]:
-    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().replace(".", "")
+def _words(s: str, dot: str = "") -> set[str]:
+    s = unicodedata.normalize("NFKD", s).encode("ascii", "ignore").decode().lower().replace(".", dot)
     return set(re.sub(r"[^a-z0-9 ]", " ", s).split()) - {"the"}
 
 
+def _readings(s: str) -> list[set[str]]:
+    """A name's words, read with a full stop joining ("Y.S." → "ys") and separating ("M.Chinnaswamy" → "m chinnaswamy")."""
+    return [_words(s), _words(s, " ")]
+
+
+ALIASES = Path(__file__).resolve().parents[2] / "venue_aliases.json"
+
+
+def _aliases(name: str) -> list[str]:
+    """Other names our records may know the fixture's ground by: the feeds' names (venue_aliases.json), then the data
+    build's own spellings and renames (cricdata's venue aliases)."""
+    out = []
+    try:
+        table = {k.lower(): v for k, v in json.loads(ALIASES.read_text()).items() if not k.startswith("_")}
+        out += table.get(name.strip().lower(), [])
+    except (OSError, ValueError):
+        pass
+    try:
+        from cricdata.names import canonical_venue
+        out.append(canonical_venue(name))
+    except Exception:
+        pass
+    return [x for x in dict.fromkeys(out) if x and x.lower() != name.strip().lower()]
+
+
 def find_ground(con, parquet: Path, name: str, city: str | None = None) -> tuple[str | None, str | None]:
-    """The ground the fixture names ("Junction Oval" of "Junction Oval, Melbourne"): every word of the name in a known
-    venue name (so "Al Amerat Cricket Ground (Ministry Turf 2)" finds "Al Amerat Cricket Ground Oman Cricket
-    (Ministry Turf 2)"), only grounds in the fixture's city when it has one; most matches first. None if no ground
-    fits: a renamed or new ground is better unknown than guessed."""
-    want = _words(name)
-    if not want:
+    """The ground the fixture names ("Junction Oval" of "Junction Oval, Melbourne"), only grounds in the fixture's city
+    when it has one (most matches first). Tried in order, each step only when the one before finds nothing:
+      1. every word of the name (or of another name for it: venue_aliases.json, cricdata's aliases) in a known venue
+         name, so "Al Amerat Cricket Ground (Ministry Turf 2)" finds "… Oman Cricket (Ministry Turf 2)";
+      2. every word inside a word of a known name ("Gabba" in "Brisbane Cricket Ground, Woolloongabba"), if exactly
+         one ground in the city fits;
+      3. without a leading sponsor's word ("Cello Basin Reserve" → "Basin Reserve"), two words or more left, if
+         exactly one ground in the city fits;
+      4. when the "city" has no grounds at all (a state, "Queensland"), the exact words in any city, if exactly one
+         ground fits.
+    None if nothing fits: a renamed or new ground is better unknown than guessed."""
+    names = [name, *_aliases(name)]
+    wants = [w for n in names for w in _readings(n) if w]
+    if not wants:
         return None, None
     m = (parquet / "matches" / "*.parquet").as_posix()
+
+    def grounds(c: str | None):
+        return [(vid, venue, [set().union(*_readings(x)) for x in [venue, *(raws or [])] if x]) for vid, venue, raws, _ in con.execute(
+            f"""SELECT venue_id, any_value(venue), list(DISTINCT venue_raw), count(*) n FROM read_parquet('{m}')
+                WHERE venue_id IS NOT NULL AND (? IS NULL OR lower(city) = ?) GROUP BY 1 ORDER BY n DESC""", [c, c]).fetchall()]
+
+    def one(rows, fits):
+        hits = [(vid, venue) for vid, venue, known in rows if fits(known)]
+        return hits[0] if len(hits) == 1 else None
+
     c = (canonical_city(city.strip()) or city.strip()).lower() if city else None
-    rows = con.execute(f"""SELECT venue_id, any_value(venue), list(DISTINCT venue_raw), count(*) n FROM read_parquet('{m}')
-                           WHERE venue_id IS NOT NULL AND (? IS NULL OR lower(city) = ?)
-                           GROUP BY 1 ORDER BY n DESC""", [c, c]).fetchall()
-    for vid, venue, raws, _ in rows:
-        if any(want <= _words(x) for x in [venue, *(raws or [])] if x):
+    rows = grounds(c)
+    for vid, venue, known in rows:                                         # 1
+        if any(w <= k for w in wants for k in known):
             return vid, venue
+    inside = lambda w, k: all(any(x == y or (len(x) >= 4 and x in y) for y in k) for x in w)
+    hit = one(rows, lambda known: any(inside(w, k) for w in wants for k in known))   # 2
+    if hit:
+        return hit
+    first = re.sub(r"[^a-z0-9 ]", " ", unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode().lower()).split()
+    tails = [set(first[1:]) - {"the"}] if len(first) >= 3 else []
+    hit = one(rows, lambda known: any(t <= k for t in tails for k in known)) if tails else None       # 3
+    if hit:
+        return hit
+    if c and not rows:                                                     # 4
+        hit = one(grounds(None), lambda known: any(w <= k for w in wants for k in known))
+        if hit:
+            return hit
     return None, None
 
 

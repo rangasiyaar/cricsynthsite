@@ -177,3 +177,31 @@ def test_squad_players_are_mapped_without_touching_the_xi_and_decisions_carry_ov
     res = {r["name"]: r for r in out["resolution"]}
     assert res["Richa Ghosh"]["how"] == "admin, other team"
     assert res["Nobody"]["squad"] is True and res["Nobody"]["id"] == "new:Nobody"   # zzzz9999 never played here
+
+
+BRISBANE = ([("brisbane-cricket-ground", "Brisbane Cricket Ground", "Brisbane Cricket Ground, Woolloongabba", "Brisbane")] * 80
+            + [("allan-border-field", "Allan Border Field", "Allan Border Field, Brisbane", "Brisbane")] * 60
+            + [("basin-reserve", "Basin Reserve", "Basin Reserve", "Wellington")] * 40
+            + [("westpac-stadium", "Sky Stadium", "Westpac Stadium", "Wellington")] * 30
+            + [("carrara-oval", "Carrara Oval", "Carrara Oval", "Gold Coast")] * 10)
+
+
+def test_feed_names_for_known_grounds(tmp_path):
+    """The Gabba, a sponsor's name in front, a renamed stadium, and a state given as the city all find their ground;
+    a ground in the wrong city and a name nothing fits still find none."""
+    import duckdb
+
+    from cricsim.resolve import find_ground
+    _venues(tmp_path, BRISBANE + MELBOURNE)
+    con = duckdb.connect()
+    assert find_ground(con, tmp_path, "The Gabba", "Brisbane") == ("brisbane-cricket-ground", "Brisbane Cricket Ground")
+    assert find_ground(con, tmp_path, "Gabba", "Brisbane")[0] == "brisbane-cricket-ground"
+    assert find_ground(con, tmp_path, "Woolloongabba", "Brisbane")[0] == "brisbane-cricket-ground"
+    assert find_ground(con, tmp_path, "Allan Border Field", "Brisbane")[0] == "allan-border-field"
+    assert find_ground(con, tmp_path, "Cello Basin Reserve", "Wellington")[0] == "basin-reserve"
+    assert find_ground(con, tmp_path, "Hnry Stadium", "Wellington")[0] == "westpac-stadium"
+    assert find_ground(con, tmp_path, "Carrara Oval", "Queensland")[0] == "carrara-oval"
+    assert find_ground(con, tmp_path, "The Gabba", "Melbourne") == (None, None)            # wrong city
+    assert find_ground(con, tmp_path, "Junction Oval", "Hobart") == (None, None)
+    assert find_ground(con, tmp_path, "Phillip Oval", "Canberra") == (None, None)          # not in the records
+    assert find_ground(con, tmp_path, "Some New Stadium", "Brisbane") == (None, None)
