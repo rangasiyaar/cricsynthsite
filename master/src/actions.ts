@@ -259,7 +259,7 @@ export async function apply(g: Google, admin: string, a: Action, now = new Date(
       await g.remove(`users/${a.uid}`);
       let signIn = "sign-in account deleted";
       try { await g.deleteUser(a.uid); } catch { signIn = "sign-in account NOT deleted (needs the Firebase Authentication Admin role: delete it in Firebase Console → Authentication)"; }
-      const emailed = u?.email && mail ? await mail(a.uid, (name) => E.accountDeleted({ name }), { email: u.email, name: u.name }) : false;
+      const emailed = u?.email && mail ? await mail(a.uid, (name) => E.accountDeleted({ name, byTeam: true }), { email: u.email, name: u.name }) : false;
       detail = { email: u?.email ?? null, documents: removed.length, emailed };
       done = `Account data deleted (${removed.length + 1} documents); ${signIn}; ${emailed ? "confirmation emailed" : "no email sent"}`;
       break;

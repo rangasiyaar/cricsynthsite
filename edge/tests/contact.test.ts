@@ -28,7 +28,7 @@ test("a message is stored for the console and acknowledged by email", async () =
   assert.equal(d.country, "IN");
   assert.ok(!JSON.stringify(d).includes("203.0.113.9"));                    // the network is stored only as a hash
   assert.equal(w.mails[0].to, "asha@example.com");
-  assert.match(w.mails[0].subject, /Thanks for contacting/);
+  assert.match(w.mails[0].subject, /Thank you for reaching out/);
   assert.match(w.mails[0].text, /Hi Asha/);
   assert.match(w.mails[0].text, /every domestic T20/);
 });

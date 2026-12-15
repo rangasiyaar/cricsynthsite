@@ -76,10 +76,12 @@ export async function apiAccess(deps: FormDeps, body: any, meta: { ip?: string |
     page: clean(meta.page, 200) || null });
   const [emailed] = await Promise.all([
     deps.send(v.email, E.apiAccessReceived({ name: v.name, interest: v.interest, organization: v.organization })),
-    deps.send(deps.team, E.teamNotice({ subject: `API access request: ${v.name}${v.organization ? ` (${v.organization})` : ""}`,
-      heading: "New API access request", rows: [["Name", v.name], ["Email", v.email], ["Organisation", v.organization],
-        ["Interested in", E.interestName(v.interest)], ["Country", meta.country || ""]],
-      link: ["Open in the console", "https://master.cricsynthesis.in/#messages"] }), { replyTo: v.email }),
+    deps.send(deps.team, E.teamNotice({ subject: `[API Lead] ${v.name}${v.organization ? ` — ${v.organization}` : ""}`,
+      heading: "New API access enquiry", preheader: "New developer lead awaiting review.", intro: "A new API access request has been submitted.",
+      rows: [["Name", v.name], ["Email", v.email], ["Organisation", v.organization], ["Country", meta.country || ""],
+        ["Product interest", E.interestName(v.interest)]],
+      after: "Review and respond with access or integration guidance. Target response: within one working day.",
+      link: ["Review enquiry in Master Console", "https://master.cricsynthesis.in/#messages"] }), { replyTo: v.email }),
   ]);
   return { sent: true, id, emailed };
 }
@@ -96,10 +98,12 @@ export async function upgradeRequested(deps: FormDeps, user: { uid: string; emai
   const prof = await deps.get(`users/${user.uid}`);              // the acknowledgement follows "Plan reminders"
   const [sent] = await Promise.all([
     prof?.notifyBilling === false ? Promise.resolve(false) : deps.send(user.email, E.upgradeRequested({ name, plan, volume })),
-    deps.send(deps.team, E.teamNotice({ subject: `Upgrade request: ${E.planName(plan)} from ${name || user.email}`,
-      heading: `New ${E.planName(plan)} request`, rows: [["Name", name || ""], ["Email", user.email], ["Plan", E.planName(plan)],
-        ["Expected volume", volume], ["Account", user.uid]], body: note || undefined,
-      link: ["Approve or decline in the console", "https://master.cricsynthesis.in/#requests"] }), { replyTo: user.email }),
+    deps.send(deps.team, E.teamNotice({ subject: `[Action required] ${E.planName(plan)} upgrade — ${name || user.email}`,
+      heading: "API upgrade awaiting review", preheader: "A plan request awaits review.", intro: "A user has requested an API plan upgrade.",
+      rows: [["Name", name || ""], ["Email", user.email], ["Requested plan", E.planName(plan)], ["Expected daily volume", volume],
+        ["Account ID", user.uid], ["Customer requirements", note || ""]],
+      after: "Review and approve or decline through the Master Console.",
+      link: ["Review upgrade request", "https://master.cricsynthesis.in/#requests"] }), { replyTo: user.email }),
   ]);
   return { sent };
 }
@@ -146,11 +150,12 @@ export async function apply(deps: FormDeps, body: any, meta: { ip?: string | nul
   await deps.set(`applications/${id}`, { stored: true });
   const [emailed] = await Promise.all([
     deps.send(v.email, E.applicationReceived({ name: v.name, jobTitle: v.jobTitle }), { from: CAREERS_FROM }),
-    deps.send(deps.team, E.teamNotice({ subject: `Application: ${v.jobTitle} from ${v.name}`, heading: `New application: ${v.jobTitle}`,
-      rows: [["Name", v.name], ["Email", v.email], ["Mobile", v.phone], ["City", v.city], ["Gender", v.gender], ["Experience", v.experience],
-        ["Notice period", v.notice], ["Employer", v.employer], ["Designation", v.designation], ["Qualification", v.qualification],
-        ["Portfolio", v.portfolio], ["LinkedIn", v.linkedin], ["Tools", v.tools], ["Heard via", v.heard]],
-      body: v.notes || undefined, link: ["Review in the console", "https://master.cricsynthesis.in/#applications"] }),
+    // only what's needed to triage; the full application stays in the console (the reply goes to the applicant)
+    deps.send(deps.team, E.teamNotice({ subject: `[Recruitment] ${v.jobTitle} — ${v.name}`, heading: "New candidate application",
+      preheader: "New candidate application awaiting review.", intro: `A new application has been submitted for ${v.jobTitle}.`,
+      rows: [["Candidate", v.name], ["Email", v.email], ["Experience", v.experience], ["Current designation", v.designation], ["Notice period", v.notice]],
+      after: "Review the full application and résumé in the recruitment console.",
+      link: ["Review application in Master Console", "https://master.cricsynthesis.in/#applications"] }),
       { replyTo: v.email, attachments: [{ filename: resume.name, content: resume.data }] }),
   ]);
   return { sent: true, id, emailed };

@@ -88,6 +88,7 @@ def test_email(monkeypatch, tmp_path):
     assert email(d, "caption <here>", slides, at, "re_key", "a@x.in, b@x.in", "CS <s@cricsynthesis.in>") == "em_1"
     b = sent["body"]
     assert sent["url"] == "https://api.resend.com/emails" and sent["auth"] == "Bearer re_key"
-    assert b["to"] == ["a@x.in", "b@x.in"] and b["subject"].startswith("Post at 8:10 AM IST: MLRW v ADSW")
+    assert b["to"] == ["a@x.in", "b@x.in"] and b["subject"] == "[Publish at 8:10 AM IST] MLRW vs ADSW — WBBL"
     assert [a["filename"] for a in b["attachments"]] == [f"mlrwvadsw-{i}.jpg" for i in range(1, 7)]
-    assert "caption &lt;here&gt;" in b["html"]
+    assert "caption &lt;here&gt;" in b["html"] and "Instagram publishing brief" in b["html"]
+    assert "Scheduled publishing: 8:10 AM IST" in b["text"] and b["text"].endswith("caption <here>")

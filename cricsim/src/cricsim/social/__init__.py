@@ -257,19 +257,42 @@ class Instagram:
         return self._call("POST", f"{self.user}/media_publish", creation_id=cid)["id"]
 
 
+def email_body(data: dict, text: str, post_at: datetime) -> tuple[str, str]:
+    """The post email's HTML and plain text: the publishing brief (match, timing, slides) and the caption to paste."""
+    a, b = data["teams"]
+    when = post_at.astimezone(IST).strftime("%-I:%M %p")
+    start = (post_at + timedelta(hours=2)).astimezone(IST).strftime("%-I:%M %p")
+    comp = (data["match"].get("competition") or "").split(" · ")[0]
+    rows = [("Fixture", f"{a['name']} v {b['name']}"), ("Competition", comp), ("Match start", f"{start} IST"),
+            ("Scheduled publishing", f"{when} IST"), ("Assets", "6 JPEG slides")]
+    intro, how = "The match carousel is ready for publication.", "Upload slides in numbered order; verify formatting and publish at the scheduled time."
+    pre = "Six carousel assets ready for publication."
+    td = "border-top:1px solid #e4e5e7;padding:6px;vertical-align:top"
+    body = (f"<div style=\"display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;mso-hide:all;\">{pre}</div>"
+            f"<div style=\"font-family:Arial,sans-serif;font-size:14px;color:#1d1f20;max-width:620px\">"
+            f"<p style=\"margin:0 0 12px;font-size:12px;letter-spacing:1px;text-transform:uppercase;color:#416180;font-weight:700\">"
+            f"CricSynthesis · team notice</p>"
+            f"<h2 style=\"margin:0 0 14px;font-size:20px\">Instagram publishing brief</h2><p style=\"margin:0 0 12px\">{intro}</p>"
+            f"<table cellpadding=\"0\" cellspacing=\"0\" style=\"border-collapse:collapse;width:100%\">"
+            + "".join(f"<tr><td style=\"{td};color:#6b7075;width:34%\">{k}</td><td style=\"{td}\">{html.escape(v)}</td></tr>" for k, v in rows)
+            + f"</table><p style=\"margin:16px 0 6px\">{how}</p><p style=\"margin:0 0 6px\">Caption to publish:</p>"
+            f"<pre style=\"font:15px/1.5 system-ui,sans-serif;white-space:pre-wrap;background:#f2f2f3;padding:16px;"
+            f"border-radius:6px\">{html.escape(text)}</pre></div>")
+    plain = (f"Instagram publishing brief\n\n{intro}\n\n" + "\n".join(f"{k}: {v}" for k, v in rows)
+             + f"\n\n{how}\n\nCaption to publish:\n\n{text}")
+    return body, plain
+
+
 def email(data: dict, text: str, slides: list[Path], post_at: datetime, key: str, to: str, sender: str) -> str:
     """Send the slides (attached in order) and the caption, for posting by hand; returns the Resend email id."""
     a, b = data["teams"]
     when = post_at.astimezone(IST).strftime("%-I:%M %p")
     comp = re.sub(r"\s*\b\d{4}\b\s*", " ", data["match"]["competition"] or "").strip()
     tag = f"{a['short']}v{b['short']}".lower()
-    body = (f"<p>Post this carousel at <b>{when} IST</b>, two hours before the start.</p>"
-            f"<p>The six slides are attached in order ({tag}-1.jpg to {tag}-6.jpg). Caption to paste:</p>"
-            f"<pre style=\"font:15px/1.5 system-ui,sans-serif;white-space:pre-wrap;background:#f2f2f3;padding:16px;"
-            f"border-radius:6px\">{html.escape(text)}</pre>")
+    body, plain = email_body(data, text, post_at)
     msg = {"from": sender, "to": [x.strip() for x in to.split(",") if x.strip()],
-           "subject": f"Post at {when} IST: {a['short']} v {b['short']} · {comp}",
-           "html": body, "text": f"Post at {when} IST.\n\n{text}",
+           "subject": f"[Publish at {when} IST] {a['short']} vs {b['short']} — {comp.split(' · ')[0]}",
+           "html": body, "text": plain,
            "attachments": [{"filename": f"{tag}-{i}.jpg", "content": base64.b64encode(p.read_bytes()).decode()}
                            for i, p in enumerate(slides, 1)]}
     req = urllib.request.Request("https://api.resend.com/emails", data=json.dumps(msg).encode(), method="POST",
