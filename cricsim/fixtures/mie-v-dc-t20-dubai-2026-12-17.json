@@ -1,0 +1,113 @@
+{
+  "id": "mie-v-dc-t20-dubai-2026-12-17",
+  "title": "MI Emirates v Dubai Capitals",
+  "date": "2026-12-17",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · Eliminator",
+  "comp_key": "international-league-t20",
+  "venue": "Dubai International Cricket Stadium, Dubai",
+  "venue_search": "dubai international cricket stadium",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "MI Emirates",
+      "short": "MIE",
+      "players": [
+        "Kyle Mayers",
+        "Muhammad Waseem",
+        "Nicholas Pooran",
+        "Kieron Pollard",
+        "Sanjay Krishnamurthy",
+        "Romario Shepherd",
+        "Sherfane Rutherford",
+        "Rashid Khan",
+        "Chris Jordan",
+        "Zahoor Khan",
+        "Fazalhaq Farooqi"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kieron Pollard",
+      "squad": [
+        "Kyle Mayers",
+        "Muhammad Waseem",
+        "Nicholas Pooran",
+        "Kieron Pollard",
+        "Sanjay Krishnamurthy",
+        "Romario Shepherd",
+        "Sherfane Rutherford",
+        "Rashid Khan",
+        "Chris Jordan",
+        "Zahoor Khan",
+        "Fazalhaq Farooqi"
+      ]
+    },
+    {
+      "name": "Dubai Capitals",
+      "short": "DC",
+      "players": [
+        "Phil Salt",
+        "Faf du Plessis",
+        "Rehan Ahmed",
+        "Rovman Powell",
+        "Hassan Khan",
+        "Tom Moores",
+        "Karim Janat",
+        "Noor Ahmad",
+        "Muhammad Arfan",
+        "Luke Wood",
+        "Muhammad Zuhaib Zubair"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Faf du Plessis",
+      "squad": [
+        "Phil Salt",
+        "Faf du Plessis",
+        "Rehan Ahmed",
+        "Rovman Powell",
+        "Hassan Khan",
+        "Tom Moores",
+        "Karim Janat",
+        "Noor Ahmad",
+        "Muhammad Arfan",
+        "Luke Wood",
+        "Muhammad Zuhaib Zubair"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41750,
+    "url": "https://khelnow.com/live-cricket-score/mi-emirates-vs-dubai-capitals-international-league-t20-17th-december-2026-41750",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "international-league-t20-2026"
+}
