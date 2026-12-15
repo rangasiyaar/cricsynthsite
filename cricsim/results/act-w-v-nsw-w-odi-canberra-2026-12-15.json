@@ -1,0 +1,357 @@
+{
+ "id": "act-w-v-nsw-w-odi-canberra-2026-12-15",
+ "innings": [
+  {
+   "team": "Australian Capital Territory Women",
+   "runs": 183,
+   "wickets": 10,
+   "overs": "47.1",
+   "batting": [
+    {
+     "name": "Olivia Porter",
+     "dismissal": "lbw b F Nicklin",
+     "runs": 30,
+     "balls": 32,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Carly Leeson",
+     "dismissal": "runout (C Bray / L Cheatle)",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Paris Bowdler",
+     "dismissal": "runout (F Nicklin)",
+     "runs": 23,
+     "balls": 46,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Annie Wikman",
+     "dismissal": "c T Wilson b GL Adams",
+     "runs": 56,
+     "balls": 74,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Grace Lyons",
+     "dismissal": "runout (C Moore)",
+     "runs": 0,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shivani Mehta",
+     "dismissal": "b L Cheatle",
+     "runs": 26,
+     "balls": 46,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Grace Dignam",
+     "dismissal": "c E Ragg b S Bates",
+     "runs": 12,
+     "balls": 26,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Zoe Cooke",
+     "dismissal": "c EA Burns b SJ Coyte",
+     "runs": 14,
+     "balls": 27,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Holly Ferling",
+     "dismissal": "c L Cheatle b GL Adams",
+     "runs": 0,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anesu Mushangwe",
+     "dismissal": "b SJ Coyte",
+     "runs": 0,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Amy Hunter",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Lauren Cheatle",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Caoimhe Bray",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Frankie Nicklin",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Samantha Bates",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sarah Coyte",
+     "overs": "7.1",
+     "maidens": 2,
+     "runs": 16,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Erin Burns",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Georgia Adams",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 36,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Carly Leeson",
+     "score": 3,
+     "over": "0.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Olivia Porter",
+     "score": 46,
+     "over": "9.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Paris Bowdler",
+     "score": 76,
+     "over": "17.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Grace Lyons",
+     "score": 77,
+     "over": "19.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Shivani Mehta",
+     "score": 138,
+     "over": "32.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Annie Wikman",
+     "score": 150,
+     "over": "35.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Grace Dignam",
+     "score": 163,
+     "over": "40.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Zoe Cooke",
+     "score": 173,
+     "over": "43.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Holly Ferling",
+     "score": 173,
+     "over": "44.2"
+    },
+    {
+     "wicket": 10,
+     "batter": "Anesu Mushangwe",
+     "score": 183,
+     "over": "47.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 5,
+    "w": 5,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 46
+  },
+  {
+   "team": "New South Wales Breakers Women",
+   "runs": 186,
+   "wickets": 1,
+   "overs": "29.3",
+   "batting": [
+    {
+     "name": "Tahlia Wilson",
+     "dismissal": "not out",
+     "runs": 73,
+     "balls": 89,
+     "fours": 9,
+     "sixes": 0
+    },
+    {
+     "name": "Katie Mack",
+     "dismissal": "st G Lyons b O Porter",
+     "runs": 87,
+     "balls": 82,
+     "fours": 13,
+     "sixes": 0
+    },
+    {
+     "name": "Claire Moore",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Zoe Cooke",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Anesu Mushangwe",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Amy Hunter",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Grace Dignam",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Holly Ferling",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Shivani Mehta",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Carly Leeson",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Olivia Porter",
+     "overs": "2.3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Katie Mack",
+     "score": 177,
+     "over": "27.4"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 1,
+    "w": 18,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
