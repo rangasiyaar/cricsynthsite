@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "Probe step: discover / analyse / capture (Sportzwiki), crex-discover (CREX), fancode-discover (FanCode), endpoints / nextdata (any allowed site)"
+        description: "Probe step: discover / analyse / capture / browse (Sportzwiki), crex-discover (CREX), fancode-discover (FanCode), endpoints / nextdata (any allowed site)"
         default: discover
       arg:
         description: "Match page URL on livescore.sportzwiki.com or crex.com (discover steps)"
@@ -26,7 +26,10 @@ jobs:
         run: |
           [[ "$STEP" =~ ^[a-z-]+$ ]] || { echo "::error::bad step"; exit 1; }
           [[ -z "$ARG" || "$ARG" == https://livescore.sportzwiki.com/* || "$ARG" == https://crex.com/* || "$ARG" == https://www.fancode.com/* || "$ARG" == https://en.dailycricket.com.bd/* || "$ARG" == https://bdcrictime.com/* || "$ARG" == https://cricketfastliveline.in/* ]] || { echo "::error::arg must be a page on a site this probe knows"; exit 1; }
-          if [[ "$STEP" == crex-* ]]; then python3 scripts/crex_probe.py "${STEP#crex-}" "$ARG"
+          if [[ "$STEP" == browse ]]; then
+            [[ -z "$ARG" || "$ARG" == https://livescore.sportzwiki.com/matches/* ]] || { echo "::error::browse takes a Sportzwiki match page"; exit 1; }
+            npm install --no-save --silent playwright@1.49.1 && npx playwright install --with-deps chromium >/dev/null && node scripts/sportzwiki_browse.mjs "$ARG"
+          elif [[ "$STEP" == crex-* ]]; then python3 scripts/crex_probe.py "${STEP#crex-}" "$ARG"
           elif [[ "$STEP" == fancode-* ]]; then python3 scripts/fancode_probe.py "${STEP#fancode-}" "$ARG"
           elif [[ "$STEP" == endpoints ]]; then python3 scripts/js_endpoints.py "$ARG"
           elif [[ "$STEP" == nextdata ]]; then python3 scripts/nextdata_probe.py "$ARG"
