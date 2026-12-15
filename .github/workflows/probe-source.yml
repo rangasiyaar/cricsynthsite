@@ -8,7 +8,7 @@ on:
       url:
         description: "Site to look at"
         type: string
-        default: "https://livescore.sportzwiki.com/"
+        default: "https://khelnow.com/"
       pages:
         description: "Match pages to open"
         type: number

@@ -1,7 +1,7 @@
 """The player ID map: each source player linked once to a Cricsheet player, and the link reused for every match.
 
 Firestore playerMap/{key}, one per source player. Khel Now gives names, not player IDs, so its key is its team and
-name ("kn.abu-dhabi-knight-riders.andre-fletcher"); Sportzwiki's will be its own player ID ("sw.12345").
+name ("kn.abu-dhabi-knight-riders.andre-fletcher").
 
     status       auto (matched with confidence >= THRESHOLD), review (below it, or no match), confirmed or corrected
                  (an admin's decision), newcomer (an admin says there's no Cricsheet record yet)

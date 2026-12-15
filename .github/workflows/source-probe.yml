@@ -1,0 +1,33 @@
+name: Source probe
+
+# Read-only, by hand: what a possible data source's pages and their data calls hold. A handful of polite requests
+# per run.
+on:
+  workflow_dispatch:
+    inputs:
+      step:
+        description: "Probe step: crex-discover (CREX), fancode-discover (FanCode), endpoints / nextdata (any allowed site)"
+        default: crex-discover
+      arg:
+        description: "Match page URL on a site this probe knows (discover steps)"
+        required: false
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  probe:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - env: { STEP: "${{ inputs.step }}", ARG: "${{ inputs.arg }}" }
+        run: |
+          [[ "$STEP" =~ ^[a-z-]+$ ]] || { echo "::error::bad step"; exit 1; }
+          [[ -z "$ARG" || "$ARG" == https://crex.com/* || "$ARG" == https://www.fancode.com/* || "$ARG" == https://en.dailycricket.com.bd/* || "$ARG" == https://bdcrictime.com/* || "$ARG" == https://cricketfastliveline.in/* ]] || { echo "::error::arg must be a page on a site this probe knows"; exit 1; }
+          if [[ "$STEP" == crex-* ]]; then python3 scripts/crex_probe.py "${STEP#crex-}" "$ARG"
+          elif [[ "$STEP" == fancode-* ]]; then python3 scripts/fancode_probe.py "${STEP#fancode-}" "$ARG"
+          elif [[ "$STEP" == endpoints ]]; then python3 scripts/js_endpoints.py "$ARG"
+          elif [[ "$STEP" == nextdata ]]; then python3 scripts/nextdata_probe.py "$ARG"
+          else echo "::error::unknown step"; exit 1; fi
