@@ -1,0 +1,113 @@
+{
+  "id": "gg-v-adkr-t20-abu-dhabi-2026-12-16",
+  "title": "Gulf Giants v Abu Dhabi Knight Riders",
+  "date": "2026-12-16",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · Qualifier 1",
+  "comp_key": "international-league-t20",
+  "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+  "venue_search": "sheikh zayed stadium",
+  "city": "Abu Dhabi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Gulf Giants",
+      "short": "GG",
+      "players": [
+        "Imran Mir",
+        "Sagar Kalyan",
+        "Heinrich Klaasen",
+        "David Miller",
+        "Liam Livingstone",
+        "Curtis Campher",
+        "Shubham Ranjane",
+        "Akeal Hosein",
+        "Alzarri Joseph",
+        "Haider Razzaq",
+        "Wahidullah Zadran"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Heinrich Klaasen",
+      "squad": [
+        "Imran Mir",
+        "Sagar Kalyan",
+        "Heinrich Klaasen",
+        "David Miller",
+        "Liam Livingstone",
+        "Curtis Campher",
+        "Shubham Ranjane",
+        "Akeal Hosein",
+        "Alzarri Joseph",
+        "Haider Razzaq",
+        "Wahidullah Zadran"
+      ]
+    },
+    {
+      "name": "Abu Dhabi Knight Riders",
+      "short": "ADKR",
+      "players": [
+        "Andre Fletcher",
+        "Colin Munro",
+        "Moeen Ali",
+        "Gulbadin Naib",
+        "Andre Russell",
+        "Jason Holder",
+        "Matthew Tromp",
+        "Sunil Narine",
+        "Qais Ahmad",
+        "Ibrar Ahmad",
+        "Tahir Zaman"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Jason Holder",
+      "squad": [
+        "Andre Fletcher",
+        "Colin Munro",
+        "Moeen Ali",
+        "Gulbadin Naib",
+        "Andre Russell",
+        "Jason Holder",
+        "Matthew Tromp",
+        "Sunil Narine",
+        "Qais Ahmad",
+        "Ibrar Ahmad",
+        "Tahir Zaman"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41749,
+    "url": "https://khelnow.com/live-cricket-score/gulf-giants-vs-abu-dhabi-knight-riders-international-league-t20-16th-december-2026-41749",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "international-league-t20-2026"
+}
