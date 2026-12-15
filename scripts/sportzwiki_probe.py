@@ -3,6 +3,10 @@
     python3 scripts/sportzwiki_probe.py discover <match url>
         the page's scripts, the EntitySport plugin's settings and the admin-ajax actions its scripts use, and what the
         squads / scorecard / commentary tabs hold
+    python3 scripts/sportzwiki_probe.py capture [YYYY-MM-DD]
+        saves pages for the adapter's offline tests into the job log (gzip + base64 between markers): the fixtures
+        page for the day and the day after, and for up to 2 upcoming, 2 live and 3 finished matches their main,
+        squads and scorecard pages (rebuild them with scripts/sportzwiki_unpack.py)
 """
 import json
 import re
@@ -153,5 +157,43 @@ def analyse(_arg: str = "") -> None:
     print(f"\n## Player ids: {len(ids)} players seen, {len(clash)} with more than one id {list(clash.items())[:5]}")
 
 
+def dump(path: str, html: str) -> None:
+    import base64
+    import gzip
+    blob = base64.b64encode(gzip.compress(html.encode())).decode()
+    print(f"=== CAPTURE {path} {len(html)}")
+    for i in range(0, len(blob), 4000):
+        print(blob[i:i + 4000])
+    print(f"=== END {path}")
+
+
+def capture(day: str = "") -> None:
+    """Pages for the adapter's tests. Upcoming, live and finished are told apart from the page text."""
+    from datetime import date, timedelta
+    d = date.fromisoformat(day) if day else date.today()
+    urls = []
+    for x in (d - timedelta(1), d, d + timedelta(1)):
+        s, h = get(f"{BASE}/fixtures/{x.isoformat()}/")
+        dump(f"fixtures/{x.isoformat()}.html", h)
+        urls += [BASE + m for m in re.findall(r'(?:https://livescore\.sportzwiki\.com)?(/matches/[a-z0-9-]+-\d+)/?["\'#?]', h)]
+    want = {"upcoming": 2, "live": 2, "finished": 3}
+    for url in dict.fromkeys(urls):
+        if not any(want.values()):
+            break
+        s, h = get(url + "/")
+        t = text(h)
+        kind = ("finished" if re.search(r"won by|tied|No result|abandoned", t, re.I)
+                else "live" if re.search(r"\bLive\b|need \d+ runs|opt(?:ed)? to|elected to|chose to", t, re.I) else "upcoming")
+        if not want[kind]:
+            continue
+        want[kind] -= 1
+        slug = url.rstrip("/").rsplit("/", 1)[-1]
+        dump(f"matches/{kind}/{slug}/index.html", h)
+        for tab in ("squads", "scorecard"):
+            s2, h2 = get(f"{url}/{tab}/")
+            dump(f"matches/{kind}/{slug}/{tab}.html", h2)
+    print(f"capture done; still wanted: {want}")
+
+
 if __name__ == "__main__":
-    {"discover": discover, "analyse": analyse}[sys.argv[1]](*sys.argv[2:])
+    {"discover": discover, "analyse": analyse, "capture": capture}[sys.argv[1]](*sys.argv[2:])

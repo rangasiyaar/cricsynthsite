@@ -6,7 +6,7 @@ on:
   workflow_dispatch:
     inputs:
       step:
-        description: "Probe step: discover / analyse (Sportzwiki), crex-discover (CREX), fancode-discover (FanCode), endpoints / nextdata (any allowed site)"
+        description: "Probe step: discover / analyse / capture (Sportzwiki), crex-discover (CREX), fancode-discover (FanCode), endpoints / nextdata (any allowed site)"
         default: discover
       arg:
         description: "Match page URL on livescore.sportzwiki.com or crex.com (discover steps)"
