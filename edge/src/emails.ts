@@ -88,7 +88,11 @@ function layout(body: string, o: Layout): string {
   return `<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">` +
     `<meta name="color-scheme" content="light">` +
     `<style>@media only screen and (max-width:620px){.cs-outer{padding:12px 6px !important}.cs-px{padding-left:20px !important;padding-right:20px !important}` +
-    `.cs-card{border-radius:8px !important}}</style><title>${o.title}</title></head>` +
+    `.cs-card{border-radius:8px !important}}` +
+    // Outlook marks an email it darkens with data-ogsc: there the light logo replaces the one on its white panel.
+    // Elsewhere (Gmail darkens the card but never an image) the white panel keeps the dark lettering readable.
+    `[data-ogsc] .cs-logo{display:none !important}[data-ogsc] .cs-logo-dark{display:block !important;max-height:none !important;overflow:visible !important}` +
+    `</style><title>${o.title}</title></head>` +
     `<body style="margin:0;padding:0;background:#f2f2f3;font-family:${font};">` +
     // the line inboxes show after the subject; padded so the inbox doesn't run on into the email's first words
     `<div style="display:none;max-height:0;overflow:hidden;opacity:0;color:transparent;mso-hide:all;">${esc(o.preheader)}${"&#8199;&#847; ".repeat(40)}</div>` +
@@ -98,7 +102,10 @@ function layout(body: string, o: Layout): string {
     `<td width="54%" style="height:6px;background:#5980a6;font-size:0;line-height:0;">&nbsp;</td>` +
     `<td style="height:6px;background:#b5653a;font-size:0;line-height:0;">&nbsp;</td></tr></table></td></tr>` +
     `<tr><td class="cs-px" align="center" style="padding:34px 36px 10px 36px;"><a href="${SITE}" style="text-decoration:none;">` +
-    `<img src="${SITE}/email-logo.png" alt="CricSynthesis" width="175" height="34" style="display:block;margin:0 auto;border:0;outline:none;width:175px;height:auto;"></a></td></tr>` +
+    `<img class="cs-logo" src="${SITE}/email/logo-panel.png" alt="CricSynthesis" width="198" height="49" style="display:block;margin:0 auto;border:0;outline:none;width:198px;height:auto;">` +
+    `<!--[if !mso]><!--><div class="cs-logo-dark" style="display:none;max-height:0;overflow:hidden;mso-hide:all;">` +
+    `<img src="${SITE}/email/logo-light.png" alt="CricSynthesis" width="175" style="display:block;margin:0 auto;border:0;outline:none;width:175px;height:auto;"></div><!--<![endif]-->` +
+    `</a></td></tr>` +
     `<tr><td class="cs-px" style="padding:0 36px;"><div style="height:1px;background:#e4e5e7;font-size:0;line-height:0;">&nbsp;</div></td></tr>` +
     `<tr><td class="cs-px" style="padding:28px 36px 0 36px;">` +
     `<p style="margin:0 0 10px 0;color:#416180;font-size:12px;font-weight:700;letter-spacing:1.6px;text-transform:uppercase;">${o.eyebrow}</p>` +
