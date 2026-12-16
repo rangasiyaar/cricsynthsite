@@ -12,35 +12,35 @@
   "city": "TBA",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Baroda won the toss and bowl first.",
   "teams": [
     {
       "name": "Baroda",
       "short": "BAR",
       "players": [
+        "Krunal Pandya",
+        "Jitesh Sharma",
+        "Amit Passi",
+        "Shashwat Rawat",
         "Shivalik Sharma",
         "Vishnu Solanki",
-        "Shashwat Rawat",
-        "Jitesh Sharma",
+        "Priyanshu Moliya",
         "Bhanu Pania",
+        "Aaryan Chavda",
         "Rasikh Salam Dar",
-        "Krunal Pandya",
-        "Atit Sheth",
-        "Dhruv Patel",
-        "Raj Limbani",
         "Safvan Patel"
       ],
       "roles": [
         "AR",
-        "BAT",
-        "BAT",
         "WK",
         "BAT",
-        "BOWL",
-        "AR",
-        "AR",
         "BAT",
         "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Krunal Pandya",
@@ -62,32 +62,32 @@
       "name": "Bihar",
       "short": "BIR",
       "players": [
-        "Ayush Loharuka",
+        "Vaibhav Sooryavanshi",
         "Ashish Kumar",
-        "Suraj Kashyap",
-        "Bipin Saurav",
-        "Mayank Kumar",
+        "Ayush Loharuka",
         "Altamish Ashraf",
+        "Suraj Kashyap",
+        "Himanshu Singh",
         "Prashant Singh",
-        "Raghuvendra Pratap Singh",
         "Piyush Singh",
-        "Vasudev Prasad Singh",
-        "Suyash Kumar"
+        "Bipin Saurav",
+        "Sakib Hussain",
+        "Mayank Kumar"
       ],
       "roles": [
+        "BAT",
+        "BOWL",
         "WK",
-        "BOWL",
-        "BOWL",
-        "BAT",
-        "BOWL",
         "AR",
+        "BOWL",
         "BAT",
         "BAT",
         "BOWL",
-        "AR",
-        "BAT"
+        "BAT",
+        "BOWL",
+        "BOWL"
       ],
-      "captain": "Suraj Kashyap",
+      "captain": "Vaibhav Sooryavanshi",
       "squad": [
         "Ayush Loharuka",
         "Ashish Kumar",
@@ -107,7 +107,8 @@
     "kn": 42241,
     "url": "https://khelnow.com/live-cricket-score/baroda-vs-bihar-vijay-hazare-trophy-elite-16th-december-2026-42241",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
