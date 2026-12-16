@@ -12,36 +12,36 @@
   "city": "TBA",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Chhattisgarh won the toss and bat first.",
   "teams": [
     {
       "name": "Goa",
       "short": "GA",
       "players": [
         "Abhinav Tejrana",
-        "Azaan Thota",
-        "Suyash Prabhudessai",
-        "Lalit Yadav",
+        "Snehal Kauthankar",
         "Rajashekhar Harikant",
         "Deepraj Gaonkar",
+        "Manthan Khutkar",
+        "Lalit Yadav",
         "Darshan Misal",
+        "Amulya Pandrekar",
         "Yash Kasvankar",
-        "Felix Alemao",
-        "V Koushik",
-        "Shubham Tari"
+        "Ruthvik Naik",
+        "V Koushik"
       ],
       "roles": [
         "AR",
-        "AR",
-        "AR",
-        "AR",
+        "BAT",
         "WK",
         "BAT",
         "BAT",
         "AR",
+        "BAT",
+        "AR",
+        "AR",
         "BOWL",
-        "BOWL",
-        "BAT"
+        "BOWL"
       ],
       "captain": "Abhinav Tejrana",
       "squad": [
@@ -62,30 +62,30 @@
       "name": "Chhattisgarh",
       "short": "CHA",
       "players": [
-        "Vikalp Tiwari",
-        "Amandeep Khare",
         "Rahul Pradhan",
-        "Sangeet Santoshprasad Soni",
-        "Ajay Mandal",
-        "Shashank Chandrakar",
-        "Dharmendrasinh Jadeja",
-        "Jayant Yadav",
-        "Dev Aditya Singh",
+        "Sourabh Majumdar",
+        "Pratham Jachak",
+        "Aayush Pandey",
+        "Amandeep Khare",
+        "Vikalp Tiwari",
         "Vijay Yadav",
-        "Sourabh Majumdar"
+        "Dharmendrasinh Jadeja",
+        "Dev Aditya Singh",
+        "Ajay Mandal",
+        "Jayant Yadav"
       ],
       "roles": [
-        "AR",
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
         "WK",
-        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
         "BOWL",
         "BOWL",
         "AR",
-        "BAT"
+        "BOWL"
       ],
       "captain": "Vikalp Tiwari",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42230,
     "url": "https://khelnow.com/live-cricket-score/goa-vs-chhattisgarh-vijay-hazare-trophy-elite-16th-december-2026-42230",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
