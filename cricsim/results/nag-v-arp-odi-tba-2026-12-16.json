@@ -1,0 +1,415 @@
+{
+ "id": "nag-v-arp-odi-tba-2026-12-16",
+ "innings": [
+  {
+   "team": "Arunachal Pradesh",
+   "runs": 221,
+   "wickets": 10,
+   "overs": "49",
+   "batting": [
+    {
+     "name": "Neelam Obi",
+     "dismissal": "c HH Zhimomi b N Chishi",
+     "runs": 13,
+     "balls": 19,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Takam Jacob",
+     "dismissal": "b A Gupta",
+     "runs": 12,
+     "balls": 27,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Salil Malhotra",
+     "dismissal": "c JB Ozukum b A Gupta",
+     "runs": 105,
+     "balls": 123,
+     "fours": 9,
+     "sixes": 1
+    },
+    {
+     "name": "Amarjeet Sharma",
+     "dismissal": "b R Jonathan",
+     "runs": 34,
+     "balls": 55,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Techi Tado",
+     "dismissal": "c R Jonathan b I Lemtur",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Techi Neri",
+     "dismissal": "c M Sumi b H Chetri",
+     "runs": 25,
+     "balls": 33,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kamsha Yangfo",
+     "dismissal": "lbw b I Lemtur",
+     "runs": 7,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mibom Mosu",
+     "dismissal": "b A Gupta",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shuhel Akhtar Ansari",
+     "dismissal": "b I Lemtur",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chandan Kumar Singh",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Darge Bagra",
+     "dismissal": "lbw b I Lemtur",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anil Gupta",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Nagaho Chishi",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Hem Chetri",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Imliwati Lemtur",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Kelhousilie Zaputou",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 40,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Hokaito Zhimomi",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Neelam Obi",
+     "score": 23,
+     "over": "5.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Takam Jacob",
+     "score": 35,
+     "over": "8.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Amarjeet Sharma",
+     "score": 135,
+     "over": "29.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Techi Tado",
+     "score": 136,
+     "over": "30.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Techi Neri",
+     "score": 186,
+     "over": "41.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Kamsha Yangfo",
+     "score": 198,
+     "over": "44.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Mibom Mosu",
+     "score": 203,
+     "over": "45.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Shuhel Akhtar Ansari",
+     "score": 212,
+     "over": "46.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Salil Malhotra",
+     "score": 212,
+     "over": "47.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Darge Bagra",
+     "score": 221,
+     "over": "48.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 8,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 44
+  },
+  {
+   "team": "Nagaland",
+   "runs": 225,
+   "wickets": 5,
+   "overs": "36.5",
+   "batting": [
+    {
+     "name": "Joshua Ozukum",
+     "dismissal": "c & b C K Singh",
+     "runs": 28,
+     "balls": 33,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Hokaito Zhimomi",
+     "dismissal": "c Amarjeet Sharma b T Neri",
+     "runs": 67,
+     "balls": 50,
+     "fours": 9,
+     "sixes": 1
+    },
+    {
+     "name": "Sedezhalie Rupero",
+     "dismissal": "c T Tado b T Neri",
+     "runs": 40,
+     "balls": 41,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Mughavi Sumi",
+     "dismissal": "b T Neri",
+     "runs": 23,
+     "balls": 30,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "dismissal": "c & b T Neri",
+     "runs": 5,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chetan Bist",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 36,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Hem Chetri",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 27,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Darge Bagra",
+     "overs": "3",
+     "maidens": 2,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mibom Mosu",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Shuhel Akhtar Ansari",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chandan Kumar Singh",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amarjeet Sharma",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Techi Neri",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Salil Malhotra",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 40,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Takam Jacob",
+     "overs": "1.5",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Joshua Ozukum",
+     "score": 58,
+     "over": "9.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Hokaito Zhimomi",
+     "score": 131,
+     "over": "19.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sedezhalie Rupero",
+     "score": 148,
+     "over": "21.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Rongsen Jonathan",
+     "score": 154,
+     "over": "23.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mughavi Sumi",
+     "score": 189,
+     "over": "29.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 6,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Nagaland won",
+ "winner": "Nagaland"
+}
