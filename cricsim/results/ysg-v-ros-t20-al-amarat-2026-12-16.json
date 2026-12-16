@@ -1,0 +1,370 @@
+{
+ "id": "ysg-v-ros-t20-al-amarat-2026-12-16",
+ "innings": [
+  {
+   "team": "Yalla Shabab Giants",
+   "runs": 132,
+   "wickets": 6,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Zohaib Amanat",
+     "dismissal": "c A Meena b S Parmar",
+     "runs": 34,
+     "balls": 26,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Ameer Zeeshan Nazar",
+     "dismissal": "c Sami Khan b S Raj",
+     "runs": 23,
+     "balls": 19,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Kamaleeshwaran Ambikapathy",
+     "dismissal": "c A Meena b S Raj",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Narayan Saishiv",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 32,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Usman Afridi",
+     "dismissal": "c A Meena b J Odedra",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shah Faisal",
+     "dismissal": "st Sami Khan b K Sonavale",
+     "runs": 9,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Samrudh Sowmya Shankar",
+     "dismissal": "c A Meena b M Nadeem",
+     "runs": 17,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aashish Mahesh",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohammed Nadeem",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jay Odedra",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sagar Parmar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sabin Raj",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Arjun Meena",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Karan Sonavale",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mujibur Ali",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 4,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ameer Zeeshan Nazar",
+     "score": 54,
+     "over": "5.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kamaleeshwaran Ambikapathy",
+     "score": 62,
+     "over": "7.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Zohaib Amanat",
+     "score": 64,
+     "over": "8.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Usman Afridi",
+     "score": 69,
+     "over": "9.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Shah Faisal",
+     "score": 89,
+     "over": "13.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Samrudh Sowmya Shankar",
+     "score": 126,
+     "over": "18.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 7,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 54
+  },
+  {
+   "team": "Royal Oman Stallions",
+   "runs": 133,
+   "wickets": 6,
+   "overs": "18",
+   "batting": [
+    {
+     "name": "Usman Shah",
+     "dismissal": "c A Mahesh b F Ullah",
+     "runs": 14,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Hasnain Ul Wahab",
+     "dismissal": "c A Mahesh b Kamaleeshwaran Ambikapathy",
+     "runs": 47,
+     "balls": 46,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Mujibur Ali",
+     "dismissal": "c U Afridi b F Ullah",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sabin Raj",
+     "dismissal": "st A Mahesh b U Afridi",
+     "runs": 27,
+     "balls": 9,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Junaid Ahmad",
+     "dismissal": "c AZ Nazar b S Faisal",
+     "runs": 17,
+     "balls": 24,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Karan Sonavale",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Arjun Meena",
+     "dismissal": "c A Mahesh b F Ullah",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mohammed Nadeem",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Shah Faisal",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Farman Ullah",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Sanju Sanjeev",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Usman Afridi",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Adharsh Srinivasan",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Narayan Saishiv",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Kamaleeshwaran Ambikapathy",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Usman Shah",
+     "score": 20,
+     "over": "1.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mujibur Ali",
+     "score": 23,
+     "over": "3.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sabin Raj",
+     "score": 53,
+     "over": "7.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Hasnain Ul Wahab",
+     "score": 111,
+     "over": "13.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Junaid Ahmad",
+     "score": 125,
+     "over": "16.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Arjun Meena",
+     "score": 126,
+     "over": "17.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 10,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}
