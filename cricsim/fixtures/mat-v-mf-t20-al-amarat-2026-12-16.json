@@ -12,38 +12,38 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Majees Titans won the toss and bat first.",
   "teams": [
     {
       "name": "Majees Titans",
       "short": "MAT",
       "players": [
+        "Aamir Kaleem",
         "Abhinav Sharma",
         "Adnan Khan",
         "Aryan Bisht",
+        "Hamd Ullah Khalil",
         "Hammad Mirza",
         "Hemal Tandel",
-        "Jan Shafiq",
-        "Pruthvikumar Macchi",
         "Syed Amir Shah",
         "Ubaid Ullah",
         "Vinayak Shukla",
         "Wasim Ali"
       ],
       "roles": [
+        "AR",
         "BAT",
         "BAT",
         "BOWL",
+        "AR",
         "BAT",
         "BOWL",
-        "BOWL",
-        "BAT",
         "BOWL",
         "BOWL",
         "WK",
         "AR"
       ],
-      "captain": "Wasim Ali",
+      "captain": "Aamir Kaleem",
       "squad": [
         "Abhinav Sharma",
         "Adnan Khan",
@@ -62,32 +62,32 @@
       "name": "Mustafa Fragrance",
       "short": "MF",
       "players": [
-        "Jabir Khan",
         "Imran Ali",
-        "Maurya Sanket",
+        "Jabir Khan",
+        "Mainuddin Monir",
         "Narayana Satish",
-        "Muhammed Qaloob",
-        "Shazaf Ali",
+        "Nizamuddin Fahim",
+        "Rana Muhammad Naeem",
+        "Shahbaz Shah Hussain",
         "Shehbaz Nasar",
         "Sohail Ahmad",
         "Syed Ghouse Hussaini",
-        "Muhammad Umar Muhammad Jamil",
         "Usman Ali"
       ],
       "roles": [
-        "BAT",
         "BOWL",
-        "WK",
         "BAT",
-        "BOWL",
+        "BAT",
         "BAT",
         "BAT",
         "AR",
         "BAT",
-        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
         "AR"
       ],
-      "captain": "Shehbaz Nasar",
+      "captain": "Shahbaz Shah Hussain",
       "squad": [
         "Jabir Khan",
         "Imran Ali",
@@ -107,7 +107,8 @@
     "kn": 42088,
     "url": "https://khelnow.com/live-cricket-score/majees-titans-vs-mustafa-fragrance-oman-d20-league-16th-december-2026-42088",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "oman-d20-league-2026"
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 0
 }
