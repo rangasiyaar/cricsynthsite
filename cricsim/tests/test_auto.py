@@ -158,3 +158,26 @@ def test_xis_confirmed_flag():
     assert xis_confirmed({"live": {"xis": True}})
     assert xis_confirmed({"note": "Playing XIs confirmed. India won the toss and bowl first."})
     assert not xis_confirmed({"live": {"xis": False}, "note": "Probable XIs from the last matches; updated when the teams are named."})
+
+
+def test_a_side_new_to_the_season_takes_its_latest_xi_from_the_records(tmp_path):
+    """No squads on the page, no recent match, no fixture of ours: the published latest XI (cricsim.last_xis)."""
+    import time
+
+    from cricsim import last_xis
+    fixtures, results = tmp_path / "fixtures", tmp_path / "results"
+    fixtures.mkdir()
+    results.mkdir()
+    xi = lambda side: {"team": side, "date": "2026-01-20", "competition": "Old Series",           # noqa: E731
+                       "players": [n for n, *_ in (NZ if side == "New Zealand" else IND)[:11]],
+                       "roles": ["WK"] + ["BAT"] * 4 + ["BOWL"] * 6}
+    last_xis._cache.update(t=time.time(), xis={f"{kn.team_key(s, 'male')}|T20": xi(s) for s in ("New Zealand", "India")})
+    pages = {kn.SITEMAP: sitemap(URL), URL: page()}
+    [name] = auto.run(fixtures, results, now=DAY_BEFORE, page=pages.get)
+    fx = json.loads((fixtures / name).read_text())
+    assert set(fx["teams"][0]["players"]) == set(xi("New Zealand")["players"])
+    assert set(fx["teams"][1]["players"]) == set(xi("India")["players"]) and not fx["live"]["xis"]
+    last_xis._cache.update(xis={})                                                           # one side only: still waits
+    last_xis._cache["xis"][f"{kn.team_key('India', 'male')}|T20"] = xi("India")
+    (fixtures / name).unlink()
+    assert auto.run(fixtures, results, now=DAY_BEFORE, page=pages.get) == []

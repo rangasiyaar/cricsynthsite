@@ -262,6 +262,16 @@ def _previous_sides(fixtures: dict[str, dict], before: str) -> dict[str, dict]:
     return {k: v for k, (_, v) in last.items()}
 
 
+def _history_side(name: str, gender: str, fmt: str) -> dict | None:
+    """The side's latest XI in our match records (cricsim.last_xis, published nightly), when the pages have nothing."""
+    from cricsim import last_xis
+    try:
+        h = last_xis.lookup(name, gender, fmt)
+    except Exception:                                    # best effort: no file, no site, no fallback
+        return None
+    return h if h and len(h.get("players") or []) >= 11 else None
+
+
 def _as_squad(side: dict) -> list[dict]:
     """A fixture side as squad entries (with roles, so the probable XI keeps its keeper and balance)."""
     roles = side.get("roles") or []
@@ -340,6 +350,8 @@ def run(fixtures_dir: Path, results_dir: Path, now: datetime | None = None, page
                 previous[t["name"]] = [p["name"] for p in xi]
             elif t["name"] in last_sides and len(last_sides[t["name"]]["players"]) >= 11:
                 sq[t["id"]] = {"xi": [], "squad": _as_squad(last_sides[t["name"]])}     # our own last XI
+            elif (h := _history_side(t["name"], i.get("gender") or "male", fmt)):
+                sq[t["id"]] = {"xi": [], "squad": _as_squad(h)}  # the side's latest XI in the records (a new season)
         fx = new_fixture(i, fmt, sq, previous)
         if fx and f"{fx['id']}.json" in fixtures:
             continue                                          # the same match listed twice

@@ -21,7 +21,7 @@ on:
         default: false
   push:
     branches: [claude/cricsynthesis-platform]
-    paths: ["app/**", "cricsim/fixtures/**", "cricsim/src/cricsim/kit.py", "cricsim/src/cricsim/venue_intel.py", "cricsim/src/cricsim/suggest.py", "cricsim/src/cricsim/resolve.py", "cricsim/src/cricsim/results.py", "cricsim/src/cricsim/series.py", "cricsim/src/cricsim/player_map.py", "cricsim/series.json", "cricsim/venue_aliases.json", "cricsim/src/cricsim/publish.py", "cricsim/src/cricsim/fantasy.py", "cricsim/src/cricsim/fantasy_weights.json", "cricsim/src/cricsim/stack.py", "cricsim/src/cricsim/stack_weights.json", "cricsim/results/**", "cricsim/fantasy/**", "firebase.json", "infra/firestore.*", ".github/workflows/publish-site.yml"]
+    paths: ["app/**", "cricsim/fixtures/**", "cricsim/src/cricsim/kit.py", "cricsim/src/cricsim/venue_intel.py", "cricsim/src/cricsim/last_xis.py", "cricsim/src/cricsim/suggest.py", "cricsim/src/cricsim/resolve.py", "cricsim/src/cricsim/results.py", "cricsim/src/cricsim/series.py", "cricsim/src/cricsim/player_map.py", "cricsim/series.json", "cricsim/venue_aliases.json", "cricsim/src/cricsim/publish.py", "cricsim/src/cricsim/fantasy.py", "cricsim/src/cricsim/fantasy_weights.json", "cricsim/src/cricsim/stack.py", "cricsim/src/cricsim/stack_weights.json", "cricsim/results/**", "cricsim/fantasy/**", "firebase.json", "infra/firestore.*", ".github/workflows/publish-site.yml"]
 
 permissions:
   contents: write                  # the forecast-archive branch (a durable copy of every frozen forecast)
@@ -211,6 +211,12 @@ jobs:
           [ -d data/parquet/deliveries ] || { echo "::warning::No parquet: Venue tab left empty"; exit 0; }
           uv run python -m cricsim.venue_intel --parquet data/parquet --model data/models/latest --publish data/publish --memory 3GB \
             | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Each side's latest XI (Auto's XIs for a side's first match of a season; data/publish/last-xis.json)
+        continue-on-error: true            # Auto then waits for the page's squads, as before
+        run: |
+          [ -d data/parquet/deliveries ] || { echo "::warning::No parquet: last XIs not built"; exit 0; }
+          uv run python -m cricsim.last_xis --parquet data/parquet --out data/publish/last-xis.json | tee -a "$GITHUB_STEP_SUMMARY"
 
       - name: Series (each published match's series, with the admin console's names and merges; data/publish/series/)
         run: |
