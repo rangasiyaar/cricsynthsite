@@ -12,35 +12,35 @@
   "city": "Dubai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sri Lanka Women Under-19s won the toss and bat first.",
   "teams": [
     {
       "name": "Sri Lanka Women Under-19s",
       "short": "SL-WU19",
       "players": [
-        "Chamudi Praboda",
+        "Nethagi Isuranjali",
         "Sanjana Kavindi",
         "Vimoksha Balasuriya",
-        "Limansa Thilakarathne",
-        "Shashini Gimhani",
         "Aseni Thalagune",
+        "Limansa Thilakarathne",
         "Danodya Sewmini",
-        "Umayangana Peiris",
-        "Pramudi Methsara",
+        "Shashini Gimhani",
         "Chamodhi Herath",
-        "Rashini Shehara"
+        "Chamudi Praboda",
+        "Umayangana Peiris",
+        "Pramudi Methsara"
       ],
       "roles": [
-        "BOWL",
+        "BAT",
         "WK",
         "BAT",
         "AR",
+        "AR",
+        "AR",
         "BOWL",
-        "AR",
-        "AR",
+        "BOWL",
+        "BOWL",
         "BAT",
-        "BOWL",
-        "BOWL",
         "BOWL"
       ],
       "captain": "Chamudi Praboda",
@@ -64,15 +64,15 @@
       "players": [
         "Sony Pakhrin",
         "Anjila Pathak",
-        "Aashika Mahara",
         "Manisha Chaudhary",
+        "Aashika Mahara",
         "Prinsha Magar",
-        "Purnima Rajbanshi",
-        "Riya Sharma",
         "Rachana Chaudhary",
+        "Riya Sharma",
         "Sabitri Dhami",
+        "Trisana Bishwokarma",
         "Tika Shah",
-        "Trisana Bishwokarma"
+        "Anju Parki"
       ],
       "roles": [
         "AR",
@@ -80,12 +80,12 @@
         "BOWL",
         "BOWL",
         "WK",
-        "BAT",
+        "AR",
         "BOWL",
         "AR",
-        "AR",
+        "BOWL",
         "BAT",
-        "BOWL"
+        "AR"
       ],
       "captain": "Sony Pakhrin",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42193,
     "url": "https://khelnow.com/live-cricket-score/sri-lanka-women-under-19s-vs-nepal-women-under-19s-acc-women's-u19-asia-cup-16th-december-2026-42193",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "acc-women-s-u19-asia-cup-2026"
+  "series_id": "acc-women-s-u19-asia-cup-2026",
+  "batting_first": 0
 }
