@@ -1,0 +1,330 @@
+{
+ "id": "st-v-as-t20-canberra-2026-12-16",
+ "innings": [
+  {
+   "team": "Adelaide Strikers",
+   "runs": 223,
+   "wickets": 3,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Matthew Short",
+     "dismissal": "lbw b T Sangha",
+     "runs": 78,
+     "balls": 40,
+     "fours": 7,
+     "sixes": 5
+    },
+    {
+     "name": "Ben Stokes",
+     "dismissal": "c L Ferguson b DR Sams",
+     "runs": 34,
+     "balls": 26,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Mackenzie Harvey",
+     "dismissal": "c S Billings b T Boult",
+     "runs": 14,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Liam Scott",
+     "dismissal": "not out",
+     "runs": 35,
+     "balls": 27,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Mark Chapman",
+     "dismissal": "not out",
+     "runs": 49,
+     "balls": 17,
+     "fours": 5,
+     "sixes": 3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chris Green",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Trent Boult",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Lockie Ferguson",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 0,
+     "no_balls": 2,
+     "wides": 2
+    },
+    {
+     "name": "Daniel Sams",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Tanveer Sangha",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ben Stokes",
+     "score": 112,
+     "over": "9.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Matthew Short",
+     "score": 125,
+     "over": "11.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mackenzie Harvey",
+     "score": 156,
+     "over": "15.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 5,
+    "w": 6,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 61
+  },
+  {
+   "team": "Sydney Thunder",
+   "runs": 205,
+   "wickets": 8,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "David Warner",
+     "dismissal": "c & b MW Short",
+     "runs": 76,
+     "balls": 46,
+     "fours": 9,
+     "sixes": 2
+    },
+    {
+     "name": "Sam Konstas",
+     "dismissal": "b L Pope",
+     "runs": 14,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Cameron Bancroft",
+     "dismissal": "c JR Wadia b L Bangs",
+     "runs": 54,
+     "balls": 29,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Matthew Gilkes",
+     "dismissal": "c JR Wadia b H Rauf",
+     "runs": 19,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Sam Billings",
+     "dismissal": "c B Stokes b H Rauf",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nic Maddinson",
+     "dismissal": "c MW Harvey b H Rauf",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chris Green",
+     "dismissal": "c M Chapman b H Rauf",
+     "runs": 19,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Daniel Sams",
+     "dismissal": "b H Rauf",
+     "runs": 6,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Trent Boult",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jerrssis Wadia",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ben Stokes",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Henry Thornton",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Haris Rauf",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Matthew Short",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Lloyd Pope",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lachlan Bangs",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sam Konstas",
+     "score": 63,
+     "over": "5.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "David Warner",
+     "score": 134,
+     "over": "12.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Cameron Bancroft",
+     "score": 162,
+     "over": "15.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sam Billings",
+     "score": 169,
+     "over": "16.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nic Maddinson",
+     "score": 171,
+     "over": "16.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Chris Green",
+     "score": 198,
+     "over": "19.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Daniel Sams",
+     "score": 204,
+     "over": "19.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Matthew Gilkes",
+     "score": 205,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 7,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}
