@@ -12,21 +12,21 @@
   "city": "Gelephu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Bhutan won the toss and bat first.",
   "teams": [
     {
       "name": "Bahrain",
       "short": "BAH",
       "players": [
-        "Abdul Majid",
+        "Abdullah Mohd Yousaf",
         "Ahmer Bin Nasir",
         "Amaish Rana",
         "Asif Ali",
         "Asif Javed Basher Ahmed",
         "Asif Shaikh",
-        "Imran Khan",
         "Imran Javed Anwar",
-        "Junaid Aziz",
+        "Imran Khan",
+        "Usman Saleem",
         "Prashanth Kurup",
         "Sohail Ahmed"
       ],
@@ -35,12 +35,12 @@
         "BAT",
         "AR",
         "AR",
-        "BOWL",
+        "AR",
         "BOWL",
         "AR",
-        "AR",
-        "BAT",
+        "BOWL",
         "WK",
+        "BAT",
         "BAT"
       ],
       "squad": [
@@ -55,36 +55,37 @@
         "Junaid Aziz",
         "Prashanth Kurup",
         "Sohail Ahmed"
-      ]
+      ],
+      "captain": "Asif Ali"
     },
     {
       "name": "Bhutan",
       "short": "BHU",
       "players": [
+        "Namgay Thinley",
         "Gakul Ghalley",
         "Namgang Chojay",
-        "Namgay Thinley",
         "Ranjung Mikyo Dorji",
+        "Rohit Limbu",
         "Sonam Chophel",
         "Sonam Yeshey",
         "Tashi Chophel",
-        "Tashi Dorji",
         "Tashi Phuntsho",
-        "Tenjin Rabgey",
-        "Thinley Jamtsho"
+        "Tshering Tashi",
+        "Ugyen Dorji"
       ],
       "roles": [
+        "AR",
         "BAT",
         "BAT",
         "AR",
-        "AR",
+        "BAT",
         "WK",
         "BOWL",
         "AR",
-        "BOWL",
         "BAT",
         "BAT",
-        "AR"
+        "BOWL"
       ],
       "captain": "Ranjung Mikyo Dorji",
       "squad": [
@@ -106,7 +107,8 @@
     "kn": 42179,
     "url": "https://khelnow.com/live-cricket-score/bahrain-vs-bhutan-bhutan-t20i-tri-series-16th-december-2026-42179",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "bhutan-t20i-tri-series-2026"
+  "series_id": "bhutan-t20i-tri-series-2026",
+  "batting_first": 1
 }
