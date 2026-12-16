@@ -1,0 +1,113 @@
+{
+  "id": "mld-v-bah-t20i-gelephu-2026-12-18",
+  "title": "Maldives v Bahrain",
+  "date": "2026-12-18",
+  "start_time": "13:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Bhutan T20I Tri Series · 6th Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Maldives",
+      "short": "MLD",
+      "players": [
+        "Sampath Dinesh",
+        "Abdulla Ibrahim Mabsar",
+        "Adam Nasif Umar",
+        "Oshen Theekshana",
+        "Iqbal Sheraz",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Ibrahim Rizan",
+        "Leem Shafeeq",
+        "Prageeth Gunathilake",
+        "Janaka Malinda"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ibrahim Hassan Shaof",
+      "squad": [
+        "Sampath Dinesh",
+        "Abdulla Ibrahim Mabsar",
+        "Adam Nasif Umar",
+        "Oshen Theekshana",
+        "Iqbal Sheraz",
+        "Ibrahim Hassan Shaof",
+        "Ismail Ali",
+        "Ibrahim Rizan",
+        "Leem Shafeeq",
+        "Prageeth Gunathilake",
+        "Janaka Malinda"
+      ]
+    },
+    {
+      "name": "Bahrain",
+      "short": "BAH",
+      "players": [
+        "Ahmer Bin Nasir",
+        "Usman Saleem",
+        "Prashanth Kurup",
+        "Sohail Ahmed",
+        "Asif Ali",
+        "Imran Javed Anwar",
+        "Amaish Rana",
+        "Asif Javed Basher Ahmed",
+        "Imran Khan",
+        "Abdullah Mohd Yousaf",
+        "Asif Shaikh"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Asif Ali",
+      "squad": [
+        "Ahmer Bin Nasir",
+        "Usman Saleem",
+        "Prashanth Kurup",
+        "Sohail Ahmed",
+        "Asif Ali",
+        "Imran Javed Anwar",
+        "Amaish Rana",
+        "Asif Javed Basher Ahmed",
+        "Imran Khan",
+        "Abdullah Mohd Yousaf",
+        "Asif Shaikh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42181,
+    "url": "https://khelnow.com/live-cricket-score/maldives-vs-bahrain-bhutan-t20i-tri-series-18th-december-2026-42181",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "bhutan-t20i-tri-series-2026"
+}
