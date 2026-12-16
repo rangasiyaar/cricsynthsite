@@ -1,0 +1,388 @@
+{
+ "id": "guj-v-sau-odi-tba-2026-12-16",
+ "innings": [
+  {
+   "team": "Saurashtra",
+   "runs": 286,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Vishvaraj Jadeja",
+     "dismissal": "c Japgyana Bhatt b A Nagwaswalla",
+     "runs": 109,
+     "balls": 124,
+     "fours": 13,
+     "sixes": 1
+    },
+    {
+     "name": "Harvik Desai",
+     "dismissal": "c S Patel b Japgyana Bhatt",
+     "runs": 48,
+     "balls": 55,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Prerak Mankad",
+     "dismissal": "c empty & b Japgyana Bhatt",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chirag Jani",
+     "dismissal": "c A Nagwaswalla b Japgyana Bhatt",
+     "runs": 45,
+     "balls": 61,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Samar Gajjar",
+     "dismissal": "c Axar Patel b R Bishnoi",
+     "runs": 32,
+     "balls": 30,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Ruchit Ahir",
+     "dismissal": "c Axar Patel b V Jayswal",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hetvik Kotak",
+     "dismissal": "c V Jayswal b R Bishnoi",
+     "runs": 19,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Parth Bhut",
+     "dismissal": "c R Bishnoi b A Nagwaswalla",
+     "runs": 5,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Pranav Karia",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Arzan Nagwaswalla",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 51,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 5
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 30,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Chintan Gaja",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 48,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Axar Patel",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 45,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Japgyana Bhatt",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Vishal Jayswal",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Harvik Desai",
+     "score": 87,
+     "over": "16.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Prerak Mankad",
+     "score": 87,
+     "over": "16.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Chirag Jani",
+     "score": 193,
+     "over": "36.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vishvaraj Jadeja",
+     "score": 230,
+     "over": "42.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ruchit Ahir",
+     "score": 238,
+     "over": "43.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Samar Gajjar",
+     "score": 271,
+     "over": "47.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Parth Bhut",
+     "score": 282,
+     "over": "48.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Hetvik Kotak",
+     "score": 286,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 11,
+    "w": 8,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 49
+  },
+  {
+   "team": "Gujarat",
+   "runs": 290,
+   "wickets": 7,
+   "overs": "44.1",
+   "batting": [
+    {
+     "name": "Smit Patel",
+     "dismissal": "b A Panwar",
+     "runs": 11,
+     "balls": 24,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aarya Desai",
+     "dismissal": "c VM Jadeja b A Panwar",
+     "runs": 69,
+     "balls": 62,
+     "fours": 8,
+     "sixes": 3
+    },
+    {
+     "name": "Urvil Patel",
+     "dismissal": "c C Sakariya b PR Bhut",
+     "runs": 17,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Jaymeet Patel",
+     "dismissal": "runout (S Gajjar)",
+     "runs": 40,
+     "balls": 44,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Axar Patel",
+     "dismissal": "b C Sakariya",
+     "runs": 70,
+     "balls": 69,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "dismissal": "c C Sakariya b CS Jani",
+     "runs": 12,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Vishal Jayswal",
+     "dismissal": "not out",
+     "runs": 46,
+     "balls": 25,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Chintan Gaja",
+     "dismissal": "c H Kotak b CS Jani",
+     "runs": 9,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 4,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chetan Sakariya",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Chirag Jani",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ankur Panwar",
+     "overs": "8.1",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Parth Bhut",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Pranav Karia",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Prerak Mankad",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Smit Patel",
+     "score": 19,
+     "over": "5.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Urvil Patel",
+     "score": 54,
+     "over": "10.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aarya Desai",
+     "score": 126,
+     "over": "22.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Jaymeet Patel",
+     "score": 167,
+     "over": "28.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ashutosh Sharma",
+     "score": 208,
+     "over": "34.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Axar Patel",
+     "score": 262,
+     "over": "41.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Chintan Gaja",
+     "score": 271,
+     "over": "42.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Gujarat won",
+ "winner": "Gujarat"
+}
