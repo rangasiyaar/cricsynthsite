@@ -12,36 +12,36 @@
   "city": "TBA",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Assam won the toss and bowl first.",
   "teams": [
     {
       "name": "Assam",
       "short": "ASM",
       "players": [
-        "Denish Das",
-        "Pradyun Saikia",
-        "Rohit Mihir Sen",
-        "Saahil Jain",
+        "Sumit Ghadigaonkar",
         "Akash Sengupta",
-        "Roshan Alam",
-        "Bishal Saha",
-        "Jitumoni Kalita",
-        "Mrinmoy Dutta",
-        "Mukhtar Hussain",
-        "Jitu Ali"
+        "Nibir Deka",
+        "Rishav Das",
+        "Saahil Jain",
+        "Ayushman Malakar",
+        "Reshabh Dipok",
+        "Denish Das",
+        "Rituraj Biswas",
+        "Amlanjyoti Das",
+        "Mrinmoy Dutta"
       ],
       "roles": [
-        "BAT",
-        "BAT",
         "WK",
-        "BOWL",
-        "AR",
-        "BOWL",
         "BAT",
         "AR",
-        "BOWL",
+        "BAT",
+        "BAT",
         "AR",
-        "BAT"
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
       ],
       "captain": "Denish Das",
       "squad": [
@@ -62,27 +62,27 @@
       "name": "Odisha",
       "short": "ODI",
       "players": [
+        "Rajesh Dhuper",
+        "Om T Munde",
         "Swastik Samal",
-        "Gourav Choudhury",
-        "Kartik Biswal",
         "Subhranshu Senapati",
         "Aditya Rout",
-        "Soumya Biswal",
-        "Aasirwad Swain",
-        "Lalit Yadav",
-        "Pradeep Pradhan",
+        "Debabrata Pradhan",
+        "Kartik Biswal",
+        "Sambit Baral",
         "Badal Biswal",
-        "Vimal Kumar"
+        "Rajesh Mohanty",
+        "Sayed Tufayl Ahmad"
       ],
       "roles": [
+        "WK",
+        "BAT",
+        "BAT",
         "BAT",
         "BAT",
         "AR",
-        "BAT",
-        "BAT",
-        "BAT",
-        "WK",
-        "BOWL",
+        "AR",
+        "AR",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -107,7 +107,8 @@
     "kn": 42235,
     "url": "https://khelnow.com/live-cricket-score/assam-vs-odisha-vijay-hazare-trophy-elite-16th-december-2026-42235",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
