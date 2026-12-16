@@ -1,0 +1,363 @@
+{
+ "id": "asm-v-odi-odi-tba-2026-12-16",
+ "innings": [
+  {
+   "team": "Odisha",
+   "runs": 317,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Aditya Rout",
+     "dismissal": "c R Das b Rituraj Biswas",
+     "runs": 67,
+     "balls": 55,
+     "fours": 8,
+     "sixes": 3
+    },
+    {
+     "name": "Swastik Samal",
+     "dismissal": "runout (R Dipok)",
+     "runs": 47,
+     "balls": 59,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Om T Munde",
+     "dismissal": "c S Ghadigaonkar b MK Dutta",
+     "runs": 42,
+     "balls": 45,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Subhranshu Senapati",
+     "dismissal": "c A Malakar b R Dipok",
+     "runs": 58,
+     "balls": 61,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Kartik Biswal",
+     "dismissal": "not out",
+     "runs": 69,
+     "balls": 55,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Rajesh Dhuper",
+     "dismissal": "c D Das b Akash Sengupta",
+     "runs": 10,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sambit Baral",
+     "dismissal": "c SM Jain b MK Dutta",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Debabrata Pradhan",
+     "dismissal": "not out",
+     "runs": 12,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mrinmoy Dutta",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Ayushman Malakar",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Akash Sengupta",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 65,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Reshabh Dipok",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Denish Das",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rituraj Biswas",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amlanjyoti Das",
+     "overs": "6",
+     "maidens": 1,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aditya Rout",
+     "score": 118,
+     "over": "18.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Swastik Samal",
+     "score": 120,
+     "over": "19.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Om T Munde",
+     "score": 187,
+     "over": "32.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Subhranshu Senapati",
+     "score": 251,
+     "over": "41.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rajesh Dhuper",
+     "score": 277,
+     "over": "45.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sambit Baral",
+     "score": 284,
+     "over": "46.5"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 2,
+    "w": 3,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 70
+  },
+  {
+   "team": "Assam",
+   "runs": 321,
+   "wickets": 6,
+   "overs": "49.1",
+   "batting": [
+    {
+     "name": "Nibir Deka",
+     "dismissal": "c S T Ahmad b B Biswal",
+     "runs": 71,
+     "balls": 84,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Rishav Das",
+     "dismissal": "c Rajesh Mohanty b S Baral",
+     "runs": 37,
+     "balls": 34,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Denish Das",
+     "dismissal": "c K Biswal b DB Pradhan",
+     "runs": 101,
+     "balls": 91,
+     "fours": 7,
+     "sixes": 4
+    },
+    {
+     "name": "Reshabh Dipok",
+     "dismissal": "c K Biswal b Om T Munde",
+     "runs": 7,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sumit Ghadigaonkar",
+     "dismissal": "c S Baral b DB Pradhan",
+     "runs": 59,
+     "balls": 47,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Saahil Jain",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Akash Sengupta",
+     "dismissal": "c K Biswal b DB Pradhan",
+     "runs": 15,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rituraj Biswas",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Rajesh Mohanty",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 78,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Debabrata Pradhan",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 59,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Badal Biswal",
+     "overs": "9.1",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sayed Tufayl Ahmad",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sambit Baral",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 3
+    },
+    {
+     "name": "Om T Munde",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rishav Das",
+     "score": 66,
+     "over": "13.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Reshabh Dipok",
+     "score": 136,
+     "over": "25.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sumit Ghadigaonkar",
+     "score": 252,
+     "over": "41.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Denish Das",
+     "score": 271,
+     "over": "43.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Akash Sengupta",
+     "score": 282,
+     "over": "45.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Nibir Deka",
+     "score": 305,
+     "over": "47.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 6,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Assam won",
+ "winner": "Assam"
+}
