@@ -1,0 +1,347 @@
+{
+ "id": "mat-v-mf-t20-al-amarat-2026-12-16",
+ "innings": [
+  {
+   "team": "Majees Titans",
+   "runs": 212,
+   "wickets": 4,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Abhinav Sharma",
+     "dismissal": "c N Satish b S Shah Hussain",
+     "runs": 38,
+     "balls": 17,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Aamir Kaleem",
+     "dismissal": "not out",
+     "runs": 79,
+     "balls": 50,
+     "fours": 7,
+     "sixes": 4
+    },
+    {
+     "name": "Hammad Mirza",
+     "dismissal": "st N Fahim b I Ali",
+     "runs": 27,
+     "balls": 18,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Adnan Khan",
+     "dismissal": "c N Satish b I Ali",
+     "runs": 42,
+     "balls": 24,
+     "fours": 2,
+     "sixes": 4
+    },
+    {
+     "name": "Wasim Ali",
+     "dismissal": "c S Ahmad b S Shah Hussain",
+     "runs": 14,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Vinayak Shukla",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Rana Muhammad Naeem",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Shahbaz Shah Hussain",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Usman Ali",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Imran Ali",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sohail Ahmad",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Narayana Satish",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhinav Sharma",
+     "score": 48,
+     "over": "3.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Hammad Mirza",
+     "score": 113,
+     "over": "9.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Adnan Khan",
+     "score": 179,
+     "over": "16.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Wasim Ali",
+     "score": 205,
+     "over": "19.2"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 5,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 71
+  },
+  {
+   "team": "Mustafa Fragrance",
+   "runs": 182,
+   "wickets": 7,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Jabir Khan",
+     "dismissal": "b HU Khalil",
+     "runs": 105,
+     "balls": 62,
+     "fours": 7,
+     "sixes": 8
+    },
+    {
+     "name": "Rana Muhammad Naeem",
+     "dismissal": "c H Tandel b HU Khalil",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mainuddin Monir",
+     "dismissal": "c (sub P Ramesh) b UB Ullah",
+     "runs": 25,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Syed Ghouse Hussaini",
+     "dismissal": "c H Mirza b A Kaleem",
+     "runs": 9,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nizamuddin Fahim",
+     "dismissal": "Retired out",
+     "runs": 11,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sohail Ahmad",
+     "dismissal": "c H Mirza b UB Ullah",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Narayana Satish",
+     "dismissal": "runout (H Mirza)",
+     "runs": 5,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shehbaz Nasar",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Imran Ali",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Hemal Tandel",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Hamd Ullah Khalil",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Syed Amir Shah",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ubaid Ullah",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Aamir Kaleem",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Wasim Ali",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aryan Bisht",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rana Muhammad Naeem",
+     "score": 2,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mainuddin Monir",
+     "score": 65,
+     "over": "7.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Syed Ghouse Hussaini",
+     "score": 86,
+     "over": "10.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nizamuddin Fahim",
+     "score": 140,
+     "over": "15.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sohail Ahmad",
+     "score": 148,
+     "over": "16.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Jabir Khan",
+     "score": 159,
+     "over": "18.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Narayana Satish",
+     "score": 168,
+     "over": "18.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
