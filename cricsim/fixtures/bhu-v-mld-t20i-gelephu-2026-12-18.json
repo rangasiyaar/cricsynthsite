@@ -1,0 +1,113 @@
+{
+  "id": "bhu-v-mld-t20i-gelephu-2026-12-18",
+  "title": "Bhutan v Maldives",
+  "date": "2026-12-18",
+  "start_time": "09:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Bhutan T20I Tri Series · 5th Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Gelephu International Cricket Ground, Gelephu",
+  "venue_search": "gelephu international cricket ground",
+  "city": "Gelephu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Bhutan",
+      "short": "BHU",
+      "players": [
+        "Namgay Thinley",
+        "Rohit Limbu",
+        "Tshering Tashi",
+        "Ranjung Mikyo Dorji",
+        "Tenjin Rabgey",
+        "Namgang Chojay",
+        "Gakul Ghalley",
+        "Tashi Phuntsho",
+        "Ugyen Dorji",
+        "Sonam Yeshey",
+        "Sonam Chophel"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Ranjung Mikyo Dorji",
+      "squad": [
+        "Namgay Thinley",
+        "Rohit Limbu",
+        "Tshering Tashi",
+        "Ranjung Mikyo Dorji",
+        "Tenjin Rabgey",
+        "Namgang Chojay",
+        "Gakul Ghalley",
+        "Tashi Phuntsho",
+        "Ugyen Dorji",
+        "Sonam Yeshey",
+        "Sonam Chophel"
+      ]
+    },
+    {
+      "name": "Maldives",
+      "short": "MLD",
+      "players": [
+        "Sampath Dinesh",
+        "Ibrahim Hassan Shaof",
+        "Abdulla Ibrahim Mabsar",
+        "Adam Nasif Umar",
+        "Oshen Theekshana",
+        "Iqbal Sheraz",
+        "Ismail Ali",
+        "Ibrahim Rizan",
+        "Leem Shafeeq",
+        "Prageeth Gunathilake",
+        "Janaka Malinda"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Adam Nasif Umar",
+      "squad": [
+        "Sampath Dinesh",
+        "Ibrahim Hassan Shaof",
+        "Abdulla Ibrahim Mabsar",
+        "Adam Nasif Umar",
+        "Oshen Theekshana",
+        "Iqbal Sheraz",
+        "Ismail Ali",
+        "Ibrahim Rizan",
+        "Leem Shafeeq",
+        "Prageeth Gunathilake",
+        "Janaka Malinda"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42180,
+    "url": "https://khelnow.com/live-cricket-score/bhutan-vs-maldives-bhutan-t20i-tri-series-18th-december-2026-42180",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "bhutan-t20i-tri-series-2026"
+}
