@@ -12,36 +12,36 @@
   "city": "Dubai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. United Arab Emirates Women Under-19s won the toss and bowl first.",
   "teams": [
     {
       "name": "Bangladesh Women Under-19s",
       "short": "BAN-WU19",
       "players": [
-        "Shamiha Saba",
-        "Achena Jannat",
-        "Nishita Akter Nishi",
         "Sadia Islam",
-        "Sadia Akter",
-        "Shirina Khatun",
-        "Mymuna Naher",
+        "Otoshi Mojumder",
         "Farjana Easmin",
+        "Nishita Akter Nishi",
+        "Sadia Akter",
+        "Lima Khatun",
+        "Achena Jannat",
+        "Bibi Ayesha",
         "Tithi Das",
-        "Afrin Akter Mim",
-        "Lima Khatun"
+        "Shamiha Saba",
+        "Shirina Khatun"
       ],
       "roles": [
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
         "BAT",
+        "BOWL",
         "WK",
-        "BOWL",
-        "AR",
         "BAT",
-        "BAT",
-        "BAT",
-        "AR",
         "BOWL",
-        "BOWL",
-        "BOWL"
+        "BAT",
+        "BAT"
       ],
       "captain": "Sadia Islam",
       "squad": [
@@ -62,30 +62,30 @@
       "name": "United Arab Emirates Women Under-19s",
       "short": "UAE-W",
       "players": [
+        "Al Maseera Jahangir",
         "Mehak Thakur",
         "Merlin Abraham",
-        "Malavika Rajeev",
-        "Neha Kumari",
-        "Emily Thomas",
         "Janani Thirukkumaran",
-        "Mehul Pranav Kulkarni",
-        "Simran Sheth",
+        "Neha Kumari",
         "Sai Thite",
-        "Al Maseera Jahangir",
-        "Fiza Ayub"
+        "Afsha Khan",
+        "Simran Sheth",
+        "Fiza Ayub",
+        "Malavika Rajeev",
+        "Emily Thomas"
       ],
       "roles": [
-        "BOWL",
         "AR",
         "BOWL",
-        "BAT",
-        "WK",
+        "AR",
         "AR",
         "BAT",
-        "AR",
         "BAT",
         "AR",
-        "BAT"
+        "AR",
+        "BAT",
+        "BOWL",
+        "WK"
       ],
       "captain": "Mehak Thakur",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42192,
     "url": "https://khelnow.com/live-cricket-score/bangladesh-women-under-19s-vs-united-arab-emirates-women-under-19s-acc-women's-u19-asia-cup-16th-december-2026-42192",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "acc-women-s-u19-asia-cup-2026"
+  "series_id": "acc-women-s-u19-asia-cup-2026",
+  "batting_first": 0
 }
