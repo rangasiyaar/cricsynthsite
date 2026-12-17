@@ -1,0 +1,358 @@
+{
+ "id": "tri-v-pdy-odi-tba-2026-12-16",
+ "innings": [
+  {
+   "team": "Tripura",
+   "runs": 313,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Bikramkumar Das",
+     "dismissal": "c MR Kale b A Sharma",
+     "runs": 63,
+     "balls": 67,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Tanmay Ghosh",
+     "dismissal": "b A Sharma",
+     "runs": 30,
+     "balls": 56,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Sridam Paul",
+     "dismissal": "c G Yadav b S Udeshi",
+     "runs": 45,
+     "balls": 51,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Mandeep Singh",
+     "dismissal": "c S Parameeswaran b A Sharma",
+     "runs": 42,
+     "balls": 55,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Manisankar  Murasingh",
+     "dismissal": "c S Parameeswaran b Adil Ayub Tunda",
+     "runs": 10,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Lakshay Thareja",
+     "dismissal": "not out",
+     "runs": 47,
+     "balls": 30,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Sentu Sarkar",
+     "dismissal": "b G Yadav",
+     "runs": 15,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Bikramjit Debnath",
+     "dismissal": "not out",
+     "runs": 46,
+     "balls": 22,
+     "fours": 0,
+     "sixes": 5
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Adil Ayub Tunda",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 4
+    },
+    {
+     "name": "Gaurav Yadav",
+     "overs": "9",
+     "maidens": 2,
+     "runs": 51,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sagar Udeshi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aman Hakim Khan",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 62,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Shashank Singh",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Pougajendy Akash",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ankit Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Tanmay Ghosh",
+     "score": 97,
+     "over": "19.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Bikramkumar Das",
+     "score": 110,
+     "over": "21.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sridam Paul",
+     "score": 189,
+     "over": "37.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Mandeep Singh",
+     "score": 193,
+     "over": "38.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Manisankar  Murasingh",
+     "score": 201,
+     "over": "39.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sentu Sarkar",
+     "score": 227,
+     "over": "43.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 9,
+    "w": 5,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 39
+  },
+  {
+   "team": "Puducherry",
+   "runs": 318,
+   "wickets": 5,
+   "overs": "43.1",
+   "batting": [
+    {
+     "name": "Neyan Shyam Kangayan",
+     "dismissal": "c BB Das b MB Murasingh",
+     "runs": 0,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mohit Kale",
+     "dismissal": "b C Paul",
+     "runs": 116,
+     "balls": 111,
+     "fours": 15,
+     "sixes": 2
+    },
+    {
+     "name": "Prasad Pawar",
+     "dismissal": "lbw b A Sarkar",
+     "runs": 23,
+     "balls": 24,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "S Parameeswaran",
+     "dismissal": "b C Paul",
+     "runs": 3,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ankit Sharma",
+     "dismissal": "c C Paul b BB Debnath",
+     "runs": 35,
+     "balls": 43,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Aman Hakim Khan",
+     "dismissal": "not out",
+     "runs": 133,
+     "balls": 59,
+     "fours": 12,
+     "sixes": 11
+    },
+    {
+     "name": "Shashank Singh",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Abhijit Sarkar",
+     "overs": "8",
+     "maidens": 2,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Manisankar  Murasingh",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 84,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Chiranjit Paul",
+     "overs": "9.1",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ajoy Sarkar",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 74,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Bikramjit Debnath",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Bikramkumar Das",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lakshay Thareja",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Neyan Shyam Kangayan",
+     "score": 2,
+     "over": "3.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Prasad Pawar",
+     "score": 70,
+     "over": "12.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "S Parameeswaran",
+     "score": 79,
+     "over": "15.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ankit Sharma",
+     "score": 137,
+     "over": "26.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mohit Kale",
+     "score": 292,
+     "over": "41.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Puducherry won",
+ "winner": "Puducherry"
+}

@@ -1,0 +1,112 @@
+{
+  "id": "guj-v-hyd-odi-bengaluru-2026-12-19",
+  "title": "Gujarat v Hyderabad (India)",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "KSCA Cricket (2) Ground, Bengaluru",
+  "venue_search": "ksca cricket (2) ground",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Gujarat",
+      "short": "GUJ",
+      "players": [
+        "Aarya Desai",
+        "Smit Patel",
+        "Urvil Patel",
+        "Jaymeet Patel",
+        "Axar Patel",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Chintan Gaja",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla",
+        "Japgyana Bhatt"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Urvil Patel",
+      "squad": [
+        "Aarya Desai",
+        "Smit Patel",
+        "Urvil Patel",
+        "Jaymeet Patel",
+        "Axar Patel",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Chintan Gaja",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla",
+        "Japgyana Bhatt"
+      ]
+    },
+    {
+      "name": "Hyderabad (India)",
+      "short": "HYD",
+      "players": [
+        "Abhirath Reddy",
+        "Aman Rao Perala",
+        "Pragnay Reddy",
+        "Kodimela Himateja",
+        "Rahul Buddhi",
+        "Gadugu Ganesh",
+        "Pranav Varma",
+        "Saranu Nishanth",
+        "Tanay Thyagarajan",
+        "Ajay Dev Goud",
+        "Chinntla Rakshann Readdi"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "squad": [
+        "Abhirath Reddy",
+        "Aman Rao Perala",
+        "Pragnay Reddy",
+        "Kodimela Himateja",
+        "Rahul Buddhi",
+        "Gadugu Ganesh",
+        "Pranav Varma",
+        "Saranu Nishanth",
+        "Tanay Thyagarajan",
+        "Ajay Dev Goud",
+        "Chinntla Rakshann Readdi"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42260,
+    "url": "https://khelnow.com/live-cricket-score/gujarat-vs-hyderabad-(india)-vijay-hazare-trophy-elite-19th-december-2026-42260",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

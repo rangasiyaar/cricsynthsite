@@ -1,0 +1,113 @@
+{
+  "id": "mum-v-jha-odi-bengaluru-2026-12-19",
+  "title": "Mumbai v Jharkhand",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "KSCA Cricket (3) Ground, Alur, Bengaluru",
+  "venue_search": "ksca cricket (3) ground, alur",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Mumbai",
+      "short": "MUM",
+      "players": [
+        "Sarfaraz Khan",
+        "Shardul Thakur",
+        "Shivam Dube",
+        "Yashasvi Jaiswal",
+        "Tushar Deshpande",
+        "Shams Mulani",
+        "Tanush Kotian",
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Akash Anand",
+        "Suved Parkar"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT"
+      ],
+      "captain": "Sarfaraz Khan",
+      "squad": [
+        "Sarfaraz Khan",
+        "Shardul Thakur",
+        "Shivam Dube",
+        "Yashasvi Jaiswal",
+        "Tushar Deshpande",
+        "Shams Mulani",
+        "Tanush Kotian",
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Akash Anand",
+        "Suved Parkar"
+      ]
+    },
+    {
+      "name": "Jharkhand",
+      "short": "JHA",
+      "players": [
+        "Kumar Kushagra",
+        "Shikhar Mohan",
+        "Utkarsh Singh",
+        "Virat Singh",
+        "Sharandeep Singh",
+        "Anukul Roy",
+        "Md Kounain Quraishi",
+        "Shubh Sharma",
+        "Sushant Mishra",
+        "Harsh Raj",
+        "Shubham Kumar Singh"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Kumar Kushagra",
+      "squad": [
+        "Kumar Kushagra",
+        "Shikhar Mohan",
+        "Utkarsh Singh",
+        "Virat Singh",
+        "Sharandeep Singh",
+        "Anukul Roy",
+        "Md Kounain Quraishi",
+        "Shubh Sharma",
+        "Sushant Mishra",
+        "Harsh Raj",
+        "Shubham Kumar Singh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42253,
+    "url": "https://khelnow.com/live-cricket-score/mumbai-vs-jharkhand-vijay-hazare-trophy-elite-19th-december-2026-42253",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

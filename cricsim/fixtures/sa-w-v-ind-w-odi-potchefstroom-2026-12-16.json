@@ -12,35 +12,35 @@
   "city": "Potchefstroom",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. India Women won the toss and bat first.",
   "teams": [
     {
       "name": "South Africa Women",
       "short": "SA-W",
       "players": [
         "Laura Wolvaardt",
-        "Alexandra Candler",
-        "Nondumiso Shangase",
+        "Tazmin Brits",
+        "Anneke Bosch",
         "Sune Luus",
         "Marizanne Kapp",
+        "Sinalo Jafta",
         "Annerie Dercksen",
-        "Karabo Meso",
-        "Eliz Mari Marx",
+        "Nadine de Klerk",
         "Caitlin Wyngaard",
-        "Oluhle Siyo",
+        "Ayabonga Khaka",
         "Nonkululeko Mlaba"
       ],
       "roles": [
         "BAT",
-        "AR",
-        "AR",
+        "BAT",
         "AR",
         "AR",
         "AR",
         "WK",
-        "BOWL",
-        "BAT",
         "AR",
+        "AR",
+        "BAT",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Laura Wolvaardt",
@@ -62,29 +62,29 @@
       "name": "India Women",
       "short": "IND-W",
       "players": [
+        "Pratika Rawal",
         "Smriti Mandhana",
         "Shafali Verma",
-        "Yastika Bhatia",
-        "Harmanpreet Kaur",
         "Jemimah Rodrigues",
-        "Richa Ghosh",
+        "Harmanpreet Kaur",
         "Deepti Sharma",
-        "Sneh Rana",
-        "Kranti Gaud",
+        "Richa Ghosh",
         "Sayali Satghare",
-        "Jintimani Kalita"
+        "Shree Charani",
+        "Prema Rawat",
+        "Kranti Gaud"
       ],
       "roles": [
         "BAT",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
         "WK",
         "AR",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
         "BOWL",
-        "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Smriti Mandhana",
@@ -107,7 +107,8 @@
     "kn": 38353,
     "url": "https://khelnow.com/live-cricket-score/south-africa-women-vs-india-women-india-women-tour-of-south-africa-16th-december-2026-38353",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "india-women-tour-of-south-africa-2026"
+  "series_id": "india-women-tour-of-south-africa-2026",
+  "batting_first": 1
 }

@@ -1,0 +1,113 @@
+{
+  "id": "bgl-v-odi-odi-ranchi-2026-12-19",
+  "title": "Bengal v Odisha",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Taurian World School Ground, Ranchi",
+  "venue_search": "taurian world school ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Bengal",
+      "short": "BGL",
+      "players": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shahbaz Ahamad",
+        "Sumanta Gupta",
+        "Shakir Habib Gandhi",
+        "Mohammad Shami",
+        "Karan Lal",
+        "Akash Deep",
+        "Aamir Gani",
+        "Mukesh Kumar"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Abishek Porel",
+      "squad": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shahbaz Ahamad",
+        "Sumanta Gupta",
+        "Shakir Habib Gandhi",
+        "Mohammad Shami",
+        "Karan Lal",
+        "Akash Deep",
+        "Aamir Gani",
+        "Mukesh Kumar"
+      ]
+    },
+    {
+      "name": "Odisha",
+      "short": "ODI",
+      "players": [
+        "Rajesh Dhuper",
+        "Om T Munde",
+        "Swastik Samal",
+        "Subhranshu Senapati",
+        "Aditya Rout",
+        "Debabrata Pradhan",
+        "Kartik Biswal",
+        "Sambit Baral",
+        "Badal Biswal",
+        "Rajesh Mohanty",
+        "Sayed Tufayl Ahmad"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Swastik Samal",
+      "squad": [
+        "Rajesh Dhuper",
+        "Om T Munde",
+        "Swastik Samal",
+        "Subhranshu Senapati",
+        "Aditya Rout",
+        "Debabrata Pradhan",
+        "Kartik Biswal",
+        "Sambit Baral",
+        "Badal Biswal",
+        "Rajesh Mohanty",
+        "Sayed Tufayl Ahmad"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42251,
+    "url": "https://khelnow.com/live-cricket-score/bengal-vs-odisha-vijay-hazare-trophy-elite-19th-december-2026-42251",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -12,7 +12,7 @@
   "city": "Canberra",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. New South Wales Breakers Women won the toss and bat first.",
   "teams": [
     {
       "name": "Australian Capital Territory Women",
@@ -21,26 +21,26 @@
         "Paris Bowdler",
         "Zoe Cooke",
         "Grace Dignam",
-        "Holly Ferling",
         "Amy Hunter",
         "Carly Leeson",
-        "Annie Wikman",
+        "Grace Lyons",
+        "Shivani Mehta",
         "Anesu Mushangwe",
         "Olivia Porter",
-        "Grace Lyons",
-        "Shivani Mehta"
+        "Annie Wikman",
+        "Stella Wilde"
       ],
       "roles": [
         "BAT",
         "AR",
         "AR",
-        "BOWL",
-        "BOWL",
+        "BAT",
         "AR",
+        "WK",
         "BAT",
         "BOWL",
         "BAT",
-        "WK",
+        "AR",
         "BAT"
       ],
       "captain": "Carly Leeson",
@@ -62,30 +62,30 @@
       "name": "New South Wales Breakers Women",
       "short": "NSW-W",
       "players": [
-        "Katie Mack",
         "Tahlia Wilson",
+        "Katie Mack",
         "Claire Moore",
         "Georgia Adams",
         "Erin Burns",
         "Eva Ragg",
         "Lauren Cheatle",
-        "Caoimhe Bray",
         "Sarah Coyte",
-        "Samantha Bates",
-        "Frankie Nicklin"
+        "Caoimhe Bray",
+        "Frankie Nicklin",
+        "Samantha Bates"
       ],
       "roles": [
-        "BAT",
         "WK",
         "BAT",
         "BAT",
+        "BAT",
         "AR",
         "AR",
         "BOWL",
+        "BOWL",
         "AR",
-        "BOWL",
-        "BOWL",
-        "BAT"
+        "BAT",
+        "BOWL"
       ],
       "captain": "Lauren Cheatle",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 41095,
     "url": "https://khelnow.com/live-cricket-score/australian-capital-territory-women-vs-new-south-wales-breakers-women-women's-national-cricket-league-17th-december-2026-41095",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "women-s-national-cricket-league-2026"
+  "series_id": "women-s-national-cricket-league-2026",
+  "batting_first": 1
 }

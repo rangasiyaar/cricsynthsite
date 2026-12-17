@@ -1,0 +1,113 @@
+{
+  "id": "pdy-v-up-odi-ranchi-2026-12-19",
+  "title": "Puducherry v Uttar Pradesh",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "JSCA International Stadium Complex, Ranchi",
+  "venue_search": "jsca international stadium complex",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Puducherry",
+      "short": "PDY",
+      "players": [
+        "Prasad Pawar",
+        "Sagar Udeshi",
+        "Gaurav Yadav",
+        "S Parameeswaran",
+        "Mohit Kale",
+        "Aman Hakim Khan",
+        "Shashank Singh",
+        "Neyan Shyam Kangayan",
+        "Adil Ayub Tunda",
+        "Ankit Sharma",
+        "Pougajendy Akash"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Aman Hakim Khan",
+      "squad": [
+        "Prasad Pawar",
+        "Sagar Udeshi",
+        "Gaurav Yadav",
+        "S Parameeswaran",
+        "Mohit Kale",
+        "Aman Hakim Khan",
+        "Shashank Singh",
+        "Neyan Shyam Kangayan",
+        "Adil Ayub Tunda",
+        "Ankit Sharma",
+        "Pougajendy Akash"
+      ]
+    },
+    {
+      "name": "Uttar Pradesh",
+      "short": "UP",
+      "players": [
+        "Aaditya Sharma",
+        "Rinku Singh",
+        "Priyam Garg",
+        "Sameer Rizvi",
+        "Madhav Kaushik",
+        "Karan Chaudhary",
+        "Karan Sharma",
+        "Kartik Yadav",
+        "Bhuvneshwar Kumar",
+        "Kartik Tyagi",
+        "Vipraj Nigam"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Karan Sharma",
+      "squad": [
+        "Aaditya Sharma",
+        "Rinku Singh",
+        "Priyam Garg",
+        "Sameer Rizvi",
+        "Madhav Kaushik",
+        "Karan Chaudhary",
+        "Karan Sharma",
+        "Kartik Yadav",
+        "Bhuvneshwar Kumar",
+        "Kartik Tyagi",
+        "Vipraj Nigam"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42248,
+    "url": "https://khelnow.com/live-cricket-score/puducherry-vs-uttar-pradesh-vijay-hazare-trophy-elite-19th-december-2026-42248",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

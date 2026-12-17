@@ -1,0 +1,113 @@
+{
+  "id": "miz-v-man-odi-indore-2026-12-19",
+  "title": "Mizoram v Manipur",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 8th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Emerald High School Ground, Indore",
+  "venue_search": "emerald high school ground",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Mizoram",
+      "short": "MIZ",
+      "players": [
+        "Manender Singh",
+        "Sahil Reza",
+        "Johan Lalbiakkima",
+        "Chinmay Sutar",
+        "Jehu Anderson",
+        "Joseph Lalthankhuma",
+        "Vikash Kumar",
+        "Khiangte Vanrotlinga",
+        "Kuldip Yadav",
+        "Remruatdika Ralte",
+        "Lalthianawma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Johan Lalbiakkima",
+      "squad": [
+        "Manender Singh",
+        "Sahil Reza",
+        "Johan Lalbiakkima",
+        "Chinmay Sutar",
+        "Jehu Anderson",
+        "Joseph Lalthankhuma",
+        "Vikash Kumar",
+        "Khiangte Vanrotlinga",
+        "Kuldip Yadav",
+        "Remruatdika Ralte",
+        "Lalthianawma"
+      ]
+    },
+    {
+      "name": "Manipur",
+      "short": "MAN",
+      "players": [
+        "Karnajit Yumnam",
+        "Al Bashid Muhammed",
+        "Bishworjit Konthoujam",
+        "Ngariyan-bam Jameson Singh",
+        "Kangabam Priyojit Singh",
+        "Langlonyamba Keishangbam",
+        "Pheiroijam Jotin Singh",
+        "Chingakham Bidash",
+        "Rex Rajkumar Singh",
+        "L Kishan Singha",
+        "Yumnam Chingkhei Nganba"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Bishworjit Konthoujam",
+      "squad": [
+        "Karnajit Yumnam",
+        "Al Bashid Muhammed",
+        "Bishworjit Konthoujam",
+        "Ngariyan-bam Jameson Singh",
+        "Kangabam Priyojit Singh",
+        "Langlonyamba Keishangbam",
+        "Pheiroijam Jotin Singh",
+        "Chingakham Bidash",
+        "Rex Rajkumar Singh",
+        "L Kishan Singha",
+        "Yumnam Chingkhei Nganba"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42210,
+    "url": "https://khelnow.com/live-cricket-score/mizoram-vs-manipur-vijay-hazare-trophy-plate-19th-december-2026-42210",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "tn-v-mp-odi-haripur-2026-12-19",
+  "title": "Tamil Nadu v Madhya Pradesh",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Railway Cricket Ground, Haripur",
+  "venue_search": "railway cricket ground",
+  "city": "Haripur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tamil Nadu",
+      "short": "TN",
+      "players": [
+        "Sai Sudharsan",
+        "Narayan Jagadeesan",
+        "Pradosh Ranjan Paul",
+        "Andre Siddarth",
+        "Guruswamy Ajitesh",
+        "Sonu Yadav",
+        "Sai Kishore",
+        "Varun Chakaravarthy",
+        "Gurjapneet Singh",
+        "Deepesh Devendran",
+        "Balasubramaniam Sachin"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Sai Sudharsan",
+      "squad": [
+        "Sai Sudharsan",
+        "Narayan Jagadeesan",
+        "Pradosh Ranjan Paul",
+        "Andre Siddarth",
+        "Guruswamy Ajitesh",
+        "Sonu Yadav",
+        "Sai Kishore",
+        "Varun Chakaravarthy",
+        "Gurjapneet Singh",
+        "Deepesh Devendran",
+        "Balasubramaniam Sachin"
+      ]
+    },
+    {
+      "name": "Madhya Pradesh",
+      "short": "MP",
+      "players": [
+        "Shubham Sharma",
+        "Harsh Gawli",
+        "Atharv Mahajan",
+        "Himanshu Mantri",
+        "Saksham Purohit",
+        "Shivang Kumar",
+        "Saransh Jain",
+        "Arshad Khan",
+        "Avesh Khan",
+        "Ravi Kiran",
+        "Kumar Kartikeya"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Shubham Sharma",
+      "squad": [
+        "Shubham Sharma",
+        "Harsh Gawli",
+        "Atharv Mahajan",
+        "Himanshu Mantri",
+        "Saksham Purohit",
+        "Shivang Kumar",
+        "Saransh Jain",
+        "Arshad Khan",
+        "Avesh Khan",
+        "Ravi Kiran",
+        "Kumar Kartikeya"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42254,
+    "url": "https://khelnow.com/live-cricket-score/tamil-nadu-vs-madhya-pradesh-vijay-hazare-trophy-elite-19th-december-2026-42254",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

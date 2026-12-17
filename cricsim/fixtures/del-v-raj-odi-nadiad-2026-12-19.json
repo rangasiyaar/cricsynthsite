@@ -1,0 +1,113 @@
+{
+  "id": "del-v-raj-odi-nadiad-2026-12-19",
+  "title": "Delhi v Rajasthan",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Gokulbhai Somabhai Patel Stadium, Nadiad",
+  "venue_search": "gokulbhai somabhai patel stadium",
+  "city": "Nadiad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Delhi",
+      "short": "DEL",
+      "players": [
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Rishabh Pant",
+        "Ayush Badoni",
+        "Tejasvi Dahiya",
+        "Himmat Singh",
+        "Navdeep Saini",
+        "Harsh Tyagi",
+        "Prince Yadav",
+        "Digvesh Singh Rathi",
+        "Money Grewal"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Rishabh Pant",
+      "squad": [
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Rishabh Pant",
+        "Ayush Badoni",
+        "Tejasvi Dahiya",
+        "Himmat Singh",
+        "Navdeep Saini",
+        "Harsh Tyagi",
+        "Prince Yadav",
+        "Digvesh Singh Rathi",
+        "Money Grewal"
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Mukul Choudhary",
+        "Kartik Sharma",
+        "Karan Lamba",
+        "Abhijeet Tomar",
+        "Anshul Garhwal",
+        "Sachin Yadav",
+        "Manav Suthar",
+        "Syed Khaleel Ahmed",
+        "Kukna Ajay Singh",
+        "Arafat Khan",
+        "Sahil Dhiwan"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Manav Suthar",
+      "squad": [
+        "Mukul Choudhary",
+        "Kartik Sharma",
+        "Karan Lamba",
+        "Abhijeet Tomar",
+        "Anshul Garhwal",
+        "Sachin Yadav",
+        "Manav Suthar",
+        "Syed Khaleel Ahmed",
+        "Kukna Ajay Singh",
+        "Arafat Khan",
+        "Sahil Dhiwan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42247,
+    "url": "https://khelnow.com/live-cricket-score/delhi-vs-rajasthan-vijay-hazare-trophy-elite-19th-december-2026-42247",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

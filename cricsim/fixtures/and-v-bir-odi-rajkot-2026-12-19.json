@@ -1,0 +1,113 @@
+{
+  "id": "and-v-bir-odi-rajkot-2026-12-19",
+  "title": "Andhra v Bihar",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground B, Rajkot",
+  "venue_search": "sanosara cricket ground b",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "Ricky Bhui",
+        "Panduranga Raju",
+        "M Hemanth Reddy",
+        "CR Gnaneshwar",
+        "Shaik Rasheed",
+        "Ashwin Hebbar",
+        "KS Narasimha Raju",
+        "Saurabh Kumar",
+        "Satyanarayana Raju",
+        "Kavuri Saiteja",
+        "Bailapudi Yeswanth"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ricky Bhui",
+      "squad": [
+        "Ricky Bhui",
+        "Panduranga Raju",
+        "M Hemanth Reddy",
+        "CR Gnaneshwar",
+        "Shaik Rasheed",
+        "Ashwin Hebbar",
+        "KS Narasimha Raju",
+        "Saurabh Kumar",
+        "Satyanarayana Raju",
+        "Kavuri Saiteja",
+        "Bailapudi Yeswanth"
+      ]
+    },
+    {
+      "name": "Bihar",
+      "short": "BIR",
+      "players": [
+        "Vaibhav Sooryavanshi",
+        "Ashish Kumar",
+        "Ayush Loharuka",
+        "Altamish Ashraf",
+        "Suraj Kashyap",
+        "Himanshu Singh",
+        "Prashant Singh",
+        "Piyush Singh",
+        "Bipin Saurav",
+        "Sakib Hussain",
+        "Mayank Kumar"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "WK",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Vaibhav Sooryavanshi",
+      "squad": [
+        "Vaibhav Sooryavanshi",
+        "Ashish Kumar",
+        "Ayush Loharuka",
+        "Altamish Ashraf",
+        "Suraj Kashyap",
+        "Himanshu Singh",
+        "Prashant Singh",
+        "Piyush Singh",
+        "Bipin Saurav",
+        "Sakib Hussain",
+        "Mayank Kumar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42257,
+    "url": "https://khelnow.com/live-cricket-score/andhra-vs-bihar-vijay-hazare-trophy-elite-19th-december-2026-42257",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

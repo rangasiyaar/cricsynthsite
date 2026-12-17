@@ -1,0 +1,414 @@
+{
+ "id": "ut-v-tn-odi-tba-2026-12-16",
+ "innings": [
+  {
+   "team": "Tamil Nadu",
+   "runs": 332,
+   "wickets": 7,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Sai Sudharsan",
+     "dismissal": "c L Raichandani b J Joshi",
+     "runs": 84,
+     "balls": 84,
+     "fours": 9,
+     "sixes": 2
+    },
+    {
+     "name": "Narayan Jagadeesan",
+     "dismissal": "c K Chandela b Yuvraj Chaudhary",
+     "runs": 124,
+     "balls": 106,
+     "fours": 6,
+     "sixes": 5
+    },
+    {
+     "name": "Balasubramaniam Sachin",
+     "dismissal": "c SA Rawat b DS Bora",
+     "runs": 37,
+     "balls": 35,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Andre Siddarth",
+     "dismissal": "c SA Rawat b A Negi",
+     "runs": 28,
+     "balls": 30,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Pradosh Ranjan Paul",
+     "dismissal": "c SA Rawat b J Joshi",
+     "runs": 15,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "S Mohamed Ali",
+     "dismissal": "b Yuvraj Chaudhary",
+     "runs": 15,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Sonu Yadav",
+     "dismissal": "b A Negi",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sai Kishore",
+     "dismissal": "not out",
+     "runs": 22,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Deepesh Devendran",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Abhay Negi",
+     "overs": "12",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 2,
+     "no_balls": 2,
+     "wides": 1
+    },
+    {
+     "name": "Janmejay Joshi",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Devendra Singh Bora",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jagadeesha Suchith",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vaibhav Kandpal",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lakshya Raichandani",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Anmol Shah",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Yuvraj Chaudhary",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sai Sudharsan",
+     "score": 172,
+     "over": "27.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Narayan Jagadeesan",
+     "score": 249,
+     "over": "36.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Balasubramaniam Sachin",
+     "score": 249,
+     "over": "37.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Pradosh Ranjan Paul",
+     "score": 277,
+     "over": "43.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "S Mohamed Ali",
+     "score": 302,
+     "over": "46.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sonu Yadav",
+     "score": 305,
+     "over": "47.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Andre Siddarth",
+     "score": 330,
+     "over": "49.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 2,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 64
+  },
+  {
+   "team": "Uttarakhand",
+   "runs": 290,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Lakshya Raichandani",
+     "dismissal": "b S Yadav",
+     "runs": 5,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Yuvraj Chaudhary",
+     "dismissal": "c D Devendran b G Singh",
+     "runs": 4,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kunal Chandela",
+     "dismissal": "c G Singh b D Devendran",
+     "runs": 21,
+     "balls": 36,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Vaibhav Kandpal",
+     "dismissal": "c N Jagadeesan b V Chakaravarthy",
+     "runs": 45,
+     "balls": 46,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Aanjaneya Suryavanshi",
+     "dismissal": "c B Sachin b R Sai Kishore",
+     "runs": 20,
+     "balls": 26,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Jagadeesha Suchith",
+     "dismissal": "c B Sachin b S Yadav",
+     "runs": 79,
+     "balls": 78,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Saurabh Rawat",
+     "dismissal": "c N Jagadeesan b D Devendran",
+     "runs": 29,
+     "balls": 40,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Abhay Negi",
+     "dismissal": "b R Sai Kishore",
+     "runs": 38,
+     "balls": 33,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Anmol Shah",
+     "dismissal": "not out",
+     "runs": 31,
+     "balls": 18,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Janmejay Joshi",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gurjapneet Singh",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sonu Yadav",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Deepesh Devendran",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Varun Chakaravarthy",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sai Kishore",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 49,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "S Mohamed Ali",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Lakshya Raichandani",
+     "score": 9,
+     "over": "1.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yuvraj Chaudhary",
+     "score": 9,
+     "over": "2.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kunal Chandela",
+     "score": 60,
+     "over": "12.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vaibhav Kandpal",
+     "score": 101,
+     "over": "19.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Aanjaneya Suryavanshi",
+     "score": 101,
+     "over": "20.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Saurabh Rawat",
+     "score": 166,
+     "over": "33.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Abhay Negi",
+     "score": 225,
+     "over": "42.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Jagadeesha Suchith",
+     "score": 272,
+     "over": "47.1"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 1,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Tamil Nadu won",
+ "winner": "Tamil Nadu"
+}

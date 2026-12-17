@@ -1,0 +1,390 @@
+{
+ "id": "sikm-v-man-odi-tba-2026-12-16",
+ "innings": [
+  {
+   "team": "Manipur",
+   "runs": 197,
+   "wickets": 10,
+   "overs": "48.2",
+   "batting": [
+    {
+     "name": "Karnajit Yumnam",
+     "dismissal": "b A Malik",
+     "runs": 55,
+     "balls": 68,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Al Bashid Muhammed",
+     "dismissal": "st Ashish Thapa b Lee Yong Lepcha",
+     "runs": 24,
+     "balls": 57,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Kangabam Priyojit Singh",
+     "dismissal": "c & b Lee Yong Lepcha",
+     "runs": 2,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Langlonyamba Keishangbam",
+     "dismissal": "st Ashish Thapa b G Singh",
+     "runs": 36,
+     "balls": 59,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Pheiroijam Jotin Singh",
+     "dismissal": "c A Rajera b Lee Yong Lepcha",
+     "runs": 24,
+     "balls": 32,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Rex Rajkumar Singh",
+     "dismissal": "b G Singh",
+     "runs": 12,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Ngariyan-bam Jameson Singh",
+     "dismissal": "b SS Bachhav",
+     "runs": 14,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Chingakham Bidash",
+     "dismissal": "c A Rajera b SS Bachhav",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "L Kishan Singha",
+     "dismissal": "c A Rajera b G Singh",
+     "runs": 4,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Bishworjit Konthoujam",
+     "dismissal": "c & b SS Bachhav",
+     "runs": 7,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Yumnam Chingkhei Nganba",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Palzor Tamang",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abishek Kumar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kranthi Kumar",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Satyajeet Bachhav",
+     "overs": "9.2",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ankur Malik",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lee Yong Lepcha",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Gurinder Singh",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 43,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Karnajit Yumnam",
+     "score": 77,
+     "over": "19.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Al Bashid Muhammed",
+     "score": 83,
+     "over": "22.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kangabam Priyojit Singh",
+     "score": 84,
+     "over": "22.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Pheiroijam Jotin Singh",
+     "score": 130,
+     "over": "34.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rex Rajkumar Singh",
+     "score": 151,
+     "over": "39.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Langlonyamba Keishangbam",
+     "score": 172,
+     "over": "43.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Ngariyan-bam Jameson Singh",
+     "score": 176,
+     "over": "44.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Chingakham Bidash",
+     "score": 177,
+     "over": "44.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "L Kishan Singha",
+     "score": 184,
+     "over": "45.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Bishworjit Konthoujam",
+     "score": 197,
+     "over": "48.2"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 46
+  },
+  {
+   "team": "Sikkim",
+   "runs": 203,
+   "wickets": 4,
+   "overs": "45.5",
+   "batting": [
+    {
+     "name": "Nilesh Lamichaney",
+     "dismissal": "lbw b PJ Singh",
+     "runs": 19,
+     "balls": 20,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Amit Rajera",
+     "dismissal": "lbw b C Bidash",
+     "runs": 18,
+     "balls": 24,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Ashish Thapa",
+     "dismissal": "lbw b C Bidash",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Parth Palawat",
+     "dismissal": "lbw b LK Singha",
+     "runs": 4,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Gurinder Singh",
+     "dismissal": "not out",
+     "runs": 100,
+     "balls": 118,
+     "fours": 12,
+     "sixes": 1
+    },
+    {
+     "name": "Satyajeet Bachhav",
+     "dismissal": "not out",
+     "runs": 56,
+     "balls": 101,
+     "fours": 3,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Rex Rajkumar Singh",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Pheiroijam Jotin Singh",
+     "overs": "9.5",
+     "maidens": 1,
+     "runs": 57,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Chingakham Bidash",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 25,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "L Kishan Singha",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Yumnam Chingkhei Nganba",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Bishworjit Konthoujam",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Langlonyamba Keishangbam",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Amit Rajera",
+     "score": 35,
+     "over": "6.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Nilesh Lamichaney",
+     "score": 39,
+     "over": "7.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ashish Thapa",
+     "score": 39,
+     "over": "8.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Parth Palawat",
+     "score": 52,
+     "over": "11.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}

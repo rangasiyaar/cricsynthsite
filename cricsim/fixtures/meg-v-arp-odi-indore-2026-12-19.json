@@ -1,0 +1,113 @@
+{
+  "id": "meg-v-arp-odi-indore-2026-12-19",
+  "title": "Meghalaya v Arunachal Pradesh",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 7th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Neena Vinod Agarwal Sports Academy, Indore",
+  "venue_search": "neena vinod agarwal sports academy",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Meghalaya",
+      "short": "MEG",
+      "players": [
+        "Raj Biswa",
+        "Nishanta Chakrabaty",
+        "Jiwanjot Singh",
+        "Josiah Momin",
+        "Srinivas Sharath",
+        "Amiangshu Sen",
+        "Swarajeet Das",
+        "Akash Choudhary",
+        "Manish Sharma",
+        "Chengkam Sangma",
+        "Agreas Sangma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Srinivas Sharath",
+      "squad": [
+        "Raj Biswa",
+        "Nishanta Chakrabaty",
+        "Jiwanjot Singh",
+        "Josiah Momin",
+        "Srinivas Sharath",
+        "Amiangshu Sen",
+        "Swarajeet Das",
+        "Akash Choudhary",
+        "Manish Sharma",
+        "Chengkam Sangma",
+        "Agreas Sangma"
+      ]
+    },
+    {
+      "name": "Arunachal Pradesh",
+      "short": "ARP",
+      "players": [
+        "Neelam Obi",
+        "Takam Jacob",
+        "Salil Malhotra",
+        "Amarjeet Sharma",
+        "Techi Neri",
+        "Kamsha Yangfo",
+        "Shuhel Akhtar Ansari",
+        "Mibom Mosu",
+        "Darge Bagra",
+        "Techi Tado",
+        "Chandan Kumar Singh"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Neelam Obi",
+      "squad": [
+        "Neelam Obi",
+        "Takam Jacob",
+        "Salil Malhotra",
+        "Amarjeet Sharma",
+        "Techi Neri",
+        "Kamsha Yangfo",
+        "Shuhel Akhtar Ansari",
+        "Mibom Mosu",
+        "Darge Bagra",
+        "Techi Tado",
+        "Chandan Kumar Singh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42208,
+    "url": "https://khelnow.com/live-cricket-score/meghalaya-vs-arunachal-pradesh-vijay-hazare-trophy-plate-19th-december-2026-42208",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

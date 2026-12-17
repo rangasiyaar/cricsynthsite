@@ -1,0 +1,338 @@
+{
+ "id": "mt-v-iai-t20-al-amarat-2026-12-16",
+ "innings": [
+  {
+   "team": "Muscat Thunders",
+   "runs": 95,
+   "wickets": 9,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Aryadevsinh Vaghela",
+     "dismissal": "c N Khan b P Ushettige",
+     "runs": 26,
+     "balls": 29,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Jatinder Singh",
+     "dismissal": "runout (M Imran / S Rahim)",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jeet Vrajesh Shah",
+     "dismissal": "runout (S Kavishka Fernando)",
+     "runs": 13,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Hashir Anwar Dafedar",
+     "dismissal": "c Abdul Rauf b M Raza",
+     "runs": 6,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Usama Aqeel Ahmad",
+     "dismissal": "c Abdul Rauf b M Raza",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Saumya Bhavin Sampat",
+     "dismissal": "c & b P Ushettige",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Siddharth Bukkapatnam",
+     "dismissal": "not out",
+     "runs": 25,
+     "balls": 32,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Samay Shrivastava",
+     "dismissal": "c & b M Raza",
+     "runs": 13,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ganesh Chandrashekhar",
+     "dismissal": "c M Raza b M Khan",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Afriedh KT",
+     "dismissal": "b M Khan",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Eisa Mohammad Asjad Shah",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Muhammad Imran",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Mansoor Ali Mazhar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shehzad Rahim",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mehran Khan",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nadeem Khan",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Muzahir Raza",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Pasindu Ushettige",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 8,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jatinder Singh",
+     "score": 2,
+     "over": "0.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Jeet Vrajesh Shah",
+     "score": 17,
+     "over": "2.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Hashir Anwar Dafedar",
+     "score": 46,
+     "over": "8.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Aryadevsinh Vaghela",
+     "score": 50,
+     "over": "9.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Usama Aqeel Ahmad",
+     "score": 52,
+     "over": "10.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Saumya Bhavin Sampat",
+     "score": 54,
+     "over": "11.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Samay Shrivastava",
+     "score": 80,
+     "over": "17.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Ganesh Chandrashekhar",
+     "score": 94,
+     "over": "19.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Afriedh KT",
+     "score": 94,
+     "over": "19.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 1,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 34
+  },
+  {
+   "team": "IAS Invincibles",
+   "runs": 97,
+   "wickets": 2,
+   "overs": "10",
+   "batting": [
+    {
+     "name": "Sadeep Kavishka Fernando",
+     "dismissal": "c Afriedh KT b S Bukkapatnam",
+     "runs": 34,
+     "balls": 24,
+     "fours": 5,
+     "sixes": 2
+    },
+    {
+     "name": "Savindu Parera",
+     "dismissal": "b S Shrivastava",
+     "runs": 26,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Asif Khan III",
+     "dismissal": "not out",
+     "runs": 15,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Abdul Rauf",
+     "dismissal": "not out",
+     "runs": 20,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Afriedh KT",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ganesh Chandrashekhar",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Eisa Mohammad Asjad Shah",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Samay Shrivastava",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Siddharth Bukkapatnam",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Savindu Parera",
+     "score": 48,
+     "over": "4.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sadeep Kavishka Fernando",
+     "score": 64,
+     "over": "7.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 1,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}

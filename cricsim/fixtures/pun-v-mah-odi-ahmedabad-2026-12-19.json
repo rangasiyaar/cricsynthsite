@@ -1,0 +1,113 @@
+{
+  "id": "pun-v-mah-odi-ahmedabad-2026-12-19",
+  "title": "Punjab v Maharashtra",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Gujarat College Ground, Ahmedabad",
+  "venue_search": "gujarat college ground",
+  "city": "Ahmedabad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Abhishek Sharma",
+        "Prabhsimran Singh",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Naman Dhir",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Sukhdeep Singh Bajwa",
+        "Harpreet Brar",
+        "Ashwani Kumar",
+        "Gursimran Singh"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Abhishek Sharma",
+      "squad": [
+        "Abhishek Sharma",
+        "Prabhsimran Singh",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Naman Dhir",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Sukhdeep Singh Bajwa",
+        "Harpreet Brar",
+        "Ashwani Kumar",
+        "Gursimran Singh"
+      ]
+    },
+    {
+      "name": "Maharashtra",
+      "short": "MAH",
+      "players": [
+        "Prithvi Shaw",
+        "Ankit Bawne",
+        "Sahil Parakh",
+        "Niraj Joshi",
+        "Tanay Sanghvi",
+        "Rushikesh Sonavne",
+        "Arshin Kulkarni",
+        "Shamshuzama Kazi",
+        "Vicky Ostwal",
+        "Pradeep Dadhe",
+        "Mukesh Choudhary"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Prithvi Shaw",
+      "squad": [
+        "Prithvi Shaw",
+        "Ankit Bawne",
+        "Sahil Parakh",
+        "Niraj Joshi",
+        "Tanay Sanghvi",
+        "Rushikesh Sonavne",
+        "Arshin Kulkarni",
+        "Shamshuzama Kazi",
+        "Vicky Ostwal",
+        "Pradeep Dadhe",
+        "Mukesh Choudhary"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42245,
+    "url": "https://khelnow.com/live-cricket-score/punjab-vs-maharashtra-vijay-hazare-trophy-elite-19th-december-2026-42245",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}
