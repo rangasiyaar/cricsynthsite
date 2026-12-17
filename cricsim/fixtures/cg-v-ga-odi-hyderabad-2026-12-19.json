@@ -1,0 +1,113 @@
+{
+  "id": "cg-v-ga-odi-hyderabad-2026-12-19",
+  "title": "Chandigarh v Goa",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Lal Bahadur Shastri Stadium, Hyderabad",
+  "venue_search": "lal bahadur shastri stadium",
+  "city": "Hyderabad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Chandigarh",
+      "short": "CG",
+      "players": [
+        "Manan Vohra",
+        "Shivam Bhambri",
+        "Arjun Azad",
+        "Sanyam Saini",
+        "Akshit Rana",
+        "Raj Angad Bawa",
+        "Chiragvir Dhindsa",
+        "Jagjit Singh Sandhu",
+        "Nishunk Birla",
+        "Mandeep Singh",
+        "Devang Kaushik"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Arjun Azad",
+      "squad": [
+        "Manan Vohra",
+        "Shivam Bhambri",
+        "Arjun Azad",
+        "Sanyam Saini",
+        "Akshit Rana",
+        "Raj Angad Bawa",
+        "Chiragvir Dhindsa",
+        "Jagjit Singh Sandhu",
+        "Nishunk Birla",
+        "Mandeep Singh",
+        "Devang Kaushik"
+      ]
+    },
+    {
+      "name": "Goa",
+      "short": "GA",
+      "players": [
+        "Abhinav Tejrana",
+        "Snehal Kauthankar",
+        "Rajashekhar Harikant",
+        "Deepraj Gaonkar",
+        "Manthan Khutkar",
+        "Lalit Yadav",
+        "Darshan Misal",
+        "Amulya Pandrekar",
+        "Yash Kasvankar",
+        "Ruthvik Naik",
+        "V Koushik"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Abhinav Tejrana",
+      "squad": [
+        "Abhinav Tejrana",
+        "Snehal Kauthankar",
+        "Rajashekhar Harikant",
+        "Deepraj Gaonkar",
+        "Manthan Khutkar",
+        "Lalit Yadav",
+        "Darshan Misal",
+        "Amulya Pandrekar",
+        "Yash Kasvankar",
+        "Ruthvik Naik",
+        "V Koushik"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42252,
+    "url": "https://khelnow.com/live-cricket-score/chandigarh-vs-goa-vijay-hazare-trophy-elite-19th-december-2026-42252",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

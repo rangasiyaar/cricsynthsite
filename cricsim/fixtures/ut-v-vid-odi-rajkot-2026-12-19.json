@@ -1,0 +1,113 @@
+{
+  "id": "ut-v-vid-odi-rajkot-2026-12-19",
+  "title": "Uttarakhand v Vidarbha",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground A, Rajkot",
+  "venue_search": "sanosara cricket ground a",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Uttarakhand",
+      "short": "UT",
+      "players": [
+        "Kunal Chandela",
+        "Saurabh Rawat",
+        "Aanjaneya Suryavanshi",
+        "Yuvraj Chaudhary",
+        "Lakshya Raichandani",
+        "Vaibhav Kandpal",
+        "Jagadeesha Suchith",
+        "Abhay Negi",
+        "Anmol Shah",
+        "Devendra Singh Bora",
+        "Janmejay Joshi"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kunal Chandela",
+      "squad": [
+        "Kunal Chandela",
+        "Saurabh Rawat",
+        "Aanjaneya Suryavanshi",
+        "Yuvraj Chaudhary",
+        "Lakshya Raichandani",
+        "Vaibhav Kandpal",
+        "Jagadeesha Suchith",
+        "Abhay Negi",
+        "Anmol Shah",
+        "Devendra Singh Bora",
+        "Janmejay Joshi"
+      ]
+    },
+    {
+      "name": "Vidarbha",
+      "short": "VID",
+      "players": [
+        "Atharva Taide",
+        "Aman Mokhade",
+        "Vaibhav Chouksey",
+        "Dhruv Shorey",
+        "Harsh Dubey",
+        "Ravikumar Samarth",
+        "Yash Rathod",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Darshan Nalkande",
+        "Nachiket Bhute"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR"
+      ],
+      "captain": "Harsh Dubey",
+      "squad": [
+        "Atharva Taide",
+        "Aman Mokhade",
+        "Vaibhav Chouksey",
+        "Dhruv Shorey",
+        "Harsh Dubey",
+        "Ravikumar Samarth",
+        "Yash Rathod",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Darshan Nalkande",
+        "Nachiket Bhute"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42256,
+    "url": "https://khelnow.com/live-cricket-score/uttarakhand-vs-vidarbha-vijay-hazare-trophy-elite-19th-december-2026-42256",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

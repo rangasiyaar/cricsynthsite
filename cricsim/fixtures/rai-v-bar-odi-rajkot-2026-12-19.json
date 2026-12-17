@@ -1,0 +1,113 @@
+{
+  "id": "rai-v-bar-odi-rajkot-2026-12-19",
+  "title": "Railways v Baroda",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Niranjan Shah Stadium C, Rajkot",
+  "venue_search": "niranjan shah stadium c",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Railways",
+      "short": "RAI",
+      "players": [
+        "Sahab Yuvraj Singh",
+        "Jayant Lakhan",
+        "Suraj Ahuja",
+        "Ravi Singh",
+        "Eshaan Goyal",
+        "Mohit Raut",
+        "Arpit Yadav",
+        "Zubair Ali",
+        "Rahul Sharma",
+        "Jamshed Alam",
+        "Shivam Chaudhary"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Ravi Singh",
+      "squad": [
+        "Sahab Yuvraj Singh",
+        "Jayant Lakhan",
+        "Suraj Ahuja",
+        "Ravi Singh",
+        "Eshaan Goyal",
+        "Mohit Raut",
+        "Arpit Yadav",
+        "Zubair Ali",
+        "Rahul Sharma",
+        "Jamshed Alam",
+        "Shivam Chaudhary"
+      ]
+    },
+    {
+      "name": "Baroda",
+      "short": "BAR",
+      "players": [
+        "Krunal Pandya",
+        "Jitesh Sharma",
+        "Shashwat Rawat",
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Priyanshu Moliya",
+        "Bhanu Pania",
+        "Aaryan Chavda",
+        "Rasikh Salam Dar",
+        "Safvan Patel",
+        "Atit Sheth"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Krunal Pandya",
+      "squad": [
+        "Krunal Pandya",
+        "Jitesh Sharma",
+        "Shashwat Rawat",
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Priyanshu Moliya",
+        "Bhanu Pania",
+        "Aaryan Chavda",
+        "Rasikh Salam Dar",
+        "Safvan Patel",
+        "Atit Sheth"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42255,
+    "url": "https://khelnow.com/live-cricket-score/railways-vs-baroda-vijay-hazare-trophy-elite-19th-december-2026-42255",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

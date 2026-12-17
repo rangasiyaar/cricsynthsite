@@ -1,0 +1,113 @@
+{
+  "id": "tri-v-ker-odi-ranchi-2026-12-19",
+  "title": "Tripura v Kerala",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Usha Martin Ground, Ranchi",
+  "venue_search": "usha martin ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tripura",
+      "short": "TRI",
+      "players": [
+        "Lakshay Thareja",
+        "Sentu Sarkar",
+        "Bikramjit Debnath",
+        "Bikramkumar Das",
+        "Mandeep Singh",
+        "Sridam Paul",
+        "Abhijit Sarkar",
+        "Tanmay Ghosh",
+        "Ajoy Sarkar",
+        "Manisankar  Murasingh",
+        "Chiranjit Paul"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Manisankar  Murasingh",
+      "squad": [
+        "Lakshay Thareja",
+        "Sentu Sarkar",
+        "Bikramjit Debnath",
+        "Bikramkumar Das",
+        "Mandeep Singh",
+        "Sridam Paul",
+        "Abhijit Sarkar",
+        "Tanmay Ghosh",
+        "Ajoy Sarkar",
+        "Manisankar  Murasingh",
+        "Chiranjit Paul"
+      ]
+    },
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Mohammed Azharuddeen",
+        "Krishna Devan",
+        "Krishna Prasad",
+        "Akhil Scaria",
+        "Abhishek Pratap Nair",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Jalaj Saxena",
+        "Nikhil Muraleedharan",
+        "Sijomon Joseph",
+        "Pavan Raj"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Krishna Prasad",
+      "squad": [
+        "Mohammed Azharuddeen",
+        "Krishna Devan",
+        "Krishna Prasad",
+        "Akhil Scaria",
+        "Abhishek Pratap Nair",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Jalaj Saxena",
+        "Nikhil Muraleedharan",
+        "Sijomon Joseph",
+        "Pavan Raj"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42250,
+    "url": "https://khelnow.com/live-cricket-score/tripura-vs-kerala-vijay-hazare-trophy-elite-19th-december-2026-42250",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "sau-v-ser-odi-bengaluru-2026-12-19",
+  "title": "Saurashtra v Services",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "M.Chinnaswamy Stadium, Bengaluru",
+  "venue_search": "m.chinnaswamy stadium",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Saurashtra",
+      "short": "SAU",
+      "players": [
+        "Vishvaraj Jadeja",
+        "Harvik Desai",
+        "Chirag Jani",
+        "Prerak Mankad",
+        "Ruchit Ahir",
+        "Samar Gajjar",
+        "Hetvik Kotak",
+        "Ankur Panwar",
+        "Chetan Sakariya",
+        "Parth Bhut",
+        "Pranav Karia"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Harvik Desai",
+      "squad": [
+        "Vishvaraj Jadeja",
+        "Harvik Desai",
+        "Chirag Jani",
+        "Prerak Mankad",
+        "Ruchit Ahir",
+        "Samar Gajjar",
+        "Hetvik Kotak",
+        "Ankur Panwar",
+        "Chetan Sakariya",
+        "Parth Bhut",
+        "Pranav Karia"
+      ]
+    },
+    {
+      "name": "Services",
+      "short": "SER",
+      "players": [
+        "Suraj Vashisht",
+        "Rajat Paliwal",
+        "Shivam Tiwari",
+        "Mohit Ahlawat",
+        "Arjun Sharma",
+        "Shubham Rohilla",
+        "Vineet Dhankhar",
+        "Pulkit Narang",
+        "Mohit Kumar",
+        "Poonam Poonia",
+        "Sachidanand Pandey"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Mohit Ahlawat",
+      "squad": [
+        "Suraj Vashisht",
+        "Rajat Paliwal",
+        "Shivam Tiwari",
+        "Mohit Ahlawat",
+        "Arjun Sharma",
+        "Shubham Rohilla",
+        "Vineet Dhankhar",
+        "Pulkit Narang",
+        "Mohit Kumar",
+        "Poonam Poonia",
+        "Sachidanand Pandey"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42258,
+    "url": "https://khelnow.com/live-cricket-score/saurashtra-vs-services-vijay-hazare-trophy-elite-19th-december-2026-42258",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

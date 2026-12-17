@@ -1,0 +1,113 @@
+{
+  "id": "nag-v-sikm-odi-indore-2026-12-19",
+  "title": "Nagaland v Sikkim",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 9th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Holkar Cricket Stadium, Indore",
+  "venue_search": "holkar cricket stadium",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nagaland",
+      "short": "NAG",
+      "players": [
+        "Hokaito Zhimomi",
+        "Rongsen Jonathan",
+        "Joshua Ozukum",
+        "Chetan Bist",
+        "Sedezhalie Rupero",
+        "Hem Chetri",
+        "Anil Gupta",
+        "Nagaho Chishi",
+        "Mughavi Sumi",
+        "Imliwati Lemtur",
+        "Kelhousilie Zaputou"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Hokaito Zhimomi",
+      "squad": [
+        "Hokaito Zhimomi",
+        "Rongsen Jonathan",
+        "Joshua Ozukum",
+        "Chetan Bist",
+        "Sedezhalie Rupero",
+        "Hem Chetri",
+        "Anil Gupta",
+        "Nagaho Chishi",
+        "Mughavi Sumi",
+        "Imliwati Lemtur",
+        "Kelhousilie Zaputou"
+      ]
+    },
+    {
+      "name": "Sikkim",
+      "short": "SIKM",
+      "players": [
+        "Nilesh Lamichaney",
+        "Amit Rajera",
+        "Ashish Thapa",
+        "Parth Palawat",
+        "Gurinder Singh",
+        "Kranthi Kumar",
+        "Satyajeet Bachhav",
+        "Ankur Malik",
+        "Palzor Tamang",
+        "Lee Yong Lepcha",
+        "Abishek Kumar"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Lee Yong Lepcha",
+      "squad": [
+        "Nilesh Lamichaney",
+        "Amit Rajera",
+        "Ashish Thapa",
+        "Parth Palawat",
+        "Gurinder Singh",
+        "Kranthi Kumar",
+        "Satyajeet Bachhav",
+        "Ankur Malik",
+        "Palzor Tamang",
+        "Lee Yong Lepcha",
+        "Abishek Kumar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42212,
+    "url": "https://khelnow.com/live-cricket-score/nagaland-vs-sikkim-vijay-hazare-trophy-plate-19th-december-2026-42212",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "him-v-cha-odi-anand-2026-12-19",
+  "title": "Himachal Pradesh v Chhattisgarh",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "ADSA Railways Cricket Ground, Anand",
+  "venue_search": "adsa railways cricket ground",
+  "city": "Anand",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Himachal Pradesh",
+      "short": "HIM",
+      "players": [
+        "Ankush Bains",
+        "Shubham Arora",
+        "Pukhraj Mann",
+        "Akash Vashist",
+        "Nehal Wadhera",
+        "Aryaman Singh-I",
+        "Mukul Negi",
+        "Vipin Sharma",
+        "Arpit Guleria",
+        "Ekant Sen",
+        "Rohit Kumar"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Pukhraj Mann",
+      "squad": [
+        "Ankush Bains",
+        "Shubham Arora",
+        "Pukhraj Mann",
+        "Akash Vashist",
+        "Nehal Wadhera",
+        "Aryaman Singh-I",
+        "Mukul Negi",
+        "Vipin Sharma",
+        "Arpit Guleria",
+        "Ekant Sen",
+        "Rohit Kumar"
+      ]
+    },
+    {
+      "name": "Chhattisgarh",
+      "short": "CHA",
+      "players": [
+        "Rahul Pradhan",
+        "Sourabh Majumdar",
+        "Pratham Jachak",
+        "Aayush Pandey",
+        "Amandeep Khare",
+        "Vikalp Tiwari",
+        "Vijay Yadav",
+        "Dharmendrasinh Jadeja",
+        "Dev Aditya Singh",
+        "Ajay Mandal",
+        "Jayant Yadav"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Vikalp Tiwari",
+      "squad": [
+        "Rahul Pradhan",
+        "Sourabh Majumdar",
+        "Pratham Jachak",
+        "Aayush Pandey",
+        "Amandeep Khare",
+        "Vikalp Tiwari",
+        "Vijay Yadav",
+        "Dharmendrasinh Jadeja",
+        "Dev Aditya Singh",
+        "Ajay Mandal",
+        "Jayant Yadav"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42246,
+    "url": "https://khelnow.com/live-cricket-score/himachal-pradesh-vs-chhattisgarh-vijay-hazare-trophy-elite-19th-december-2026-42246",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}
