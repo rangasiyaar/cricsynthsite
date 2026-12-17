@@ -1,0 +1,112 @@
+{
+  "id": "jk-v-har-odi-bengaluru-2026-12-19",
+  "title": "Jammu & Kashmir v Haryana",
+  "date": "2026-12-19",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "KSCA Cricket Ground, Bengaluru",
+  "venue_search": "ksca cricket ground",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Jammu & Kashmir",
+      "short": "JK",
+      "players": [
+        "Qamran Iqbal",
+        "Kanhaiya Wadhawan",
+        "Yawer Hassan",
+        "Vivrant Sharma",
+        "Shubham Khajuria",
+        "Abdul Samad",
+        "Sahil Lotra",
+        "Auqib Nabi Dar",
+        "Sunil Ram Kumar",
+        "Vanshaj Sharma",
+        "Umran Malik"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Shubham Khajuria",
+        "Qamran Iqbal",
+        "Abdul Samad",
+        "Kanhaiya Wadhawan",
+        "Yawer Hassan",
+        "Vivrant Sharma",
+        "Sahil Lotra",
+        "Auqib Nabi Dar",
+        "Sunil Ram Kumar",
+        "Vanshaj Sharma",
+        "Umran Malik"
+      ]
+    },
+    {
+      "name": "Haryana",
+      "short": "HAR",
+      "players": [
+        "Yashvardhan Dalal",
+        "Himanshu Rana",
+        "Ankit Kumar",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Rahul Tewatia",
+        "Sumit Kumar",
+        "Kanishk Chouhan",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Yuzvendra Chahal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Ankit Kumar",
+      "squad": [
+        "Yashvardhan Dalal",
+        "Himanshu Rana",
+        "Ankit Kumar",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Rahul Tewatia",
+        "Sumit Kumar",
+        "Kanishk Chouhan",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Yuzvendra Chahal"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42259,
+    "url": "https://khelnow.com/live-cricket-score/jammu-&-kashmir-vs-haryana-vijay-hazare-trophy-elite-19th-december-2026-42259",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}
