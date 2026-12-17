@@ -12,33 +12,33 @@
   "city": "Hobart",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Brisbane Heat won the toss and bowl first.",
   "teams": [
     {
       "name": "Hobart Hurricanes",
       "short": "HH",
       "players": [
-        "MJ Owen",
-        "TP Ward",
-        "BR McDermott",
-        "MS Wade",
-        "BJ Webster",
+        "Mitchell Owen",
+        "Shai Hope",
+        "Beau Webster",
+        "Ben McDermott",
+        "Tim David",
         "Nikhil Chaudhary",
-        "W Prestwidge",
-        "CJ Jordan",
+        "Nick Hobson",
         "Rishad Hossain",
-        "RP Meredith",
-        "B Stanlake"
+        "Riley Meredith",
+        "Adam Zampa",
+        "Billy Stanlake"
       ],
       "roles": [
+        "AR",
+        "WK",
+        "AR",
         "BAT",
         "BAT",
+        "AR",
         "BAT",
-        "BAT",
-        "BOWL",
-        "BOWL",
-        "BOWL",
-        "BAT",
+        "AR",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -55,7 +55,8 @@
         "Rishad Hossain",
         "RP Meredith",
         "B Stanlake"
-      ]
+      ],
+      "captain": "Ben McDermott"
     },
     {
       "name": "Brisbane Heat",
@@ -106,7 +107,8 @@
     "kn": 40520,
     "url": "https://khelnow.com/live-cricket-score/hobart-hurricanes-vs-brisbane-heat-big-bash-league-17th-december-2026-40520",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 0
 }
