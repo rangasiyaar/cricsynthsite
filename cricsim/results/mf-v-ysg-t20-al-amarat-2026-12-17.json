@@ -1,0 +1,374 @@
+{
+ "id": "mf-v-ysg-t20-al-amarat-2026-12-17",
+ "innings": [
+  {
+   "team": "Mustafa Fragrance",
+   "runs": 92,
+   "wickets": 10,
+   "overs": "16.5",
+   "batting": [
+    {
+     "name": "Jabir Khan",
+     "dismissal": "c S Sharat Mohan Kurup b S Ahmed",
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rana Muhammad Naeem",
+     "dismissal": "lbw b S Ahmed",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mainuddin Monir",
+     "dismissal": "c A Mahesh b S Ahmed",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Narayana Satish",
+     "dismissal": "c A Mahesh b Yashas GL",
+     "runs": 6,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nizamuddin Fahim",
+     "dismissal": "b Yashas GL",
+     "runs": 5,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Shehbaz Nasar",
+     "dismissal": "b U Afridi",
+     "runs": 30,
+     "balls": 33,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Syed Ghouse Hussaini",
+     "dismissal": "c U Afridi b Yashas GL",
+     "runs": 6,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sohail Ahmad",
+     "dismissal": "c Z Amanat b Yashas GL",
+     "runs": 1,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Imran Ali",
+     "dismissal": "b U Afridi",
+     "runs": 13,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Shahbaz Shah Hussain",
+     "dismissal": "not out",
+     "runs": 11,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Usman Ali",
+     "dismissal": "c S Sharat Mohan Kurup b U Afridi",
+     "runs": 2,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Shah Faisal",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Shakeel Ahmed",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Yashas GL",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Usman Afridi",
+     "overs": "3.5",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kamaleeshwaran Ambikapathy",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shravan Sharat Mohan Kurup",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rana Muhammad Naeem",
+     "score": 6,
+     "over": "1.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mainuddin Monir",
+     "score": 6,
+     "over": "1.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jabir Khan",
+     "score": 7,
+     "over": "1.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Narayana Satish",
+     "score": 18,
+     "over": "4.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nizamuddin Fahim",
+     "score": 23,
+     "over": "4.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Syed Ghouse Hussaini",
+     "score": 32,
+     "over": "6.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sohail Ahmad",
+     "score": 43,
+     "over": "8.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Imran Ali",
+     "score": 77,
+     "over": "13.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Shehbaz Nasar",
+     "score": 78,
+     "over": "13.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Usman Ali",
+     "score": 92,
+     "over": "16.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 6,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 31
+  },
+  {
+   "team": "Yalla Shabab Giants",
+   "runs": 93,
+   "wickets": 4,
+   "overs": "12.5",
+   "batting": [
+    {
+     "name": "Zohaib Amanat",
+     "dismissal": "c S G Hussaini b I Ali",
+     "runs": 12,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Shravan Sharat Mohan Kurup",
+     "dismissal": "c Us Ali b I Ali",
+     "runs": 21,
+     "balls": 18,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Sanju Sanjeev",
+     "dismissal": "c S Shah Hussain b M Monir",
+     "runs": 36,
+     "balls": 24,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Kamaleeshwaran Ambikapathy",
+     "dismissal": "not out",
+     "runs": 15,
+     "balls": 17,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Usman Afridi",
+     "dismissal": "c S Nasar b M Monir",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ameer Zeeshan Nazar",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Usman Ali",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shahbaz Shah Hussain",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rana Muhammad Naeem",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Imran Ali",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Mainuddin Monir",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jabir Khan",
+     "overs": "0.5",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shravan Sharat Mohan Kurup",
+     "score": 33,
+     "over": "4.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Zohaib Amanat",
+     "score": 34,
+     "over": "4.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sanju Sanjeev",
+     "score": 87,
+     "over": "11.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Usman Afridi",
+     "score": 89,
+     "over": "11.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Yalla Shabab Giants won",
+ "winner": "Yalla Shabab Giants"
+}
