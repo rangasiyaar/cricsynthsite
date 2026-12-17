@@ -12,38 +12,38 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Majees Titans won the toss and bowl first.",
   "teams": [
     {
       "name": "Majees Titans",
       "short": "MAT",
       "players": [
+        "Aamir Kaleem",
         "Abhinav Sharma",
         "Adnan Khan",
         "Aryan Bisht",
+        "Hamd Ullah Khalil",
         "Hammad Mirza",
         "Hemal Tandel",
-        "Jan Shafiq",
-        "Pruthvikumar Macchi",
         "Syed Amir Shah",
         "Ubaid Ullah",
         "Vinayak Shukla",
         "Wasim Ali"
       ],
       "roles": [
+        "AR",
         "BAT",
         "BAT",
         "BOWL",
+        "AR",
         "BAT",
         "BOWL",
-        "BOWL",
-        "BAT",
         "BOWL",
         "BOWL",
         "WK",
         "AR"
       ],
-      "captain": "Wasim Ali",
+      "captain": "Aamir Kaleem",
       "squad": [
         "Abhinav Sharma",
         "Adnan Khan",
@@ -62,32 +62,32 @@
       "name": "IAS Invincibles",
       "short": "IAI",
       "players": [
-        "Amanullah Rafiqi",
+        "Abdul Rauf",
         "Asif Khan III",
         "Muhammad Imran",
-        "Sufyan Yousaf",
-        "Nadeem Khan",
         "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
         "Sadeep Kavishka Fernando",
         "Savindu Parera",
         "Shehzad Rahim",
-        "Shivansh Kapoor",
-        "Sufyan Mehmood"
+        "Shivansh Kapoor"
       ],
       "roles": [
-        "BAT",
-        "AR",
-        "BOWL",
         "WK",
         "AR",
+        "BOWL",
         "BAT",
+        "AR",
+        "AR",
+        "AR",
         "BAT",
         "BAT",
         "AR",
-        "BAT",
-        "AR"
+        "BAT"
       ],
-      "captain": "Savindu Parera",
+      "captain": "Mehran Khan",
       "squad": [
         "Amanullah Rafiqi",
         "Asif Khan III",
@@ -107,7 +107,8 @@
     "kn": 42091,
     "url": "https://khelnow.com/live-cricket-score/majees-titans-vs-ias-invincibles-oman-d20-league-17th-december-2026-42091",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "oman-d20-league-2026"
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 1
 }
