@@ -12,7 +12,7 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Italy won the toss and bowl first.",
   "teams": [
     {
       "name": "Italy",
@@ -27,7 +27,7 @@
         "Harry Manenti",
         "Rakibul Hasan",
         "Ali Hasan",
-        "Grant Stewart",
+        "Jaspreet Singh",
         "Crishan Kalugamage"
       ],
       "roles": [
@@ -65,21 +65,21 @@
         "Meet Bhavsar",
         "Clinto Anto",
         "Bilal Tahir",
-        "Ali Zaheer",
         "Ravija Sandaruwan",
+        "Nimish Lathif",
         "Muhammad Umar",
         "Mohammed Aslam Nawfer",
         "Yasin Patel",
         "Ansal Nazzar",
         "Mohamed Shafeeq",
-        "Muhammad Aqif Farooq"
+        "Shiraz Khan Shereef"
       ],
       "roles": [
         "BAT",
         "WK",
         "BAT",
-        "BAT",
-        "BAT",
+        "AR",
+        "AR",
         "AR",
         "AR",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 42056,
     "url": "https://khelnow.com/live-cricket-score/italy-vs-kuwait-icc-cricket-world-cup-qualifier-play-off-17th-december-2026-42056",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026",
+  "batting_first": 1
 }
