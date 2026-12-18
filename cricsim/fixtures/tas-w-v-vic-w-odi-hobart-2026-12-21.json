@@ -1,0 +1,113 @@
+{
+  "id": "tas-w-v-vic-w-odi-hobart-2026-12-21",
+  "title": "Tasmania Women v Victoria Women",
+  "date": "2026-12-21",
+  "start_time": "05:00",
+  "format": "OD",
+  "gender": "female",
+  "competition": "Women's National Cricket League · Match 12",
+  "comp_key": "women-s-national-cricket-league",
+  "venue": "Bellerive Oval, Hobart",
+  "venue_search": "bellerive oval",
+  "city": "Hobart",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tasmania Women",
+      "short": "TAS-W",
+      "players": [
+        "Lizelle Lee",
+        "Rachel Trenaman",
+        "Nicola Carey",
+        "Ella Hayward",
+        "Naomi Stalenberg",
+        "Courtney Sippel",
+        "Tabatha Saville",
+        "Laura Harris",
+        "Hayley Silver holmes",
+        "Lauren Smith",
+        "Maisy Gibson"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Maisy Gibson",
+      "squad": [
+        "Lizelle Lee",
+        "Rachel Trenaman",
+        "Nicola Carey",
+        "Ella Hayward",
+        "Naomi Stalenberg",
+        "Courtney Sippel",
+        "Tabatha Saville",
+        "Laura Harris",
+        "Hayley Silver holmes",
+        "Lauren Smith",
+        "Maisy Gibson"
+      ]
+    },
+    {
+      "name": "Victoria Women",
+      "short": "VIC-W",
+      "players": [
+        "Rhys McKenna",
+        "Samara Dulvin",
+        "Hasrat Gill",
+        "Tess Flintoff",
+        "Nicole Faltum",
+        "Olivia Henry",
+        "Molly Strano",
+        "Georgia Prestwidge",
+        "Zoe Samuel",
+        "Tayla Vlaeminck",
+        "Ira Aery"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Nicole Faltum",
+      "squad": [
+        "Rhys McKenna",
+        "Samara Dulvin",
+        "Hasrat Gill",
+        "Tess Flintoff",
+        "Nicole Faltum",
+        "Olivia Henry",
+        "Molly Strano",
+        "Georgia Prestwidge",
+        "Zoe Samuel",
+        "Tayla Vlaeminck",
+        "Ira Aery"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41097,
+    "url": "https://khelnow.com/live-cricket-score/tasmania-women-vs-victoria-women-women's-national-cricket-league-20th-december-2026-41097",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "women-s-national-cricket-league-2026"
+}
