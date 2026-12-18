@@ -1,0 +1,113 @@
+{
+  "id": "mt-v-ysg-t20-al-amarat-2026-12-20",
+  "title": "Muscat Thunders v Yalla Shabab Giants",
+  "date": "2026-12-20",
+  "start_time": "20:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 30th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Muscat Thunders",
+      "short": "MT",
+      "players": [
+        "Afriedh KT",
+        "Aryadevsinh Vaghela",
+        "Ganesh Chandrashekhar",
+        "Hashir Anwar Dafedar",
+        "Jatinder Singh",
+        "Jeet Vrajesh Shah",
+        "Samay Shrivastava",
+        "Sandeep Goud",
+        "Saumya Bhavin Sampat",
+        "Siddharth Bukkapatnam",
+        "Usama Aqeel Ahmad"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Jatinder Singh",
+      "squad": [
+        "Afriedh KT",
+        "Aryadevsinh Vaghela",
+        "Ganesh Chandrashekhar",
+        "Hashir Anwar Dafedar",
+        "Jatinder Singh",
+        "Jeet Vrajesh Shah",
+        "Samay Shrivastava",
+        "Sandeep Goud",
+        "Saumya Bhavin Sampat",
+        "Siddharth Bukkapatnam",
+        "Usama Aqeel Ahmad"
+      ]
+    },
+    {
+      "name": "Yalla Shabab Giants",
+      "short": "YSG",
+      "players": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Shah Faisal",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Shravan Sharat Mohan Kurup",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Ameer Zeeshan Nazar",
+      "squad": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Shah Faisal",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Shravan Sharat Mohan Kurup",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42098,
+    "url": "https://khelnow.com/live-cricket-score/muscat-thunders-vs-yalla-shabab-giants-oman-d20-league-20th-december-2026-42098",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
