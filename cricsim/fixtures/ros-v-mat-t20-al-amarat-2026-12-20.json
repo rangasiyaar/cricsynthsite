@@ -1,0 +1,113 @@
+{
+  "id": "ros-v-mat-t20-al-amarat-2026-12-20",
+  "title": "Royal Oman Stallions v Majees Titans",
+  "date": "2026-12-20",
+  "start_time": "16:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 29th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Royal Oman Stallions",
+      "short": "ROS",
+      "players": [
+        "Hasnain Ul Wahab",
+        "Hassnain Ali Shah",
+        "Junaid Ahmad",
+        "Karan Sonavale",
+        "Sami Khan",
+        "Madhav Nagulluri",
+        "Mujibur Ali",
+        "Mohammed Nadeem",
+        "Sabin Raj",
+        "Sagar Parmar",
+        "Usman Shah"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Sami Khan",
+      "squad": [
+        "Hasnain Ul Wahab",
+        "Hassnain Ali Shah",
+        "Junaid Ahmad",
+        "Karan Sonavale",
+        "Sami Khan",
+        "Madhav Nagulluri",
+        "Mujibur Ali",
+        "Mohammed Nadeem",
+        "Sabin Raj",
+        "Sagar Parmar",
+        "Usman Shah"
+      ]
+    },
+    {
+      "name": "Majees Titans",
+      "short": "MAT",
+      "players": [
+        "Aamir Kaleem",
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hamd Ullah Khalil",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "AR"
+      ],
+      "captain": "Aamir Kaleem",
+      "squad": [
+        "Aamir Kaleem",
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hamd Ullah Khalil",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42097,
+    "url": "https://khelnow.com/live-cricket-score/royal-oman-stallions-vs-majees-titans-oman-d20-league-20th-december-2026-42097",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
