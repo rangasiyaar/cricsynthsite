@@ -1,0 +1,345 @@
+{
+ "id": "sl-wu19-v-pak-wu19-t20-dubai-2026-12-18",
+ "innings": [
+  {
+   "team": "Pakistan Women Under-19s",
+   "runs": 83,
+   "wickets": 8,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Komal Khan",
+     "dismissal": "b Chamodhi Herath",
+     "runs": 11,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ravail Farhan",
+     "dismissal": "c P Methsara b Chamodhi Herath",
+     "runs": 8,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Zoofishan Ayyaz",
+     "dismissal": "c D Sewmini b Aseni Thalagune",
+     "runs": 5,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aqsa Habib",
+     "dismissal": "st N Isuranjali b Chamodhi Herath",
+     "runs": 28,
+     "balls": 45,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Memoona Khalid",
+     "dismissal": "c U Peiris b L Thilakarathne",
+     "runs": 18,
+     "balls": 28,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Fizza Fiaz",
+     "dismissal": "runout (S Kavindi / N Isuranjali)",
+     "runs": 2,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shahar Bano",
+     "dismissal": "st N Isuranjali b C Praboda",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Alzoha Hammad",
+     "dismissal": "lbw b C Praboda",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mahnoor Zeb",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rozina Akram",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chamudi Praboda",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Danodya Sewmini",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chamodhi Herath",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aseni Thalagune",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Pramudi Methsara",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Limansa Thilakarathne",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ravail Farhan",
+     "score": 18,
+     "over": "3.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Zoofishan Ayyaz",
+     "score": 24,
+     "over": "4.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Komal Khan",
+     "score": 26,
+     "over": "5.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Memoona Khalid",
+     "score": 65,
+     "over": "15.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Fizza Fiaz",
+     "score": 69,
+     "over": "16.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shahar Bano",
+     "score": 74,
+     "over": "17.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Alzoha Hammad",
+     "score": 74,
+     "over": "17.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Aqsa Habib",
+     "score": 81,
+     "over": "19.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 26
+  },
+  {
+   "team": "Sri Lanka Women Under-19s",
+   "runs": 87,
+   "wickets": 4,
+   "overs": "13.3",
+   "batting": [
+    {
+     "name": "Sanjana Kavindi",
+     "dismissal": "b M Zeb",
+     "runs": 11,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Vimoksha Balasuriya",
+     "dismissal": "c A Hammad b R Akram",
+     "runs": 4,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nethagi Isuranjali",
+     "dismissal": "c & b R Akram",
+     "runs": 8,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Limansa Thilakarathne",
+     "dismissal": "b R Akram",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Danodya Sewmini",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Umayangana Peiris",
+     "dismissal": "not out",
+     "runs": 39,
+     "balls": 36,
+     "fours": 5,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mahnoor Zeb",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rozina Akram",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shahar Bano",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Memoona Khalid",
+     "overs": "2.3",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Maham Nazakat",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Vimoksha Balasuriya",
+     "score": 10,
+     "over": "1.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sanjana Kavindi",
+     "score": 18,
+     "over": "2.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Limansa Thilakarathne",
+     "score": 19,
+     "over": "3.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nethagi Isuranjali",
+     "score": 24,
+     "over": "3.5"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 0,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Sri Lanka Women Under-19s won",
+ "winner": "Sri Lanka Women Under-19s"
+}
