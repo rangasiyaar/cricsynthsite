@@ -1,0 +1,113 @@
+{
+  "id": "iai-v-mf-t20-al-amarat-2026-12-20",
+  "title": "IAS Invincibles v Mustafa Fragrance",
+  "date": "2026-12-20",
+  "start_time": "11:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 28th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "IAS Invincibles",
+      "short": "IAI",
+      "players": [
+        "Abdul Rauf",
+        "Asif Khan III",
+        "Muhammad Imran",
+        "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Shivansh Kapoor"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Mehran Khan",
+      "squad": [
+        "Abdul Rauf",
+        "Asif Khan III",
+        "Muhammad Imran",
+        "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Shivansh Kapoor"
+      ]
+    },
+    {
+      "name": "Mustafa Fragrance",
+      "short": "MF",
+      "players": [
+        "Imran Ali",
+        "Mainuddin Monir",
+        "Jabir Khan",
+        "Narayana Satish",
+        "Nizamuddin Fahim",
+        "Rana Muhammad Naeem",
+        "Shahbaz Shah Hussain",
+        "Shehbaz Nasar",
+        "Sohail Ahmad",
+        "Syed Ghouse Hussaini",
+        "Usman Ali"
+      ],
+      "roles": [
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Shehbaz Nasar",
+      "squad": [
+        "Imran Ali",
+        "Mainuddin Monir",
+        "Jabir Khan",
+        "Narayana Satish",
+        "Nizamuddin Fahim",
+        "Rana Muhammad Naeem",
+        "Shahbaz Shah Hussain",
+        "Shehbaz Nasar",
+        "Sohail Ahmad",
+        "Syed Ghouse Hussaini",
+        "Usman Ali"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42096,
+    "url": "https://khelnow.com/live-cricket-score/ias-invincibles-vs-mustafa-fragrance-oman-d20-league-20th-december-2026-42096",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
