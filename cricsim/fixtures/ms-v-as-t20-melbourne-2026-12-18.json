@@ -12,34 +12,34 @@
   "city": "Melbourne",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Melbourne Stars won the toss and bowl first.",
   "teams": [
     {
       "name": "Melbourne Stars",
       "short": "MS",
       "players": [
-        "SB Harper",
-        "TF Rogers",
-        "JM Clarke",
-        "HWR Cartwright",
-        "C Kellaway",
-        "MP Stoinis",
-        "GJ Maxwell",
-        "TK Curran",
-        "MJ Swepson",
-        "Haris Rauf",
-        "PM Siddle"
+        "Paul Walter",
+        "Sam Harper",
+        "Macalister Wright",
+        "Blake Macdonald",
+        "Hilton Cartwright",
+        "Matthew Spoors",
+        "Glenn Maxwell",
+        "Jamie Overton",
+        "Craig Overton",
+        "Todd Murphy",
+        "Peter Siddle"
       ],
       "roles": [
+        "AR",
         "WK",
+        "AR",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "BOWL",
-        "BOWL",
-        "BOWL",
-        "BOWL",
+        "AR",
+        "AR",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -55,33 +55,34 @@
         "MJ Swepson",
         "Haris Rauf",
         "PM Siddle"
-      ]
+      ],
+      "captain": "Peter Siddle"
     },
     {
       "name": "Adelaide Strikers",
       "short": "AS",
       "players": [
-        "Matthew Short",
-        "Ben Stokes",
-        "Mackenzie Harvey",
-        "Liam Scott",
         "Mark Chapman",
         "Jason Sangha",
-        "Jerrssis Wadia",
+        "Mackenzie Harvey",
+        "Ben Stokes",
+        "Matthew Short",
+        "Liam Scott",
         "Lachlan Bangs",
         "Henry Thornton",
         "Haris Rauf",
-        "Lloyd Pope"
+        "Lloyd Pope",
+        "Jerrssis Wadia"
       ],
       "roles": [
-        "AR",
-        "AR",
+        "BAT",
+        "BAT",
         "BAT",
         "AR",
         "AR",
-        "BAT",
+        "AR",
+        "AR",
         "BOWL",
-        "BAT",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -106,7 +107,8 @@
     "kn": 40522,
     "url": "https://khelnow.com/live-cricket-score/melbourne-stars-vs-adelaide-strikers-big-bash-league-18th-december-2026-40522",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 1
 }
