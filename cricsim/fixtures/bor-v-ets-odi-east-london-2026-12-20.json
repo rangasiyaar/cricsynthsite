@@ -1,0 +1,113 @@
+{
+  "id": "bor-v-ets-odi-east-london-2026-12-20",
+  "title": "Border v Eastern Storm",
+  "date": "2026-12-20",
+  "start_time": "13:30",
+  "format": "OD",
+  "gender": "male",
+  "competition": "CSA One-Day Challenge Division II · 13th Match",
+  "comp_key": "csa-one-day-challenge-division-ii",
+  "venue": "Buffalo Park, East London",
+  "venue_search": "buffalo park",
+  "city": "East London",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Border",
+      "short": "BOR",
+      "players": [
+        "Jerome Bossr",
+        "Lihle Sizani",
+        "Jason Niemand",
+        "Michael Copeland",
+        "Christiaan du Toit",
+        "Mncedisi Malika",
+        "Jan Coetzer",
+        "Alindile Mhletywa",
+        "Sithembile Langa",
+        "Kgaudisa Molefe",
+        "Sanele Mnqayi"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Jerome Bossr",
+      "squad": [
+        "Jerome Bossr",
+        "Lihle Sizani",
+        "Jason Niemand",
+        "Michael Copeland",
+        "Christiaan du Toit",
+        "Mncedisi Malika",
+        "Jan Coetzer",
+        "Alindile Mhletywa",
+        "Sithembile Langa",
+        "Kgaudisa Molefe",
+        "Sanele Mnqayi"
+      ]
+    },
+    {
+      "name": "Eastern Storm",
+      "short": "ETS",
+      "players": [
+        "Jurie Snyman",
+        "Kabelo Sekhukhune",
+        "Christopher Britz",
+        "Ronan Hermann",
+        "Dewan Marais",
+        "Sabelo Mabanga",
+        "Jaden Govender",
+        "Chad Classen",
+        "Tumelo Simelane",
+        "Adam Kruger",
+        "Kaylan Archary"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Christopher Britz",
+      "squad": [
+        "Jurie Snyman",
+        "Kabelo Sekhukhune",
+        "Christopher Britz",
+        "Ronan Hermann",
+        "Dewan Marais",
+        "Sabelo Mabanga",
+        "Jaden Govender",
+        "Chad Classen",
+        "Tumelo Simelane",
+        "Adam Kruger",
+        "Kaylan Archary"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40957,
+    "url": "https://khelnow.com/live-cricket-score/border-vs-eastern-storm-csa-one-day-challenge-division-ii-20th-december-2026-40957",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "csa-one-day-challenge-division-ii-2026"
+}

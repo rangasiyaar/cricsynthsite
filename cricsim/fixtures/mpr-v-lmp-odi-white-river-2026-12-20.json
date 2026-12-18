@@ -1,0 +1,113 @@
+{
+  "id": "mpr-v-lmp-odi-white-river-2026-12-20",
+  "title": "Mpumalanga Rhinos v Limpopo",
+  "date": "2026-12-20",
+  "start_time": "13:30",
+  "format": "OD",
+  "gender": "male",
+  "competition": "CSA One-Day Challenge Division II · 15th Match",
+  "comp_key": "csa-one-day-challenge-division-ii",
+  "venue": "Uplands College, White River",
+  "venue_search": "uplands college",
+  "city": "White River",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Mpumalanga Rhinos",
+      "short": "MPR",
+      "players": [
+        "Karabo Mogotsi",
+        "Garnett Tarr",
+        "Muhammed Mayet",
+        "Ruben du Toit",
+        "Yassar Cook",
+        "Bryn Brokensha",
+        "Thabile Hlatuka",
+        "Smangaliso Nhlebela",
+        "Curtleigh Koetzee",
+        "Themba Maupa",
+        "Bruce Nel"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT",
+        "WK"
+      ],
+      "captain": "Muhammed Mayet",
+      "squad": [
+        "Karabo Mogotsi",
+        "Garnett Tarr",
+        "Muhammed Mayet",
+        "Ruben du Toit",
+        "Yassar Cook",
+        "Bryn Brokensha",
+        "Thabile Hlatuka",
+        "Smangaliso Nhlebela",
+        "Curtleigh Koetzee",
+        "Themba Maupa",
+        "Bruce Nel"
+      ]
+    },
+    {
+      "name": "Limpopo",
+      "short": "LMP",
+      "players": [
+        "Tylor Trenoweth",
+        "Ernest Kemm",
+        "Liam Peters",
+        "Abdullah Bayoumy",
+        "Christoffel Klijnhans",
+        "Ximus du Plooy",
+        "Nyiko Shikwambana",
+        "Kyle Landsberg",
+        "Marcello Piedt",
+        "Irvin Hlompo Modimokoane",
+        "Lesego Kokohlabana"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ernest Kemm",
+      "squad": [
+        "Tylor Trenoweth",
+        "Ernest Kemm",
+        "Liam Peters",
+        "Abdullah Bayoumy",
+        "Christoffel Klijnhans",
+        "Ximus du Plooy",
+        "Nyiko Shikwambana",
+        "Kyle Landsberg",
+        "Marcello Piedt",
+        "Irvin Hlompo Modimokoane",
+        "Lesego Kokohlabana"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40959,
+    "url": "https://khelnow.com/live-cricket-score/mpumalanga-rhinos-vs-limpopo-csa-one-day-challenge-division-ii-20th-december-2026-40959",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "csa-one-day-challenge-division-ii-2026"
+}
