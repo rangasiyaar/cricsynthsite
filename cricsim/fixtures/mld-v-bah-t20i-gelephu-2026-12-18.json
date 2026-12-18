@@ -12,38 +12,38 @@
   "city": "Gelephu",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Bahrain won the toss and bat first.",
   "teams": [
     {
       "name": "Maldives",
       "short": "MLD",
       "players": [
-        "Sampath Dinesh",
-        "Abdulla Ibrahim Mabsar",
         "Adam Nasif Umar",
-        "Oshen Theekshana",
-        "Iqbal Sheraz",
+        "Ameel Mauroof",
         "Ibrahim Hassan Shaof",
         "Ismail Ali",
-        "Ibrahim Rizan",
-        "Leem Shafeeq",
+        "Abdulla Ibrahim Mabsar",
+        "Janaka Malinda",
+        "Nifraz Nazme",
+        "Oshen Theekshana",
         "Prageeth Gunathilake",
-        "Janaka Malinda"
+        "Sampath Dinesh",
+        "Iqbal Sheraz"
       ],
       "roles": [
         "BAT",
-        "BAT",
+        "AR",
         "WK",
-        "BAT",
-        "BAT",
         "AR",
-        "AR",
+        "BAT",
         "BOWL",
         "BOWL",
+        "BAT",
         "BOWL",
-        "BOWL"
+        "BAT",
+        "BAT"
       ],
-      "captain": "Ibrahim Hassan Shaof",
+      "captain": "Adam Nasif Umar",
       "squad": [
         "Sampath Dinesh",
         "Abdulla Ibrahim Mabsar",
@@ -63,29 +63,29 @@
       "short": "BAH",
       "players": [
         "Ahmer Bin Nasir",
+        "Asif Ali",
+        "Amaish Rana",
+        "Asif Javed Basher Ahmed",
+        "Asif Shaikh",
+        "Imran Javed Anwar",
+        "Imran Khan",
         "Usman Saleem",
         "Prashanth Kurup",
         "Sohail Ahmed",
-        "Asif Ali",
-        "Imran Javed Anwar",
-        "Amaish Rana",
-        "Asif Javed Basher Ahmed",
-        "Imran Khan",
-        "Abdullah Mohd Yousaf",
-        "Asif Shaikh"
+        "Muhammad Tariq Saleem"
       ],
       "roles": [
         "BAT",
-        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
         "WK",
         "BAT",
-        "AR",
-        "AR",
-        "AR",
-        "AR",
-        "BOWL",
-        "BOWL",
-        "BOWL"
+        "BAT",
+        "AR"
       ],
       "captain": "Asif Ali",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42181,
     "url": "https://khelnow.com/live-cricket-score/maldives-vs-bahrain-bhutan-t20i-tri-series-18th-december-2026-42181",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "bhutan-t20i-tri-series-2026"
+  "series_id": "bhutan-t20i-tri-series-2026",
+  "batting_first": 1
 }
