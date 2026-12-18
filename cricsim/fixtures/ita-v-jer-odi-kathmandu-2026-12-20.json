@@ -1,0 +1,113 @@
+{
+  "id": "ita-v-jer-odi-kathmandu-2026-12-20",
+  "title": "Italy v Jersey",
+  "date": "2026-12-20",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 26th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Mulpani Cricket Ground, Kathmandu",
+  "venue_search": "mulpani cricket ground",
+  "city": "Kathmandu",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Italy",
+      "short": "ITA",
+      "players": [
+        "Gian-Piero Meade",
+        "Marcus Campopiano",
+        "Wayne Madsen",
+        "Akash Senaratne",
+        "Justin Mosca",
+        "JJ Smuts",
+        "Harry Manenti",
+        "Rakibul Hasan",
+        "Ali Hasan",
+        "Jaspreet Singh",
+        "Crishan Kalugamage"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Harry Manenti",
+      "squad": [
+        "Gian-Piero Meade",
+        "Marcus Campopiano",
+        "Wayne Madsen",
+        "Akash Senaratne",
+        "Justin Mosca",
+        "JJ Smuts",
+        "Harry Manenti",
+        "Rakibul Hasan",
+        "Ali Hasan",
+        "Jaspreet Singh",
+        "Crishan Kalugamage"
+      ]
+    },
+    {
+      "name": "Jersey",
+      "short": "JER",
+      "players": [
+        "Scott van Breda",
+        "Jake Dunford",
+        "Patrick Gouge",
+        "Charlie Brennan",
+        "Zak Tribe",
+        "Jonty Jenner",
+        "Josh Lawrenson",
+        "Benjamin Ward",
+        "Harrison Carlyon",
+        "Charles Perchard",
+        "George Richardson"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Charles Perchard",
+      "squad": [
+        "Scott van Breda",
+        "Jake Dunford",
+        "Patrick Gouge",
+        "Charlie Brennan",
+        "Zak Tribe",
+        "Jonty Jenner",
+        "Josh Lawrenson",
+        "Benjamin Ward",
+        "Harrison Carlyon",
+        "Charles Perchard",
+        "George Richardson"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42061,
+    "url": "https://khelnow.com/live-cricket-score/italy-vs-jersey-icc-cricket-world-cup-qualifier-play-off-20th-december-2026-42061",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "nam-v-uae-odi-kirtipur-2026-12-20",
+  "title": "Namibia v United Arab Emirates",
+  "date": "2026-12-20",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 25th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+  "venue_search": "tribhuvan university international cricket ground",
+  "city": "Kirtipur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Namibia",
+      "short": "NAM",
+      "players": [
+        "Zane Green",
+        "Malan Kruger",
+        "Louren Steenkamp",
+        "Alexander Busing Volschenk",
+        "Gerhard Erasmus",
+        "Jan Frylinck",
+        "Jonathan Smit",
+        "Jan Balt",
+        "Bernard Scholtz",
+        "Jack Brassell",
+        "Tim Short"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Gerhard Erasmus",
+      "squad": [
+        "Zane Green",
+        "Malan Kruger",
+        "Louren Steenkamp",
+        "Alexander Busing Volschenk",
+        "Gerhard Erasmus",
+        "Jan Frylinck",
+        "Jonathan Smit",
+        "Jan Balt",
+        "Bernard Scholtz",
+        "Jack Brassell",
+        "Tim Short"
+      ]
+    },
+    {
+      "name": "United Arab Emirates",
+      "short": "UAE",
+      "players": [
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
+        "Tanish Suri",
+        "Harpreet Singh Bhatia",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Alishan Sharafu",
+        "Khuzaima Bin Tanvir"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Rahul Chopra",
+      "squad": [
+        "Rahul Chopra",
+        "Vriitya Aravind",
+        "Adeeb Usmani",
+        "Tanish Suri",
+        "Harpreet Singh Bhatia",
+        "Ali Naseer",
+        "Aayan Afzal Khan",
+        "Awais Ali Shah",
+        "Muhammad Rohid Khan",
+        "Alishan Sharafu",
+        "Khuzaima Bin Tanvir"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42060,
+    "url": "https://khelnow.com/live-cricket-score/namibia-vs-united-arab-emirates-icc-cricket-world-cup-qualifier-play-off-20th-december-2026-42060",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+}
