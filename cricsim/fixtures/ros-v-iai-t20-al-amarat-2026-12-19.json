@@ -12,34 +12,34 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Royal Oman Stallions won the toss and bowl first.",
   "teams": [
     {
       "name": "Royal Oman Stallions",
       "short": "ROS",
       "players": [
-        "Arjun Meena",
+        "Abdul Khaliq Khan",
         "Hasnain Ul Wahab",
-        "Jay Odedra",
-        "Junaid Ahmad",
         "Karan Sonavale",
+        "Hassnain Ali Shah",
         "Sami Khan",
+        "Madhav Nagulluri",
         "Mujibur Ali",
-        "Mohammed Nadeem",
         "Sabin Raj",
+        "Mohammed Nadeem",
         "Sagar Parmar",
         "Usman Shah"
       ],
       "roles": [
-        "BAT",
-        "BAT",
         "AR",
         "BAT",
         "AR",
+        "BOWL",
         "WK",
-        "AR",
         "BAT",
         "AR",
+        "AR",
+        "BAT",
         "BOWL",
         "BAT"
       ],
@@ -63,29 +63,29 @@
       "short": "IAI",
       "players": [
         "Abdul Rauf",
-        "Asif Khan III",
+        "Amanullah Rafiqi",
         "Muhammad Imran",
-        "Mansoor Ali Mazhar",
         "Mehran Khan",
         "Muzahir Raza",
         "Nadeem Khan",
         "Pasindu Ushettige",
         "Sadeep Kavishka Fernando",
         "Savindu Parera",
-        "Shehzad Rahim"
+        "Shehzad Rahim",
+        "Shivansh Kapoor"
       ],
       "roles": [
         "WK",
-        "AR",
+        "BAT",
         "BOWL",
-        "BOWL",
         "BAT",
         "AR",
         "AR",
         "AR",
         "BAT",
         "BAT",
-        "AR"
+        "AR",
+        "BAT"
       ],
       "captain": "Mehran Khan",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42093,
     "url": "https://khelnow.com/live-cricket-score/royal-oman-stallions-vs-ias-invincibles-oman-d20-league-19th-december-2026-42093",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "oman-d20-league-2026"
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 1
 }
