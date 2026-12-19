@@ -1,0 +1,434 @@
+{
+ "id": "del-v-raj-odi-nadiad-2026-12-19",
+ "innings": [
+  {
+   "team": "Delhi",
+   "runs": 376,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Priyansh Arya",
+     "dismissal": "c R Sharma b DL Chahar",
+     "runs": 18,
+     "balls": 19,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Yash Dhull",
+     "dismissal": "c DL Chahar b M Suthar",
+     "runs": 67,
+     "balls": 58,
+     "fours": 9,
+     "sixes": 2
+    },
+    {
+     "name": "Ayush Badoni",
+     "dismissal": "c M Suthar b K Ajay Singh",
+     "runs": 47,
+     "balls": 57,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Rishabh Pant",
+     "dismissal": "c M Choudhary b DL Chahar",
+     "runs": 112,
+     "balls": 82,
+     "fours": 10,
+     "sixes": 6
+    },
+    {
+     "name": "Himmat Singh",
+     "dismissal": "b M Suthar",
+     "runs": 33,
+     "balls": 38,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Tejasvi Dahiya",
+     "dismissal": "c A Khan b DL Chahar",
+     "runs": 37,
+     "balls": 22,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Sumit Mathur",
+     "dismissal": "c S Yadav b DL Chahar",
+     "runs": 9,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Harsh Tyagi",
+     "dismissal": "c M Choudhary b M Suthar",
+     "runs": 25,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Navdeep Saini",
+     "dismissal": "c K Lamba b M Suthar",
+     "runs": 7,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Deepak Chahar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 89,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 6
+    },
+    {
+     "name": "Syed Khaleel Ahmed",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 85,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 7
+    },
+    {
+     "name": "Manav Suthar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Kukna Ajay Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 77,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Arafat Khan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Priyansh Arya",
+     "score": 50,
+     "over": "8.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yash Dhull",
+     "score": 122,
+     "over": "17.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ayush Badoni",
+     "score": 167,
+     "over": "27.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Himmat Singh",
+     "score": 274,
+     "over": "41.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rishabh Pant",
+     "score": 292,
+     "over": "42.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sumit Mathur",
+     "score": 329,
+     "over": "46.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Tejasvi Dahiya",
+     "score": 353,
+     "over": "48.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Navdeep Saini",
+     "score": 375,
+     "over": "49.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Harsh Tyagi",
+     "score": 376,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 17,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 73
+  },
+  {
+   "team": "Rajasthan",
+   "runs": 310,
+   "wickets": 10,
+   "overs": "47.5",
+   "batting": [
+    {
+     "name": "Sachin Yadav",
+     "dismissal": "c NA Saini b DS Rathi",
+     "runs": 55,
+     "balls": 70,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Abhijeet Tomar",
+     "dismissal": "c Priyansh Arya b A Badoni",
+     "runs": 13,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Raj Sharma",
+     "dismissal": "c DS Rathi b H Tyagi",
+     "runs": 56,
+     "balls": 53,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Kartik Sharma",
+     "dismissal": "b H Tyagi",
+     "runs": 20,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Karan Lamba",
+     "dismissal": "c Priyansh Arya b H Tyagi",
+     "runs": 55,
+     "balls": 50,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Mukul Choudhary",
+     "dismissal": "c A Badoni b NA Saini",
+     "runs": 65,
+     "balls": 50,
+     "fours": 5,
+     "sixes": 3
+    },
+    {
+     "name": "Kukna Ajay Singh",
+     "dismissal": "c (sub Tejasvi Dahiya) b NA Saini",
+     "runs": 10,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Deepak Chahar",
+     "dismissal": "c Priyansh Arya b H Tyagi",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Manav Suthar",
+     "dismissal": "c (sub Tejasvi Dahiya) b A Badoni",
+     "runs": 18,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Arafat Khan",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Syed Khaleel Ahmed",
+     "dismissal": "c (sub Tejasvi Dahiya) b A Badoni",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Navdeep Saini",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Money Grewal",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ayush Badoni",
+     "overs": "7.5",
+     "maidens": 1,
+     "runs": 27,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 53,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Priyansh Arya",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Harsh Tyagi",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 75,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sumit Mathur",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhijeet Tomar",
+     "score": 40,
+     "over": "4.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sachin Yadav",
+     "score": 110,
+     "over": "20.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kartik Sharma",
+     "score": 150,
+     "over": "24.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Raj Sharma",
+     "score": 153,
+     "over": "26.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mukul Choudhary",
+     "score": 266,
+     "over": "41.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Karan Lamba",
+     "score": 282,
+     "over": "42.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Kukna Ajay Singh",
+     "score": 286,
+     "over": "43.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Deepak Chahar",
+     "score": 286,
+     "over": "44.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Manav Suthar",
+     "score": 310,
+     "over": "47.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Syed Khaleel Ahmed",
+     "score": 310,
+     "over": "47.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
