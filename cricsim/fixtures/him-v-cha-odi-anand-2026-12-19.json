@@ -12,36 +12,36 @@
   "city": "Anand",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Chhattisgarh won the toss and bat first.",
   "teams": [
     {
       "name": "Himachal Pradesh",
       "short": "HIM",
       "players": [
-        "Ankush Bains",
-        "Shubham Arora",
-        "Pukhraj Mann",
         "Akash Vashist",
+        "Shubham Arora",
         "Nehal Wadhera",
         "Aryaman Singh-I",
         "Mukul Negi",
-        "Vipin Sharma",
         "Arpit Guleria",
+        "Rohit Kumar",
+        "Ankush Bains",
         "Ekant Sen",
-        "Rohit Kumar"
+        "Mridul Surroch",
+        "Jitender Rana"
       ],
       "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
         "WK",
         "BAT",
-        "BAT",
-        "AR",
-        "BAT",
-        "AR",
-        "BAT",
         "BOWL",
-        "BOWL",
-        "BAT",
-        "AR"
+        "BOWL"
       ],
       "captain": "Pukhraj Mann",
       "squad": [
@@ -62,30 +62,30 @@
       "name": "Chhattisgarh",
       "short": "CHA",
       "players": [
-        "Rahul Pradhan",
-        "Sourabh Majumdar",
-        "Pratham Jachak",
+        "Mayank Verma",
         "Aayush Pandey",
-        "Amandeep Khare",
         "Vikalp Tiwari",
-        "Vijay Yadav",
-        "Dharmendrasinh Jadeja",
-        "Dev Aditya Singh",
+        "Amandeep Khare",
+        "Rahul Pradhan",
         "Ajay Mandal",
-        "Jayant Yadav"
+        "Bharat Gondwani",
+        "Dharmendrasinh Jadeja",
+        "Vijay Yadav",
+        "Jayant Yadav",
+        "Sourabh Majumdar"
       ],
       "roles": [
         "WK",
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
+        "BAT",
+        "BAT",
         "AR",
         "BOWL",
         "BOWL",
         "AR",
-        "BOWL"
+        "BOWL",
+        "BAT"
       ],
       "captain": "Vikalp Tiwari",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42246,
     "url": "https://khelnow.com/live-cricket-score/himachal-pradesh-vs-chhattisgarh-vijay-hazare-trophy-elite-19th-december-2026-42246",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }

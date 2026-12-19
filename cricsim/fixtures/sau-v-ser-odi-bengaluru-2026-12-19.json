@@ -12,34 +12,34 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Saurashtra won the toss and bat first.",
   "teams": [
     {
       "name": "Saurashtra",
       "short": "SAU",
       "players": [
-        "Vishvaraj Jadeja",
         "Harvik Desai",
-        "Chirag Jani",
+        "Vishvaraj Jadeja",
         "Prerak Mankad",
+        "Chirag Jani",
         "Ruchit Ahir",
         "Samar Gajjar",
         "Hetvik Kotak",
         "Ankur Panwar",
-        "Chetan Sakariya",
         "Parth Bhut",
-        "Pranav Karia"
+        "Parswaraj Rana",
+        "Chetan Sakariya"
       ],
       "roles": [
-        "BAT",
         "WK",
+        "BAT",
         "AR",
         "AR",
         "BAT",
         "AR",
         "BAT",
         "BOWL",
-        "BOWL",
+        "AR",
         "AR",
         "BOWL"
       ],
@@ -62,16 +62,16 @@
       "name": "Services",
       "short": "SER",
       "players": [
-        "Suraj Vashisht",
-        "Rajat Paliwal",
-        "Shivam Tiwari",
-        "Mohit Ahlawat",
-        "Arjun Sharma",
+        "Mudda Abhishek Reddy",
         "Shubham Rohilla",
+        "Rajat Paliwal",
+        "Mohit Ahlawat",
         "Vineet Dhankhar",
         "Pulkit Narang",
-        "Mohit Kumar",
+        "Arjun Sharma",
+        "Suraj Vashisht",
         "Poonam Poonia",
+        "Mohit Kumar",
         "Sachidanand Pandey"
       ],
       "roles": [
@@ -79,12 +79,12 @@
         "BAT",
         "BAT",
         "WK",
-        "BOWL",
-        "BAT",
         "BAT",
         "BOWL",
         "BOWL",
+        "BAT",
         "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Mohit Ahlawat",
@@ -107,7 +107,8 @@
     "kn": 42258,
     "url": "https://khelnow.com/live-cricket-score/saurashtra-vs-services-vijay-hazare-trophy-elite-19th-december-2026-42258",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
