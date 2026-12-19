@@ -1,0 +1,113 @@
+{
+  "id": "nep-v-kuw-odi-kirtipur-2026-12-21",
+  "title": "Nepal v Kuwait",
+  "date": "2026-12-21",
+  "start_time": "09:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "ICC Cricket World Cup Qualifier Play off · 27th Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Tribhuvan University International Cricket Ground, Kirtipur",
+  "venue_search": "tribhuvan university international cricket ground",
+  "city": "Kirtipur",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nepal",
+      "short": "NEP",
+      "players": [
+        "Aasif Sheikh",
+        "Kushal Bhurtel",
+        "Rashid Khan",
+        "Dev Khanal",
+        "Dipendra Singh Airee",
+        "KC Karan",
+        "Gulshan Jha",
+        "Rohit Paudel",
+        "Sandeep Lamichhane",
+        "Lalit Rajbanshi",
+        "Basir Ahamad"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sandeep Lamichhane",
+      "squad": [
+        "Aasif Sheikh",
+        "Kushal Bhurtel",
+        "Rashid Khan",
+        "Dev Khanal",
+        "Dipendra Singh Airee",
+        "KC Karan",
+        "Gulshan Jha",
+        "Rohit Paudel",
+        "Sandeep Lamichhane",
+        "Lalit Rajbanshi",
+        "Basir Ahamad"
+      ]
+    },
+    {
+      "name": "Kuwait",
+      "short": "KUW",
+      "players": [
+        "Meet Bhavsar",
+        "Clinto Anto",
+        "Bilal Tahir",
+        "Ravija Sandaruwan",
+        "Nimish Lathif",
+        "Muhammad Umar",
+        "Mohammed Aslam Nawfer",
+        "Yasin Patel",
+        "Ansal Nazzar",
+        "Mohamed Shafeeq",
+        "Shiraz Khan Shereef"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Mohammed Aslam Nawfer",
+      "squad": [
+        "Meet Bhavsar",
+        "Clinto Anto",
+        "Bilal Tahir",
+        "Ravija Sandaruwan",
+        "Nimish Lathif",
+        "Muhammad Umar",
+        "Mohammed Aslam Nawfer",
+        "Yasin Patel",
+        "Ansal Nazzar",
+        "Mohamed Shafeeq",
+        "Shiraz Khan Shereef"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42062,
+    "url": "https://khelnow.com/live-cricket-score/nepal-vs-kuwait-icc-cricket-world-cup-qualifier-play-off-21st-december-2026-42062",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+}
