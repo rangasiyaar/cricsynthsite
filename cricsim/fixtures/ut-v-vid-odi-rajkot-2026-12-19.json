@@ -12,29 +12,29 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Vidarbha won the toss and bowl first.",
   "teams": [
     {
       "name": "Uttarakhand",
       "short": "UT",
       "players": [
-        "Kunal Chandela",
-        "Saurabh Rawat",
-        "Aanjaneya Suryavanshi",
-        "Yuvraj Chaudhary",
+        "Tejasvi Jaiswal",
         "Lakshya Raichandani",
+        "Kunal Chandela",
+        "Vijay Sharma",
+        "Harsh Rana",
         "Vaibhav Kandpal",
         "Jagadeesha Suchith",
         "Abhay Negi",
-        "Anmol Shah",
+        "Mayank Mishra",
         "Devendra Singh Bora",
         "Janmejay Joshi"
       ],
       "roles": [
         "AR",
+        "BAT",
         "WK",
         "BAT",
-        "AR",
         "BAT",
         "BAT",
         "BOWL",
@@ -62,27 +62,27 @@
       "name": "Vidarbha",
       "short": "VID",
       "players": [
-        "Atharva Taide",
-        "Aman Mokhade",
-        "Vaibhav Chouksey",
-        "Dhruv Shorey",
         "Harsh Dubey",
+        "Atharva Taide",
+        "Danish Malewar",
+        "Dhruv Shorey",
         "Ravikumar Samarth",
         "Yash Rathod",
         "Yash Kadam",
+        "Vaibhav Chouksey",
         "Yash Thakur",
         "Darshan Nalkande",
         "Nachiket Bhute"
       ],
       "roles": [
+        "AR",
         "BAT",
         "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
         "WK",
-        "BAT",
-        "AR",
-        "BAT",
-        "BAT",
-        "AR",
         "AR",
         "AR",
         "AR"
@@ -107,7 +107,8 @@
     "kn": 42256,
     "url": "https://khelnow.com/live-cricket-score/uttarakhand-vs-vidarbha-vijay-hazare-trophy-elite-19th-december-2026-42256",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }

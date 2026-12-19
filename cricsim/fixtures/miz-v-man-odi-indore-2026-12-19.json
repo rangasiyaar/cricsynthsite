@@ -12,15 +12,15 @@
   "city": "Indore",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Manipur won the toss and bat first.",
   "teams": [
     {
       "name": "Mizoram",
       "short": "MIZ",
       "players": [
-        "Manender Singh",
-        "Sahil Reza",
         "Johan Lalbiakkima",
+        "Manender Singh",
+        "Lalhruaizela-M",
         "Chinmay Sutar",
         "Jehu Anderson",
         "Joseph Lalthankhuma",
@@ -32,10 +32,10 @@
       ],
       "roles": [
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "WK",
+        "BAT",
+        "BAT",
+        "BAT",
         "BAT",
         "BAT",
         "BAT",
@@ -64,27 +64,27 @@
       "players": [
         "Karnajit Yumnam",
         "Al Bashid Muhammed",
-        "Bishworjit Konthoujam",
-        "Ngariyan-bam Jameson Singh",
-        "Kangabam Priyojit Singh",
         "Langlonyamba Keishangbam",
+        "Kangabam Priyojit Singh",
+        "Bishworjit Konthoujam",
         "Pheiroijam Jotin Singh",
-        "Chingakham Bidash",
         "Rex Rajkumar Singh",
         "L Kishan Singha",
-        "Yumnam Chingkhei Nganba"
+        "Yumnam Chingkhei Nganba",
+        "Ronald Longjam",
+        "Mohammad Sultan Siddiqui"
       ],
       "roles": [
         "BAT",
-        "BAT",
-        "BOWL",
         "WK",
         "BAT",
         "BAT",
         "BOWL",
-        "BAT",
+        "BOWL",
         "AR",
         "BOWL",
+        "BOWL",
+        "BAT",
         "BOWL"
       ],
       "captain": "Bishworjit Konthoujam",
@@ -107,7 +107,8 @@
     "kn": 42210,
     "url": "https://khelnow.com/live-cricket-score/mizoram-vs-manipur-vijay-hazare-trophy-plate-19th-december-2026-42210",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-plate-2026"
+  "series_id": "vijay-hazare-trophy-plate-2026",
+  "batting_first": 1
 }

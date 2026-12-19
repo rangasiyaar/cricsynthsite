@@ -12,31 +12,31 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Haryana won the toss and bowl first.",
   "teams": [
     {
       "name": "Jammu & Kashmir",
       "short": "JK",
       "players": [
         "Qamran Iqbal",
-        "Kanhaiya Wadhawan",
-        "Yawer Hassan",
-        "Vivrant Sharma",
         "Shubham Khajuria",
+        "Yawer Hassan",
+        "Kanhaiya Wadhawan",
         "Abdul Samad",
-        "Sahil Lotra",
+        "Vivrant Sharma",
+        "Vishal Kumar",
         "Auqib Nabi Dar",
-        "Sunil Ram Kumar",
         "Vanshaj Sharma",
-        "Umran Malik"
+        "Brijesh Sharma",
+        "Sunil Ram Kumar"
       ],
       "roles": [
         "BAT",
         "BAT",
         "BAT",
+        "WK",
         "BAT",
-        "BOWL",
-        "BOWL",
+        "AR",
         "BOWL",
         "BOWL",
         "BOWL",
@@ -55,7 +55,8 @@
         "Sunil Ram Kumar",
         "Vanshaj Sharma",
         "Umran Malik"
-      ]
+      ],
+      "captain": "Shubham Khajuria"
     },
     {
       "name": "Haryana",
@@ -63,12 +64,12 @@
       "players": [
         "Yashvardhan Dalal",
         "Himanshu Rana",
-        "Ankit Kumar",
+        "Lakshay Dalal",
         "Nishant Sindhu",
         "Parth Vats",
         "Rahul Tewatia",
-        "Sumit Kumar",
         "Kanishk Chouhan",
+        "Anuj Thakral",
         "Anshul Kamboj",
         "Ganesh Suthar",
         "Yuzvendra Chahal"
@@ -81,7 +82,7 @@
         "AR",
         "AR",
         "AR",
-        "AR",
+        "BOWL",
         "AR",
         "AR",
         "BOWL"
@@ -106,7 +107,8 @@
     "kn": 42259,
     "url": "https://khelnow.com/live-cricket-score/jammu-&-kashmir-vs-haryana-vijay-hazare-trophy-elite-19th-december-2026-42259",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
