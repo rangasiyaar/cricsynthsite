@@ -1,0 +1,397 @@
+{
+ "id": "pdy-v-up-odi-ranchi-2026-12-19",
+ "innings": [
+  {
+   "team": "Uttar Pradesh",
+   "runs": 359,
+   "wickets": 5,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Abhishek Goswami",
+     "dismissal": "c P Pawar b G Yadav",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aryan Juyal",
+     "dismissal": "lbw b S Trivedi",
+     "runs": 103,
+     "balls": 105,
+     "fours": 13,
+     "sixes": 0
+    },
+    {
+     "name": "Priyam Garg",
+     "dismissal": "c S Udeshi b S Trivedi",
+     "runs": 116,
+     "balls": 118,
+     "fours": 15,
+     "sixes": 4
+    },
+    {
+     "name": "Rinku Singh",
+     "dismissal": "c Neyan Shyam Kangayan b V Nitin Pranaav",
+     "runs": 62,
+     "balls": 37,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Sameer Rizvi",
+     "dismissal": "c S Parameeswaran b V Nitin Pranaav",
+     "runs": 30,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Karan Sharma",
+     "dismissal": "not out",
+     "runs": 28,
+     "balls": 15,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Vipraj Nigam",
+     "dismissal": "not out",
+     "runs": 11,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gaurav Yadav",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 68,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Vasudevan Nitin Pranaav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sagar Udeshi",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sagar Trivedi",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ankit Sharma",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Badal Rawat",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 62,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Aman Hakim Khan",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhishek Goswami",
+     "score": 0,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Priyam Garg",
+     "score": 200,
+     "over": "34.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aryan Juyal",
+     "score": 264,
+     "over": "41.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Rinku Singh",
+     "score": 295,
+     "over": "44.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sameer Rizvi",
+     "score": 332,
+     "over": "46.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 6,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 53
+  },
+  {
+   "team": "Puducherry",
+   "runs": 180,
+   "wickets": 10,
+   "overs": "29.2",
+   "batting": [
+    {
+     "name": "Neyan Shyam Kangayan",
+     "dismissal": "c A Goswami b BV Kumar",
+     "runs": 12,
+     "balls": 9,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Mohit Kale",
+     "dismissal": "c Kartik Yadav b BV Kumar",
+     "runs": 18,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Prasad Pawar",
+     "dismissal": "c S Rizvi b BV Kumar",
+     "runs": 24,
+     "balls": 24,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "S Parameeswaran",
+     "dismissal": "b Kartik Yadav",
+     "runs": 16,
+     "balls": 24,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ankit Sharma",
+     "dismissal": "c S Rizvi b K Chaudhary",
+     "runs": 7,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Vasudevan Nitin Pranaav",
+     "dismissal": "c PK Garg b K Tyagi",
+     "runs": 6,
+     "balls": 20,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aman Hakim Khan",
+     "dismissal": "c (sub V Chaudhary) b K Tyagi",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sagar Trivedi",
+     "dismissal": "c Kartik Yadav b K Sharma",
+     "runs": 66,
+     "balls": 26,
+     "fours": 4,
+     "sixes": 8
+    },
+    {
+     "name": "Sagar Udeshi",
+     "dismissal": "c Kartik Yadav b K Tyagi",
+     "runs": 3,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Gaurav Yadav",
+     "dismissal": "not out",
+     "runs": 23,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Badal Rawat",
+     "dismissal": "c PK Garg b K Chaudhary",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Bhuvneshwar Kumar",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Karan Chaudhary",
+     "overs": "8.2",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kartik Yadav",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kartik Tyagi",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 28,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Karan Sharma",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vipraj Nigam",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Neyan Shyam Kangayan",
+     "score": 18,
+     "over": "2.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mohit Kale",
+     "score": 49,
+     "over": "8.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Prasad Pawar",
+     "score": 54,
+     "over": "10.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ankit Sharma",
+     "score": 67,
+     "over": "13.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "S Parameeswaran",
+     "score": 82,
+     "over": "18.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Aman Hakim Khan",
+     "score": 83,
+     "over": "19.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Vasudevan Nitin Pranaav",
+     "score": 115,
+     "over": "22.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sagar Trivedi",
+     "score": 155,
+     "over": "25.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Sagar Udeshi",
+     "score": 179,
+     "over": "28.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Badal Rawat",
+     "score": 180,
+     "over": "29.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 2,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Uttar Pradesh won",
+ "winner": "Uttar Pradesh"
+}
