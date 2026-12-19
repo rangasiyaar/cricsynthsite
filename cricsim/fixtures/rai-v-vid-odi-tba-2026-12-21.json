@@ -1,0 +1,113 @@
+{
+  "id": "rai-v-vid-odi-tba-2026-12-21",
+  "title": "Railways v Vidarbha",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Railways",
+      "short": "RAI",
+      "players": [
+        "Sahab Yuvraj Singh",
+        "Jayant Lakhan",
+        "Suraj Ahuja",
+        "Ravi Singh",
+        "Eshaan Goyal",
+        "Mohit Raut",
+        "Arpit Yadav",
+        "Zubair Ali",
+        "Rahul Sharma",
+        "Jamshed Alam",
+        "Shivam Chaudhary"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Ravi Singh",
+      "squad": [
+        "Sahab Yuvraj Singh",
+        "Jayant Lakhan",
+        "Suraj Ahuja",
+        "Ravi Singh",
+        "Eshaan Goyal",
+        "Mohit Raut",
+        "Arpit Yadav",
+        "Zubair Ali",
+        "Rahul Sharma",
+        "Jamshed Alam",
+        "Shivam Chaudhary"
+      ]
+    },
+    {
+      "name": "Vidarbha",
+      "short": "VID",
+      "players": [
+        "Atharva Taide",
+        "Aman Mokhade",
+        "Vaibhav Chouksey",
+        "Dhruv Shorey",
+        "Harsh Dubey",
+        "Ravikumar Samarth",
+        "Yash Rathod",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Darshan Nalkande",
+        "Nachiket Bhute"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR"
+      ],
+      "captain": "Harsh Dubey",
+      "squad": [
+        "Atharva Taide",
+        "Aman Mokhade",
+        "Vaibhav Chouksey",
+        "Dhruv Shorey",
+        "Harsh Dubey",
+        "Ravikumar Samarth",
+        "Yash Rathod",
+        "Yash Kadam",
+        "Yash Thakur",
+        "Darshan Nalkande",
+        "Nachiket Bhute"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42270,
+    "url": "https://khelnow.com/live-cricket-score/railways-vs-vidarbha-vijay-hazare-trophy-elite-21st-december-2026-42270",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

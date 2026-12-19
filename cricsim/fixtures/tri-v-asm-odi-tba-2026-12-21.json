@@ -1,0 +1,113 @@
+{
+  "id": "tri-v-asm-odi-tba-2026-12-21",
+  "title": "Tripura v Assam",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tripura",
+      "short": "TRI",
+      "players": [
+        "Lakshay Thareja",
+        "Sentu Sarkar",
+        "Bikramjit Debnath",
+        "Bikramkumar Das",
+        "Mandeep Singh",
+        "Sridam Paul",
+        "Abhijit Sarkar",
+        "Tanmay Ghosh",
+        "Ajoy Sarkar",
+        "Manisankar  Murasingh",
+        "Chiranjit Paul"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Manisankar  Murasingh",
+      "squad": [
+        "Lakshay Thareja",
+        "Sentu Sarkar",
+        "Bikramjit Debnath",
+        "Bikramkumar Das",
+        "Mandeep Singh",
+        "Sridam Paul",
+        "Abhijit Sarkar",
+        "Tanmay Ghosh",
+        "Ajoy Sarkar",
+        "Manisankar  Murasingh",
+        "Chiranjit Paul"
+      ]
+    },
+    {
+      "name": "Assam",
+      "short": "ASM",
+      "players": [
+        "Sumit Ghadigaonkar",
+        "Akash Sengupta",
+        "Nibir Deka",
+        "Rishav Das",
+        "Saahil Jain",
+        "Ayushman Malakar",
+        "Reshabh Dipok",
+        "Denish Das",
+        "Rituraj Biswas",
+        "Amlanjyoti Das",
+        "Mrinmoy Dutta"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sumit Ghadigaonkar",
+      "squad": [
+        "Sumit Ghadigaonkar",
+        "Akash Sengupta",
+        "Nibir Deka",
+        "Rishav Das",
+        "Saahil Jain",
+        "Ayushman Malakar",
+        "Reshabh Dipok",
+        "Denish Das",
+        "Rituraj Biswas",
+        "Amlanjyoti Das",
+        "Mrinmoy Dutta"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42267,
+    "url": "https://khelnow.com/live-cricket-score/tripura-vs-assam-vijay-hazare-trophy-elite-21st-december-2026-42267",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

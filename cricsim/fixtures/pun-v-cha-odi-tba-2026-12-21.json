@@ -1,0 +1,113 @@
+{
+  "id": "pun-v-cha-odi-tba-2026-12-21",
+  "title": "Punjab v Chhattisgarh",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Abhishek Sharma",
+        "Prabhsimran Singh",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Naman Dhir",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Sukhdeep Singh Bajwa",
+        "Harpreet Brar",
+        "Ashwani Kumar",
+        "Gursimran Singh"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Abhishek Sharma",
+      "squad": [
+        "Abhishek Sharma",
+        "Prabhsimran Singh",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Naman Dhir",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Sukhdeep Singh Bajwa",
+        "Harpreet Brar",
+        "Ashwani Kumar",
+        "Gursimran Singh"
+      ]
+    },
+    {
+      "name": "Chhattisgarh",
+      "short": "CHA",
+      "players": [
+        "Rahul Pradhan",
+        "Sourabh Majumdar",
+        "Pratham Jachak",
+        "Aayush Pandey",
+        "Amandeep Khare",
+        "Vikalp Tiwari",
+        "Vijay Yadav",
+        "Dharmendrasinh Jadeja",
+        "Dev Aditya Singh",
+        "Ajay Mandal",
+        "Jayant Yadav"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Vikalp Tiwari",
+      "squad": [
+        "Rahul Pradhan",
+        "Sourabh Majumdar",
+        "Pratham Jachak",
+        "Aayush Pandey",
+        "Amandeep Khare",
+        "Vikalp Tiwari",
+        "Vijay Yadav",
+        "Dharmendrasinh Jadeja",
+        "Dev Aditya Singh",
+        "Ajay Mandal",
+        "Jayant Yadav"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42268,
+    "url": "https://khelnow.com/live-cricket-score/punjab-vs-chhattisgarh-vijay-hazare-trophy-elite-21st-december-2026-42268",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "meg-v-sikm-odi-indore-2026-12-21",
+  "title": "Meghalaya v Sikkim",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 12th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Neena Vinod Agarwal Sports Academy, Indore",
+  "venue_search": "neena vinod agarwal sports academy",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Meghalaya",
+      "short": "MEG",
+      "players": [
+        "Raj Biswa",
+        "Nishanta Chakrabaty",
+        "Jiwanjot Singh",
+        "Josiah Momin",
+        "Srinivas Sharath",
+        "Amiangshu Sen",
+        "Swarajeet Das",
+        "Akash Choudhary",
+        "Manish Sharma",
+        "Chengkam Sangma",
+        "Agreas Sangma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Srinivas Sharath",
+      "squad": [
+        "Raj Biswa",
+        "Nishanta Chakrabaty",
+        "Jiwanjot Singh",
+        "Josiah Momin",
+        "Srinivas Sharath",
+        "Amiangshu Sen",
+        "Swarajeet Das",
+        "Akash Choudhary",
+        "Manish Sharma",
+        "Chengkam Sangma",
+        "Agreas Sangma"
+      ]
+    },
+    {
+      "name": "Sikkim",
+      "short": "SIKM",
+      "players": [
+        "Nilesh Lamichaney",
+        "Amit Rajera",
+        "Ashish Thapa",
+        "Parth Palawat",
+        "Gurinder Singh",
+        "Kranthi Kumar",
+        "Satyajeet Bachhav",
+        "Ankur Malik",
+        "Palzor Tamang",
+        "Lee Yong Lepcha",
+        "Abishek Kumar"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Lee Yong Lepcha",
+      "squad": [
+        "Nilesh Lamichaney",
+        "Amit Rajera",
+        "Ashish Thapa",
+        "Parth Palawat",
+        "Gurinder Singh",
+        "Kranthi Kumar",
+        "Satyajeet Bachhav",
+        "Ankur Malik",
+        "Palzor Tamang",
+        "Lee Yong Lepcha",
+        "Abishek Kumar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42217,
+    "url": "https://khelnow.com/live-cricket-score/meghalaya-vs-sikkim-vijay-hazare-trophy-plate-21st-december-2026-42217",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

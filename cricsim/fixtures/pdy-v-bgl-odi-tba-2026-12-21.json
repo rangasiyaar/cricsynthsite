@@ -1,0 +1,113 @@
+{
+  "id": "pdy-v-bgl-odi-tba-2026-12-21",
+  "title": "Puducherry v Bengal",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Puducherry",
+      "short": "PDY",
+      "players": [
+        "Prasad Pawar",
+        "Sagar Udeshi",
+        "Gaurav Yadav",
+        "S Parameeswaran",
+        "Mohit Kale",
+        "Aman Hakim Khan",
+        "Shashank Singh",
+        "Neyan Shyam Kangayan",
+        "Adil Ayub Tunda",
+        "Ankit Sharma",
+        "Pougajendy Akash"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Aman Hakim Khan",
+      "squad": [
+        "Prasad Pawar",
+        "Sagar Udeshi",
+        "Gaurav Yadav",
+        "S Parameeswaran",
+        "Mohit Kale",
+        "Aman Hakim Khan",
+        "Shashank Singh",
+        "Neyan Shyam Kangayan",
+        "Adil Ayub Tunda",
+        "Ankit Sharma",
+        "Pougajendy Akash"
+      ]
+    },
+    {
+      "name": "Bengal",
+      "short": "BGL",
+      "players": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shahbaz Ahamad",
+        "Sumanta Gupta",
+        "Shakir Habib Gandhi",
+        "Mohammad Shami",
+        "Karan Lal",
+        "Akash Deep",
+        "Aamir Gani",
+        "Mukesh Kumar"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Abishek Porel",
+      "squad": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shahbaz Ahamad",
+        "Sumanta Gupta",
+        "Shakir Habib Gandhi",
+        "Mohammad Shami",
+        "Karan Lal",
+        "Akash Deep",
+        "Aamir Gani",
+        "Mukesh Kumar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42266,
+    "url": "https://khelnow.com/live-cricket-score/puducherry-vs-bengal-vijay-hazare-trophy-elite-21st-december-2026-42266",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

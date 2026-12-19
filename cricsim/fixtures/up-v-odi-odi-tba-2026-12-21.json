@@ -1,0 +1,113 @@
+{
+  "id": "up-v-odi-odi-tba-2026-12-21",
+  "title": "Uttar Pradesh v Odisha",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Uttar Pradesh",
+      "short": "UP",
+      "players": [
+        "Aaditya Sharma",
+        "Rinku Singh",
+        "Priyam Garg",
+        "Sameer Rizvi",
+        "Madhav Kaushik",
+        "Karan Chaudhary",
+        "Karan Sharma",
+        "Kartik Yadav",
+        "Bhuvneshwar Kumar",
+        "Kartik Tyagi",
+        "Vipraj Nigam"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Karan Sharma",
+      "squad": [
+        "Aaditya Sharma",
+        "Rinku Singh",
+        "Priyam Garg",
+        "Sameer Rizvi",
+        "Madhav Kaushik",
+        "Karan Chaudhary",
+        "Karan Sharma",
+        "Kartik Yadav",
+        "Bhuvneshwar Kumar",
+        "Kartik Tyagi",
+        "Vipraj Nigam"
+      ]
+    },
+    {
+      "name": "Odisha",
+      "short": "ODI",
+      "players": [
+        "Rajesh Dhuper",
+        "Om T Munde",
+        "Swastik Samal",
+        "Subhranshu Senapati",
+        "Aditya Rout",
+        "Debabrata Pradhan",
+        "Kartik Biswal",
+        "Sambit Baral",
+        "Badal Biswal",
+        "Rajesh Mohanty",
+        "Sayed Tufayl Ahmad"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Swastik Samal",
+      "squad": [
+        "Rajesh Dhuper",
+        "Om T Munde",
+        "Swastik Samal",
+        "Subhranshu Senapati",
+        "Aditya Rout",
+        "Debabrata Pradhan",
+        "Kartik Biswal",
+        "Sambit Baral",
+        "Badal Biswal",
+        "Rajesh Mohanty",
+        "Sayed Tufayl Ahmad"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42265,
+    "url": "https://khelnow.com/live-cricket-score/uttar-pradesh-vs-odisha-vijay-hazare-trophy-elite-21st-december-2026-42265",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

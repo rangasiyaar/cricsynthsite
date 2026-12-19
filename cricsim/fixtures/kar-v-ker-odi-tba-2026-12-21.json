@@ -1,0 +1,113 @@
+{
+  "id": "kar-v-ker-odi-tba-2026-12-21",
+  "title": "Karnataka v Kerala",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Karnataka",
+      "short": "KAR",
+      "players": [
+        "Mayank Agarwal",
+        "Karun Nair",
+        "Smaran-R",
+        "KV Aneesh",
+        "Shrijith Krishnan",
+        "Prasidh Krishna",
+        "Abhilash Shetty",
+        "Nikin Jose",
+        "Manvanth Kumar",
+        "Shreyas Gopal",
+        "Shreesha Achar"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "KV Aneesh",
+      "squad": [
+        "Mayank Agarwal",
+        "Karun Nair",
+        "Smaran-R",
+        "KV Aneesh",
+        "Shrijith Krishnan",
+        "Prasidh Krishna",
+        "Abhilash Shetty",
+        "Nikin Jose",
+        "Manvanth Kumar",
+        "Shreyas Gopal",
+        "Shreesha Achar"
+      ]
+    },
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Mohammed Azharuddeen",
+        "Krishna Devan",
+        "Krishna Prasad",
+        "Akhil Scaria",
+        "Abhishek Pratap Nair",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Jalaj Saxena",
+        "Nikhil Muraleedharan",
+        "Sijomon Joseph",
+        "Pavan Raj"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Krishna Prasad",
+      "squad": [
+        "Mohammed Azharuddeen",
+        "Krishna Devan",
+        "Krishna Prasad",
+        "Akhil Scaria",
+        "Abhishek Pratap Nair",
+        "Salman Nizar",
+        "Karthik B Nair",
+        "Jalaj Saxena",
+        "Nikhil Muraleedharan",
+        "Sijomon Joseph",
+        "Pavan Raj"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42264,
+    "url": "https://khelnow.com/live-cricket-score/karnataka-vs-kerala-vijay-hazare-trophy-elite-21st-december-2026-42264",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

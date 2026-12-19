@@ -1,0 +1,113 @@
+{
+  "id": "ga-v-raj-odi-tba-2026-12-21",
+  "title": "Goa v Rajasthan",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Goa",
+      "short": "GA",
+      "players": [
+        "Abhinav Tejrana",
+        "Snehal Kauthankar",
+        "Rajashekhar Harikant",
+        "Deepraj Gaonkar",
+        "Manthan Khutkar",
+        "Lalit Yadav",
+        "Darshan Misal",
+        "Amulya Pandrekar",
+        "Yash Kasvankar",
+        "Ruthvik Naik",
+        "V Koushik"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Abhinav Tejrana",
+      "squad": [
+        "Abhinav Tejrana",
+        "Snehal Kauthankar",
+        "Rajashekhar Harikant",
+        "Deepraj Gaonkar",
+        "Manthan Khutkar",
+        "Lalit Yadav",
+        "Darshan Misal",
+        "Amulya Pandrekar",
+        "Yash Kasvankar",
+        "Ruthvik Naik",
+        "V Koushik"
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Mukul Choudhary",
+        "Kartik Sharma",
+        "Karan Lamba",
+        "Abhijeet Tomar",
+        "Anshul Garhwal",
+        "Sachin Yadav",
+        "Manav Suthar",
+        "Syed Khaleel Ahmed",
+        "Kukna Ajay Singh",
+        "Arafat Khan",
+        "Sahil Dhiwan"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Manav Suthar",
+      "squad": [
+        "Mukul Choudhary",
+        "Kartik Sharma",
+        "Karan Lamba",
+        "Abhijeet Tomar",
+        "Anshul Garhwal",
+        "Sachin Yadav",
+        "Manav Suthar",
+        "Syed Khaleel Ahmed",
+        "Kukna Ajay Singh",
+        "Arafat Khan",
+        "Sahil Dhiwan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42261,
+    "url": "https://khelnow.com/live-cricket-score/goa-vs-rajasthan-vijay-hazare-trophy-elite-21st-december-2026-42261",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}
