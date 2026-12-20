@@ -12,7 +12,7 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Mumbai won the toss and bowl first.",
   "teams": [
     {
       "name": "Mumbai",
@@ -20,28 +20,28 @@
       "players": [
         "Sarfaraz Khan",
         "Shardul Thakur",
-        "Shivam Dube",
         "Yashasvi Jaiswal",
-        "Tushar Deshpande",
         "Shams Mulani",
         "Tanush Kotian",
+        "Suryansh Shedge",
         "Angkrish Raghuvanshi",
         "Musheer Khan",
         "Akash Anand",
-        "Suved Parkar"
+        "Suved Parkar",
+        "Onkar Tukaram Tarmale"
       ],
       "roles": [
         "BAT",
         "AR",
+        "BAT",
+        "AR",
         "AR",
         "BAT",
-        "BOWL",
-        "AR",
-        "AR",
         "BAT",
         "AR",
         "WK",
-        "BAT"
+        "BAT",
+        "BOWL"
       ],
       "captain": "Sarfaraz Khan",
       "squad": [
@@ -62,9 +62,9 @@
       "name": "Jharkhand",
       "short": "JHA",
       "players": [
-        "Kumar Kushagra",
         "Shikhar Mohan",
         "Utkarsh Singh",
+        "Kumar Kushagra",
         "Virat Singh",
         "Sharandeep Singh",
         "Anukul Roy",
@@ -75,9 +75,9 @@
         "Shubham Kumar Singh"
       ],
       "roles": [
-        "WK",
         "BAT",
         "AR",
+        "WK",
         "BAT",
         "BAT",
         "AR",
@@ -107,7 +107,8 @@
     "kn": 42253,
     "url": "https://khelnow.com/live-cricket-score/mumbai-vs-jharkhand-vijay-hazare-trophy-elite-19th-december-2026-42253",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }

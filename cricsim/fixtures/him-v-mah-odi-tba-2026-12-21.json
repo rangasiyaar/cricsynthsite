@@ -1,0 +1,113 @@
+{
+  "id": "him-v-mah-odi-tba-2026-12-21",
+  "title": "Himachal Pradesh v Maharashtra",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Himachal Pradesh",
+      "short": "HIM",
+      "players": [
+        "Ankush Bains",
+        "Shubham Arora",
+        "Pukhraj Mann",
+        "Akash Vashist",
+        "Nehal Wadhera",
+        "Aryaman Singh-I",
+        "Mukul Negi",
+        "Vipin Sharma",
+        "Arpit Guleria",
+        "Ekant Sen",
+        "Rohit Kumar"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Pukhraj Mann",
+      "squad": [
+        "Ankush Bains",
+        "Shubham Arora",
+        "Pukhraj Mann",
+        "Akash Vashist",
+        "Nehal Wadhera",
+        "Aryaman Singh-I",
+        "Mukul Negi",
+        "Vipin Sharma",
+        "Arpit Guleria",
+        "Ekant Sen",
+        "Rohit Kumar"
+      ]
+    },
+    {
+      "name": "Maharashtra",
+      "short": "MAH",
+      "players": [
+        "Prithvi Shaw",
+        "Ankit Bawne",
+        "Sahil Parakh",
+        "Niraj Joshi",
+        "Tanay Sanghvi",
+        "Rushikesh Sonavne",
+        "Arshin Kulkarni",
+        "Shamshuzama Kazi",
+        "Vicky Ostwal",
+        "Pradeep Dadhe",
+        "Mukesh Choudhary"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Prithvi Shaw",
+      "squad": [
+        "Prithvi Shaw",
+        "Ankit Bawne",
+        "Sahil Parakh",
+        "Niraj Joshi",
+        "Tanay Sanghvi",
+        "Rushikesh Sonavne",
+        "Arshin Kulkarni",
+        "Shamshuzama Kazi",
+        "Vicky Ostwal",
+        "Pradeep Dadhe",
+        "Mukesh Choudhary"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42263,
+    "url": "https://khelnow.com/live-cricket-score/himachal-pradesh-vs-maharashtra-vijay-hazare-trophy-elite-21st-december-2026-42263",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

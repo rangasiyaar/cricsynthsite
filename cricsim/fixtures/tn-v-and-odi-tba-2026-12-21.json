@@ -1,0 +1,113 @@
+{
+  "id": "tn-v-and-odi-tba-2026-12-21",
+  "title": "Tamil Nadu v Andhra",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tamil Nadu",
+      "short": "TN",
+      "players": [
+        "Sai Sudharsan",
+        "Narayan Jagadeesan",
+        "Pradosh Ranjan Paul",
+        "Andre Siddarth",
+        "Guruswamy Ajitesh",
+        "Sonu Yadav",
+        "Sai Kishore",
+        "Varun Chakaravarthy",
+        "Gurjapneet Singh",
+        "Deepesh Devendran",
+        "Balasubramaniam Sachin"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Sai Sudharsan",
+      "squad": [
+        "Sai Sudharsan",
+        "Narayan Jagadeesan",
+        "Pradosh Ranjan Paul",
+        "Andre Siddarth",
+        "Guruswamy Ajitesh",
+        "Sonu Yadav",
+        "Sai Kishore",
+        "Varun Chakaravarthy",
+        "Gurjapneet Singh",
+        "Deepesh Devendran",
+        "Balasubramaniam Sachin"
+      ]
+    },
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "Ricky Bhui",
+        "Panduranga Raju",
+        "M Hemanth Reddy",
+        "CR Gnaneshwar",
+        "Shaik Rasheed",
+        "Ashwin Hebbar",
+        "KS Narasimha Raju",
+        "Saurabh Kumar",
+        "Satyanarayana Raju",
+        "Kavuri Saiteja",
+        "Bailapudi Yeswanth"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ricky Bhui",
+      "squad": [
+        "Ricky Bhui",
+        "Panduranga Raju",
+        "M Hemanth Reddy",
+        "CR Gnaneshwar",
+        "Shaik Rasheed",
+        "Ashwin Hebbar",
+        "KS Narasimha Raju",
+        "Saurabh Kumar",
+        "Satyanarayana Raju",
+        "Kavuri Saiteja",
+        "Bailapudi Yeswanth"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42272,
+    "url": "https://khelnow.com/live-cricket-score/tamil-nadu-vs-andhra-vijay-hazare-trophy-elite-21st-december-2026-42272",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

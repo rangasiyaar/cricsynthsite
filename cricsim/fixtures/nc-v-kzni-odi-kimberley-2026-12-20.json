@@ -1,0 +1,114 @@
+{
+  "id": "nc-v-kzni-odi-kimberley-2026-12-20",
+  "title": "Northern Cape v KwaZulu-Natal Inland",
+  "date": "2026-12-20",
+  "start_time": "13:30",
+  "format": "OD",
+  "gender": "male",
+  "competition": "CSA One-Day Challenge Division II · 14th Match",
+  "comp_key": "csa-one-day-challenge-division-ii",
+  "venue": "Diamond Oval, Kimberley",
+  "venue_search": "diamond oval",
+  "city": "Kimberley",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Northern Cape",
+      "short": "NC",
+      "players": [
+        "Gerhardus Maree",
+        "Steve Stolk",
+        "Nonelela Yikha",
+        "Kyle Jacobs",
+        "Jordan Neil",
+        "Abel Mokwena",
+        "Romano Terblanche",
+        "N Adams",
+        "Orapeleng Motlhoaring",
+        "Tshepo Ntuli",
+        "Hernus Marais"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Tshepo Ntuli",
+      "squad": [
+        "Gerhardus Maree",
+        "Steve Stolk",
+        "Nonelela Yikha",
+        "Kyle Jacobs",
+        "Jordan Neil",
+        "Abel Mokwena",
+        "Romano Terblanche",
+        "N Adams",
+        "Orapeleng Motlhoaring",
+        "Tshepo Ntuli",
+        "Hernus Marais",
+        "Ruan van Rooyen"
+      ]
+    },
+    {
+      "name": "KwaZulu-Natal Inland",
+      "short": "KZNI",
+      "players": [
+        "Malcolm Nofal",
+        "Kagiso Rapulana",
+        "Ludwig Kaestner",
+        "Jack Lees",
+        "Cameron Dean Shekleton",
+        "Muhammed Bulbulia",
+        "Jesse Albanie",
+        "Sphamandla Dzanibe",
+        "Gareth Dukes",
+        "Yves Kamanzi",
+        "Ziyaad Abrahams"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Cameron Dean Shekleton",
+      "squad": [
+        "Malcolm Nofal",
+        "Kagiso Rapulana",
+        "Ludwig Kaestner",
+        "Jack Lees",
+        "Cameron Dean Shekleton",
+        "Muhammed Bulbulia",
+        "Jesse Albanie",
+        "Sphamandla Dzanibe",
+        "Gareth Dukes",
+        "Yves Kamanzi",
+        "Ziyaad Abrahams"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40958,
+    "url": "https://khelnow.com/live-cricket-score/northern-cape-vs-kwazulu-natal-inland-csa-one-day-challenge-division-ii-20th-december-2026-40958",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "csa-one-day-challenge-division-ii-2026"
+}

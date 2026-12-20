@@ -1,0 +1,114 @@
+{
+  "id": "ind-wu19-v-sl-wu19-t20-dubai-2026-12-20",
+  "title": "India Women Under-19s v Sri Lanka Women Under-19s",
+  "date": "2026-12-20",
+  "start_time": "14:00",
+  "format": "T20",
+  "gender": "female",
+  "competition": "ACC Women's U19 Asia Cup · Final",
+  "comp_key": "acc-women-s-u19-asia-cup",
+  "venue": "ICC Academy Ground No 2, Dubai",
+  "venue_search": "icc academy ground no 2",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Sri Lanka Women Under-19s won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "India Women Under-19s",
+      "short": "IND-WU19",
+      "players": [
+        "Bhavika Ahire",
+        "Ira Jadhav",
+        "Deeya Yadav",
+        "Nidhi Mahto",
+        "Kumari Palak",
+        "Achsah S Parmar",
+        "Uma Kashvi",
+        "Purva Siwach",
+        "Mahak Narwase",
+        "Maitri Maniar",
+        "Anaadi Tagde"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Bhavika Ahire",
+      "squad": [
+        "Ira Jadhav",
+        "Deeya Yadav",
+        "Bhavika Ahire",
+        "Nidhi Mahto",
+        "Achsah S Parmar",
+        "Kumari Palak",
+        "Uma Kashvi",
+        "Purva Siwach",
+        "Mahak Narwase",
+        "Maitri Maniar",
+        "Anaadi Tagde"
+      ]
+    },
+    {
+      "name": "Sri Lanka Women Under-19s",
+      "short": "SL-WU19",
+      "players": [
+        "Chamudi Praboda",
+        "Sanjana Kavindi",
+        "Vimoksha Balasuriya",
+        "Nethagi Isuranjali",
+        "Limansa Thilakarathne",
+        "Shashini Gimhani",
+        "Umayangana Peiris",
+        "Danodya Sewmini",
+        "Aseni Thalagune",
+        "Chamodhi Herath",
+        "Pramudi Methsara"
+      ],
+      "roles": [
+        "BOWL",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Chamudi Praboda",
+      "squad": [
+        "Chamudi Praboda",
+        "Sanjana Kavindi",
+        "Vimoksha Balasuriya",
+        "Limansa Thilakarathne",
+        "Nethagi Isuranjali",
+        "Shashini Gimhani",
+        "Umayangana Peiris",
+        "Aseni Thalagune",
+        "Danodya Sewmini",
+        "Chamodhi Herath",
+        "Pramudi Methsara"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42196,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-acc-women's-u19-asia-cup-20th-december-2026-42196",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "acc-women-s-u19-asia-cup-2026",
+  "batting_first": 0
+}

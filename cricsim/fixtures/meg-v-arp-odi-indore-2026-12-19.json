@@ -12,26 +12,26 @@
   "city": "Indore",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Arunachal Pradesh won the toss and bat first.",
   "teams": [
     {
       "name": "Meghalaya",
       "short": "MEG",
       "players": [
-        "Raj Biswa",
+        "Ibitlang Thabah",
         "Nishanta Chakrabaty",
-        "Jiwanjot Singh",
+        "Raj Biswa",
         "Josiah Momin",
         "Srinivas Sharath",
         "Amiangshu Sen",
         "Swarajeet Das",
         "Akash Choudhary",
         "Manish Sharma",
-        "Chengkam Sangma",
-        "Agreas Sangma"
+        "Agreas Sangma",
+        "Riboklang Hynniewta"
       ],
       "roles": [
-        "BAT",
+        "AR",
         "BAT",
         "BAT",
         "BAT",
@@ -64,28 +64,28 @@
       "players": [
         "Neelam Obi",
         "Takam Jacob",
+        "Licha Jhon",
         "Salil Malhotra",
         "Amarjeet Sharma",
         "Techi Neri",
         "Kamsha Yangfo",
+        "Nabam Josh",
         "Shuhel Akhtar Ansari",
         "Mibom Mosu",
-        "Darge Bagra",
-        "Techi Tado",
-        "Chandan Kumar Singh"
+        "Darge Bagra"
       ],
       "roles": [
         "BAT",
         "AR",
         "BAT",
+        "BAT",
         "AR",
         "BOWL",
         "WK",
+        "BAT",
         "AR",
         "BOWL",
-        "BOWL",
-        "BAT",
-        "BAT"
+        "BOWL"
       ],
       "captain": "Neelam Obi",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42208,
     "url": "https://khelnow.com/live-cricket-score/meghalaya-vs-arunachal-pradesh-vijay-hazare-trophy-plate-19th-december-2026-42208",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-plate-2026"
+  "series_id": "vijay-hazare-trophy-plate-2026",
+  "batting_first": 1
 }

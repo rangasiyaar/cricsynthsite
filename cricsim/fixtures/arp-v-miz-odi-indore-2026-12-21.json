@@ -1,0 +1,113 @@
+{
+  "id": "arp-v-miz-odi-indore-2026-12-21",
+  "title": "Arunachal Pradesh v Mizoram",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 10th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Holkar Cricket Stadium, Indore",
+  "venue_search": "holkar cricket stadium",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Arunachal Pradesh",
+      "short": "ARP",
+      "players": [
+        "Neelam Obi",
+        "Takam Jacob",
+        "Salil Malhotra",
+        "Amarjeet Sharma",
+        "Techi Neri",
+        "Kamsha Yangfo",
+        "Shuhel Akhtar Ansari",
+        "Mibom Mosu",
+        "Darge Bagra",
+        "Techi Tado",
+        "Chandan Kumar Singh"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Neelam Obi",
+      "squad": [
+        "Neelam Obi",
+        "Takam Jacob",
+        "Salil Malhotra",
+        "Amarjeet Sharma",
+        "Techi Neri",
+        "Kamsha Yangfo",
+        "Shuhel Akhtar Ansari",
+        "Mibom Mosu",
+        "Darge Bagra",
+        "Techi Tado",
+        "Chandan Kumar Singh"
+      ]
+    },
+    {
+      "name": "Mizoram",
+      "short": "MIZ",
+      "players": [
+        "Manender Singh",
+        "Sahil Reza",
+        "Johan Lalbiakkima",
+        "Chinmay Sutar",
+        "Jehu Anderson",
+        "Joseph Lalthankhuma",
+        "Vikash Kumar",
+        "Khiangte Vanrotlinga",
+        "Kuldip Yadav",
+        "Remruatdika Ralte",
+        "Lalthianawma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Johan Lalbiakkima",
+      "squad": [
+        "Manender Singh",
+        "Sahil Reza",
+        "Johan Lalbiakkima",
+        "Chinmay Sutar",
+        "Jehu Anderson",
+        "Joseph Lalthankhuma",
+        "Vikash Kumar",
+        "Khiangte Vanrotlinga",
+        "Kuldip Yadav",
+        "Remruatdika Ralte",
+        "Lalthianawma"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42214,
+    "url": "https://khelnow.com/live-cricket-score/arunachal-pradesh-vs-mizoram-vijay-hazare-trophy-plate-21st-december-2026-42214",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

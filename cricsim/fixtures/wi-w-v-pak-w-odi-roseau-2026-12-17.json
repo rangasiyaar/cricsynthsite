@@ -12,35 +12,35 @@
   "city": "Roseau",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Pakistan Women won the toss and bowl first.",
   "teams": [
     {
       "name": "West Indies Women",
       "short": "WI-W",
       "players": [
-        "Eboni Brathwaite",
         "Hayley Matthews",
-        "Jahzara Claxton",
-        "Shemaine Campbelle",
-        "Chinelle Henry",
-        "Deandra Dottin",
-        "Jannillea Glasgow",
-        "Zaida James",
-        "Aaliyah Alleyne",
         "Realeanna Grimmond",
-        "Afy Fletcher"
+        "Stafanie Taylor",
+        "Shemaine Campbelle",
+        "Naijanni Cumberbatch",
+        "Chinelle Henry",
+        "Jannillea Glasgow",
+        "Deandra Dottin",
+        "Aaliyah Alleyne",
+        "Afy Fletcher",
+        "Ashmini Munisar"
       ],
       "roles": [
+        "AR",
+        "AR",
         "BAT",
-        "AR",
-        "AR",
         "WK",
         "AR",
         "AR",
         "AR",
         "AR",
         "BOWL",
-        "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Hayley Matthews",
@@ -63,27 +63,27 @@
       "short": "PAK-W",
       "players": [
         "Sadaf Shamas",
-        "Shawaal Zulfiqar",
-        "Muneeba Ali",
         "Gull Feroza",
-        "Fatima Sana",
+        "Sidra Ameen",
         "Ayesha Zafar",
-        "Syeda Aroob Shah",
+        "Muneeba Ali",
+        "Najiha Alvi",
+        "Fatima Sana",
         "Tuba Hassan",
+        "Syeda Aroob Shah",
         "Umm e Hani",
-        "Momina Riasat",
-        "Waheeda Akhtar"
+        "Nashra Sandhu"
       ],
       "roles": [
         "BAT",
         "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "WK",
-        "BAT",
-        "AR",
-        "BAT",
         "AR",
         "BOWL",
-        "BOWL",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -107,7 +107,8 @@
     "kn": 42004,
     "url": "https://khelnow.com/live-cricket-score/west-indies-women-vs-pakistan-women-pakistan-women-tour-of-west-indies-17th-december-2026-42004",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "pakistan-women-tour-of-west-indies-2026"
+  "series_id": "pakistan-women-tour-of-west-indies-2026",
+  "batting_first": 0
 }

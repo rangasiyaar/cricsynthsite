@@ -1,0 +1,113 @@
+{
+  "id": "nag-v-man-odi-indore-2026-12-21",
+  "title": "Nagaland v Manipur",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 11th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Emerald High School Ground, Indore",
+  "venue_search": "emerald high school ground",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nagaland",
+      "short": "NAG",
+      "players": [
+        "Hokaito Zhimomi",
+        "Rongsen Jonathan",
+        "Joshua Ozukum",
+        "Chetan Bist",
+        "Sedezhalie Rupero",
+        "Hem Chetri",
+        "Anil Gupta",
+        "Nagaho Chishi",
+        "Mughavi Sumi",
+        "Imliwati Lemtur",
+        "Kelhousilie Zaputou"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Hokaito Zhimomi",
+      "squad": [
+        "Hokaito Zhimomi",
+        "Rongsen Jonathan",
+        "Joshua Ozukum",
+        "Chetan Bist",
+        "Sedezhalie Rupero",
+        "Hem Chetri",
+        "Anil Gupta",
+        "Nagaho Chishi",
+        "Mughavi Sumi",
+        "Imliwati Lemtur",
+        "Kelhousilie Zaputou"
+      ]
+    },
+    {
+      "name": "Manipur",
+      "short": "MAN",
+      "players": [
+        "Karnajit Yumnam",
+        "Al Bashid Muhammed",
+        "Bishworjit Konthoujam",
+        "Ngariyan-bam Jameson Singh",
+        "Kangabam Priyojit Singh",
+        "Langlonyamba Keishangbam",
+        "Pheiroijam Jotin Singh",
+        "Chingakham Bidash",
+        "Rex Rajkumar Singh",
+        "L Kishan Singha",
+        "Yumnam Chingkhei Nganba"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BOWL",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Bishworjit Konthoujam",
+      "squad": [
+        "Karnajit Yumnam",
+        "Al Bashid Muhammed",
+        "Bishworjit Konthoujam",
+        "Ngariyan-bam Jameson Singh",
+        "Kangabam Priyojit Singh",
+        "Langlonyamba Keishangbam",
+        "Pheiroijam Jotin Singh",
+        "Chingakham Bidash",
+        "Rex Rajkumar Singh",
+        "L Kishan Singha",
+        "Yumnam Chingkhei Nganba"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42216,
+    "url": "https://khelnow.com/live-cricket-score/nagaland-vs-manipur-vijay-hazare-trophy-plate-21st-december-2026-42216",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "guj-v-har-odi-tba-2026-12-21",
+  "title": "Gujarat v Haryana",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Gujarat",
+      "short": "GUJ",
+      "players": [
+        "Aarya Desai",
+        "Smit Patel",
+        "Urvil Patel",
+        "Jaymeet Patel",
+        "Axar Patel",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Chintan Gaja",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla",
+        "Japgyana Bhatt"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Urvil Patel",
+      "squad": [
+        "Aarya Desai",
+        "Smit Patel",
+        "Urvil Patel",
+        "Jaymeet Patel",
+        "Axar Patel",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Chintan Gaja",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla",
+        "Japgyana Bhatt"
+      ]
+    },
+    {
+      "name": "Haryana",
+      "short": "HAR",
+      "players": [
+        "Yashvardhan Dalal",
+        "Himanshu Rana",
+        "Ankit Kumar",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Rahul Tewatia",
+        "Sumit Kumar",
+        "Kanishk Chouhan",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Yuzvendra Chahal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Ankit Kumar",
+      "squad": [
+        "Yashvardhan Dalal",
+        "Himanshu Rana",
+        "Ankit Kumar",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Rahul Tewatia",
+        "Sumit Kumar",
+        "Kanishk Chouhan",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Yuzvendra Chahal"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42269,
+    "url": "https://khelnow.com/live-cricket-score/gujarat-vs-haryana-vijay-hazare-trophy-elite-21st-december-2026-42269",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

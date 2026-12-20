@@ -1,0 +1,114 @@
+{
+  "id": "ysg-v-mat-t20-al-amarat-2026-12-19",
+  "title": "Yalla Shabab Giants v Majees Titans",
+  "date": "2026-12-19",
+  "start_time": "20:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 27th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Majees Titans won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Yalla Shabab Giants",
+      "short": "YSG",
+      "players": [
+        "Aashish Mahesh",
+        "Shah Faisal",
+        "Zohaib Amanat",
+        "Sanju Sanjeev",
+        "Ameer Zeeshan Nazar",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Usman Afridi",
+        "Shravan Sharat Mohan Kurup",
+        "Shakeel Ahmed",
+        "Yashas GL"
+      ],
+      "roles": [
+        "WK",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ameer Zeeshan Nazar",
+      "squad": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Shah Faisal",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Sanju Sanjeev",
+        "Shakeel Ahmed",
+        "Shravan Sharat Mohan Kurup",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat"
+      ]
+    },
+    {
+      "name": "Majees Titans",
+      "short": "MAT",
+      "players": [
+        "Vinayak Shukla",
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hamd Ullah Khalil",
+        "Hammad Mirza",
+        "Aamir Kaleem",
+        "Hemal Tandel",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Wasim Ali"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Aamir Kaleem",
+      "squad": [
+        "Aamir Kaleem",
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hamd Ullah Khalil",
+        "Hammad Mirza",
+        "Hemal Tandel",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42095,
+    "url": "https://khelnow.com/live-cricket-score/yalla-shabab-giants-vs-majees-titans-oman-d20-league-19th-december-2026-42095",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 0
+}

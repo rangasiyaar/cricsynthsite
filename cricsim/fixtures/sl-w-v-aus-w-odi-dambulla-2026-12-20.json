@@ -1,0 +1,114 @@
+{
+  "id": "sl-w-v-aus-w-odi-dambulla-2026-12-20",
+  "title": "Sri Lanka Women v Australia Women",
+  "date": "2026-12-20",
+  "start_time": "10:00",
+  "format": "OD",
+  "gender": "female",
+  "competition": "Australia Women tour of Sri Lanka · 3rd Match",
+  "comp_key": "australia-women-tour-of-sri-lanka",
+  "venue": "Rangiri Dambulla International Stadium, Dambulla",
+  "venue_search": "rangiri dambulla international stadium",
+  "city": "Dambulla",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Australia Women won the toss and bat first.",
+  "teams": [
+    {
+      "name": "Sri Lanka Women",
+      "short": "SL-W",
+      "players": [
+        "Vishmi Rajapaksha Gunaratne",
+        "Chamari Athapaththu",
+        "Harshitha Samarawickrama",
+        "Imesha Dulani",
+        "Kavisha Dilhari",
+        "Nilakshi de Silva",
+        "Kaushani Nuthyangana",
+        "Chethana Vimukthi",
+        "Kawya Kavindi",
+        "Nimasha Madushani Meepage",
+        "Tharuka Shehani"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Harshitha Samarawickrama",
+      "squad": [
+        "Vishmi Rajapaksha Gunaratne",
+        "Chamari Athapaththu",
+        "Harshitha Samarawickrama",
+        "Imesha Dulani",
+        "Kavisha Dilhari",
+        "Nilakshi de Silva",
+        "Kaushani Nuthyangana",
+        "Sugandika Kumari",
+        "Chethana Vimukthi",
+        "Nimasha Madushani Meepage",
+        "Tharuka Shehani"
+      ]
+    },
+    {
+      "name": "Australia Women",
+      "short": "AUS-W",
+      "players": [
+        "Phoebe Litchfield",
+        "Georgia Voll",
+        "Ellyse Perry",
+        "Beth Mooney",
+        "Ashleigh Gardner",
+        "Tahlia McGrath",
+        "Sophie Molineux",
+        "Georgia Wareham",
+        "Kim Garth",
+        "Alana King",
+        "Lucy Hamilton"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sophie Molineux",
+      "squad": [
+        "Phoebe Litchfield",
+        "Georgia Voll",
+        "Ellyse Perry",
+        "Tahlia McGrath",
+        "Beth Mooney",
+        "Ashleigh Gardner",
+        "Sophie Molineux",
+        "Georgia Wareham",
+        "Alana King",
+        "Megan Schutt",
+        "Lucy Hamilton"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41999,
+    "url": "https://khelnow.com/live-cricket-score/sri-lanka-women-vs-australia-women-australia-women-tour-of-sri-lanka-20th-december-2026-41999",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "australia-women-tour-of-sri-lanka-2026",
+  "batting_first": 1
+}

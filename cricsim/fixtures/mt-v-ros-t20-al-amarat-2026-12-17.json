@@ -12,7 +12,7 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Royal Oman Stallions won the toss and bowl first.",
   "teams": [
     {
       "name": "Muscat Thunders",
@@ -63,8 +63,8 @@
       "short": "ROS",
       "players": [
         "Hasnain Ul Wahab",
-        "Junaid Ahmad",
         "Hassnain Ali Shah",
+        "Junaid Ahmad",
         "Karan Sonavale",
         "Sami Khan",
         "Madhav Nagulluri",
@@ -76,8 +76,8 @@
       ],
       "roles": [
         "BAT",
-        "BAT",
         "BOWL",
+        "BAT",
         "AR",
         "WK",
         "BAT",
@@ -107,7 +107,8 @@
     "kn": 42092,
     "url": "https://khelnow.com/live-cricket-score/muscat-thunders-vs-royal-oman-stallions-oman-d20-league-17th-december-2026-42092",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "oman-d20-league-2026"
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 0
 }

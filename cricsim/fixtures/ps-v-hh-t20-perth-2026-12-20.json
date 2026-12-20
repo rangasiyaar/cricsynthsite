@@ -1,0 +1,114 @@
+{
+  "id": "ps-v-hh-t20-perth-2026-12-20",
+  "title": "Perth Scorchers v Hobart Hurricanes",
+  "date": "2026-12-20",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 7th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Perth Stadium, Perth",
+  "venue_search": "perth stadium",
+  "city": "Perth",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Perth Scorchers won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Perth Scorchers",
+      "short": "PS",
+      "players": [
+        "Mitchell Marsh",
+        "Aneurin Donald",
+        "Cooper Connolly",
+        "Zak Crawley",
+        "Aaron Hardie",
+        "Ashton Turner",
+        "Will Malajczuk",
+        "Ashton Agar",
+        "Jhye Richardson",
+        "Lance Morris",
+        "Mahli Beardman"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ashton Turner",
+      "squad": [
+        "Joel Curtis",
+        "Aneurin Donald",
+        "Cooper Connolly",
+        "Zak Crawley",
+        "Aaron Hardie",
+        "Ashton Turner",
+        "Will Malajczuk",
+        "Ashton Agar",
+        "Calvin Harrison",
+        "Jhye Richardson",
+        "Lance Morris"
+      ]
+    },
+    {
+      "name": "Hobart Hurricanes",
+      "short": "HH",
+      "players": [
+        "Will Prestwidge",
+        "Shai Hope",
+        "Beau Webster",
+        "Ben McDermott",
+        "Tim David",
+        "Nikhil Chaudhary",
+        "Nick Hobson",
+        "Rishad Hossain",
+        "Adam Zampa",
+        "Billy Stanlake",
+        "Marcus Bean"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ben McDermott",
+      "squad": [
+        "Mitchell Owen",
+        "Shai Hope",
+        "Beau Webster",
+        "Ben McDermott",
+        "Tim David",
+        "Nikhil Chaudhary",
+        "Nick Hobson",
+        "Rishad Hossain",
+        "Riley Meredith",
+        "Adam Zampa",
+        "Billy Stanlake"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40525,
+    "url": "https://khelnow.com/live-cricket-score/perth-scorchers-vs-hobart-hurricanes-big-bash-league-20th-december-2026-40525",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "big-bash-league-2026",
+  "batting_first": 1
+}

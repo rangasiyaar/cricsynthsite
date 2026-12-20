@@ -12,34 +12,34 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Namibia won the toss and bowl first.",
   "teams": [
     {
       "name": "Nepal",
       "short": "NEP",
       "players": [
-        "Kushal Bhurtel",
         "Aasif Sheikh",
-        "Ishan Pandey",
-        "Rohit Paudel",
+        "Kushal Bhurtel",
+        "Rashid Khan",
+        "Dev Khanal",
         "Dipendra Singh Airee",
-        "Basir Ahamad",
-        "Gulshan Jha",
         "KC Karan",
-        "Abhishek Gautam",
+        "Gulshan Jha",
+        "Rohit Paudel",
         "Sandeep Lamichhane",
-        "Lalit Rajbanshi"
+        "Lalit Rajbanshi",
+        "Basir Ahamad"
       ],
       "roles": [
-        "BAT",
         "WK",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
         "AR",
         "AR",
         "BOWL",
-        "AR",
-        "AR",
-        "BAT",
         "BOWL",
         "BOWL"
       ],
@@ -62,27 +62,27 @@
       "name": "Namibia",
       "short": "NAM",
       "players": [
-        "Michael van Lingen",
-        "Louren Steenkamp",
-        "Jan Frylinck",
-        "Gerhard Erasmus",
-        "Malan Kruger",
-        "Jonathan Smit",
         "Zane Green",
-        "Willem Myburgh",
+        "Malan Kruger",
+        "Louren Steenkamp",
+        "Alexander Busing Volschenk",
+        "Gerhard Erasmus",
+        "Jan Frylinck",
+        "Jonathan Smit",
+        "Jan Balt",
         "Bernard Scholtz",
-        "Max Heingo",
-        "Jack Brassell"
+        "Jack Brassell",
+        "Tim Short"
       ],
       "roles": [
-        "AR",
-        "BAT",
-        "AR",
-        "AR",
-        "BAT",
-        "AR",
         "WK",
-        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -107,7 +107,8 @@
     "kn": 42058,
     "url": "https://khelnow.com/live-cricket-score/nepal-vs-namibia-icc-cricket-world-cup-qualifier-play-off-18th-december-2026-42058",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026",
+  "batting_first": 0
 }

@@ -1,0 +1,114 @@
+{
+  "id": "ms-v-as-t20-melbourne-2026-12-18",
+  "title": "Melbourne Stars v Adelaide Strikers",
+  "date": "2026-12-18",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 5th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Melbourne Cricket Ground, Melbourne",
+  "venue_search": "melbourne cricket ground",
+  "city": "Melbourne",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Melbourne Stars won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Melbourne Stars",
+      "short": "MS",
+      "players": [
+        "Paul Walter",
+        "Sam Harper",
+        "Macalister Wright",
+        "Blake Macdonald",
+        "Hilton Cartwright",
+        "Matthew Spoors",
+        "Glenn Maxwell",
+        "Jamie Overton",
+        "Craig Overton",
+        "Todd Murphy",
+        "Peter Siddle"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "TF Rogers",
+        "SB Harper",
+        "JM Clarke",
+        "MP Stoinis",
+        "GJ Maxwell",
+        "HWR Cartwright",
+        "C Kellaway",
+        "TK Curran",
+        "MJ Swepson",
+        "Haris Rauf",
+        "PM Siddle"
+      ],
+      "captain": "Peter Siddle"
+    },
+    {
+      "name": "Adelaide Strikers",
+      "short": "AS",
+      "players": [
+        "Mark Chapman",
+        "Jason Sangha",
+        "Mackenzie Harvey",
+        "Ben Stokes",
+        "Matthew Short",
+        "Liam Scott",
+        "Lachlan Bangs",
+        "Henry Thornton",
+        "Haris Rauf",
+        "Lloyd Pope",
+        "Jerrssis Wadia"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Matthew Short",
+      "squad": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jason Sangha",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Henry Thornton",
+        "Haris Rauf",
+        "Lloyd Pope"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40522,
+    "url": "https://khelnow.com/live-cricket-score/melbourne-stars-vs-adelaide-strikers-big-bash-league-18th-december-2026-40522",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "big-bash-league-2026",
+  "batting_first": 1
+}

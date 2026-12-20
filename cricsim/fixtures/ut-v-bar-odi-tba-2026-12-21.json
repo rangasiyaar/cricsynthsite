@@ -1,0 +1,113 @@
+{
+  "id": "ut-v-bar-odi-tba-2026-12-21",
+  "title": "Uttarakhand v Baroda",
+  "date": "2026-12-21",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "TBA, TBA",
+  "venue_search": "tba",
+  "city": "TBA",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Uttarakhand",
+      "short": "UT",
+      "players": [
+        "Kunal Chandela",
+        "Saurabh Rawat",
+        "Aanjaneya Suryavanshi",
+        "Yuvraj Chaudhary",
+        "Lakshya Raichandani",
+        "Vaibhav Kandpal",
+        "Jagadeesha Suchith",
+        "Abhay Negi",
+        "Anmol Shah",
+        "Devendra Singh Bora",
+        "Janmejay Joshi"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kunal Chandela",
+      "squad": [
+        "Kunal Chandela",
+        "Saurabh Rawat",
+        "Aanjaneya Suryavanshi",
+        "Yuvraj Chaudhary",
+        "Lakshya Raichandani",
+        "Vaibhav Kandpal",
+        "Jagadeesha Suchith",
+        "Abhay Negi",
+        "Anmol Shah",
+        "Devendra Singh Bora",
+        "Janmejay Joshi"
+      ]
+    },
+    {
+      "name": "Baroda",
+      "short": "BAR",
+      "players": [
+        "Krunal Pandya",
+        "Jitesh Sharma",
+        "Shashwat Rawat",
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Priyanshu Moliya",
+        "Bhanu Pania",
+        "Aaryan Chavda",
+        "Rasikh Salam Dar",
+        "Safvan Patel",
+        "Atit Sheth"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Krunal Pandya",
+      "squad": [
+        "Krunal Pandya",
+        "Jitesh Sharma",
+        "Shashwat Rawat",
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Priyanshu Moliya",
+        "Bhanu Pania",
+        "Aaryan Chavda",
+        "Rasikh Salam Dar",
+        "Safvan Patel",
+        "Atit Sheth"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42273,
+    "url": "https://khelnow.com/live-cricket-score/uttarakhand-vs-baroda-vijay-hazare-trophy-elite-21st-december-2026-42273",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

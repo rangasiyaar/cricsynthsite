@@ -1,0 +1,457 @@
+{
+ "id": "guj-v-hyd-odi-bengaluru-2026-12-19",
+ "innings": [
+  {
+   "team": "Gujarat",
+   "runs": 289,
+   "wickets": 10,
+   "overs": "49.5",
+   "batting": [
+    {
+     "name": "Smit Patel",
+     "dismissal": "c & b A Reddy",
+     "runs": 50,
+     "balls": 66,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Aarya Desai",
+     "dismissal": "lbw b CV Milind",
+     "runs": 12,
+     "balls": 11,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Urvil Patel",
+     "dismissal": "runout (G Ganesh)",
+     "runs": 34,
+     "balls": 29,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Jaymeet Patel",
+     "dismissal": "c R Buddhi b N Sai",
+     "runs": 23,
+     "balls": 37,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ahaan Poddar",
+     "dismissal": "c R Buddhi b A Dev Goud",
+     "runs": 53,
+     "balls": 70,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Vishal Jayswal",
+     "dismissal": "b N Sai",
+     "runs": 35,
+     "balls": 28,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "dismissal": "c P Nitesh Reddy b CV Milind",
+     "runs": 25,
+     "balls": 24,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "dismissal": "c P Nitesh Reddy b CR Readdi",
+     "runs": 4,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chintan Gaja",
+     "dismissal": "c K Himateja b CV Milind",
+     "runs": 14,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Japgyana Bhatt",
+     "dismissal": "runout (G Ganesh)",
+     "runs": 8,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Arzan Nagwaswalla",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "overs": "8.5",
+     "maidens": 0,
+     "runs": 81,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Chama Milind",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Gadugu Ganesh",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Aniketh Reddy",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kodimela Himateja",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aarya Desai",
+     "score": 17,
+     "over": "3.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Urvil Patel",
+     "score": 96,
+     "over": "14.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Smit Patel",
+     "score": 115,
+     "over": "20.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Jaymeet Patel",
+     "score": 157,
+     "over": "31.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ahaan Poddar",
+     "score": 211,
+     "over": "38.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Vishal Jayswal",
+     "score": 218,
+     "over": "41.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Ravi Bishnoi",
+     "score": 235,
+     "over": "42.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Ashutosh Sharma",
+     "score": 260,
+     "over": "46.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Chintan Gaja",
+     "score": 262,
+     "over": "46.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Japgyana Bhatt",
+     "score": 289,
+     "over": "49.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 11,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 73
+  },
+  {
+   "team": "Hyderabad (India)",
+   "runs": 265,
+   "wickets": 10,
+   "overs": "47.3",
+   "batting": [
+    {
+     "name": "P Nitesh Reddy",
+     "dismissal": "c U Patel b C Gaja",
+     "runs": 12,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Abhirath Reddy",
+     "dismissal": "c Japgyana Bhatt b A Nagwaswalla",
+     "runs": 18,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Kodimela Himateja",
+     "dismissal": "lbw b V Jayswal",
+     "runs": 61,
+     "balls": 63,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Rahul Radesh",
+     "dismissal": "c C Gaja b R Bishnoi",
+     "runs": 23,
+     "balls": 45,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rahul Buddhi",
+     "dismissal": "c A Desai b R Bishnoi",
+     "runs": 7,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Gadugu Ganesh",
+     "dismissal": "c U Patel b R Bishnoi",
+     "runs": 89,
+     "balls": 65,
+     "fours": 11,
+     "sixes": 3
+    },
+    {
+     "name": "Chama Milind",
+     "dismissal": "runout (A Nagwaswalla)",
+     "runs": 37,
+     "balls": 35,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "dismissal": "b R Bishnoi",
+     "runs": 3,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aniketh Reddy",
+     "dismissal": "c (sub Abhishek Desai) b V Jayswal",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "dismissal": "c U Patel b A Nagwaswalla",
+     "runs": 5,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Arzan Nagwaswalla",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Chintan Gaja",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Aarya Desai",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Japgyana Bhatt",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "overs": "9.3",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Vishal Jayswal",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "P Nitesh Reddy",
+     "score": 22,
+     "over": "5.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Abhirath Reddy",
+     "score": 38,
+     "over": "6.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kodimela Himateja",
+     "score": 114,
+     "over": "23.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Rahul Radesh",
+     "score": 118,
+     "over": "24.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rahul Buddhi",
+     "score": 130,
+     "over": "26.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Chama Milind",
+     "score": 221,
+     "over": "38.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Ajay Dev Goud",
+     "score": 227,
+     "over": "40.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Aniketh Reddy",
+     "score": 230,
+     "over": "41.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Nitin Sai Yadav",
+     "score": 265,
+     "over": "46.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Gadugu Ganesh",
+     "score": 265,
+     "over": "47.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}

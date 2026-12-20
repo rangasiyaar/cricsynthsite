@@ -1,0 +1,420 @@
+{
+ "id": "nag-v-sikm-odi-indore-2026-12-19",
+ "innings": [
+  {
+   "team": "Sikkim",
+   "runs": 272,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Nilesh Lamichaney",
+     "dismissal": "c H Chetri b N Chishi",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Amit Rajera",
+     "dismissal": "b H Chetri",
+     "runs": 41,
+     "balls": 49,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Ashish Thapa",
+     "dismissal": "lbw b K Kense",
+     "runs": 20,
+     "balls": 24,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Parth Palawat",
+     "dismissal": "lbw b R Jonathan",
+     "runs": 41,
+     "balls": 64,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Gurinder Singh",
+     "dismissal": "not out",
+     "runs": 101,
+     "balls": 105,
+     "fours": 7,
+     "sixes": 3
+    },
+    {
+     "name": "Kranthi Kumar",
+     "dismissal": "b S Kumar",
+     "runs": 2,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Satyajeet Bachhav",
+     "dismissal": "c H Chetri b I Lemtur",
+     "runs": 20,
+     "balls": 27,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ankur Malik",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 16,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Saurav Kumar",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 3,
+     "wides": 2
+    },
+    {
+     "name": "Nagaho Chishi",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Anil Gupta",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Imliwati Lemtur",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Khrievitso Kense",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 7
+    },
+    {
+     "name": "Hem Chetri",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Nilesh Lamichaney",
+     "score": 10,
+     "over": "1.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ashish Thapa",
+     "score": 67,
+     "over": "10.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Amit Rajera",
+     "score": 77,
+     "over": "15.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Parth Palawat",
+     "score": 163,
+     "over": "31.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Kranthi Kumar",
+     "score": 168,
+     "over": "34.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Satyajeet Bachhav",
+     "score": 219,
+     "over": "44.4"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 1,
+    "w": 15,
+    "nb": 3,
+    "p": 0
+   },
+   "powerplay_runs": 58
+  },
+  {
+   "team": "Nagaland",
+   "runs": 229,
+   "wickets": 10,
+   "overs": "46.5",
+   "batting": [
+    {
+     "name": "Sedezhalie Rupero",
+     "dismissal": "lbw b SS Bachhav",
+     "runs": 21,
+     "balls": 23,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Hokaito Zhimomi",
+     "dismissal": "runout (P Palawat)",
+     "runs": 51,
+     "balls": 58,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Chetan Bist",
+     "dismissal": "st Ashish Thapa b A Malik",
+     "runs": 101,
+     "balls": 109,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "dismissal": "b SS Bachhav",
+     "runs": 26,
+     "balls": 34,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Mughavi Sumi",
+     "dismissal": "runout (K Kumar)",
+     "runs": 3,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hem Chetri",
+     "dismissal": "c A Kumar b SS Bachhav",
+     "runs": 17,
+     "balls": 30,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Imliwati Lemtur",
+     "dismissal": "c P Palawat b SS Bachhav",
+     "runs": 4,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nagaho Chishi",
+     "dismissal": "runout (K Kumar)",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Khrievitso Kense",
+     "dismissal": "b A Malik",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Saurav Kumar",
+     "dismissal": "runout (A Rajera)",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anil Gupta",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Palzor Tamang",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Abishek Kumar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kranthi Kumar",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Satyajeet Bachhav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ankur Malik",
+     "overs": "7.5",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gurinder Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lee Yong Lepcha",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sedezhalie Rupero",
+     "score": 55,
+     "over": "8.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Hokaito Zhimomi",
+     "score": 88,
+     "over": "18.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Rongsen Jonathan",
+     "score": 139,
+     "over": "29.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Mughavi Sumi",
+     "score": 151,
+     "over": "31.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Hem Chetri",
+     "score": 196,
+     "over": "41.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Imliwati Lemtur",
+     "score": 214,
+     "over": "43.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Nagaho Chishi",
+     "score": 217,
+     "over": "44.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Khrievitso Kense",
+     "score": 217,
+     "over": "44.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Chetan Bist",
+     "score": 228,
+     "over": "46.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Saurav Kumar",
+     "score": 229,
+     "over": "46.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 1,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Sikkim won",
+ "winner": "Sikkim"
+}

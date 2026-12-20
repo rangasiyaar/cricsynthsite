@@ -1,0 +1,359 @@
+{
+ "id": "tn-v-mp-odi-haripur-2026-12-19",
+ "innings": [
+  {
+   "team": "Tamil Nadu",
+   "runs": 331,
+   "wickets": 5,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Sai Sudharsan",
+     "dismissal": "b A Khan",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Narayan Jagadeesan",
+     "dismissal": "b A Khan",
+     "runs": 12,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Balasubramaniam Sachin",
+     "dismissal": "b M Ravi Kiran",
+     "runs": 20,
+     "balls": 33,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Pradosh Ranjan Paul",
+     "dismissal": "b S Jain",
+     "runs": 31,
+     "balls": 56,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Andre Siddarth",
+     "dismissal": "not out",
+     "runs": 170,
+     "balls": 123,
+     "fours": 18,
+     "sixes": 5
+    },
+    {
+     "name": "S Mohamed Ali",
+     "dismissal": "b A Khan",
+     "runs": 81,
+     "balls": 72,
+     "fours": 6,
+     "sixes": 3
+    },
+    {
+     "name": "Sai Kishore",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Avesh Khan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 81,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 6
+    },
+    {
+     "name": "Ravi Kiran",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 49,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Arshad Khan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kumar Kartikeya",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Saransh Jain",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shivang Kumar",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sai Sudharsan",
+     "score": 0,
+     "over": "0.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Narayan Jagadeesan",
+     "score": 18,
+     "over": "2.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Balasubramaniam Sachin",
+     "score": 39,
+     "over": "9.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Pradosh Ranjan Paul",
+     "score": 104,
+     "over": "25.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "S Mohamed Ali",
+     "score": 312,
+     "over": "48.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 10,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 39
+  },
+  {
+   "team": "Madhya Pradesh",
+   "runs": 310,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Saksham Purohit",
+     "dismissal": "c P Ranjan Paul b S Yadav",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Yash Dubey",
+     "dismissal": "c S M Ali b S Yadav",
+     "runs": 64,
+     "balls": 76,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Himanshu Mantri",
+     "dismissal": "c V Chakaravarthy b G Singh",
+     "runs": 12,
+     "balls": 11,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Shubham Sharma",
+     "dismissal": "b R Sai Kishore",
+     "runs": 96,
+     "balls": 96,
+     "fours": 10,
+     "sixes": 2
+    },
+    {
+     "name": "Atharv Mahajan",
+     "dismissal": "b R Sai Kishore",
+     "runs": 21,
+     "balls": 24,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Shivang Kumar",
+     "dismissal": "c R Sai Kishore b S Yadav",
+     "runs": 70,
+     "balls": 58,
+     "fours": 2,
+     "sixes": 5
+    },
+    {
+     "name": "Arshad Khan",
+     "dismissal": "c S Sudharsan b V Chakaravarthy",
+     "runs": 7,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Saransh Jain",
+     "dismissal": "not out",
+     "runs": 16,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kumar Kartikeya",
+     "dismissal": "c & b G Singh",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Avesh Khan",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gurjapneet Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Sonu Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 68,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Varun Chakaravarthy",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Deepesh Devendran",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 80,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sai Kishore",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 46,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Saksham Purohit",
+     "score": 5,
+     "over": "1.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Himanshu Mantri",
+     "score": 22,
+     "over": "4.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Yash Dubey",
+     "score": 119,
+     "over": "22.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Atharv Mahajan",
+     "score": 150,
+     "over": "29.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Shubham Sharma",
+     "score": 239,
+     "over": "41.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Arshad Khan",
+     "score": 249,
+     "over": "43.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shivang Kumar",
+     "score": 299,
+     "over": "47.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Kumar Kartikeya",
+     "score": 305,
+     "over": "48.6"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 7,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Tamil Nadu won",
+ "winner": "Tamil Nadu"
+}

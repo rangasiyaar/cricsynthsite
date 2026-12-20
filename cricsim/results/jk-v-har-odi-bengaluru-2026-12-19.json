@@ -1,0 +1,368 @@
+{
+ "id": "jk-v-har-odi-bengaluru-2026-12-19",
+ "innings": [
+  {
+   "team": "Jammu & Kashmir",
+   "runs": 255,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Qamran Iqbal",
+     "dismissal": "c K Chouhan b N Sindhu",
+     "runs": 61,
+     "balls": 77,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Shubham Khajuria",
+     "dismissal": "c HJ Rana b Y Chahal",
+     "runs": 57,
+     "balls": 62,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Yawer Hassan",
+     "dismissal": "c R Tewatia b N Sindhu",
+     "runs": 15,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Vivrant Sharma",
+     "dismissal": "c PR Vats b A Kamboj",
+     "runs": 7,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abdul Samad",
+     "dismissal": "st Y Dalal b Y Chahal",
+     "runs": 13,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kanhaiya Wadhawan",
+     "dismissal": "b A Kamboj",
+     "runs": 37,
+     "balls": 45,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Auqib Nabi Dar",
+     "dismissal": "b A Kamboj",
+     "runs": 41,
+     "balls": 45,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Vanshaj Sharma",
+     "dismissal": "c L Dalal b G Suthar",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Brijesh Sharma",
+     "dismissal": "b G Suthar",
+     "runs": 5,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sunil Ram Kumar",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vishal Kumar",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anshul Kamboj",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ganesh Suthar",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 49,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Anuj Thakral",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Yuzvendra Chahal",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nishant Sindhu",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Rahul Tewatia",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Kanishk Chouhan",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shubham Khajuria",
+     "score": 98,
+     "over": "19.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yawer Hassan",
+     "score": 138,
+     "over": "26.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Qamran Iqbal",
+     "score": 139,
+     "over": "26.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Abdul Samad",
+     "score": 154,
+     "over": "29.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Vivrant Sharma",
+     "score": 172,
+     "over": "34.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Kanhaiya Wadhawan",
+     "score": 234,
+     "over": "46.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Vanshaj Sharma",
+     "score": 239,
+     "over": "47.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Auqib Nabi Dar",
+     "score": 247,
+     "over": "48.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Brijesh Sharma",
+     "score": 251,
+     "over": "49.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 5,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 54
+  },
+  {
+   "team": "Haryana",
+   "runs": 257,
+   "wickets": 4,
+   "overs": "42.1",
+   "batting": [
+    {
+     "name": "Lakshay Dalal",
+     "dismissal": "b AN Dar",
+     "runs": 9,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Himanshu Rana",
+     "dismissal": "runout (B Sharma)",
+     "runs": 39,
+     "balls": 59,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Yashvardhan Dalal",
+     "dismissal": "c SP Khajuria b V Sharma",
+     "runs": 38,
+     "balls": 42,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Nishant Sindhu",
+     "dismissal": "c AN Dar b S Kumar",
+     "runs": 61,
+     "balls": 67,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Parth Vats",
+     "dismissal": "not out",
+     "runs": 84,
+     "balls": 66,
+     "fours": 7,
+     "sixes": 5
+    },
+    {
+     "name": "Kanishk Chouhan",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Auqib Nabi Dar",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Sunil Ram Kumar",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Brijesh Sharma",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 65,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Vanshaj Sharma",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vishal Kumar",
+     "overs": "8.1",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Lakshay Dalal",
+     "score": 10,
+     "over": "2.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yashvardhan Dalal",
+     "score": 81,
+     "over": "17.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Himanshu Rana",
+     "score": 101,
+     "over": "19.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nishant Sindhu",
+     "score": 216,
+     "over": "38.2"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 1,
+    "w": 3,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Haryana won",
+ "winner": "Haryana"
+}

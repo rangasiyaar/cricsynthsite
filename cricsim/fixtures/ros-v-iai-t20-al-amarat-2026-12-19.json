@@ -1,0 +1,114 @@
+{
+  "id": "ros-v-iai-t20-al-amarat-2026-12-19",
+  "title": "Royal Oman Stallions v IAS Invincibles",
+  "date": "2026-12-19",
+  "start_time": "11:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · 25th Match",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Royal Oman Stallions won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Royal Oman Stallions",
+      "short": "ROS",
+      "players": [
+        "Abdul Khaliq Khan",
+        "Hasnain Ul Wahab",
+        "Karan Sonavale",
+        "Hassnain Ali Shah",
+        "Sami Khan",
+        "Madhav Nagulluri",
+        "Mujibur Ali",
+        "Sabin Raj",
+        "Mohammed Nadeem",
+        "Sagar Parmar",
+        "Usman Shah"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Sami Khan",
+      "squad": [
+        "Arjun Meena",
+        "Hasnain Ul Wahab",
+        "Jay Odedra",
+        "Junaid Ahmad",
+        "Karan Sonavale",
+        "Sami Khan",
+        "Mujibur Ali",
+        "Mohammed Nadeem",
+        "Sabin Raj",
+        "Sagar Parmar",
+        "Usman Shah"
+      ]
+    },
+    {
+      "name": "IAS Invincibles",
+      "short": "IAI",
+      "players": [
+        "Abdul Rauf",
+        "Amanullah Rafiqi",
+        "Muhammad Imran",
+        "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim",
+        "Shivansh Kapoor"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Mehran Khan",
+      "squad": [
+        "Abdul Rauf",
+        "Asif Khan III",
+        "Muhammad Imran",
+        "Mansoor Ali Mazhar",
+        "Mehran Khan",
+        "Muzahir Raza",
+        "Nadeem Khan",
+        "Pasindu Ushettige",
+        "Sadeep Kavishka Fernando",
+        "Savindu Parera",
+        "Shehzad Rahim"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42093,
+    "url": "https://khelnow.com/live-cricket-score/royal-oman-stallions-vs-ias-invincibles-oman-d20-league-19th-december-2026-42093",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 1
+}

@@ -1,0 +1,114 @@
+{
+  "id": "adkr-v-gg-t20-dubai-2026-12-20",
+  "title": "Abu Dhabi Knight Riders v Gulf Giants",
+  "date": "2026-12-20",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · Final",
+  "comp_key": "international-league-t20",
+  "venue": "Dubai International Cricket Stadium, Dubai",
+  "venue_search": "dubai international cricket stadium",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Gulf Giants won the toss and bat first.",
+  "teams": [
+    {
+      "name": "Abu Dhabi Knight Riders",
+      "short": "ADKR",
+      "players": [
+        "Andre Fletcher",
+        "Michael-Kyle Pepper",
+        "Matthew Tromp",
+        "Moeen Ali",
+        "Andre Russell",
+        "Jason Holder",
+        "Gulbadin Naib",
+        "Sunil Narine",
+        "Qais Ahmad",
+        "Ibrar Ahmad",
+        "Tahir Zaman"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Jason Holder",
+      "squad": [
+        "Finn Allen",
+        "Andre Fletcher",
+        "Michael-Kyle Pepper",
+        "Moeen Ali",
+        "Gulbadin Naib",
+        "Andre Russell",
+        "Tahir Zaman",
+        "Jason Holder",
+        "Qais Ahmad",
+        "Matthew Tromp",
+        "Ibrar Ahmad"
+      ]
+    },
+    {
+      "name": "Gulf Giants",
+      "short": "GG",
+      "players": [
+        "Rahmanullah Gurbaz",
+        "Ibrahim Zadran",
+        "Sagar Kalyan",
+        "Azmatullah Omarzai",
+        "Heinrich Klaasen",
+        "David Miller",
+        "David Wiese",
+        "Akeal Hosein",
+        "Matiullah Khan",
+        "Wahidullah Zadran",
+        "Alzarri Joseph"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Heinrich Klaasen",
+      "squad": [
+        "Rahmanullah Gurbaz",
+        "Ibrahim Zadran",
+        "Sagar Kalyan",
+        "Heinrich Klaasen",
+        "David Miller",
+        "Azmatullah Omarzai",
+        "David Wiese",
+        "Akeal Hosein",
+        "Matiullah Khan",
+        "Wahidullah Zadran",
+        "Tabraiz Shamsi"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41752,
+    "url": "https://khelnow.com/live-cricket-score/abu-dhabi-knight-riders-vs-tba-international-league-t20-20th-december-2026-41752",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "international-league-t20-2026",
+  "batting_first": 1
+}

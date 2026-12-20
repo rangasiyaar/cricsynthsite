@@ -1,0 +1,114 @@
+{
+  "id": "hh-v-bh-t20-hobart-2026-12-17",
+  "title": "Hobart Hurricanes v Brisbane Heat",
+  "date": "2026-12-17",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 4th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Bellerive Oval, Hobart",
+  "venue_search": "bellerive oval",
+  "city": "Hobart",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Brisbane Heat won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Hobart Hurricanes",
+      "short": "HH",
+      "players": [
+        "Mitchell Owen",
+        "Shai Hope",
+        "Beau Webster",
+        "Ben McDermott",
+        "Tim David",
+        "Nikhil Chaudhary",
+        "Nick Hobson",
+        "Rishad Hossain",
+        "Riley Meredith",
+        "Adam Zampa",
+        "Billy Stanlake"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "MJ Owen",
+        "TP Ward",
+        "BJ Webster",
+        "BR McDermott",
+        "Nikhil Chaudhary",
+        "MS Wade",
+        "CJ Jordan",
+        "W Prestwidge",
+        "Rishad Hossain",
+        "RP Meredith",
+        "B Stanlake"
+      ],
+      "captain": "Ben McDermott"
+    },
+    {
+      "name": "Brisbane Heat",
+      "short": "BH",
+      "players": [
+        "Usman Khawaja",
+        "Hugh Weibgen",
+        "Tim Robinson",
+        "Nathan McSweeney",
+        "Marnus Labuschagne",
+        "Bevon Jacobs",
+        "Max Bryant",
+        "Gurinder Sandhu",
+        "Callum Vidler",
+        "Spencer Johnson",
+        "Tom Balkin"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Nathan McSweeney",
+      "squad": [
+        "Usman Khawaja",
+        "Hugh Weibgen",
+        "Tim Robinson",
+        "Nathan McSweeney",
+        "Marnus Labuschagne",
+        "Bevon Jacobs",
+        "Max Bryant",
+        "Gurinder Sandhu",
+        "Callum Vidler",
+        "Spencer Johnson",
+        "Tom Balkin"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40520,
+    "url": "https://khelnow.com/live-cricket-score/hobart-hurricanes-vs-brisbane-heat-big-bash-league-17th-december-2026-40520",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "big-bash-league-2026",
+  "batting_first": 0
+}

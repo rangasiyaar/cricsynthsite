@@ -12,35 +12,35 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Baroda won the toss and bat first.",
   "teams": [
     {
       "name": "Railways",
       "short": "RAI",
       "players": [
-        "Sahab Yuvraj Singh",
         "Jayant Lakhan",
-        "Suraj Ahuja",
-        "Ravi Singh",
+        "Shivam Chaudhary",
         "Eshaan Goyal",
+        "Harshal Jadhav",
         "Mohit Raut",
-        "Arpit Yadav",
-        "Zubair Ali",
+        "Varun",
         "Rahul Sharma",
         "Jamshed Alam",
-        "Shivam Chaudhary"
+        "Zubair Ali",
+        "Suraj Ahuja",
+        "Sahab Yuvraj Singh"
       ],
       "roles": [
+        "BAT",
         "AR",
         "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT",
         "WK",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BOWL",
-        "BAT",
-        "BOWL",
-        "BOWL",
         "AR"
       ],
       "captain": "Ravi Singh",
@@ -62,28 +62,28 @@
       "name": "Baroda",
       "short": "BAR",
       "players": [
-        "Krunal Pandya",
-        "Jitesh Sharma",
-        "Shashwat Rawat",
         "Shivalik Sharma",
-        "Vishnu Solanki",
+        "Shashwat Rawat",
         "Priyanshu Moliya",
+        "Krunal Pandya",
+        "Atit Sheth",
+        "Jitesh Sharma",
+        "Vishnu Solanki",
         "Bhanu Pania",
         "Aaryan Chavda",
         "Rasikh Salam Dar",
-        "Safvan Patel",
-        "Atit Sheth"
+        "Raj Limbani"
       ],
       "roles": [
         "AR",
-        "WK",
+        "BAT",
         "BAT",
         "AR",
+        "AR",
+        "WK",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "BOWL",
         "BOWL",
         "AR"
       ],
@@ -107,7 +107,8 @@
     "kn": 42255,
     "url": "https://khelnow.com/live-cricket-score/railways-vs-baroda-vijay-hazare-trophy-elite-19th-december-2026-42255",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }

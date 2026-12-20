@@ -12,34 +12,34 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Karnataka won the toss and bowl first.",
   "teams": [
     {
       "name": "Karnataka",
       "short": "KAR",
       "players": [
+        "Shrijith Krishnan",
         "Mayank Agarwal",
         "Karun Nair",
         "Smaran-R",
         "KV Aneesh",
-        "Shrijith Krishnan",
-        "Prasidh Krishna",
-        "Abhilash Shetty",
         "Nikin Jose",
         "Manvanth Kumar",
-        "Shreyas Gopal",
-        "Shreesha Achar"
+        "Shreesha Achar",
+        "Vidhwath Kaverappa",
+        "Abhilash Shetty",
+        "Shreyas Gopal"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "WK",
-        "BOWL",
-        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "BAT",
         "AR",
+        "BOWL",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -63,8 +63,8 @@
       "short": "ASM",
       "players": [
         "Sumit Ghadigaonkar",
+        "Nihar Deka",
         "Akash Sengupta",
-        "Nibir Deka",
         "Rishav Das",
         "Saahil Jain",
         "Ayushman Malakar",
@@ -77,7 +77,7 @@
       "roles": [
         "WK",
         "BAT",
-        "AR",
+        "BAT",
         "BAT",
         "BAT",
         "AR",
@@ -107,7 +107,8 @@
     "kn": 42249,
     "url": "https://khelnow.com/live-cricket-score/karnataka-vs-assam-vijay-hazare-trophy-elite-19th-december-2026-42249",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }

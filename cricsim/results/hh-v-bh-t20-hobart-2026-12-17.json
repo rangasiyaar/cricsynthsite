@@ -1,0 +1,358 @@
+{
+ "id": "hh-v-bh-t20-hobart-2026-12-17",
+ "innings": [
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 157,
+   "wickets": 8,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Mitchell Owen",
+     "dismissal": "Retired hurt",
+     "runs": 15,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Shai Hope",
+     "dismissal": "c NA McSweeney b CA Vidler",
+     "runs": 35,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Beau Webster",
+     "dismissal": "c B Jacobs b GS Sandhu",
+     "runs": 14,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ben McDermott",
+     "dismissal": "c B Jacobs b M Labuschagne",
+     "runs": 12,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Tim David",
+     "dismissal": "c M Labuschagne b Tom Balkin",
+     "runs": 37,
+     "balls": 32,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "dismissal": "c JJ Peirson b M Labuschagne",
+     "runs": 18,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Nick Hobson",
+     "dismissal": "c MA Bryant b GS Sandhu",
+     "runs": 6,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rishad Hossain",
+     "dismissal": "b GS Sandhu",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Adam Zampa",
+     "dismissal": "runout (Tom Balkin)",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Riley Meredith",
+     "dismissal": "not out",
+     "runs": 12,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Billy Stanlake",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Callum Vidler",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Spencer Johnson",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tom Balkin",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gurinder Sandhu",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Beau Webster",
+     "score": 61,
+     "over": "5.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ben McDermott",
+     "score": 75,
+     "over": "7.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Shai Hope",
+     "score": 79,
+     "over": "8.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nikhil Chaudhary",
+     "score": 117,
+     "over": "13.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nick Hobson",
+     "score": 135,
+     "over": "15.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Rishad Hossain",
+     "score": 135,
+     "over": "15.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Tim David",
+     "score": 141,
+     "over": "16.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Adam Zampa",
+     "score": 143,
+     "over": "16.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 61
+  },
+  {
+   "team": "Brisbane Heat",
+   "runs": 158,
+   "wickets": 5,
+   "overs": "19.2",
+   "batting": [
+    {
+     "name": "Hugh Weibgen",
+     "dismissal": "b BJ Stanlake",
+     "runs": 4,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Usman Khawaja",
+     "dismissal": "c MR Hossain b BJ Webster",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tim Robinson",
+     "dismissal": "runout (MR Hossain / SD Hope)",
+     "runs": 19,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Nathan McSweeney",
+     "dismissal": "st SD Hope b MR Hossain",
+     "runs": 13,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "dismissal": "b BJ Stanlake",
+     "runs": 44,
+     "balls": 41,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Bevon Jacobs",
+     "dismissal": "not out",
+     "runs": 50,
+     "balls": 35,
+     "fours": 5,
+     "sixes": 2
+    },
+    {
+     "name": "Max Bryant",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Billy Stanlake",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Beau Webster",
+     "overs": "3.2",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rishad Hossain",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Adam Zampa",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Hugh Weibgen",
+     "score": 10,
+     "over": "1.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Usman Khawaja",
+     "score": 14,
+     "over": "2.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Nathan McSweeney",
+     "score": 47,
+     "over": "6.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Tim Robinson",
+     "score": 49,
+     "over": "6.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Marnus Labuschagne",
+     "score": 147,
+     "over": "18.4"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 1,
+    "w": 11,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Brisbane Heat won by 5 wickets",
+ "winner": "Brisbane Heat"
+}

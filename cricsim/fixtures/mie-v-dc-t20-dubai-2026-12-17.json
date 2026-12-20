@@ -12,22 +12,22 @@
   "city": "Dubai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. MI Emirates won the toss and bowl first.",
   "teams": [
     {
       "name": "MI Emirates",
       "short": "MIE",
       "players": [
-        "Kyle Mayers",
+        "Kona Srikar Bharat",
         "Muhammad Waseem",
         "Nicholas Pooran",
         "Kieron Pollard",
-        "Sanjay Krishnamurthy",
-        "Romario Shepherd",
         "Sherfane Rutherford",
+        "Romario Shepherd",
         "Rashid Khan",
         "Chris Jordan",
-        "Zahoor Khan",
+        "Allah Mohammad Ghazanfar",
+        "Zain Ul Abidin",
         "Fazalhaq Farooqi"
       ],
       "roles": [
@@ -35,12 +35,12 @@
         "BAT",
         "WK",
         "AR",
-        "AR",
-        "AR",
         "BAT",
         "AR",
+        "AR",
+        "AR",
         "BOWL",
-        "BOWL",
+        "AR",
         "BOWL"
       ],
       "captain": "Kieron Pollard",
@@ -71,8 +71,8 @@
         "Karim Janat",
         "Noor Ahmad",
         "Muhammad Arfan",
-        "Luke Wood",
-        "Muhammad Zuhaib Zubair"
+        "Muhammad Zuhaib Zubair",
+        "Mustafizur Rahman"
       ],
       "roles": [
         "BAT",
@@ -107,7 +107,8 @@
     "kn": 41750,
     "url": "https://khelnow.com/live-cricket-score/mi-emirates-vs-dubai-capitals-international-league-t20-17th-december-2026-41750",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "international-league-t20-2026"
+  "series_id": "international-league-t20-2026",
+  "batting_first": 1
 }

@@ -12,34 +12,34 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Odisha won the toss and bowl first.",
   "teams": [
     {
       "name": "Bengal",
       "short": "BGL",
       "players": [
         "Abishek Porel",
-        "Abhimanyu Easwaran",
-        "Sudip Kumar Gharami",
-        "Shahbaz Ahamad",
-        "Sumanta Gupta",
         "Shakir Habib Gandhi",
-        "Mohammad Shami",
         "Karan Lal",
-        "Akash Deep",
+        "Sudip Kumar Gharami",
+        "Abhimanyu Easwaran",
+        "Subham Chatterjee",
+        "Shashank Singh",
+        "Sumanta Gupta",
         "Aamir Gani",
-        "Mukesh Kumar"
+        "Shahbaz Ahamad",
+        "Akash Deep"
       ],
       "roles": [
         "WK",
         "BAT",
         "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "AR",
         "AR",
-        "BAT",
-        "BOWL",
-        "BAT",
-        "BOWL",
         "AR",
         "BOWL"
       ],
@@ -62,30 +62,30 @@
       "name": "Odisha",
       "short": "ODI",
       "players": [
+        "Bikram Samal",
         "Rajesh Dhuper",
         "Om T Munde",
         "Swastik Samal",
         "Subhranshu Senapati",
-        "Aditya Rout",
         "Debabrata Pradhan",
-        "Kartik Biswal",
-        "Sambit Baral",
-        "Badal Biswal",
         "Rajesh Mohanty",
-        "Sayed Tufayl Ahmad"
+        "Lalit Yadav",
+        "Badal Biswal",
+        "Aditya Rout",
+        "Kartik Biswal"
       ],
       "roles": [
+        "BAT",
         "WK",
         "BAT",
         "BAT",
         "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
         "BAT",
-        "AR",
-        "AR",
-        "AR",
-        "BOWL",
-        "BOWL",
-        "BOWL"
+        "AR"
       ],
       "captain": "Swastik Samal",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42251,
     "url": "https://khelnow.com/live-cricket-score/bengal-vs-odisha-vijay-hazare-trophy-elite-19th-december-2026-42251",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }

@@ -12,38 +12,38 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Kerala won the toss and bat first.",
   "teams": [
     {
       "name": "Tripura",
       "short": "TRI",
       "players": [
+        "Bikramkumar Das",
+        "Tanmay Ghosh",
+        "Sridam Paul",
         "Lakshay Thareja",
+        "Mandeep Singh",
+        "Manisankar  Murasingh",
         "Sentu Sarkar",
         "Bikramjit Debnath",
-        "Bikramkumar Das",
-        "Mandeep Singh",
-        "Sridam Paul",
-        "Abhijit Sarkar",
-        "Tanmay Ghosh",
+        "Pravez Sultan",
         "Ajoy Sarkar",
-        "Manisankar  Murasingh",
-        "Chiranjit Paul"
+        "Abhijit Sarkar"
       ],
       "roles": [
-        "BAT",
         "WK",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
         "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
         "AR",
         "BOWL",
-        "BOWL",
-        "BOWL"
+        "AR"
       ],
-      "captain": "Manisankar  Murasingh",
+      "captain": "Sridam Paul",
       "squad": [
         "Lakshay Thareja",
         "Sentu Sarkar",
@@ -62,29 +62,29 @@
       "name": "Kerala",
       "short": "KER",
       "players": [
-        "Mohammed Azharuddeen",
-        "Krishna Devan",
         "Krishna Prasad",
+        "Mohammed Azharuddeen",
         "Akhil Scaria",
-        "Abhishek Pratap Nair",
         "Salman Nizar",
-        "Karthik B Nair",
+        "Abhishek Pratap Nair",
+        "Krishna Devan",
+        "Sijomon Joseph",
+        "Harikrishnan MU",
         "Jalaj Saxena",
         "Nikhil Muraleedharan",
-        "Sijomon Joseph",
         "Pavan Raj"
       ],
       "roles": [
+        "BAT",
         "WK",
         "BAT",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
         "BOWL",
+        "BOWL",
+        "AR",
+        "AR",
         "BOWL"
       ],
       "captain": "Krishna Prasad",
@@ -107,7 +107,8 @@
     "kn": 42250,
     "url": "https://khelnow.com/live-cricket-score/tripura-vs-kerala-vijay-hazare-trophy-elite-19th-december-2026-42250",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }

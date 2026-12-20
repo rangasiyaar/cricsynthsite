@@ -1,0 +1,381 @@
+{
+ "id": "bgl-v-odi-odi-ranchi-2026-12-19",
+ "innings": [
+  {
+   "team": "Bengal",
+   "runs": 442,
+   "wickets": 4,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Abishek Porel",
+     "dismissal": "c Lalit Yadav b S T Ahmad",
+     "runs": 109,
+     "balls": 73,
+     "fours": 17,
+     "sixes": 2
+    },
+    {
+     "name": "Abhimanyu Easwaran",
+     "dismissal": "b Lalit Yadav",
+     "runs": 137,
+     "balls": 123,
+     "fours": 18,
+     "sixes": 2
+    },
+    {
+     "name": "Sudip Kumar Gharami",
+     "dismissal": "not out",
+     "runs": 112,
+     "balls": 70,
+     "fours": 11,
+     "sixes": 3
+    },
+    {
+     "name": "Shakir Habib Gandhi",
+     "dismissal": "c RR Dhuper b Om T Munde",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Karan Lal",
+     "dismissal": "c & b Rajesh Mohanty",
+     "runs": 34,
+     "balls": 24,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Pradipta Pramanik",
+     "dismissal": "not out",
+     "runs": 28,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Lalit Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 86,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Rajesh Mohanty",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 73,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Debabrata Pradhan",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 98,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 6
+    },
+    {
+     "name": "Kartik Biswal",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Badal Biswal",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Om T Munde",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Sayed Tufayl Ahmad",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abishek Porel",
+     "score": 209,
+     "over": "26.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Abhimanyu Easwaran",
+     "score": 309,
+     "over": "38.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Shakir Habib Gandhi",
+     "score": 312,
+     "over": "39.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Karan Lal",
+     "score": 400,
+     "over": "47.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 7,
+    "w": 13,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 68
+  },
+  {
+   "team": "Odisha",
+   "runs": 394,
+   "wickets": 10,
+   "overs": "47.4",
+   "batting": [
+    {
+     "name": "Aditya Rout",
+     "dismissal": "c SK Gharami b M Shami",
+     "runs": 37,
+     "balls": 15,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Swastik Samal",
+     "dismissal": "c K Lal b PJ Pramanik",
+     "runs": 59,
+     "balls": 32,
+     "fours": 4,
+     "sixes": 5
+    },
+    {
+     "name": "Om T Munde",
+     "dismissal": "runout ( (sub S Singh ))",
+     "runs": 55,
+     "balls": 60,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Subhranshu Senapati",
+     "dismissal": "c (sub SI Aftab) b SA Gupta",
+     "runs": 77,
+     "balls": 60,
+     "fours": 3,
+     "sixes": 4
+    },
+    {
+     "name": "Kartik Biswal",
+     "dismissal": "c PJ Pramanik b SS Ghosh",
+     "runs": 96,
+     "balls": 57,
+     "fours": 10,
+     "sixes": 4
+    },
+    {
+     "name": "Rajesh Dhuper",
+     "dismissal": "c SA Gupta b M Shami",
+     "runs": 23,
+     "balls": 27,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Debabrata Pradhan",
+     "dismissal": "b SA Gupta",
+     "runs": 9,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lalit Yadav",
+     "dismissal": "c SH Chatterjee b SA Gupta",
+     "runs": 13,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sayed Tufayl Ahmad",
+     "dismissal": "c PJ Pramanik b SA Gupta",
+     "runs": 6,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rajesh Mohanty",
+     "dismissal": "c K Lal b SA Gupta",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Badal Biswal",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mohammad Shami",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 77,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sayed Irfan Aftab",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 89,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sayan Ghosh",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Pradipta Pramanik",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 77,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Karan Lal",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sumanta Gupta",
+     "overs": "4.4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aditya Rout",
+     "score": 69,
+     "over": "4.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Swastik Samal",
+     "score": 118,
+     "over": "10.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Om T Munde",
+     "score": 195,
+     "over": "22.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Subhranshu Senapati",
+     "score": 307,
+     "over": "33.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Kartik Biswal",
+     "score": 361,
+     "over": "41.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Rajesh Dhuper",
+     "score": 367,
+     "over": "42.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Lalit Yadav",
+     "score": 383,
+     "over": "45.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Debabrata Pradhan",
+     "score": 388,
+     "over": "45.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Sayed Tufayl Ahmad",
+     "score": 393,
+     "over": "47.2"
+    },
+    {
+     "wicket": 10,
+     "batter": "Rajesh Mohanty",
+     "score": 394,
+     "over": "47.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 14,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}

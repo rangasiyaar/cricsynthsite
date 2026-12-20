@@ -1,0 +1,114 @@
+{
+  "id": "ind-wu19-v-ban-wu19-t20-dubai-2026-12-18",
+  "title": "India Women Under-19s v Bangladesh Women Under-19s",
+  "date": "2026-12-18",
+  "start_time": "14:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "ACC Women's U19 Asia Cup · 2nd Semi Final",
+  "comp_key": "acc-women-s-u19-asia-cup",
+  "venue": "ICC Academy Ground No 2, Dubai",
+  "venue_search": "icc academy ground no 2",
+  "city": "Dubai",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. India Women Under-19s won the toss and bat first.",
+  "teams": [
+    {
+      "name": "India Women Under-19s",
+      "short": "IND-WU19",
+      "players": [
+        "Ira Jadhav",
+        "Deeya Yadav",
+        "Bhavika Ahire",
+        "Nidhi Mahto",
+        "Achsah S Parmar",
+        "Kumari Palak",
+        "Uma Kashvi",
+        "Purva Siwach",
+        "Mahak Narwase",
+        "Maitri Maniar",
+        "Anaadi Tagde"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Bhavika Ahire",
+      "squad": [
+        "Ira Jadhav",
+        "Deeya Yadav",
+        "Bhavika Ahire",
+        "Nidhi Mahto",
+        "Purva Siwach",
+        "Maitri Maniar",
+        "Kumari Palak",
+        "Uma Kashvi",
+        "Anaadi Tagde",
+        "Achsah S Parmar",
+        "Palak Singh"
+      ]
+    },
+    {
+      "name": "Bangladesh Women Under-19s",
+      "short": "BAN-WU19",
+      "players": [
+        "Sadia Islam",
+        "Achena Jannat",
+        "Shamiha Saba",
+        "Bibi Ayesha",
+        "Sadia Akter",
+        "Shirina Khatun",
+        "Nishita Akter Nishi",
+        "Otoshi Mojumder",
+        "Lima Khatun",
+        "Farjana Easmin",
+        "Tithi Das"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Sadia Islam",
+      "squad": [
+        "Sadia Islam",
+        "Otoshi Mojumder",
+        "Farjana Easmin",
+        "Nishita Akter Nishi",
+        "Sadia Akter",
+        "Lima Khatun",
+        "Achena Jannat",
+        "Bibi Ayesha",
+        "Tithi Das",
+        "Shamiha Saba",
+        "Shirina Khatun"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42195,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-acc-women's-u19-asia-cup-18th-december-2026-42195",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "acc-women-s-u19-asia-cup-2026",
+  "batting_first": 0
+}

@@ -1,0 +1,114 @@
+{
+  "id": "gg-v-dc-t20-sharjah-2026-12-18",
+  "title": "Gulf Giants v Dubai Capitals",
+  "date": "2026-12-18",
+  "start_time": "20:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "International League T20 · Qualifier 2",
+  "comp_key": "international-league-t20",
+  "venue": "Sharjah Cricket Stadium, Sharjah",
+  "venue_search": "sharjah cricket stadium",
+  "city": "Sharjah",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Dubai Capitals won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Gulf Giants",
+      "short": "GG",
+      "players": [
+        "Rahmanullah Gurbaz",
+        "Ibrahim Zadran",
+        "Sagar Kalyan",
+        "Heinrich Klaasen",
+        "David Miller",
+        "Azmatullah Omarzai",
+        "David Wiese",
+        "Akeal Hosein",
+        "Matiullah Khan",
+        "Wahidullah Zadran",
+        "Tabraiz Shamsi"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Heinrich Klaasen",
+      "squad": [
+        "Ibrahim Zadran",
+        "Sagar Kalyan",
+        "Liam Livingstone",
+        "Heinrich Klaasen",
+        "David Miller",
+        "Shubham Ranjane",
+        "Azmatullah Omarzai",
+        "Haider Razzaq",
+        "Wahidullah Zadran",
+        "Tabraiz Shamsi",
+        "Alzarri Joseph"
+      ]
+    },
+    {
+      "name": "Dubai Capitals",
+      "short": "DC",
+      "players": [
+        "Phil Salt",
+        "Faf du Plessis",
+        "Rehan Ahmed",
+        "Hassan Khan",
+        "Tom Moores",
+        "Karim Janat",
+        "Noor Ahmad",
+        "Muhammad Arfan",
+        "Luke Wood",
+        "Muhammad Zuhaib Zubair",
+        "Mustafizur Rahman"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Faf du Plessis",
+      "squad": [
+        "Phil Salt",
+        "Faf du Plessis",
+        "Rehan Ahmed",
+        "Rovman Powell",
+        "Hassan Khan",
+        "Tom Moores",
+        "Karim Janat",
+        "Noor Ahmad",
+        "Muhammad Arfan",
+        "Muhammad Zuhaib Zubair",
+        "Mustafizur Rahman"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41751,
+    "url": "https://khelnow.com/live-cricket-score/gulf-giants-vs-dubai-capitals-international-league-t20-18th-december-2026-41751",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "international-league-t20-2026",
+  "batting_first": 0
+}
