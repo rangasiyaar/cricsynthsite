@@ -1,0 +1,402 @@
+{
+ "id": "mpr-v-lmp-odi-white-river-2026-12-20",
+ "innings": [
+  {
+   "team": "Limpopo",
+   "runs": 393,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Tylor Trenoweth",
+     "dismissal": "b T Maupa",
+     "runs": 116,
+     "balls": 113,
+     "fours": 18,
+     "sixes": 3
+    },
+    {
+     "name": "Ernest Kemm",
+     "dismissal": "c Muhammed Mayet b B Brokensha",
+     "runs": 61,
+     "balls": 50,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Liam Peters",
+     "dismissal": "b S Nhlebela",
+     "runs": 21,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Abdullah Bayoumy",
+     "dismissal": "not out",
+     "runs": 70,
+     "balls": 56,
+     "fours": 5,
+     "sixes": 3
+    },
+    {
+     "name": "Christoffel Klijnhans",
+     "dismissal": "c TM Maphaka b Ruben du Toit",
+     "runs": 19,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Ximus du Plooy",
+     "dismissal": "c Bruce Nel b T Maupa",
+     "runs": 77,
+     "balls": 46,
+     "fours": 6,
+     "sixes": 5
+    },
+    {
+     "name": "Shelton Ngobeni",
+     "dismissal": "b B Brokensha",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Atwell Mokgoloboto",
+     "dismissal": "not out",
+     "runs": 6,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tetelo Maphaka",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 40,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Thabile Hlatuka",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 80,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Themba Maupa",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 96,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Smangaliso Nhlebela",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Garnett Tarr",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Bryn Brokensha",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 76,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Ruben du Toit",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ernest Kemm",
+     "score": 150,
+     "over": "23.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Tylor Trenoweth",
+     "score": 197,
+     "over": "29.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Liam Peters",
+     "score": 212,
+     "over": "32.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Christoffel Klijnhans",
+     "score": 234,
+     "over": "34.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ximus du Plooy",
+     "score": 386,
+     "over": "48.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shelton Ngobeni",
+     "score": 387,
+     "over": "49.4"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 3,
+    "w": 17,
+    "nb": 1,
+    "p": 0
+   }
+  },
+  {
+   "team": "Mpumalanga Rhinos",
+   "runs": 334,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Garnett Tarr",
+     "dismissal": "lbw b Atwell Mokgoloboto",
+     "runs": 85,
+     "balls": 79,
+     "fours": 6,
+     "sixes": 5
+    },
+    {
+     "name": "Ruben du Toit",
+     "dismissal": "b Atwell Mokgoloboto",
+     "runs": 103,
+     "balls": 80,
+     "fours": 12,
+     "sixes": 2
+    },
+    {
+     "name": "Yassar Cook",
+     "dismissal": "c Christoffel Klijnhans b Atwell Mokgoloboto",
+     "runs": 4,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Muhammed Mayet",
+     "dismissal": "c Christoffel Klijnhans b Atwell Mokgoloboto",
+     "runs": 18,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Karabo Mogotsi",
+     "dismissal": "b D Radebe",
+     "runs": 22,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Bryn Brokensha",
+     "dismissal": "c S Ngobeni b D Radebe",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Thabile Hlatuka",
+     "dismissal": "c Lesego Kokohlabana b Atwell Mokgoloboto",
+     "runs": 5,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Bruce Nel",
+     "dismissal": "b MN Piedt",
+     "runs": 34,
+     "balls": 30,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Smangaliso Nhlebela",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 40,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Tetelo Maphaka",
+     "dismissal": "b Lesego Kokohlabana",
+     "runs": 10,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Themba Maupa",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Don Radebe",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Marcello Piedt",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Lesego Kokohlabana",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ernest Kemm",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abdullah Bayoumy",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Atwell Mokgoloboto",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 3
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Garnett Tarr",
+     "score": 169,
+     "over": "22.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yassar Cook",
+     "score": 177,
+     "over": "24.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Muhammed Mayet",
+     "score": 207,
+     "over": "28.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ruben du Toit",
+     "score": 231,
+     "over": "32.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Bryn Brokensha",
+     "score": 234,
+     "over": "33.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Thabile Hlatuka",
+     "score": 243,
+     "over": "36.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Karabo Mogotsi",
+     "score": 251,
+     "over": "37.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Bruce Nel",
+     "score": 294,
+     "over": "44.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Tetelo Maphaka",
+     "score": 329,
+     "over": "49.3"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 1,
+    "w": 9,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
