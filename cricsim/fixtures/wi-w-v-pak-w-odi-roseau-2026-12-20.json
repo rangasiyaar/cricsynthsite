@@ -12,7 +12,7 @@
   "city": "Roseau",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. West Indies Women won the toss and bowl first.",
   "teams": [
     {
       "name": "West Indies Women",
@@ -21,21 +21,21 @@
         "Hayley Matthews",
         "Realeanna Grimmond",
         "Stafanie Taylor",
-        "Shemaine Campbelle",
         "Naijanni Cumberbatch",
+        "Shemaine Campbelle",
         "Chinelle Henry",
-        "Jannillea Glasgow",
         "Deandra Dottin",
-        "Aaliyah Alleyne",
+        "Jannillea Glasgow",
         "Afy Fletcher",
-        "Ashmini Munisar"
+        "Ashmini Munisar",
+        "Karishma Ramharack"
       ],
       "roles": [
         "AR",
         "AR",
         "BAT",
-        "WK",
         "AR",
+        "WK",
         "AR",
         "AR",
         "AR",
@@ -63,15 +63,15 @@
       "short": "PAK-W",
       "players": [
         "Sadaf Shamas",
-        "Gull Feroza",
+        "Shawaal Zulfiqar",
         "Sidra Ameen",
         "Ayesha Zafar",
-        "Muneeba Ali",
-        "Najiha Alvi",
+        "Gull Feroza",
         "Fatima Sana",
+        "Najiha Alvi",
         "Tuba Hassan",
-        "Syeda Aroob Shah",
         "Umm e Hani",
+        "Momina Riasat",
         "Nashra Sandhu"
       ],
       "roles": [
@@ -80,10 +80,10 @@
         "BAT",
         "BAT",
         "BAT",
+        "AR",
         "WK",
-        "AR",
         "BOWL",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -107,7 +107,8 @@
     "kn": 42005,
     "url": "https://khelnow.com/live-cricket-score/west-indies-women-vs-pakistan-women-pakistan-women-tour-of-west-indies-20th-december-2026-42005",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "pakistan-women-tour-of-west-indies-2026"
+  "series_id": "pakistan-women-tour-of-west-indies-2026",
+  "batting_first": 1
 }
