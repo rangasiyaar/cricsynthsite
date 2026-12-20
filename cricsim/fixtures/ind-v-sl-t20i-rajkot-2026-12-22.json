@@ -1,0 +1,113 @@
+{
+  "id": "ind-v-sl-t20i-rajkot-2026-12-22",
+  "title": "India v Sri Lanka",
+  "date": "2026-12-22",
+  "start_time": "19:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Sri Lanka tour of India · 1st Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+  "venue_search": "niranjan shah stadium, khandheri",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "India",
+      "short": "IND",
+      "players": [
+        "Rohit Sharma",
+        "Shubman Gill",
+        "Virat Kohli",
+        "Ishan Kishan",
+        "KL Rahul",
+        "Washington Sundar",
+        "Nitish Kumar Reddy",
+        "Ravindra Jadeja",
+        "Gurnoor Singh Brar",
+        "Mohammed Siraj",
+        "Jasprit Bumrah"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Shubman Gill",
+      "squad": [
+        "Rohit Sharma",
+        "Shubman Gill",
+        "Virat Kohli",
+        "Ishan Kishan",
+        "KL Rahul",
+        "Washington Sundar",
+        "Nitish Kumar Reddy",
+        "Ravindra Jadeja",
+        "Gurnoor Singh Brar",
+        "Mohammed Siraj",
+        "Jasprit Bumrah"
+      ]
+    },
+    {
+      "name": "Sri Lanka",
+      "short": "SL",
+      "players": [
+        "Pathum Nissanka",
+        "Kamindu Mendis",
+        "Kusal Mendis",
+        "Pavan Rathnayake",
+        "Janith Liyanage",
+        "Dasun Shanaka",
+        "Wanindu Hasaranga",
+        "Dunith Wellalage",
+        "Dushmantha Chameera",
+        "Asitha Fernando",
+        "Dilshan Madushanka"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kusal Mendis",
+      "squad": [
+        "Pathum Nissanka",
+        "Kamindu Mendis",
+        "Kusal Mendis",
+        "Pavan Rathnayake",
+        "Janith Liyanage",
+        "Dasun Shanaka",
+        "Wanindu Hasaranga",
+        "Dunith Wellalage",
+        "Dushmantha Chameera",
+        "Asitha Fernando",
+        "Dilshan Madushanka"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 38225,
+    "url": "https://khelnow.com/live-cricket-score/india-vs-sri-lanka-sri-lanka-tour-of-india-22nd-december-2026-38225",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "sri-lanka-tour-of-india-2026"
+}
