@@ -1,0 +1,113 @@
+{
+  "id": "ss-v-mr-t20-sydney-2026-12-22",
+  "title": "Sydney Sixers v Melbourne Renegades",
+  "date": "2026-12-22",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 9th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Sydney Cricket Ground, Sydney",
+  "venue_search": "sydney cricket ground",
+  "city": "Sydney",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Sydney Sixers",
+      "short": "SS",
+      "players": [
+        "Tim Seifert",
+        "Oliver Davies",
+        "Josh Philippe",
+        "Lachlan Shaw",
+        "Jack Edwards",
+        "Jordan Silk",
+        "Joel Davies",
+        "Ben Dwarshuis",
+        "Hayden Kerr",
+        "Sean Abbott",
+        "Jafer Chohan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Jack Edwards",
+      "squad": [
+        "Tim Seifert",
+        "Oliver Davies",
+        "Josh Philippe",
+        "Lachlan Shaw",
+        "Jack Edwards",
+        "Jordan Silk",
+        "Joel Davies",
+        "Ben Dwarshuis",
+        "Hayden Kerr",
+        "Sean Abbott",
+        "Jafer Chohan"
+      ]
+    },
+    {
+      "name": "Melbourne Renegades",
+      "short": "MR",
+      "players": [
+        "Jake Fraser-McGurk",
+        "Josh Brown",
+        "Chris Lynn",
+        "Jonny Bairstow",
+        "Michael Bracewell",
+        "Will Sutherland",
+        "Ben Manenti",
+        "Tom Stewart Rogers",
+        "Brendan Doggett",
+        "Matt Hennig",
+        "Callum Stow"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Will Sutherland",
+      "squad": [
+        "Jake Fraser-McGurk",
+        "Josh Brown",
+        "Chris Lynn",
+        "Jonny Bairstow",
+        "Michael Bracewell",
+        "Will Sutherland",
+        "Ben Manenti",
+        "Tom Stewart Rogers",
+        "Brendan Doggett",
+        "Matt Hennig",
+        "Callum Stow"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40530,
+    "url": "https://khelnow.com/live-cricket-score/sydney-sixers-vs-melbourne-renegades-big-bash-league-22nd-december-2026-40530",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}
