@@ -12,7 +12,7 @@
   "city": "Hobart",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Tasmania Women won the toss and bat first.",
   "teams": [
     {
       "name": "Tasmania Women",
@@ -24,8 +24,8 @@
         "Ella Hayward",
         "Naomi Stalenberg",
         "Courtney Sippel",
-        "Tabatha Saville",
         "Laura Harris",
+        "Tabatha Saville",
         "Hayley Silver holmes",
         "Lauren Smith",
         "Maisy Gibson"
@@ -62,30 +62,30 @@
       "name": "Victoria Women",
       "short": "VIC-W",
       "players": [
-        "Rhys McKenna",
+        "Ira Aery",
         "Samara Dulvin",
-        "Hasrat Gill",
-        "Tess Flintoff",
         "Nicole Faltum",
+        "Tess Flintoff",
+        "Hasrat Gill",
         "Olivia Henry",
-        "Molly Strano",
+        "Rhys McKenna",
         "Georgia Prestwidge",
         "Zoe Samuel",
-        "Tayla Vlaeminck",
-        "Ira Aery"
+        "Molly Strano",
+        "Tayla Vlaeminck"
       ],
       "roles": [
         "AR",
         "BAT",
-        "AR",
-        "AR",
         "WK",
+        "AR",
+        "AR",
         "BAT",
-        "BOWL",
+        "AR",
         "BOWL",
         "AR",
         "BOWL",
-        "AR"
+        "BOWL"
       ],
       "captain": "Nicole Faltum",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 41097,
     "url": "https://khelnow.com/live-cricket-score/tasmania-women-vs-victoria-women-women's-national-cricket-league-20th-december-2026-41097",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "women-s-national-cricket-league-2026"
+  "series_id": "women-s-national-cricket-league-2026",
+  "batting_first": 0
 }
