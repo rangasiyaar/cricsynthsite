@@ -39,7 +39,7 @@ def _hosted(x):
     return x
 
 
-def context(model, client, headers) -> dict:
+def context(model, client, headers, covered=lambda match_id: True) -> dict:
     from cricsim.engine import insight as I
     name_to = {}
     for i, nm in enumerate(model.names):
@@ -54,7 +54,8 @@ def context(model, client, headers) -> dict:
     venue = next((v for q in VENUES for v in venues if q.lower() in (v.get("name") or "").lower()), venues[0])
     comps = I.competitions(model, None, 5)
     cards = client.get("/v1/matches", headers=headers).json().get("matches", [])
-    match_id = cards[0]["id"] if cards else None
+    # a match whose forecast inputs are still kept (upcoming ones): the match endpoints that re-simulate need them
+    match_id = next((c["id"] for c in cards if covered(c["id"])), cards[0]["id"] if cards else None)
     teams = None
     cat = model.meta.get("catalog", {}).get("teams", {})
     for a, b in TEAMS:
@@ -156,7 +157,7 @@ def build(model_dir: Path, publish: Path, coverage: Path, patterns: Path) -> dic
                       headers={"X-Admin-Key": "examples"}).json()["key"]
     headers = {"X-API-Key": key}
     model = app.state.cs.model
-    ctx = context(model, client, headers)
+    ctx = context(model, client, headers, covered=lambda mid: app.state.cs.content.coverage(mid) is not None)
     reqs = requests_for(ctx)
     doc = None
     if ctx["match_id"]:
