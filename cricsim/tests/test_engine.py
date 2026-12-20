@@ -508,6 +508,10 @@ def test_publish_adds_fantasy_picks(world, tmp_path):
     assert len(one["players"]) == 11 and one["captain"] in one["players"] and one["vice_captain"] in one["players"]
     assert all(f["players"][p]["name"] for p in one["players"])
     assert sum(f["players"][p]["role"] == "WK" for p in one["players"]) >= 1
+    # each player's best swap is another player of the same category
+    sw = {p: r["swap"] for p, r in f["players"].items() if "swap" in r}
+    assert len(sw) >= 20 and all(f["players"][s["id"]]["role"] == f["players"][p]["role"] and s["id"] != p
+                                 and 0 <= s["beats"] <= 1 for p, s in sw.items())
     # the five come from the top 15 on expected points (plus a missing role's best, if the 15 lack one)
     ranked = sorted(f["players"], key=lambda p: -f["players"][p]["expected"])
     allowed = set(ranked[:f["pool"]]) | {next(p for p in ranked if f["players"][p]["role"] == r) for r in ("WK", "BAT", "AR", "BOWL")}

@@ -403,6 +403,42 @@ def blended(exp: dict[str, float], mvp: dict[str, float] | None, w: float = BLEN
     return {p: -(w * rf[p] + (1 - w) * rm[p]) + 1e-6 * exp[p] for p in exp}
 
 
+HEDGE = -0.1        # score correlation below which two players tend to have their good days in different matches
+
+
+def swaps(pids: list[str], pts: np.ndarray, exp: dict[str, float], team_of: dict[str, int],
+          roles: dict[str, str] | None) -> dict[str, dict]:
+    """The Fantasy tab's "Best swap" for each player: another player of the same category, read from the simulations.
+    The top half of a category get the best alternative from below them (the same-category player who beats them in
+    the most simulated matches), the bottom half the best upgrade from above, leaving out the category's top two
+    (everyone has those) when anyone else is above them. Close calls (within 2 points of share) go to the other
+    side, since the per-team limit is what usually blocks a swap. Each: {id, beats (share of simulations the swap
+    scores more, ties half), gain (expected points, swap minus player), hedge (scores move against each other)}."""
+    col = {p: i for i, p in enumerate(pids)}
+    groups: dict[str, list[str]] = {}
+    for p in pids:
+        groups.setdefault((roles or {}).get(p) or "ALL", []).append(p)
+    corr = np.corrcoef(pts.T) if pts.shape[0] > 1 else np.zeros((len(pids), len(pids)))
+    out: dict[str, dict] = {}
+    for group in groups.values():
+        ranked = sorted(group, key=lambda p: -exp[p])
+        half = (len(ranked) + 1) // 2
+        for k, a in enumerate(ranked):
+            if k < half:
+                cands = ranked[k + 1:]
+            else:
+                cands = [q for q in ranked[:k] if q not in ranked[:2]] or ranked[:k]
+            if not cands:
+                continue
+            pa = pts[:, col[a]]
+            share = {b: float((pts[:, col[b]] > pa).mean() + 0.5 * (pts[:, col[b]] == pa).mean()) for b in cands}
+            b = max(cands, key=lambda q: share[q] + (0.02 if team_of[q] != team_of[a] else 0.0))
+            c = corr[col[a], col[b]]
+            out[a] = {"id": b, "beats": round(share[b], 3), "gain": round(exp[b] - exp[a], 1),
+                      "hedge": bool(np.isfinite(c) and c < HEDGE)}
+    return out
+
+
 def fantasy_picks(model, sims, roles: dict[str, str] | None = None, k: int = 6, form: dict | None = None,
                   mvp: dict[str, float] | None = None) -> dict:
     """What the match centre's Fantasy tab shows: one XI with captain and vice-captain, and a set of k teams that
@@ -436,8 +472,10 @@ def fantasy_picks(model, sims, roles: dict[str, str] | None = None, k: int = 6, 
                 "expected": round(sum(exp[p] for p in xi) + exp[c] + 0.5 * exp[vc], 1)}
     solid = SOLID["OD" if spec.format == "OD" else "T20"]
     p_solid = (pts >= solid).mean(0)                     # how often the player has a decent game (the must-have read)
+    swap = swaps(pids, pts, exp, team_of, roles)
     return {"players": {p: {"team": team_of[p], "role": roles.get(p), "expected": round(float(exp[p]), 1),
-                            "p_solid": round(float(p_solid[i]), 3)} for i, p in enumerate(pids)},
+                            "p_solid": round(float(p_solid[i]), 3), **({"swap": swap[p]} if p in swap else {})}
+                        for i, p in enumerate(pids)},
             "solid": solid,
             "single": team(pick_xi(rank_pool, team_of, use_roles)),
             "teams": [team(t) for t in portfolio(pool, pts[:, cols], team_of, k, use_roles, captains=5,

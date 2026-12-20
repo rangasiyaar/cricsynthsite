@@ -13,7 +13,7 @@ import VenueIntel from "@/components/VenueIntel";
 import { KIND, num, pct, range } from "@/lib/format";
 import { rate, type Rated } from "@/lib/ratings";
 import FantasyPitch from "@/components/FantasyPitch";
-import type { FantasyTeam, MatchDoc, PlayerRow, TeamSummary } from "@/lib/types";
+import type { FantasyPicks, FantasySwap, FantasyTeam, MatchDoc, PlayerRow, TeamSummary } from "@/lib/types";
 import Info from "@/components/Info";
 
 const TABS = ["Overview", "Scores", "Wickets", "Players", "Top players", "MVP", "Matchups"] as const;
@@ -443,6 +443,21 @@ function FantasyTable({ doc, t }: { doc: MatchDoc; t: FantasyTeam }) {
   );
 }
 
+/** A player's best swap (cricsim/fantasy.py swaps): who, how often he outscores the player in the simulated matches,
+ *  and the difference in expected points; "hedge" when the two tend to have their good days in different matches. */
+function Swap({ s, p, id, short, compact = false }: { s: FantasySwap; p: FantasyPicks["players"][string]; id: string;
+                                                      short: string[]; compact?: boolean }) {
+  const gain = s.gain > 0 ? `+${s.gain.toFixed(1)}` : `\u2212${Math.abs(s.gain).toFixed(1)}`;
+  const pct = Math.round(s.beats * 100);
+  return (
+    <span className="swap" title={`${p.name ?? id} scored more in ${pct}% of the simulated matches`}>
+      <b>{p.name ?? id}</b>{!compact && <span className="muted"> ({short[p.team]})</span>}
+      <span className="muted">{compact ? ` · ${pct}% · ${gain} pts` : ` · outscores in ${pct}% · ${gain} pts`}</span>
+      {s.hedge && <span className="swap-hedge">hedge</span>}
+    </span>
+  );
+}
+
 /** Every player in the simulated XIs with a fantasy rating out of 10 (expected points against the match's top scorer).
  *  The forecast is re-run when the XIs are named, so the list follows them. */
 function FantasyRatings({ doc }: { doc: MatchDoc }) {
@@ -451,19 +466,27 @@ function FantasyRatings({ doc }: { doc: MatchDoc }) {
   const rows = Object.entries(f.players).sort(([, a], [, b]) => b.expected - a.expected);
   const top = Math.max(rows[0]?.[1].expected ?? 0, 1e-9);
   const rating = (e: number) => Math.min(10, Math.max(1, (10 * e) / top));
+  const hasSwap = rows.some(([, r]) => r.swap);
   return (
     <div className="card">
       <div className="card-head"><h3>All players<Info k="fantasy-ratings" label="the fantasy ratings" /></h3><span className="small muted">{doc.match.xis ? "Playing XIs" : "Expected XIs"}</span></div>
       <div className="table-wrap"><table className="rank-table">
-        <thead><tr><th>Player</th><th>Team</th><th>Category</th><th className="num">Rating</th></tr></thead>
-        <tbody>{rows.map(([id, r]) => (
-          <tr key={id}>
-            <td>{r.name ?? id}</td>
-            <td><span className="team-dot" style={{ background: COLORS[r.team] }} />{short[r.team]}</td>
-            <td className="small muted">{ROLE[r.role ?? ""] ?? "—"}</td>
-            <td className="num"><b>{rating(r.expected).toFixed(1)}</b><span className="small muted">/10</span></td>
-          </tr>
-        ))}</tbody>
+        <thead><tr><th>Player</th><th>Team</th><th>Category</th><th className="num">Rating</th>
+          {hasSwap && <th className="swap-col">Best swap<Info k="fantasy-swap" label="the best swap" /></th>}</tr></thead>
+        <tbody>{rows.map(([id, r]) => {
+          const sw = r.swap && f.players[r.swap.id] ? r.swap : null;
+          const cell = (compact: boolean) => sw ? <Swap s={sw} p={f.players[sw.id]} id={sw.id} short={short} compact={compact} />
+                                               : <span className="small muted">—</span>;
+          return (
+            <tr key={id}>
+              <td>{r.name ?? id}{hasSwap && <div className="swap-line small">Swap: {cell(true)}</div>}</td>
+              <td><span className="team-dot" style={{ background: COLORS[r.team] }} />{short[r.team]}</td>
+              <td className="small muted">{ROLE[r.role ?? ""] ?? "—"}</td>
+              <td className="num"><b>{rating(r.expected).toFixed(1)}</b><span className="small muted">/10</span></td>
+              {hasSwap && <td className="swap-col">{cell(false)}</td>}
+            </tr>
+          );
+        })}</tbody>
       </table></div>
     </div>
   );

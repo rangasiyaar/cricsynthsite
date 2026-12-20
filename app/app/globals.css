@@ -903,3 +903,9 @@ body:has(.cs-consent) .app-promo { display: none; }
   .tl-fine { margin: 8px 0 10px !important; }
   .tl-over { top: 50%; }
 }
+
+/* Fantasy "All players": best swap — its own column on wide screens, a line under the name on phones */
+.swap-line { display: none; margin-top: 2px; white-space: normal; }
+.swap-hedge { margin-left: 6px; padding: 0 6px; border-radius: 999px; font-size: 11px; border: 1px solid currentColor; opacity: .75; }
+.rank-table .swap-col .swap { white-space: nowrap; }
+@media (max-width: 760px) { .rank-table .swap-col { display: none; } .swap-line { display: block; } }

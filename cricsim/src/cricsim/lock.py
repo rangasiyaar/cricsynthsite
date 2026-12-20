@@ -242,6 +242,7 @@ def teaser(doc: dict, seed: str) -> dict:
             if nm:
                 names.add(nm)
             fp[i]["name"] = MASK
+            fp[i].pop("swap", None)                     # a hidden player's best swap would give the ranking away
         _shuffle_numbers([fp[i] for i in others], rng)
         pool = list(fp)
         for team in (f.get("teams") or [])[_n_real(len(f.get("teams") or [])):]:

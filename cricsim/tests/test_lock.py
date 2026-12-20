@@ -30,7 +30,8 @@ def doc():
             "fall_of_wickets": [{"wicket": str(w), "p": 0.9, "over": {"q": {"50": w * 2}}, "score": {"mean": w * 20},
                                  "bowler": [{"id": f"{side}9", "name": f"{side} Player 9", "p": 0.2}]} for w in range(1, 11)],
             "extras": {"total": 8}}})
-    fantasy = {"players": {f"A{i}": {"team": 0, "role": "BAT", "expected": 40 - i, "p_solid": 0.5, "name": f"A Player {i}"} for i in range(11)},
+    fantasy = {"players": {f"A{i}": {"team": 0, "role": "BAT", "expected": 40 - i, "p_solid": 0.5, "name": f"A Player {i}",
+                                    "swap": {"id": f"A{(i + 1) % 11}", "beats": 0.4, "gain": -1.0, "hedge": False}} for i in range(11)},
                "single": {"players": [f"A{i}" for i in range(11)], "captain": "A0", "vice_captain": "A1", "expected": 500},
                "teams": [{"players": [f"A{i}" for i in range(11)], "captain": "A2", "vice_captain": "A3", "expected": 480} for _ in range(5)],
                "format": "T20"}
@@ -80,6 +81,9 @@ def test_teaser_shows_a_share_and_hides_the_rest():
             assert p["name"] in text
         else:
             assert f'"{p["id"]}"' not in text and f'"{p["name"]}"' not in text, p["id"]
+    tf = pub["teaser"]["fantasy"]["players"]
+    assert not any("swap" in r for r in tf.values() if r.get("name") == L.MASK)   # a hidden player's swap goes
+    assert any("swap" in r for r in tf.values() if r.get("name") != L.MASK)
     tt = pub["teaser"]["summary"]["teams"][0]
     hidden = [p for p in tt["players"] if p["name"] == L.MASK]
     assert hidden and all(p["id"].startswith("x") for p in hidden)

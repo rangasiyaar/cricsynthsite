@@ -69,8 +69,11 @@ export type Summary = {
 // Fantasy picks (cricsim/fantasy.py fantasy_picks): the small league team and a set of mega league teams (six since 21 Nov 2026), as player ids.
 export type FantasyTeam = { players: string[]; captain: string; vice_captain: string; expected: number;
                             points?: number; share?: number | null };
+// Best swap (cricsim/fantasy.py swaps): a same-category player; beats = share of simulated matches he scores more,
+// gain = his expected points minus the player's, hedge = their scores tend to move in opposite directions.
+export type FantasySwap = { id: string; beats: number; gain: number; hedge?: boolean };
 export type FantasyPicks = {
-  players: Record<string, { team: number; role?: string | null; expected: number; name?: string; p_solid?: number }>;
+  players: Record<string, { team: number; role?: string | null; expected: number; name?: string; p_solid?: number; swap?: FantasySwap }>;
   solid?: number;                            // points that make a decent game (p_solid is the share of simulations at or above it)
   single: FantasyTeam; teams: FantasyTeam[]; fielding?: boolean; simulations?: number; format?: string; after?: boolean;
   scenario?: boolean;                        // rebuilt in MatchSynth Lab from the user's scenario

@@ -498,6 +498,6 @@ export const GUIDE_FOR: Partial<Record<GlossaryKey, string>> = {
   "player-ranges": "players", "player-tables": "players", "top-players": "top-players-and-mvp", mvp: "top-players-and-mvp", matchups: "batter-v-bowler",
   "venue-ground": "venue", "venue-first-innings": "venue", "venue-bat-chase": "venue", "venue-toss": "venue", "venue-scores": "venue",
   "venue-phases": "venue", "venue-pace-spin": "venue", "venue-recent": "venue", "venue-xi-batting": "venue", "venue-xi-bowling": "venue",
-  "fantasy-small": "fantasy-teams", "fantasy-mega": "fantasy-teams", "fantasy-ratings": "fantasy-teams",
+  "fantasy-small": "fantasy-teams", "fantasy-mega": "fantasy-teams", "fantasy-ratings": "fantasy-teams", "fantasy-swap": "fantasy-teams",
   "result-accuracy": "results", "result-fantasy": "results",
 };

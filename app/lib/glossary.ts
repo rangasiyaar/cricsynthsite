@@ -203,6 +203,12 @@ export const GLOSSARY = {
     read: "10 is the player we expect to score the most fantasy points, and everyone else is rated against them. 5 means about half that player's points.",
   },
 
+  "fantasy-swap": {
+    title: "Best swap",
+    what: "Another player of the same category you could pick instead, from our 20,000 simulated matches.",
+    read: "For the higher-rated half of each category it's the best alternative below them; for the rest, the best upgrade above them (leaving out the top two everyone picks). On phones it reads \"44%\". \"Outscores in 44%\" means the swap scored more than this player in 44% of the simulated matches; \"pts\" is the difference in expected points. \"Hedge\" means the two tend to have their good days in different matches. Player prices aren't included, so check the swap fits your budget.",
+  },
+
   // ── results ──
   "result-accuracy": {
     title: "How our forecast did",
