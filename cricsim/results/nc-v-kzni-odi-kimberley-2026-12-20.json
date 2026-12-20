@@ -1,0 +1,408 @@
+{
+ "id": "nc-v-kzni-odi-kimberley-2026-12-20",
+ "innings": [
+  {
+   "team": "KwaZulu-Natal Inland",
+   "runs": 232,
+   "wickets": 10,
+   "overs": "47.1",
+   "batting": [
+    {
+     "name": "Malcolm Nofal",
+     "dismissal": "lbw b T Ntuli",
+     "runs": 24,
+     "balls": 25,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Kagiso Rapulana",
+     "dismissal": "c Hernus Marais b RK Terblanche",
+     "runs": 17,
+     "balls": 15,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Ludwig Kaestner",
+     "dismissal": "runout (K Jacobs)",
+     "runs": 61,
+     "balls": 88,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Jack Lees",
+     "dismissal": "c B Simpson b T Ntuli",
+     "runs": 60,
+     "balls": 69,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Cameron Dean Shekleton",
+     "dismissal": "c Steve Stolk b Jordan Neil",
+     "runs": 39,
+     "balls": 42,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Chad Laycock",
+     "dismissal": "lbw b T Ntuli",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Daelen Fynn",
+     "dismissal": "b K Jacobs",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jesse Albanie",
+     "dismissal": "runout (G Maree)",
+     "runs": 9,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sphamandla Dzanibe",
+     "dismissal": "c G Maree b RK Terblanche",
+     "runs": 14,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Liyema Waqu",
+     "dismissal": "runout (RK Terblanche / Jordan Neil)",
+     "runs": 1,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Parth Patel",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Hernus Marais",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Jordan Neil",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Romano Terblanche",
+     "overs": "5.1",
+     "maidens": 2,
+     "runs": 10,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tshepo Ntuli",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Orapeleng Motlhoaring",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kyle Jacobs",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Kagiso Rapulana",
+     "score": 32,
+     "over": "4.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Malcolm Nofal",
+     "score": 52,
+     "over": "11.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ludwig Kaestner",
+     "score": 156,
+     "over": "29.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Jack Lees",
+     "score": 175,
+     "over": "34.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Chad Laycock",
+     "score": 175,
+     "over": "34.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Daelen Fynn",
+     "score": 176,
+     "over": "35.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jesse Albanie",
+     "score": 201,
+     "over": "40.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sphamandla Dzanibe",
+     "score": 228,
+     "over": "45.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Cameron Dean Shekleton",
+     "score": 230,
+     "over": "46.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Liyema Waqu",
+     "score": 232,
+     "over": "47.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 1,
+    "nb": 1,
+    "p": 0
+   }
+  },
+  {
+   "team": "Northern Cape",
+   "runs": 235,
+   "wickets": 6,
+   "overs": "48.5",
+   "batting": [
+    {
+     "name": "Steve Stolk",
+     "dismissal": "c J Albanie b MJ Nofal",
+     "runs": 1,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "N Adams",
+     "dismissal": "c CD Shekleton b Chad Laycock",
+     "runs": 19,
+     "balls": 34,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Gerhardus Maree",
+     "dismissal": "runout (MJ Nofal)",
+     "runs": 20,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Kyle Jacobs",
+     "dismissal": "not out",
+     "runs": 86,
+     "balls": 108,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Nonelela Yikha",
+     "dismissal": "c DM Fynn b Chad Laycock",
+     "runs": 15,
+     "balls": 30,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Blake Simpson",
+     "dismissal": "c DM Fynn b Parth Patel",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jordan Neil",
+     "dismissal": "c DM Fynn b Sphamandla Dzanibe",
+     "runs": 37,
+     "balls": 62,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Romano Terblanche",
+     "dismissal": "not out",
+     "runs": 40,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Malcolm Nofal",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Jesse Albanie",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ludwig Kaestner",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chad Laycock",
+     "overs": "8.5",
+     "maidens": 2,
+     "runs": 33,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Parth Patel",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sphamandla Dzanibe",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Liyema Waqu",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 0,
+     "no_balls": 2,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Steve Stolk",
+     "score": 13,
+     "over": "2.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Gerhardus Maree",
+     "score": 46,
+     "over": "10.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "N Adams",
+     "score": 49,
+     "over": "13.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nonelela Yikha",
+     "score": 71,
+     "over": "21.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Blake Simpson",
+     "score": 76,
+     "over": "22.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Jordan Neil",
+     "score": 173,
+     "over": "42.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 9,
+    "nb": 3,
+    "p": 0
+   }
+  }
+ ]
+}
