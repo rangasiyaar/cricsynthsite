@@ -1,0 +1,113 @@
+{
+  "id": "nz-w-v-ban-w-odi-mount-maunganui-2026-12-23",
+  "title": "New Zealand Women v Bangladesh Women",
+  "date": "2026-12-23",
+  "start_time": "03:30",
+  "format": "OD",
+  "gender": "female",
+  "competition": "Bangladesh Women tour of New Zealand · 3rd Match",
+  "comp_key": "bangladesh-women-tour-of-new-zealand",
+  "venue": "Bay Oval, Mount Maunganui",
+  "venue_search": "bay oval",
+  "city": "Mount Maunganui",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "New Zealand Women",
+      "short": "NZ-W",
+      "players": [
+        "Georgia Plimmer",
+        "Bella James",
+        "Amelia Kerr",
+        "Maddy Green",
+        "Brooke Halliday",
+        "Izzy Sharp",
+        "Jess Kerr",
+        "Polly Inglis",
+        "Hannah Rowe",
+        "Rosemary Mair",
+        "Nensi Patel"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Amelia Kerr",
+      "squad": [
+        "Georgia Plimmer",
+        "Bella James",
+        "Amelia Kerr",
+        "Maddy Green",
+        "Brooke Halliday",
+        "Izzy Sharp",
+        "Jess Kerr",
+        "Polly Inglis",
+        "Hannah Rowe",
+        "Rosemary Mair",
+        "Nensi Patel"
+      ]
+    },
+    {
+      "name": "Bangladesh Women",
+      "short": "BAN-W",
+      "players": [
+        "Murshida Khatun",
+        "Dilara Akter",
+        "Sharmin Akhter",
+        "Nigar Sultana",
+        "Sobhana Mostary",
+        "Shorna Akter",
+        "Afia Ashima",
+        "Rabeya Khan",
+        "Nahida Akter",
+        "Disha Biswas",
+        "Habiba Islam"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Nahida Akter",
+      "squad": [
+        "Murshida Khatun",
+        "Dilara Akter",
+        "Sharmin Akhter",
+        "Nigar Sultana",
+        "Sobhana Mostary",
+        "Shorna Akter",
+        "Afia Ashima",
+        "Rabeya Khan",
+        "Nahida Akter",
+        "Disha Biswas",
+        "Habiba Islam"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40790,
+    "url": "https://khelnow.com/live-cricket-score/new-zealand-women-vs-bangladesh-women-bangladesh-women-tour-of-new-zealand-22nd-december-2026-40790",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "bangladesh-women-tour-of-new-zealand-2026"
+}
