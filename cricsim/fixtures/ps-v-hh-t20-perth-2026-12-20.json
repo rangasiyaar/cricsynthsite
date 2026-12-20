@@ -12,13 +12,13 @@
   "city": "Perth",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Perth Scorchers won the toss and bowl first.",
   "teams": [
     {
       "name": "Perth Scorchers",
       "short": "PS",
       "players": [
-        "Joel Curtis",
+        "Mitchell Marsh",
         "Aneurin Donald",
         "Cooper Connolly",
         "Zak Crawley",
@@ -26,12 +26,12 @@
         "Ashton Turner",
         "Will Malajczuk",
         "Ashton Agar",
-        "Calvin Harrison",
         "Jhye Richardson",
-        "Lance Morris"
+        "Lance Morris",
+        "Mahli Beardman"
       ],
       "roles": [
-        "WK",
+        "BAT",
         "BAT",
         "AR",
         "BAT",
@@ -39,7 +39,7 @@
         "BAT",
         "AR",
         "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -62,7 +62,7 @@
       "name": "Hobart Hurricanes",
       "short": "HH",
       "players": [
-        "Mitchell Owen",
+        "Will Prestwidge",
         "Shai Hope",
         "Beau Webster",
         "Ben McDermott",
@@ -70,12 +70,12 @@
         "Nikhil Chaudhary",
         "Nick Hobson",
         "Rishad Hossain",
-        "Riley Meredith",
         "Adam Zampa",
-        "Billy Stanlake"
+        "Billy Stanlake",
+        "Marcus Bean"
       ],
       "roles": [
-        "AR",
+        "BOWL",
         "WK",
         "AR",
         "BAT",
@@ -107,7 +107,8 @@
     "kn": 40525,
     "url": "https://khelnow.com/live-cricket-score/perth-scorchers-vs-hobart-hurricanes-big-bash-league-20th-december-2026-40525",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 1
 }
