@@ -12,7 +12,7 @@
   "city": "Kirtipur",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Namibia won the toss and bowl first.",
   "teams": [
     {
       "name": "Namibia",
@@ -71,8 +71,8 @@
         "Aayan Afzal Khan",
         "Awais Ali Shah",
         "Muhammad Rohid Khan",
-        "Alishan Sharafu",
-        "Khuzaima Bin Tanvir"
+        "Khuzaima Bin Tanvir",
+        "Alishan Sharafu"
       ],
       "roles": [
         "BAT",
@@ -84,8 +84,8 @@
         "AR",
         "AR",
         "BOWL",
-        "BAT",
-        "BOWL"
+        "BOWL",
+        "BAT"
       ],
       "captain": "Rahul Chopra",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42060,
     "url": "https://khelnow.com/live-cricket-score/namibia-vs-united-arab-emirates-icc-cricket-world-cup-qualifier-play-off-20th-december-2026-42060",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026"
+  "series_id": "icc-cricket-world-cup-qualifier-play-off-2026",
+  "batting_first": 1
 }
