@@ -12,18 +12,18 @@
   "city": "Dubai",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sri Lanka Women Under-19s won the toss and bowl first.",
   "teams": [
     {
       "name": "India Women Under-19s",
       "short": "IND-WU19",
       "players": [
+        "Bhavika Ahire",
         "Ira Jadhav",
         "Deeya Yadav",
-        "Bhavika Ahire",
         "Nidhi Mahto",
-        "Achsah S Parmar",
         "Kumari Palak",
+        "Achsah S Parmar",
         "Uma Kashvi",
         "Purva Siwach",
         "Mahak Narwase",
@@ -31,12 +31,12 @@
         "Anaadi Tagde"
       ],
       "roles": [
-        "BAT",
-        "BAT",
         "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
         "BOWL",
         "AR",
-        "BOWL",
         "AR",
         "BOWL",
         "BAT",
@@ -65,21 +65,21 @@
         "Chamudi Praboda",
         "Sanjana Kavindi",
         "Vimoksha Balasuriya",
-        "Limansa Thilakarathne",
         "Nethagi Isuranjali",
+        "Limansa Thilakarathne",
         "Shashini Gimhani",
         "Umayangana Peiris",
-        "Aseni Thalagune",
         "Danodya Sewmini",
+        "Aseni Thalagune",
         "Chamodhi Herath",
         "Pramudi Methsara"
       ],
       "roles": [
         "BOWL",
+        "BAT",
+        "BAT",
         "WK",
-        "BAT",
         "AR",
-        "BAT",
         "BOWL",
         "BAT",
         "AR",
@@ -107,7 +107,8 @@
     "kn": 42196,
     "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-acc-women's-u19-asia-cup-20th-december-2026-42196",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "acc-women-s-u19-asia-cup-2026"
+  "series_id": "acc-women-s-u19-asia-cup-2026",
+  "batting_first": 0
 }
