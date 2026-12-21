@@ -1,5 +1,12 @@
 [
  {
+  "version": "0.3.42",
+  "date": "2026-12-21",
+  "notes": [
+   "MatchSynth Lab: the Fantasy tab shows each player's best swap for your scenario, with how often the swap outscores them"
+  ]
+ },
+ {
   "version": "0.3.41",
   "date": "2026-12-21",
   "notes": [
