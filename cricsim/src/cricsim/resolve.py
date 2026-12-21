@@ -340,12 +340,13 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
         by_name = dict(zip(team["players"], ids))
         if team.get("bowlers"):      # bowling plan, written as names from the XI
             team["bowlers"] = [by_name[b] for b in team["bowlers"]]
-        elif team.get("roles"):      # otherwise who may bowl comes from the roles: bowlers and all-rounders
+        if team.get("roles"):        # listed keepers (engine ROLE_HINT keeps those who don't bowl out of the attack)
+            team["keepers"] = [by_name[n] for n, r in zip(team["players"], team["roles"]) if str(r).upper() == "WK"]
+        if not team.get("bowlers") and team.get("roles"):   # else who may bowl comes from the roles: bowlers, all-rounders
             listed = [by_name[n] for n, r in zip(team["players"], team["roles"]) if str(r).upper() in BOWLING_ROLES]
             if len(listed) >= 5:     # a full attack, else leave it to the players' records
                 team["bowlers"] = listed
                 team["bowlers_hint"] = True        # from roles, not a bowling plan (engine ROLE_HINT)
-                team["keepers"] = [by_name[n] for n, r in zip(team["players"], team["roles"]) if str(r).upper() == "WK"]
         team["players"] = ids
     if (fx.get("venue_search") or fx.get("venue")) and not fx.get("venue_id"):   # a pinned ground ID wins over the search
         city = fx.get("city") or (fx["venue"].rsplit(",", 1)[1] if "," in (fx.get("venue") or "") else None)

@@ -226,15 +226,17 @@ class _Tables:
             thin = (model.appearances[pw, fam].astype(np.float64) < sim.get("hint_apps", HINT_APPS)
                     if model.appearances is not None else np.ones(len(pw), bool))
             weights[listed & thin] += sim.get("listed_bonus", LISTED_BONUS)
-            keepers = spec.teams[1 - bat_team].keepers or []
-            if keepers:
-                usual = np.clip(share * per_decile, 0, None).sum(1)              # overs a match he usually bowls
-                keeper = np.array([p in keepers for p in bowlers])
-                allowed &= ~(keeper & (usual < sim.get("hint_keeper_overs", HINT_KEEPER_OVERS)))
         elif allowed_bowlers:
             listed = np.array([p in allowed_bowlers for p in bowlers])
             weights[listed] += sim.get("listed_bonus", LISTED_BONUS)
             allowed &= listed
+        keepers = spec.teams[1 - bat_team].keepers if bat_team is not None else None
+        if keepers and sim.get("role_hint", ROLE_HINT):
+            # listed keepers bowl only on their own record (not the slot guess newcomers get): under half an over a
+            # match, they keep wicket
+            own = np.clip(model.usage[pw, fam].astype(np.float64), 0, None).sum(1)
+            keeper = np.array([p in keepers for p in bowlers])
+            allowed &= ~(keeper & (own < sim.get("hint_keeper_overs", HINT_KEEPER_OVERS)))
         if not allowed.any():
             allowed[:] = True
         self.bowl_weights = weights * allowed[:, None]

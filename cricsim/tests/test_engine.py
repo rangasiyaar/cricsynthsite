@@ -855,3 +855,25 @@ def test_bowling_check_compares_the_two_settings_by_role(world):
     assert sum(x["real_overs"] for x in rows) == 40
     md = report([r])
     assert "## T20 (1 matches)" in md and "listed roles as a hint" in md and "| BOWL |" in md
+
+
+def test_role_hint_keeps_a_listed_keeper_without_a_record_out_even_with_no_role_attack(world):
+    """Keepers listed by role, on a side whose attack isn't from roles: with the hint a keeper who never bowls stays
+    out; a newcomer keeper doesn't get the slot guess's overs."""
+    from dataclasses import replace
+
+    from cricsim.bowling_check import sim_overs
+    m, w = world["model"], world["world"]
+    base = _spec(w)
+    field = base.teams[1]
+    overs0, _ = sim_overs(simulate(m, base, n=600, seed=11))
+    non_bowler = min(field.players, key=lambda p: overs0.get(p, 0))
+    xi = [p if p != field.players[2] else "new:Keeper Newman" for p in field.players]
+    spec = replace(base, teams=(base.teams[0], replace(field, players=xi, keepers=[non_bowler, "new:Keeper Newman"])))
+    saved = dict(m.meta.get("sim") or {})
+    try:
+        m.meta["sim"] = {**saved, "role_hint": True}
+        got, _ = sim_overs(simulate(m, spec, n=600, seed=11))
+    finally:
+        m.meta["sim"] = saved
+    assert got.get(non_bowler, 0) == 0 and got.get("new:Keeper Newman", 0) == 0
