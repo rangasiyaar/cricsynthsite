@@ -12,23 +12,23 @@
   "city": "TBA",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Kerala won the toss and bat first.",
   "teams": [
     {
       "name": "Karnataka",
       "short": "KAR",
       "players": [
-        "Mayank Agarwal",
-        "Karun Nair",
-        "Smaran-R",
-        "KV Aneesh",
-        "Shrijith Krishnan",
-        "Prasidh Krishna",
-        "Abhilash Shetty",
         "Nikin Jose",
-        "Manvanth Kumar",
+        "Mayank Agarwal",
+        "Devdutt Padikkal",
+        "KV Aneesh",
+        "Anvay Dravid",
+        "Smaran-R",
         "Shreyas Gopal",
-        "Shreesha Achar"
+        "Manvanth Kumar",
+        "Shreesha Achar",
+        "Vidhwath Kaverappa",
+        "Prasidh Krishna"
       ],
       "roles": [
         "BAT",
@@ -36,14 +36,14 @@
         "BAT",
         "BAT",
         "WK",
-        "BOWL",
-        "BOWL",
         "BAT",
+        "BOWL",
         "AR",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
-      "captain": "KV Aneesh",
+      "captain": "Smaran-R",
       "squad": [
         "Mayank Agarwal",
         "Karun Nair",
@@ -62,30 +62,30 @@
       "name": "Kerala",
       "short": "KER",
       "players": [
-        "Mohammed Azharuddeen",
-        "Krishna Devan",
         "Krishna Prasad",
+        "Mohammed Azharuddeen",
+        "Varun Nayanar",
         "Akhil Scaria",
         "Abhishek Pratap Nair",
         "Salman Nizar",
-        "Karthik B Nair",
+        "Sijomon Joseph",
         "Jalaj Saxena",
         "Nikhil Muraleedharan",
-        "Sijomon Joseph",
-        "Pavan Raj"
+        "Vaisakh Chandran",
+        "Eden Apple Tom"
       ],
       "roles": [
+        "BAT",
         "WK",
         "BAT",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
         "BOWL",
-        "BOWL"
+        "AR",
+        "AR",
+        "AR",
+        "AR"
       ],
       "captain": "Krishna Prasad",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42264,
     "url": "https://khelnow.com/live-cricket-score/karnataka-vs-kerala-vijay-hazare-trophy-elite-21st-december-2026-42264",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }

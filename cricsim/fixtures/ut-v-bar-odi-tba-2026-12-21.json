@@ -12,35 +12,35 @@
   "city": "TBA",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Baroda won the toss and bat first.",
   "teams": [
     {
       "name": "Uttarakhand",
       "short": "UT",
       "players": [
         "Kunal Chandela",
-        "Saurabh Rawat",
-        "Aanjaneya Suryavanshi",
-        "Yuvraj Chaudhary",
+        "Dega Nischal",
+        "Vijay Sharma",
         "Lakshya Raichandani",
+        "Avneesh Sudha",
         "Vaibhav Kandpal",
         "Jagadeesha Suchith",
+        "Mayank Mishra",
+        "Aditya Rawat",
         "Abhay Negi",
-        "Anmol Shah",
-        "Devendra Singh Bora",
         "Janmejay Joshi"
       ],
       "roles": [
         "AR",
         "WK",
         "BAT",
-        "AR",
+        "BAT",
         "BAT",
         "BAT",
         "BOWL",
-        "BAT",
         "AR",
         "BOWL",
+        "BAT",
         "BOWL"
       ],
       "captain": "Kunal Chandela",
@@ -62,30 +62,30 @@
       "name": "Baroda",
       "short": "BAR",
       "players": [
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Priyanshu Moliya",
         "Krunal Pandya",
         "Jitesh Sharma",
-        "Shashwat Rawat",
-        "Shivalik Sharma",
         "Vishnu Solanki",
-        "Priyanshu Moliya",
+        "Parikshit Patidar",
         "Bhanu Pania",
         "Aaryan Chavda",
-        "Rasikh Salam Dar",
-        "Safvan Patel",
-        "Atit Sheth"
+        "Raj Limbani",
+        "Safvan Patel"
       ],
       "roles": [
+        "AR",
+        "BAT",
+        "BAT",
         "AR",
         "WK",
         "BAT",
         "AR",
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
-        "BOWL",
-        "BOWL",
-        "AR"
+        "AR",
+        "BOWL"
       ],
       "captain": "Krunal Pandya",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42273,
     "url": "https://khelnow.com/live-cricket-score/uttarakhand-vs-baroda-vijay-hazare-trophy-elite-21st-december-2026-42273",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
