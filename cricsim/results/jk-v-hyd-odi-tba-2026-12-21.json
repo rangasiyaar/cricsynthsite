@@ -1,0 +1,430 @@
+{
+ "id": "jk-v-hyd-odi-tba-2026-12-21",
+ "innings": [
+  {
+   "team": "Jammu & Kashmir",
+   "runs": 321,
+   "wickets": 10,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Qamran Iqbal",
+     "dismissal": "st R Radesh b A Reddy",
+     "runs": 46,
+     "balls": 58,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Shubham Khajuria",
+     "dismissal": "c K Himateja b A Dev Goud",
+     "runs": 23,
+     "balls": 20,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Yawer Hassan",
+     "dismissal": "c AV Goud b A Dev Goud",
+     "runs": 8,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Musaif Aijaz",
+     "dismissal": "c A Reddy b CV Milind",
+     "runs": 28,
+     "balls": 51,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Shubham Pundir",
+     "dismissal": "c AV Goud b A Reddy",
+     "runs": 66,
+     "balls": 55,
+     "fours": 8,
+     "sixes": 1
+    },
+    {
+     "name": "Abdul Samad",
+     "dismissal": "c A Dev Goud b Aryan Cariappa",
+     "runs": 45,
+     "balls": 42,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Kanhaiya Wadhawan",
+     "dismissal": "c & b CV Milind",
+     "runs": 13,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Auqib Nabi Dar",
+     "dismissal": "c A Reddy b CV Milind",
+     "runs": 67,
+     "balls": 37,
+     "fours": 3,
+     "sixes": 7
+    },
+    {
+     "name": "Brijesh Sharma",
+     "dismissal": "c G Ganesh b CV Milind",
+     "runs": 6,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Vishal Kumar",
+     "dismissal": "runout (A Dev Goud)",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sunil Ram Kumar",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chama Milind",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 73,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 9
+    },
+    {
+     "name": "Aryan Cariappa",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 80,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Aniketh Reddy",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kodimela Himateja",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shubham Khajuria",
+     "score": 40,
+     "over": "6.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yawer Hassan",
+     "score": 50,
+     "over": "8.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Qamran Iqbal",
+     "score": 107,
+     "over": "21.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Musaif Aijaz",
+     "score": 112,
+     "over": "23.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Abdul Samad",
+     "score": 210,
+     "over": "37.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Kanhaiya Wadhawan",
+     "score": 226,
+     "over": "39.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shubham Pundir",
+     "score": 246,
+     "over": "42.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Brijesh Sharma",
+     "score": 274,
+     "over": "46.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Vishal Kumar",
+     "score": 286,
+     "over": "47.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Auqib Nabi Dar",
+     "score": 321,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 15,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 54
+  },
+  {
+   "team": "Hyderabad (India)",
+   "runs": 322,
+   "wickets": 8,
+   "overs": "47.2",
+   "batting": [
+    {
+     "name": "Rahul Gahlaut-Singh",
+     "dismissal": "c Y Hassan b AN Dar",
+     "runs": 10,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Abhirath Reddy",
+     "dismissal": "c S Kumar b B Sharma",
+     "runs": 40,
+     "balls": 53,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Kodimela Himateja",
+     "dismissal": "c A Samad b AN Dar",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aelgani Varun Goud",
+     "dismissal": "lbw b AN Dar",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rahul Radesh",
+     "dismissal": "b B Sharma",
+     "runs": 12,
+     "balls": 30,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "dismissal": "c Q Iqbal b V Kumar",
+     "runs": 27,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Gadugu Ganesh",
+     "dismissal": "b V Kumar",
+     "runs": 91,
+     "balls": 59,
+     "fours": 11,
+     "sixes": 4
+    },
+    {
+     "name": "Chama Milind",
+     "dismissal": "not out",
+     "runs": 100,
+     "balls": 68,
+     "fours": 8,
+     "sixes": 5
+    },
+    {
+     "name": "Aniketh Reddy",
+     "dismissal": "c Y Hassan b S Pundir",
+     "runs": 19,
+     "balls": 27,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Auqib Nabi Dar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sunil Ram Kumar",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 57,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Vishal Kumar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Brijesh Sharma",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 69,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Abdul Samad",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Shubham Pundir",
+     "overs": "6.2",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rahul Gahlaut-Singh",
+     "score": 16,
+     "over": "2.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kodimela Himateja",
+     "score": 29,
+     "over": "4.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aelgani Varun Goud",
+     "score": 29,
+     "over": "4.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Rahul Radesh",
+     "score": 62,
+     "over": "13.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Abhirath Reddy",
+     "score": 82,
+     "over": "17.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ajay Dev Goud",
+     "score": 111,
+     "over": "22.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Gadugu Ganesh",
+     "score": 254,
+     "over": "36.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Aniketh Reddy",
+     "score": 292,
+     "over": "43.6"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 3,
+    "w": 6,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Hyderabad (India) won",
+ "winner": "Hyderabad (India)"
+}

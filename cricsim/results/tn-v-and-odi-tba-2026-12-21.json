@@ -1,0 +1,397 @@
+{
+ "id": "tn-v-and-odi-tba-2026-12-21",
+ "innings": [
+  {
+   "team": "Tamil Nadu",
+   "runs": 357,
+   "wickets": 5,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Sai Sudharsan",
+     "dismissal": "c M Hemanth Reddy b KS Narasimha Raju",
+     "runs": 165,
+     "balls": 139,
+     "fours": 19,
+     "sixes": 1
+    },
+    {
+     "name": "Narayan Jagadeesan",
+     "dismissal": "b K Saiteja",
+     "runs": 5,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Balasubramaniam Sachin",
+     "dismissal": "c KS Narasimha Raju b Saurabh Kumar",
+     "runs": 106,
+     "balls": 110,
+     "fours": 10,
+     "sixes": 1
+    },
+    {
+     "name": "Andre Siddarth",
+     "dismissal": "c CR Gnaneshwar b KS Narasimha Raju",
+     "runs": 10,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "S Mohamed Ali",
+     "dismissal": "c S Rasheed b KS Narasimha Raju",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Pradosh Ranjan Paul",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Sai Kishore",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kavuri Saiteja",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 62,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Satyanarayana Raju",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 88,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tripurana Vijay",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "KS Narasimha Raju",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 95,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Saurabh Kumar",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ashwin Hebbar",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Narayan Jagadeesan",
+     "score": 9,
+     "over": "2.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Balasubramaniam Sachin",
+     "score": 260,
+     "over": "39.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Andre Siddarth",
+     "score": 296,
+     "over": "44.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "S Mohamed Ali",
+     "score": 296,
+     "over": "44.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sai Sudharsan",
+     "score": 309,
+     "over": "46.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 17,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 66
+  },
+  {
+   "team": "Andhra",
+   "runs": 238,
+   "wickets": 10,
+   "overs": "41.1",
+   "batting": [
+    {
+     "name": "CR Gnaneshwar",
+     "dismissal": "b G Singh",
+     "runs": 0,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "M Hemanth Reddy",
+     "dismissal": "st N Jagadeesan b Jhatavedh Subramanyan",
+     "runs": 77,
+     "balls": 73,
+     "fours": 9,
+     "sixes": 2
+    },
+    {
+     "name": "Shaik Rasheed",
+     "dismissal": "c N Jagadeesan b G Singh",
+     "runs": 28,
+     "balls": 26,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Ricky Bhui",
+     "dismissal": "st N Jagadeesan b Jhatavedh Subramanyan",
+     "runs": 38,
+     "balls": 33,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Saurabh Kumar",
+     "dismissal": "c (sub S Sandhu) b Jhatavedh Subramanyan",
+     "runs": 13,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ashwin Hebbar",
+     "dismissal": "st N Jagadeesan b R Sai Kishore",
+     "runs": 25,
+     "balls": 25,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "KS Narasimha Raju",
+     "dismissal": "c P Ranjan Paul b S M Ali",
+     "runs": 13,
+     "balls": 24,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "SDNV Prasad",
+     "dismissal": "c A Siddarth b R Sai Kishore",
+     "runs": 0,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tripurana Vijay",
+     "dismissal": "b P Ranjan Paul",
+     "runs": 29,
+     "balls": 24,
+     "fours": 0,
+     "sixes": 4
+    },
+    {
+     "name": "Satyanarayana Raju",
+     "dismissal": "c & b S M Ali",
+     "runs": 3,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kavuri Saiteja",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gurjapneet Singh",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sonu Yadav",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Deepesh Devendran",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sai Kishore",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Jhatavedh Subramanyan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "S Mohamed Ali",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 47,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Pradosh Ranjan Paul",
+     "overs": "0.1",
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "CR Gnaneshwar",
+     "score": 0,
+     "over": "0.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Shaik Rasheed",
+     "score": 62,
+     "over": "8.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ricky Bhui",
+     "score": 137,
+     "over": "20.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Saurabh Kumar",
+     "score": 158,
+     "over": "24.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "M Hemanth Reddy",
+     "score": 167,
+     "over": "26.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "KS Narasimha Raju",
+     "score": 200,
+     "over": "33.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Ashwin Hebbar",
+     "score": 201,
+     "over": "34.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "SDNV Prasad",
+     "score": 202,
+     "over": "34.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Satyanarayana Raju",
+     "score": 211,
+     "over": "37.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Tripurana Vijay",
+     "score": 238,
+     "over": "41.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Tamil Nadu won",
+ "winner": "Tamil Nadu"
+}

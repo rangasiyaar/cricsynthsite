@@ -1,0 +1,387 @@
+{
+ "id": "cg-v-del-odi-tba-2026-12-21",
+ "innings": [
+  {
+   "team": "Delhi",
+   "runs": 415,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Priyansh Arya",
+     "dismissal": "c H Kapoor b C Dhindsa",
+     "runs": 81,
+     "balls": 77,
+     "fours": 6,
+     "sixes": 4
+    },
+    {
+     "name": "Yash Dhull",
+     "dismissal": "b H Kapoor",
+     "runs": 129,
+     "balls": 103,
+     "fours": 11,
+     "sixes": 6
+    },
+    {
+     "name": "Ayush Doseja",
+     "dismissal": "c C Dhindsa b Somit",
+     "runs": 48,
+     "balls": 48,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ayush Badoni",
+     "dismissal": "runout (M Singh)",
+     "runs": 53,
+     "balls": 29,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Tejasvi Dahiya",
+     "dismissal": "c M Vohra b Somit",
+     "runs": 10,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Himmat Singh",
+     "dismissal": "b Somit",
+     "runs": 16,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Harsh Tyagi",
+     "dismissal": "c S Saini b Somit",
+     "runs": 28,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Sumit Mathur",
+     "dismissal": "c R Angad Bawa b M Singh",
+     "runs": 32,
+     "balls": 14,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "dismissal": "runout (Devang Kaushik)",
+     "runs": 6,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mandeep Singh",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 87,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Hartejassvi Kapoor",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Nishunk Birla",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 78,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Raj Angad Bawa",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chiragvir Dhindsa",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 59,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Somit",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 73,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Priyansh Arya",
+     "score": 144,
+     "over": "23.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yash Dhull",
+     "score": 240,
+     "over": "33.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ayush Badoni",
+     "score": 313,
+     "over": "41.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Tejasvi Dahiya",
+     "score": 329,
+     "over": "43.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ayush Doseja",
+     "score": 336,
+     "over": "43.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Himmat Singh",
+     "score": 351,
+     "over": "45.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Harsh Tyagi",
+     "score": 394,
+     "over": "48.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sumit Mathur",
+     "score": 408,
+     "over": "49.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Digvesh Singh Rathi",
+     "score": 415,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 8,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 79
+  },
+  {
+   "team": "Chandigarh",
+   "runs": 329,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Manan Vohra",
+     "dismissal": "c Himmat Singh b H Tyagi",
+     "runs": 32,
+     "balls": 30,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Gurneet Singh",
+     "dismissal": "c Ayush Doseja b A Badoni",
+     "runs": 32,
+     "balls": 41,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Devang Kaushik",
+     "dismissal": "b DS Rathi",
+     "runs": 8,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Arjit Pannu",
+     "dismissal": "st Tejasvi Dahiya b Priyansh Arya",
+     "runs": 45,
+     "balls": 41,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Sanyam Saini",
+     "dismissal": "b Priyansh Arya",
+     "runs": 30,
+     "balls": 32,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Raj Angad Bawa",
+     "dismissal": "not out",
+     "runs": 111,
+     "balls": 64,
+     "fours": 6,
+     "sixes": 8
+    },
+    {
+     "name": "Chiragvir Dhindsa",
+     "dismissal": "c S Mathur b Priyansh Arya",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nishunk Birla",
+     "dismissal": "not out",
+     "runs": 61,
+     "balls": 72,
+     "fours": 3,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Navdeep Saini",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Money Grewal",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Harsh Tyagi",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ayush Badoni",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 73,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sumit Mathur",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Priyansh Arya",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Manan Vohra",
+     "score": 62,
+     "over": "9.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Gurneet Singh",
+     "score": 72,
+     "over": "14.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Devang Kaushik",
+     "score": 78,
+     "over": "15.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sanyam Saini",
+     "score": 149,
+     "over": "26.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Arjit Pannu",
+     "score": 154,
+     "over": "28.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Chiragvir Dhindsa",
+     "score": 156,
+     "over": "28.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 6,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}
