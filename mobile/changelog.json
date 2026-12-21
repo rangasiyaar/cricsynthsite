@@ -1,5 +1,15 @@
 [
  {
+  "version": "0.3.41",
+  "date": "2026-12-21",
+  "notes": [
+   "Tables fit your phone's screen: batting, bowling, wickets, phases, top players, MVP, match-ups, fantasy and results no longer run off the side",
+   "Fantasy: each player in All players now shows a best swap, with how often the swap outscores them in our simulated matches",
+   "Matches can be filtered by series",
+   "MatchSynth Lab keeps your preset choices, and suggests presets for matches at grounds we have no record of"
+  ]
+ },
+ {
   "version": "0.3.40",
   "date": "2026-12-07",
   "notes": [
