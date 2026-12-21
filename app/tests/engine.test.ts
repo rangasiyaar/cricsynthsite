@@ -39,4 +39,12 @@ test("fantasy picks from the browser simulations", async () => {
   const roleOf = (p: string) => f.players[p].role;
   const top = new Set(ranked.slice(0, 15)), topRoles = new Set(ranked.slice(0, 15).map(roleOf));
   for (const t of [f.single, ...f.teams]) for (const p of t.players) assert.ok(top.has(p) || !topRoles.has(roleOf(p)), p);
+  // each player's best swap (the Lab's Fantasy tab) is another player of the same category
+  const sw = Object.entries(f.players).filter(([, r]) => r.swap);
+  assert.ok(sw.length >= 18, `${sw.length} swaps`);
+  for (const [p, r] of sw) {
+    assert.notEqual(r.swap!.id, p);
+    assert.equal(roleOf(r.swap!.id), roleOf(p));
+    assert.ok(r.swap!.beats >= 0 && r.swap!.beats <= 1);
+  }
 });

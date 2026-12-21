@@ -1,6 +1,6 @@
 // Browser port of cricsim/fantasy.py (points tables, sim_points, decisive_mean, pick_xi, portfolio): fantasy picks
 // rebuilt from the MatchSynth Lab simulations. Keep the tables in step with the Python ones.
-import type { FantasyPicks, FantasyTeam } from "../types.ts";
+import type { FantasyPicks, FantasySwap, FantasyTeam } from "../types.ts";
 import type { MatchSim, Pack } from "./sim.ts";
 
 const FIELD_POINTS = [8, 12, 12];          // catch, stumping, run-out
@@ -207,6 +207,49 @@ export function blended(exp: Record<string, number>, mvp?: Record<string, number
   return Object.fromEntries(ids.map((p) => [p, -(w * rf.get(p)! + (1 - w) * rm.get(p)!) + 1e-6 * exp[p]]));
 }
 
+const HEDGE = -0.1;   // score correlation below which two players tend to have their good days in different matches
+
+/** The Fantasy tab's "Best swap" for each player (mirrors cricsim/fantasy.py swaps): another player of the same category.
+ *  The top half of a category get the best alternative from below them, the bottom half the best upgrade from above,
+ *  leaving out the category's top two when anyone else is above them; close calls (within 2 points of share) go to the
+ *  other side. `beats` = share of simulations the swap scores more (ties half), `gain` = expected points, swap minus player. */
+export function swaps(pids: string[], pts: Float64Array, n: number, exp: Record<string, number>, teamOf: Record<string, number>,
+                      roles: Record<string, string> | null): Record<string, FantasySwap> {
+  const P = pids.length, col = new Map(pids.map((p, j) => [p, j]));
+  const groups = new Map<string, string[]>();
+  for (const p of pids) { const g = (roles && roles[p]) || "ALL"; groups.set(g, [...(groups.get(g) ?? []), p]); }
+  const share = (a: number, b: number) => {
+    let s = 0;
+    for (let i = 0; i < n; i++) { const d = pts[i * P + b] - pts[i * P + a]; s += d > 0 ? 1 : d === 0 ? 0.5 : 0; }
+    return s / n;
+  };
+  const corr = (a: number, b: number) => {
+    let ma = 0, mb = 0;
+    for (let i = 0; i < n; i++) { ma += pts[i * P + a]; mb += pts[i * P + b]; }
+    ma /= n; mb /= n;
+    let c = 0, va = 0, vb = 0;
+    for (let i = 0; i < n; i++) { const x = pts[i * P + a] - ma, y = pts[i * P + b] - mb; c += x * y; va += x * x; vb += y * y; }
+    return va > 0 && vb > 0 ? c / Math.sqrt(va * vb) : 0;
+  };
+  const out: Record<string, FantasySwap> = {};
+  for (const group of groups.values()) {
+    const ranked = [...group].sort((a, b) => exp[b] - exp[a]);
+    const half = Math.floor((ranked.length + 1) / 2);
+    ranked.forEach((a, k) => {
+      let cands = k < half ? ranked.slice(k + 1) : ranked.slice(0, k).filter((q) => !ranked.slice(0, 2).includes(q));
+      if (k >= half && !cands.length) cands = ranked.slice(0, k);
+      if (!cands.length) return;
+      const ia = col.get(a)!;
+      const sh = new Map(cands.map((b) => [b, share(ia, col.get(b)!)]));
+      const score = (q: string) => sh.get(q)! + (teamOf[q] !== teamOf[a] ? 0.02 : 0);
+      const b = cands.reduce((best, q) => (score(q) > score(best) ? q : best));
+      out[a] = { id: b, beats: Math.round(sh.get(b)! * 1000) / 1000, gain: Math.round((exp[b] - exp[a]) * 10) / 10,
+                 hedge: corr(ia, col.get(b)!) < HEDGE };
+    });
+  }
+  return out;
+}
+
 /** The Fantasy tab for a set of simulations: the small league team, and six mega league teams that cover the likely matches. */
 export function fantasyPicks(pack: Pack, sims: MatchSim[], k = 6, mvp?: Record<string, number> | null): FantasyPicks | null {
   if (!sims.length) return null;
@@ -235,9 +278,10 @@ export function fantasyPicks(pack: Pack, sims: MatchSim[], k = 6, mvp?: Record<s
     players: [...xi].sort((a, b) => exp[b] - exp[a]), captain: c, vice_captain: vc,
     expected: Math.round((xi.reduce((a, p) => a + exp[p], 0) + exp[c] + 0.5 * exp[vc]) * 10) / 10,
   });
+  const swap = swaps(pids, pts, n, exp, teamOf, roles);
   return {
     players: Object.fromEntries(pids.map((p) => [p, { team: teamOf[p], role: roles[p] || null, name: pack.players[p]?.name ?? p,
-                                                       expected: Math.round(exp[p] * 10) / 10 }])),
+                                                       expected: Math.round(exp[p] * 10) / 10, ...(swap[p] ? { swap: swap[p] } : {}) }])),
     single: (() => {
       const rank = blended(exp, mvp);
       return team(pickXI(Object.fromEntries(topPool(rank, teamOf, use).map((p) => [p, rank[p]])), teamOf, use));
