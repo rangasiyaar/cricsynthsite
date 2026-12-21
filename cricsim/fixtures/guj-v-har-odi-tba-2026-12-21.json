@@ -12,35 +12,35 @@
   "city": "TBA",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Haryana won the toss and bowl first.",
   "teams": [
     {
       "name": "Gujarat",
       "short": "GUJ",
       "players": [
-        "Aarya Desai",
         "Smit Patel",
+        "Aarya Desai",
+        "Chintan Gaja",
         "Urvil Patel",
+        "Ahaan Poddar",
         "Jaymeet Patel",
-        "Axar Patel",
         "Ashutosh Sharma",
         "Vishal Jayswal",
-        "Chintan Gaja",
         "Ravi Bishnoi",
-        "Arzan Nagwaswalla",
-        "Japgyana Bhatt"
+        "Japgyana Bhatt",
+        "Jay Malusare"
       ],
       "roles": [
+        "BOWL",
         "BAT",
         "BOWL",
         "WK",
-        "BAT",
         "AR",
         "BAT",
+        "BAT",
         "AR",
         "BOWL",
-        "BOWL",
-        "BOWL",
+        "AR",
         "AR"
       ],
       "captain": "Urvil Patel",
@@ -64,12 +64,12 @@
       "players": [
         "Yashvardhan Dalal",
         "Himanshu Rana",
-        "Ankit Kumar",
+        "Lakshay Dalal",
         "Nishant Sindhu",
         "Parth Vats",
-        "Rahul Tewatia",
-        "Sumit Kumar",
         "Kanishk Chouhan",
+        "Rahul Tewatia",
+        "Samant Jakhar",
         "Anshul Kamboj",
         "Ganesh Suthar",
         "Yuzvendra Chahal"
@@ -82,12 +82,12 @@
         "AR",
         "AR",
         "AR",
-        "AR",
+        "BAT",
         "AR",
         "AR",
         "BOWL"
       ],
-      "captain": "Ankit Kumar",
+      "captain": "Nishant Sindhu",
       "squad": [
         "Yashvardhan Dalal",
         "Himanshu Rana",
@@ -107,7 +107,8 @@
     "kn": 42269,
     "url": "https://khelnow.com/live-cricket-score/gujarat-vs-haryana-vijay-hazare-trophy-elite-21st-december-2026-42269",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
