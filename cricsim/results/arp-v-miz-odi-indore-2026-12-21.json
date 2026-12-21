@@ -1,0 +1,471 @@
+{
+ "id": "arp-v-miz-odi-indore-2026-12-21",
+ "innings": [
+  {
+   "team": "Mizoram",
+   "runs": 280,
+   "wickets": 10,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Manender Singh",
+     "dismissal": "c M Mosu b T Neri",
+     "runs": 65,
+     "balls": 68,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Jehu Anderson",
+     "dismissal": "lbw b M Mosu",
+     "runs": 3,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chinmay Sutar",
+     "dismissal": "c K Yangfo b S Malhotra",
+     "runs": 59,
+     "balls": 71,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Johan Lalbiakkima",
+     "dismissal": "c M Singpho b Amarjeet Sharma",
+     "runs": 4,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vikash Kumar",
+     "dismissal": "c T Neri b Amarjeet Sharma",
+     "runs": 30,
+     "balls": 38,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Joseph Lalthankhuma",
+     "dismissal": "b S Malhotra",
+     "runs": 39,
+     "balls": 49,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Khiangte Vanrotlinga",
+     "dismissal": "c M Mosu b Amarjeet Sharma",
+     "runs": 10,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "B Lalnunfela",
+     "dismissal": "b S Malhotra",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kuldip Yadav",
+     "dismissal": "lbw b M Mosu",
+     "runs": 32,
+     "balls": 12,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Remruatdika Ralte",
+     "dismissal": "b M Mosu",
+     "runs": 10,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Lalthianawma",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Darge Bagra",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mibom Mosu",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Shuhel Akhtar Ansari",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Techi Neri",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Salil Malhotra",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 39,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Amarjeet Sharma",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 34,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Myendung Singpho",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nabam Josh",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jehu Anderson",
+     "score": 32,
+     "over": "5.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Manender Singh",
+     "score": 112,
+     "over": "20.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Johan Lalbiakkima",
+     "score": 122,
+     "over": "23.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Chinmay Sutar",
+     "score": 166,
+     "over": "30.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Vikash Kumar",
+     "score": 217,
+     "over": "41.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Joseph Lalthankhuma",
+     "score": 231,
+     "over": "44.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "B Lalnunfela",
+     "score": 232,
+     "over": "44.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Khiangte Vanrotlinga",
+     "score": 242,
+     "over": "45.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Kuldip Yadav",
+     "score": 265,
+     "over": "47.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Remruatdika Ralte",
+     "score": 280,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 9,
+    "lb": 3,
+    "w": 10,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 51
+  },
+  {
+   "team": "Arunachal Pradesh",
+   "runs": 282,
+   "wickets": 9,
+   "overs": "49.1",
+   "batting": [
+    {
+     "name": "Neelam Obi",
+     "dismissal": "b J Lalbiakkima",
+     "runs": 26,
+     "balls": 36,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Myendung Singpho",
+     "dismissal": "runout (J Lalbiakkima)",
+     "runs": 37,
+     "balls": 68,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Salil Malhotra",
+     "dismissal": "runout ( (sub Lalhruaizela ))",
+     "runs": 89,
+     "balls": 92,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Amarjeet Sharma",
+     "dismissal": "st J Anderson b Lalthianawma",
+     "runs": 11,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Takam Jacob",
+     "dismissal": "c J Lalbiakkima b Lalthianawma",
+     "runs": 40,
+     "balls": 41,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Mibom Mosu",
+     "dismissal": "c B Lalnunfela b C Sutar",
+     "runs": 27,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 4
+    },
+    {
+     "name": "Techi Neri",
+     "dismissal": "runout (Lalthianawma)",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kamsha Yangfo",
+     "dismissal": "b J Lalbiakkima",
+     "runs": 16,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Shuhel Akhtar Ansari",
+     "dismissal": "not out",
+     "runs": 9,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Nabam Josh",
+     "dismissal": "b C Sutar",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Darge Bagra",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kuldip Yadav",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Remruatdika Ralte",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Khiangte Vanrotlinga",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lalthianawma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Johan Lalbiakkima",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 57,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "B Lalnunfela",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Chinmay Sutar",
+     "overs": "9.2",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Neelam Obi",
+     "score": 69,
+     "over": "14.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Myendung Singpho",
+     "score": 85,
+     "over": "19.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Amarjeet Sharma",
+     "score": 119,
+     "over": "27.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Takam Jacob",
+     "score": 194,
+     "over": "39.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mibom Mosu",
+     "score": 233,
+     "over": "42.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Techi Neri",
+     "score": 235,
+     "over": "43.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Kamsha Yangfo",
+     "score": 270,
+     "over": "47.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Salil Malhotra",
+     "score": 276,
+     "over": "48.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Nabam Josh",
+     "score": 276,
+     "over": "48.5"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 9,
+    "w": 10,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Arunachal Pradesh won",
+ "winner": "Arunachal Pradesh"
+}

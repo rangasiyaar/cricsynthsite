@@ -1,0 +1,391 @@
+{
+ "id": "ut-v-bar-odi-tba-2026-12-21",
+ "innings": [
+  {
+   "team": "Baroda",
+   "runs": 367,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Shivalik Sharma",
+     "dismissal": "c A Sudha b J Joshi",
+     "runs": 179,
+     "balls": 150,
+     "fours": 16,
+     "sixes": 8
+    },
+    {
+     "name": "Shashwat Rawat",
+     "dismissal": "c Vijay Sharma b L Raichandani",
+     "runs": 44,
+     "balls": 43,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Priyanshu Moliya",
+     "dismissal": "c V Kandpal b A Dilip Rawat",
+     "runs": 108,
+     "balls": 92,
+     "fours": 11,
+     "sixes": 3
+    },
+    {
+     "name": "Jitesh Sharma",
+     "dismissal": "runout (K Chandela)",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Krunal Pandya",
+     "dismissal": "c D Nischal b J Joshi",
+     "runs": 13,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Bhanu Pania",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vishnu Solanki",
+     "dismissal": "c D Nischal b A Dilip Rawat",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Parikshit Patidar",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Abhay Negi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 65,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Janmejay Joshi",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 79,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 3
+    },
+    {
+     "name": "Avneesh Sudha",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Aditya Rawat",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lakshya Raichandani",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Mayank Mishra",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jagadeesha Suchith",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shashwat Rawat",
+     "score": 86,
+     "over": "15.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Shivalik Sharma",
+     "score": 324,
+     "over": "44.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jitesh Sharma",
+     "score": 325,
+     "over": "45.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Krunal Pandya",
+     "score": 359,
+     "over": "48.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Priyanshu Moliya",
+     "score": 365,
+     "over": "49.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Vishnu Solanki",
+     "score": 365,
+     "over": "49.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 5,
+    "w": 14,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 61
+  },
+  {
+   "team": "Uttarakhand",
+   "runs": 266,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Lakshya Raichandani",
+     "dismissal": "c A Chavda b S Patel",
+     "runs": 135,
+     "balls": 148,
+     "fours": 14,
+     "sixes": 1
+    },
+    {
+     "name": "Dega Nischal",
+     "dismissal": "b R Limbani",
+     "runs": 1,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kunal Chandela",
+     "dismissal": "c & b A Chavda",
+     "runs": 37,
+     "balls": 29,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Vaibhav Kandpal",
+     "dismissal": "b P Patidar",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Vijay Sharma",
+     "dismissal": "c R Limbani b P Patidar",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jagadeesha Suchith",
+     "dismissal": "c S Sharma b K Pandya",
+     "runs": 50,
+     "balls": 69,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Avneesh Sudha",
+     "dismissal": "b S Patel",
+     "runs": 24,
+     "balls": 27,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Abhay Negi",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mayank Mishra",
+     "dismissal": "c Shashwat Rawat b R Limbani",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aditya Rawat",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Raj Limbani",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Safvan Patel",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Krunal Pandya",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aaryan Chavda",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Parikshit Patidar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Priyanshu Moliya",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Dega Nischal",
+     "score": 3,
+     "over": "2.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kunal Chandela",
+     "score": 47,
+     "over": "10.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Vaibhav Kandpal",
+     "score": 54,
+     "over": "11.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vijay Sharma",
+     "score": 62,
+     "over": "13.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Jagadeesha Suchith",
+     "score": 178,
+     "over": "36.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Lakshya Raichandani",
+     "score": 262,
+     "over": "48.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Avneesh Sudha",
+     "score": 263,
+     "over": "48.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Mayank Mishra",
+     "score": 266,
+     "over": "49.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 5,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Baroda won",
+ "winner": "Baroda"
+}

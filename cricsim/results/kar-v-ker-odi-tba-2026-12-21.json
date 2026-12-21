@@ -1,0 +1,374 @@
+{
+ "id": "kar-v-ker-odi-tba-2026-12-21",
+ "innings": [
+  {
+   "team": "Kerala",
+   "runs": 221,
+   "wickets": 10,
+   "overs": "48.4",
+   "batting": [
+    {
+     "name": "Krishna Prasad",
+     "dismissal": "c A Dravid b Prasidh Krishna",
+     "runs": 17,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Mohammed Azharuddeen",
+     "dismissal": "lbw b Vidhwath Kaverappa",
+     "runs": 68,
+     "balls": 82,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Varun Nayanar",
+     "dismissal": "runout (M Kumar)",
+     "runs": 7,
+     "balls": 18,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abhishek Pratap Nair",
+     "dismissal": "b S Achar",
+     "runs": 14,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Akhil Scaria",
+     "dismissal": "b Nikin Jose",
+     "runs": 57,
+     "balls": 88,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Salman Nizar",
+     "dismissal": "c M Agarwal b Prasidh Krishna",
+     "runs": 34,
+     "balls": 41,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Sijomon Joseph",
+     "dismissal": "b S Gopal",
+     "runs": 4,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jalaj Saxena",
+     "dismissal": "c Smaran-R b Prasidh Krishna",
+     "runs": 10,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nikhil Muraleedharan",
+     "dismissal": "c Smaran-R b Vidhwath Kaverappa",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Eden Apple Tom",
+     "dismissal": "c D Padikkal b Vidhwath Kaverappa",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vaisakh Chandran",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Vidhwath Kaverappa",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 27,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Prasidh Krishna",
+     "overs": "8.4",
+     "maidens": 1,
+     "runs": 46,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Manvanth Kumar",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shreesha Achar",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Shreyas Gopal",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nikin Jose",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Krishna Prasad",
+     "score": 19,
+     "over": "2.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Varun Nayanar",
+     "score": 34,
+     "over": "7.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Abhishek Pratap Nair",
+     "score": 62,
+     "over": "13.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Mohammed Azharuddeen",
+     "score": 154,
+     "over": "34.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sijomon Joseph",
+     "score": 177,
+     "over": "40.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Akhil Scaria",
+     "score": 177,
+     "over": "41.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jalaj Saxena",
+     "score": 211,
+     "over": "46.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Nikhil Muraleedharan",
+     "score": 214,
+     "over": "47.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Eden Apple Tom",
+     "score": 214,
+     "over": "47.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Salman Nizar",
+     "score": 221,
+     "over": "48.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 6,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 43
+  },
+  {
+   "team": "Karnataka",
+   "runs": 225,
+   "wickets": 4,
+   "overs": "47.2",
+   "batting": [
+    {
+     "name": "Nikin Jose",
+     "dismissal": "st Mohammed Azharuddeen b S Joseph",
+     "runs": 101,
+     "balls": 137,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Mayank Agarwal",
+     "dismissal": "c (sub KB Nair) b A Scaria",
+     "runs": 15,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Devdutt Padikkal",
+     "dismissal": "c Mohammed Azharuddeen b E A Tom",
+     "runs": 49,
+     "balls": 69,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "KV Aneesh",
+     "dismissal": "lbw b S Joseph",
+     "runs": 29,
+     "balls": 35,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Smaran-R",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 12,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Anvay Dravid",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nikhil Muraleedharan",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Eden Apple Tom",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Akhil Scaria",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vaisakh Chandran",
+     "overs": "9.2",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jalaj Saxena",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sijomon Joseph",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Mayank Agarwal",
+     "score": 26,
+     "over": "9.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Devdutt Padikkal",
+     "score": 116,
+     "over": "29.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "KV Aneesh",
+     "score": 196,
+     "over": "42.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nikin Jose",
+     "score": 201,
+     "over": "44.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Karnataka won",
+ "winner": "Karnataka"
+}
