@@ -12,35 +12,35 @@
   "city": "TBA",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Tripura won the toss and bowl first.",
   "teams": [
     {
       "name": "Tripura",
       "short": "TRI",
       "players": [
-        "Lakshay Thareja",
         "Sentu Sarkar",
         "Bikramjit Debnath",
+        "Rajat Dey",
         "Bikramkumar Das",
-        "Mandeep Singh",
         "Sridam Paul",
         "Abhijit Sarkar",
-        "Tanmay Ghosh",
-        "Ajoy Sarkar",
         "Manisankar  Murasingh",
-        "Chiranjit Paul"
+        "Tanmay Ghosh",
+        "Mandeep Singh",
+        "Pravez Sultan",
+        "Ajoy Sarkar"
       ],
       "roles": [
-        "BAT",
         "WK",
         "BAT",
         "BAT",
         "BAT",
         "AR",
         "AR",
+        "BOWL",
         "AR",
-        "BOWL",
-        "BOWL",
+        "BAT",
+        "AR",
         "BOWL"
       ],
       "captain": "Manisankar  Murasingh",
@@ -62,22 +62,22 @@
       "name": "Assam",
       "short": "ASM",
       "players": [
+        "Denish Das",
         "Sumit Ghadigaonkar",
         "Akash Sengupta",
-        "Nibir Deka",
         "Rishav Das",
-        "Saahil Jain",
+        "Jitumoni Kalita",
         "Ayushman Malakar",
-        "Reshabh Dipok",
-        "Denish Das",
-        "Rituraj Biswas",
+        "Nibir Deka",
         "Amlanjyoti Das",
-        "Mrinmoy Dutta"
+        "Mrinmoy Dutta",
+        "Rituraj Biswas",
+        "Saahil Jain"
       ],
       "roles": [
+        "BOWL",
         "WK",
         "BAT",
-        "AR",
         "BAT",
         "BAT",
         "AR",
@@ -85,7 +85,7 @@
         "BOWL",
         "BOWL",
         "BOWL",
-        "BOWL"
+        "BAT"
       ],
       "captain": "Sumit Ghadigaonkar",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42267,
     "url": "https://khelnow.com/live-cricket-score/tripura-vs-assam-vijay-hazare-trophy-elite-21st-december-2026-42267",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
