@@ -1,0 +1,376 @@
+{
+ "id": "ga-v-raj-odi-tba-2026-12-21",
+ "innings": [
+  {
+   "team": "Goa",
+   "runs": 330,
+   "wickets": 3,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Manthan Khutkar",
+     "dismissal": "c K Lamba b MK Lomror",
+     "runs": 70,
+     "balls": 77,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Snehal Kauthankar",
+     "dismissal": "not out",
+     "runs": 159,
+     "balls": 155,
+     "fours": 16,
+     "sixes": 1
+    },
+    {
+     "name": "Abhinav Tejrana",
+     "dismissal": "c S Yadav b S Godara",
+     "runs": 51,
+     "balls": 50,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Darshan Misal",
+     "dismissal": "c R Sharma b S Godara",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lalit Yadav",
+     "dismissal": "not out",
+     "runs": 29,
+     "balls": 17,
+     "fours": 4,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Syed Khaleel Ahmed",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 70,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Sharwan Godara",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Manav Suthar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ajayraj Singh",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Mohit Changra ",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sachin Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Mahipal Lomror",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Manthan Khutkar",
+     "score": 162,
+     "over": "27.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Abhinav Tejrana",
+     "score": 254,
+     "over": "42.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Darshan Misal",
+     "score": 254,
+     "over": "42.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 8,
+    "w": 11,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 77
+  },
+  {
+   "team": "Rajasthan",
+   "runs": 211,
+   "wickets": 10,
+   "overs": "37.3",
+   "batting": [
+    {
+     "name": "Ajayraj Singh",
+     "dismissal": "runout (D Gaonkar)",
+     "runs": 18,
+     "balls": 29,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Sachin Yadav",
+     "dismissal": "b R Naik",
+     "runs": 0,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kartik Sharma",
+     "dismissal": "b D Gaonkar",
+     "runs": 48,
+     "balls": 43,
+     "fours": 5,
+     "sixes": 2
+    },
+    {
+     "name": "Karan Lamba",
+     "dismissal": "b V Koushik",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Raj Sharma",
+     "dismissal": "c R Naik b DW Misal",
+     "runs": 95,
+     "balls": 92,
+     "fours": 8,
+     "sixes": 4
+    },
+    {
+     "name": "Mahipal Lomror",
+     "dismissal": "c R Naik b Abhinav Tejrana",
+     "runs": 18,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Mukul Choudhary",
+     "dismissal": "c (sub S Tari) b D Gaonkar",
+     "runs": 15,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Manav Suthar",
+     "dismissal": "b D Gaonkar",
+     "runs": 1,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mohit Changra ",
+     "dismissal": "runout ( (sub S Tari ))",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Syed Khaleel Ahmed",
+     "dismissal": "st S Dubhashi b DW Misal",
+     "runs": 8,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Sharwan Godara",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "V Koushik",
+     "overs": "6",
+     "maidens": 3,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ruthvik Naik",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 27,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amulya Pandrekar",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Deepraj Gaonkar",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Yash Kasvankar",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abhinav Tejrana",
+     "overs": "4",
+     "maidens": 2,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Darshan Misal",
+     "overs": "6.3",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sachin Yadav",
+     "score": 0,
+     "over": "1.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ajayraj Singh",
+     "score": 32,
+     "over": "7.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Karan Lamba",
+     "score": 32,
+     "over": "8.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Kartik Sharma",
+     "score": 94,
+     "over": "18.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mahipal Lomror",
+     "score": 122,
+     "over": "24.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Mukul Choudhary",
+     "score": 176,
+     "over": "32.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Manav Suthar",
+     "score": 195,
+     "over": "34.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Mohit Changra ",
+     "score": 196,
+     "over": "35.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Raj Sharma",
+     "score": 202,
+     "over": "35.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Syed Khaleel Ahmed",
+     "score": 211,
+     "over": "37.3"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 0,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
