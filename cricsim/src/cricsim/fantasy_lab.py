@@ -63,6 +63,25 @@ def opp_features(r: dict) -> list[float]:
                           float(r.get("bat5") or 0.0), float(has)]
 
 
+ROLE_FEATURES = ("all-rounder", "batter", "tail", "all-rounder x dmean", "batter x dmean", "tail x dmean")
+
+
+def role_of(r: dict) -> str:
+    """The player's role as the rows show it (the backtest has no listed roles): batting slot and overs bowled.
+    Batter: top 7, bowls under 2 overs; all-rounder: top 7 and bowls 2+; bowler: below 7, bowls 2+; tail: the rest."""
+    bowls = min(r.get("bowl", 0.0), 60) / 6 >= 2
+    top7 = r.get("slot", 11) <= 7
+    return ("all-rounder" if bowls else "batter") if top7 else ("bowler" if bowls else "tail")
+
+
+def role_features(r: dict) -> list[float]:
+    """features() plus role terms: an intercept and a slope on the simulations per role (bowlers are the base), so
+    the learned blend can stop leaning by role (the live blend under-rates batters and over-rates all-rounders)."""
+    k, d = role_of(r), r["dmean"]
+    return features(r) + [float(k == "all-rounder"), float(k == "batter"), float(k == "tail"),
+                          d * (k == "all-rounder"), d * (k == "batter"), d * (k == "tail")]
+
+
 def evaluate(matches: list[dict], strategies: dict, min_train: int = 60) -> dict:
     """Real points of each strategy's XI per match (matches in date order; learned strategies only see earlier ones)."""
     matches = sorted(matches, key=lambda m: m["date"])
@@ -71,6 +90,9 @@ def evaluate(matches: list[dict], strategies: dict, min_train: int = 60) -> dict
     learned = {k: v for k, v in strategies.items() if isinstance(v, tuple)}
     X_by = [np.array([features(r) for r in m["players"]]) for m in matches] if learned else []
     O_by = [np.array([opp_features(r) for r in m["players"]]) for m in matches] if learned else []
+    R_by = [np.array([role_features(r) for r in m["players"]]) for m in matches] if learned else []
+    rows_of = {"ridge+opp": O_by, "ridge+role": R_by}
+    gaps: dict[str, dict[str, list[float]]] = {k: {} for k in strategies}       # predicted - real, by role
     y_by = [np.array([r["real"] for r in m["players"]]) for m in matches] if learned else []
     for i, m in enumerate(matches):
         if i < min_train:
@@ -82,16 +104,19 @@ def evaluate(matches: list[dict], strategies: dict, min_train: int = 60) -> dict
         if learned:
             X, y = np.vstack(X_by[:i]), np.concatenate(y_by[:i])
             for k, (kind, lam) in learned.items():
-                fitted[k] = ridge(np.vstack(O_by[:i]) if kind == "ridge+opp" else X, y, lam)
+                fitted[k] = ridge(np.vstack(rows_of[kind][:i]) if kind in rows_of else X, y, lam)
         for k, f in strategies.items():
             if k in fitted:
-                Xi = O_by[i] if learned[k][0] == "ridge+opp" else X_by[i]
+                Xi = rows_of[learned[k][0]][i] if learned[k][0] in rows_of else X_by[i]
                 score = dict(zip((r["p"] for r in ps), (Xi @ fitted[k]).tolist()))
             else:
                 score = {r["p"]: f(r) for r in ps}
+            for r in ps:
+                gaps[k].setdefault(role_of(r), []).append(score[r["p"]] - r["real"])
             out[k].append(team_points(*pick_xi(score, team_of), real))
         out["best"].append(team_points(*pick_xi(real, team_of), real))
         out["label"].append(m["label"])
+    out["gaps"] = gaps
     return out
 
 
@@ -197,6 +222,8 @@ def default_strategies() -> dict:
     s["learned (ridge, λ=100)"] = ("ridge", 100.0)
     s["learned + recent opportunity (ridge, λ=10)"] = ("ridge+opp", 10.0)
     s["learned + recent opportunity (ridge, λ=100)"] = ("ridge+opp", 100.0)
+    s["learned + role terms (ridge, λ=10)"] = ("ridge+role", 10.0)
+    s["learned + role terms (ridge, λ=100)"] = ("ridge+role", 100.0)
     return s
 
 
@@ -208,7 +235,7 @@ def report(res: dict, title: str) -> str:
              "| strategy | points | share of best | v live rule | better in |", "|---|---:|---:|---:|---:|"]
     rows = []
     for k, v in res.items():
-        if k in ("best", "label"):
+        if k in ("best", "label", "gaps"):
             continue
         v = np.array(v)
         d = v - base
@@ -218,6 +245,15 @@ def report(res: dict, title: str) -> str:
                      f"{d.mean():+.1f} ({lo:+.1f} to {hi:+.1f}) | {(d > 0).mean():.0%} |"))
     lines += [r for _, r in sorted(rows, key=lambda x: -x[0])]
     lines += ["", f"Best possible XI: {best.mean():.1f} points on average."]
+    gaps = res.get("gaps") or {}
+    roles = ("batter", "all-rounder", "bowler", "tail")
+    keep = [k for k in gaps if k.startswith(("simulations (live", "learned"))]
+    if keep:
+        lines += ["", "### Expected minus real points, by role (role from batting slot and overs bowled)", "",
+                  "| strategy | " + " | ".join(roles) + " |", "|---|" + "---:|" * len(roles)]
+        for k in keep:
+            cells = [f"{np.mean(gaps[k][r]):+.1f} (n={len(gaps[k][r])})" if gaps[k].get(r) else "—" for r in roles]
+            lines.append(f"| {k} | " + " | ".join(cells) + " |")
     return "\n".join(lines)
 
 

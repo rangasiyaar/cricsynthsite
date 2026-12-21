@@ -632,9 +632,14 @@ def test_fantasy_rows_and_lab(world, tmp_path):
     assert any(p["n"] > 0 and p["last10"] is not None for p in ps)    # real form from earlier matches
     res = evaluate(json.loads(json.dumps(rows, default=str)), default_strategies(), min_train=4)
     n = len(rows) - 4
+    gaps = res.pop("gaps")
     assert len(res["best"]) == n and all(len(v) == n for v in res.values())
     assert all(b >= v for k, vs in res.items() if k not in ("best", "label") for v, b in zip(vs, res["best"]))
-    assert "simulations (live rule)" in report(res, "t")
+    # expected minus real points by role, for every strategy, with role read from slot and overs bowled
+    assert set(gaps) == set(default_strategies()) and all(sum(map(len, g.values())) == 22 * n for g in gaps.values())
+    res["gaps"] = gaps
+    md = report(res, "t")
+    assert "simulations (live rule)" in md and "learned + role terms (ridge, λ=10)" in md and "by role" in md
 
 
 def test_learned_fantasy_pick_uses_recent_form(world, monkeypatch):
