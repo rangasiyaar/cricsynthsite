@@ -1,0 +1,113 @@
+{
+  "id": "as-v-st-t20-adelaide-2026-12-23",
+  "title": "Adelaide Strikers v Sydney Thunder",
+  "date": "2026-12-23",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 10th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Adelaide Oval, Adelaide",
+  "venue_search": "adelaide oval",
+  "city": "Adelaide",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Adelaide Strikers",
+      "short": "AS",
+      "players": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jason Sangha",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Henry Thornton",
+        "Haris Rauf",
+        "Lloyd Pope"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Matthew Short",
+      "squad": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jason Sangha",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Henry Thornton",
+        "Haris Rauf",
+        "Lloyd Pope"
+      ]
+    },
+    {
+      "name": "Sydney Thunder",
+      "short": "ST",
+      "players": [
+        "David Warner",
+        "Sam Konstas",
+        "Cameron Bancroft",
+        "Matthew Gilkes",
+        "Sam Billings",
+        "James Bazley",
+        "Chris Green",
+        "Daniel Sams",
+        "Thomas Andrews",
+        "Trent Boult",
+        "Lockie Ferguson"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "David Warner",
+      "squad": [
+        "David Warner",
+        "Sam Konstas",
+        "Cameron Bancroft",
+        "Matthew Gilkes",
+        "Sam Billings",
+        "James Bazley",
+        "Chris Green",
+        "Daniel Sams",
+        "Thomas Andrews",
+        "Trent Boult",
+        "Lockie Ferguson"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40533,
+    "url": "https://khelnow.com/live-cricket-score/adelaide-strikers-vs-sydney-thunder-big-bash-league-23rd-december-2026-40533",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}
