@@ -1,0 +1,466 @@
+{
+ "id": "tas-w-v-vic-w-odi-hobart-2026-12-21",
+ "innings": [
+  {
+   "team": "Tasmania Women",
+   "runs": 326,
+   "wickets": 10,
+   "overs": "48.3",
+   "batting": [
+    {
+     "name": "Rachel Trenaman",
+     "dismissal": "b TJ Vlaeminck",
+     "runs": 17,
+     "balls": 19,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Lizelle Lee",
+     "dismissal": "c TJ Vlaeminck b R McKenna",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nicola Carey",
+     "dismissal": "c TJ Vlaeminck b M Strano",
+     "runs": 148,
+     "balls": 111,
+     "fours": 21,
+     "sixes": 0
+    },
+    {
+     "name": "Ella Hayward",
+     "dismissal": "c N Faltum b M Strano",
+     "runs": 11,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Naomi Stalenberg",
+     "dismissal": "c TJ Vlaeminck b M Strano",
+     "runs": 91,
+     "balls": 106,
+     "fours": 9,
+     "sixes": 0
+    },
+    {
+     "name": "Laura Harris",
+     "dismissal": "b T Flintoff",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tabatha Saville",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 18,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Courtney Sippel",
+     "dismissal": "c N Faltum b T Flintoff",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hayley Silver holmes",
+     "dismissal": "c G Prestwidge b TJ Vlaeminck",
+     "runs": 11,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Lauren Smith",
+     "dismissal": "c & b M Strano",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Maisy Gibson",
+     "dismissal": "c G Prestwidge b M Strano",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tayla Vlaeminck",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 7
+    },
+    {
+     "name": "Rhys McKenna",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Georgia Prestwidge",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Molly Strano",
+     "overs": "9.3",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Zoe Samuel",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 5
+    },
+    {
+     "name": "Hasrat Gill",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tess Flintoff",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Samara Dulvin",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Lizelle Lee",
+     "score": 5,
+     "over": "1.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Rachel Trenaman",
+     "score": 28,
+     "over": "4.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ella Hayward",
+     "score": 73,
+     "over": "10.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nicola Carey",
+     "score": 280,
+     "over": "40.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Laura Harris",
+     "score": 287,
+     "over": "41.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Naomi Stalenberg",
+     "score": 287,
+     "over": "42.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Courtney Sippel",
+     "score": 292,
+     "over": "43.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Hayley Silver holmes",
+     "score": 314,
+     "over": "46.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Lauren Smith",
+     "score": 326,
+     "over": "48.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Maisy Gibson",
+     "score": 326,
+     "over": "48.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 20,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 65
+  },
+  {
+   "team": "Victoria Women",
+   "runs": 205,
+   "wickets": 10,
+   "overs": "40.5",
+   "batting": [
+    {
+     "name": "Samara Dulvin",
+     "dismissal": "c E Hayward b C Sippel",
+     "runs": 20,
+     "balls": 23,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Rhys McKenna",
+     "dismissal": "c C Sippel b N Carey",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hasrat Gill",
+     "dismissal": "c T Saville b N Carey",
+     "runs": 47,
+     "balls": 73,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Tess Flintoff",
+     "dismissal": "c ML Gibson b LG Smith",
+     "runs": 9,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nicole Faltum",
+     "dismissal": "lbw b N Carey",
+     "runs": 29,
+     "balls": 26,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Olivia Henry",
+     "dismissal": "c R Trenaman b LG Smith",
+     "runs": 37,
+     "balls": 48,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Molly Strano",
+     "dismissal": "runout (L Lee / NE Stalenberg)",
+     "runs": 15,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Georgia Prestwidge",
+     "dismissal": "not out",
+     "runs": 20,
+     "balls": 37,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tayla Vlaeminck",
+     "dismissal": "b H S holmes",
+     "runs": 6,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Zoe Samuel",
+     "dismissal": "lbw b H S holmes",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ira Aery",
+     "dismissal": "c LG Smith b H S holmes",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nicola Carey",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Hayley Silver holmes",
+     "overs": "7.5",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Courtney Sippel",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Lauren Smith",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Maisy Gibson",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ella Hayward",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rhys McKenna",
+     "score": 2,
+     "over": "0.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Samara Dulvin",
+     "score": 59,
+     "over": "10.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tess Flintoff",
+     "score": 74,
+     "over": "15.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Hasrat Gill",
+     "score": 117,
+     "over": "22.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nicole Faltum",
+     "score": 118,
+     "over": "22.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Molly Strano",
+     "score": 142,
+     "over": "26.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Olivia Henry",
+     "score": 193,
+     "over": "37.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Tayla Vlaeminck",
+     "score": 200,
+     "over": "38.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Zoe Samuel",
+     "score": 204,
+     "over": "40.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Ira Aery",
+     "score": 205,
+     "over": "40.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 5,
+    "w": 14,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}
