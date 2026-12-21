@@ -909,3 +909,44 @@ body:has(.cs-consent) .app-promo { display: none; }
 .swap-hedge { margin-left: 6px; padding: 0 6px; border-radius: 999px; font-size: 11px; border: 1px solid currentColor; opacity: .75; }
 .rank-table .swap-col .swap { white-space: nowrap; }
 @media (max-width: 760px) { .rank-table .swap-col { display: none; } .swap-line { display: block; } }
+
+/* ── Tables on phones ─────────────────────────────────────────────────────────────────────────────
+   Shorter headers (.ph-full / .ph-short), secondary columns hidden (.ph-hide) and moved to a line under
+   the name (.ph-line) or a row of their own (.ph-sub), tighter cells. Any table still wider than the screen
+   keeps its first column in place and shows a shade at the edge that has more to scroll to. */
+.ph-short, .ph-line, .ph-sub, .ph-only { display: none; }
+@media (max-width: 640px) {
+  .ph-full, .ph-hide { display: none; }
+  .ph-short, .ph-only { display: inline; }
+  .ph-line { display: block; margin-top: 3px; font-size: 12px; line-height: 1.35; color: var(--cs-ink-3); white-space: normal; }
+  .ph-line b { color: var(--cs-ink-2); font-weight: 600; }
+  .ph-block { display: block; font-size: 12px; }
+  tr.ph-sub { display: table-row; }
+  tr.ph-sub td { padding-top: 0; font-size: 12px; line-height: 1.4; color: var(--cs-ink-3); white-space: normal; }
+  tr.ph-sub td b { color: var(--cs-ink-2); font-weight: 600; }
+  tr.ph-has-sub td { border-bottom: 0; }
+  table { font-size: 13.5px; }
+  th, td { padding: 9px 6px; }
+  th { letter-spacing: .04em; }
+  th:first-child, td:first-child { padding-left: 10px; }
+  th:last-child, td:last-child { padding-right: 10px; }
+  .table-wrap .pbar { display: none; }
+  td:has(> .ph-line), .rank-table td.mono + td, .rank-table td:first-child:not(.mono) { white-space: normal; min-width: 96px; }
+  .res-table td:nth-last-child(2), .res-table td:nth-last-child(3) { min-width: 0; }
+  .ph-result { display: flex; align-items: center; gap: 6px; color: var(--cs-ink-2); }
+  .ph-result .res-mark { flex: none; width: 20px; height: 20px; font-size: 11px; }
+  .table-wrap {
+    background:
+      linear-gradient(to right, var(--cs-bg) 30%, transparent) left / 24px 100% no-repeat local,
+      linear-gradient(to left, var(--cs-bg) 30%, transparent) right / 24px 100% no-repeat local,
+      linear-gradient(to right, rgba(0, 0, 0, .12), transparent) left / 10px 100% no-repeat scroll,
+      linear-gradient(to left, rgba(0, 0, 0, .12), transparent) right / 10px 100% no-repeat scroll;
+    background-color: var(--cs-bg);
+  }
+  .table-wrap th:first-child, .table-wrap td:first-child { position: sticky; left: 0; z-index: 1; background: var(--cs-bg); }
+  .table-wrap tr.ph-sub td:first-child { position: static; }
+}
+@media (max-width: 380px) {
+  .snap-table th, .snap-table td { padding-left: 3px; padding-right: 3px; }
+  .snap-table .snap-sub { display: block; }
+}

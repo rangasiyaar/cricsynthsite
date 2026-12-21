@@ -590,3 +590,13 @@ body:has(.a-tabbar) .a-toast { bottom: calc(96px + env(safe-area-inset-bottom));
 .a-guide .guide-lede { font-size: 16px; }
 .a-guide .guide-groups { margin-top: 20px; }
 .a-guide .guide-example-body .card { padding: 14px; }
+
+/* Tables: the edge shade from globals.css (Tables on phones), which the surface rule above would otherwise replace */
+html body .a-content .table-wrap {
+  background:
+    linear-gradient(to right, var(--cs-bg) 30%, transparent) left / 24px 100% no-repeat local,
+    linear-gradient(to left, var(--cs-bg) 30%, transparent) right / 24px 100% no-repeat local,
+    linear-gradient(to right, rgba(0, 0, 0, .12), transparent) left / 10px 100% no-repeat scroll,
+    linear-gradient(to left, rgba(0, 0, 0, .12), transparent) right / 10px 100% no-repeat scroll;
+  background-color: var(--cs-bg);
+}

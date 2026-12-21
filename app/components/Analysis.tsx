@@ -191,7 +191,7 @@ export function ChaseCurve({ s }: { s: Summary }) {
 }
 
 /** Side-by-side expected score at the usual checkpoints (after 6 / 10 / 15 overs in T20). */
-export function Checkpoints({ s }: { s: Summary }) {
+export function Checkpoints({ s, short }: { s: Summary; short?: string[] }) {
   const overs = s.meta.rules.overs;
   const marks = overs <= 20 ? [s.meta.rules.pp, Math.round(overs / 2), Math.round(overs * 0.75), overs] : [10, 25, 40, overs];
   const fans = s.teams.map((t) => t.batting.fan ?? []);
@@ -201,12 +201,13 @@ export function Checkpoints({ s }: { s: Summary }) {
     <div className="card anim-rise">
       <h3>Score at each stage<Info k="score-stages" /></h3>
       <div className="table-wrap"><table className="checkpoints">
-        <thead><tr><th>After</th>{s.teams.map((t, k) => <th key={t.name} className="num" style={{ color: COLORS[k] }}>{t.name}</th>)}</tr></thead>
+        <thead><tr><th>After</th>{s.teams.map((t, k) => <th key={t.name} className="num" style={{ color: COLORS[k] }}>{short?.[k]
+          ? <><span className="ph-full">{t.name}</span><span className="ph-short">{short[k]}</span></> : t.name}</th>)}</tr></thead>
         <tbody>{marks.map((o) => (
           <tr key={o}><td>{o === overs ? "Innings" : `${o} overs`}</td>
             {s.teams.map((t, k) => {
               const r = row(k, o);
-              return <td key={t.name} className="num">{r ? <><b>{r.q50}/{Math.round(r.wickets)}</b> <span className="muted">({r.q25}–{r.q75})</span></> : "—"}</td>;
+              return <td key={t.name} className="num">{r ? <><b>{r.q50}/{Math.round(r.wickets)}</b> <span className="muted ph-block">({r.q25}–{r.q75})</span></> : "—"}</td>;
             })}</tr>
         ))}</tbody>
       </table></div>

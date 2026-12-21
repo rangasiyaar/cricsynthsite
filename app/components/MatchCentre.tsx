@@ -1,7 +1,7 @@
 "use client";
 import TeaserLock from "@/components/TeaserLock";
 import { teaserDoc, useUnlocked } from "@/lib/unlock";
-import { useEffect, useState } from "react";
+import { Fragment, useEffect, useState } from "react";
 import { ChaseCurve, Checkpoints, PlayerLadder, RunFan, WinCurve } from "@/components/Analysis";
 import Snapshot from "@/components/Snapshot";
 import Link from "next/link";
@@ -229,7 +229,7 @@ function Scores({ doc }: { doc: MatchDoc }) {
         {legend}
         <Histogram W={1100} width={binWidth(s)} xLabel="runs" series={histSeries(s)} markers={markers(s, split)} mode={mode} height={260} />
       </div>
-      <div className="grid g2"><RunFan s={s} /><Checkpoints s={s} /></div>
+      <div className="grid g2"><RunFan s={s} /><Checkpoints s={s} short={doc.match.teams.map((t) => t.short)} /></div>
       <div className="card">
         <h3>Runs per over<Info k="runs-per-over" /></h3>
         {legend}
@@ -242,10 +242,10 @@ function Scores({ doc }: { doc: MatchDoc }) {
           <div key={t.name} className="card">
             <h3 style={{ color: COLORS[k] }}>{t.name} by phase<Info k="phase-table" /></h3>
             <div className="table-wrap"><table>
-              <thead><tr><th>Phase</th><th>Overs</th><th className="num">Runs</th><th className="num">Likely</th><th className="num">Wickets</th><th className="num">No wicket</th></tr></thead>
+              <thead><tr><th>Phase</th><th className="ph-hide">Overs</th><th className="num">Runs</th><th className="num ph-hide">Likely</th><th className="num"><Ph full="Wickets" short="Wkts" /></th><th className="num"><Ph full="No wicket" short="No wkt" /></th></tr></thead>
               <tbody>{t.batting.phases.map((ph) => (
-                <tr key={ph.phase}><td>{ph.phase}</td><td className="mono">{ph.overs[0]}–{ph.overs[1]}</td>
-                  <td className="num">{num(ph.runs.q["50"])}</td><td className="num">{range(ph.runs.q, "25", "75")}</td>
+                <tr key={ph.phase}><td>{ph.phase}<span className="ph-line">overs {ph.overs[0]}–{ph.overs[1]} · likely {range(ph.runs.q, "25", "75")}</span></td><td className="mono ph-hide">{ph.overs[0]}–{ph.overs[1]}</td>
+                  <td className="num">{num(ph.runs.q["50"])}</td><td className="num ph-hide">{range(ph.runs.q, "25", "75")}</td>
                   <td className="num">{num(ph.wickets.mean, 1)}</td><td className="num">{pct(ph.p_no_wicket)}</td></tr>
               ))}</tbody>
             </table></div>
@@ -287,13 +287,19 @@ function TeamWickets({ t, color, overs, rules }: { t: TeamSummary; color: string
       <ExpectedWickets t={t} rules={rules} />
       <WicketHeatmap color={color} overs={overs} rows={fow.map((f) => ({ label: `Wkt ${f.wicket}`, values: f.by_over! }))} />
       <div className="table-wrap" style={{ marginTop: 16 }}><table>
-        <thead><tr><th>Wicket</th><th className="num">Falls</th><th className="num">Typical over</th><th className="num">Score</th><th className="num">Partnership</th><th>Likely bowler</th><th>Likely batter out</th></tr></thead>
-        <tbody>{fow.map((f) => (
-          <tr key={f.wicket}><td>{f.wicket}</td><td className="num">{pct(f.p)}</td><td className="num">{num(f.over?.q["50"])}</td>
-            <td className="num">{num(f.score?.q["50"])}</td><td className="num">{num(f.partnership?.q["50"])}</td>
-            <td>{f.bowler?.[0] ? `${f.bowler[0].name} (${pct(f.bowler[0].p)})` : "run out / —"}</td>
-            <td>{f.batter?.[0] ? `${f.batter[0].name} (${pct(f.batter[0].p)})` : "—"}</td></tr>
-        ))}</tbody>
+        <thead><tr><th><Ph full="Wicket" short="Wkt" /></th><th className="num">Falls</th><th className="num"><Ph full="Typical over" short="Over" /></th><th className="num">Score</th><th className="num"><Ph full="Partnership" short="P'ship" /></th><th className="ph-hide">Likely bowler</th><th className="ph-hide">Likely batter out</th></tr></thead>
+        <tbody>{fow.map((f) => {
+          const bowler = f.bowler?.[0] ? `${f.bowler[0].name} (${pct(f.bowler[0].p)})` : "run out / —";
+          const batter = f.batter?.[0] ? `${f.batter[0].name} (${pct(f.batter[0].p)})` : "—";
+          return (
+            <Fragment key={f.wicket}>
+              <tr className="ph-has-sub"><td>{f.wicket}</td><td className="num">{pct(f.p)}</td><td className="num">{num(f.over?.q["50"])}</td>
+                <td className="num">{num(f.score?.q["50"])}</td><td className="num">{num(f.partnership?.q["50"])}</td>
+                <td className="ph-hide">{bowler}</td><td className="ph-hide">{batter}</td></tr>
+              <tr className="ph-sub"><td colSpan={5}>Likely bowler <b>{bowler}</b> · batter out <b>{batter}</b></td></tr>
+            </Fragment>
+          );
+        })}</tbody>
       </table></div>
     </div>
   );
@@ -321,15 +327,19 @@ function TopPlayers({ doc }: { doc: MatchDoc }) {
         <div key={key} className="card">
           <h3>{key === "bat" ? "Top batters" : "Top bowlers"}<Info k="top-players" /></h3>
           <div className="table-wrap"><table className="rank-table">
-            <thead><tr><th>#</th><th>Player</th><th className="num">{key === "bat" ? "Runs · SR" : "Wkts · Econ"}</th><th className="num">Rating</th></tr></thead>
-            <tbody>{list(key).map((r, i) => (
-              <tr key={r.p.id}><td className="mono">{i + 1}</td>
-                <td><span className="team-dot" style={{ background: COLORS[r.team] }} /><Who r={r} /> <span className="small muted">{short[r.team]}</span></td>
-                <td className="num small muted">{key === "bat"
-                  ? (r.runs !== null ? `${num(r.runs, 0)} · ${num(r.sr, 0)}` : "—")
-                  : (r.wkts !== null ? `${num(r.wkts, 1)} · ${num(r.econ, 1)}` : "—")}</td>
-                <td className="num"><Rating v={r[key]} max={100} k={r.team} /></td></tr>
-            ))}</tbody>
+            <thead><tr><th>#</th><th>Player</th><th className="num ph-hide">{key === "bat" ? "Runs · SR" : "Wkts · Econ"}</th><th className="num">Rating</th></tr></thead>
+            <tbody>{list(key).map((r, i) => {
+              const stat = key === "bat"
+                ? (r.runs !== null ? `${num(r.runs, 0)} · ${num(r.sr, 0)}` : "—")
+                : (r.wkts !== null ? `${num(r.wkts, 1)} · ${num(r.econ, 1)}` : "—");
+              return (
+                <tr key={r.p.id}><td className="mono">{i + 1}</td>
+                  <td><span className="team-dot" style={{ background: COLORS[r.team] }} /><Who r={r} /> <span className="small muted">{short[r.team]}</span>
+                    <span className="ph-line">{key === "bat" ? "Runs · SR" : "Wkts · Econ"} {stat}</span></td>
+                  <td className="num small muted ph-hide">{stat}</td>
+                  <td className="num"><Rating v={r[key]} max={100} k={r.team} /></td></tr>
+              );
+            })}</tbody>
           </table></div>
         </div>
       ))}
@@ -368,28 +378,38 @@ function Players({ doc }: { doc: MatchDoc }) {
         <div key={t.name} className="card">
           <h3 style={{ color: COLORS[k] }}>{t.name}<Info k="player-tables" label="batting and bowling" /></h3>
           <div className="table-wrap"><table>
-            <thead><tr><th>#</th><th>Batting</th><th className="num">Runs (avg)</th><th className="num">Likely</th><th className="num">{m1}+</th><th className="num">{m2}+</th><th className="num">Duck</th><th className="num">Top scorer</th><th>Most likely out to</th></tr></thead>
-            <tbody>{t.players.filter((p) => p.batting).sort((x, y) => x.batting!.slot - y.batting!.slot).map((p) => (
-              <tr key={p.id}><td className="mono">{p.batting!.slot}</td><td><PlayerName p={p} /></td>
-                <td className="num">{num(p.batting!.runs.mean, 1)}</td><td className="num">{range(p.batting!.runs.q, "25", "75")}</td>
-                <td className="num"><P p={p.batting!.p_at_least[m1]} width={40} /></td><td className="num">{pct(p.batting!.p_at_least[m2])}</td>
-                <td className="num">{pct(p.batting!.p_duck)}</td><td className="num">{pct(p.batting!.p_top_scorer)}</td>
-                <td>{p.batting!.dismissed_by[0] ? `${p.batting!.dismissed_by[0].name} (${pct(p.batting!.dismissed_by[0].p)})` : "—"}</td></tr>
-            ))}</tbody>
+            <thead><tr><th className="ph-hide">#</th><th>Batting</th><th className="num"><Ph full="Runs (avg)" short="Runs" /></th><th className="num ph-hide">Likely</th><th className="num">{m1}+</th><th className="num">{m2}+</th><th className="num ph-hide">Duck</th><th className="num"><Ph full="Top scorer" short="Top" /></th><th className="ph-hide">Most likely out to</th></tr></thead>
+            <tbody>{t.players.filter((p) => p.batting).sort((x, y) => x.batting!.slot - y.batting!.slot).map((p) => {
+              const out = p.batting!.dismissed_by[0] ? `${p.batting!.dismissed_by[0].name} (${pct(p.batting!.dismissed_by[0].p)})` : "—";
+              return (
+                <tr key={p.id}><td className="mono ph-hide">{p.batting!.slot}</td>
+                  <td><span className="ph-only mono">{p.batting!.slot}. </span><PlayerName p={p} /><span className="ph-line">likely {range(p.batting!.runs.q, "25", "75")} · duck {pct(p.batting!.p_duck)} · out to {out}</span></td>
+                  <td className="num">{num(p.batting!.runs.mean, 1)}</td><td className="num ph-hide">{range(p.batting!.runs.q, "25", "75")}</td>
+                  <td className="num"><P p={p.batting!.p_at_least[m1]} width={40} /></td><td className="num">{pct(p.batting!.p_at_least[m2])}</td>
+                  <td className="num ph-hide">{pct(p.batting!.p_duck)}</td><td className="num">{pct(p.batting!.p_top_scorer)}</td>
+                  <td className="ph-hide">{out}</td></tr>
+              );
+            })}</tbody>
           </table></div>
           <div className="table-wrap" style={{ marginTop: 14 }}><table>
-            <thead><tr><th>Bowling</th><th className="num">Overs</th><th className="num">Wickets (avg)</th><th className="num">2+</th><th className="num">3+</th><th className="num">Economy</th><th className="num">Best bowler</th><th>Style</th></tr></thead>
+            <thead><tr><th>Bowling</th><th className="num ph-hide">Overs</th><th className="num"><Ph full="Wickets (avg)" short="Wkts" /></th><th className="num">2+</th><th className="num ph-hide">3+</th><th className="num"><Ph full="Economy" short="Econ" /></th><th className="num"><Ph full="Best bowler" short="Best" /></th><th className="ph-hide">Style</th></tr></thead>
             <tbody>{t.players.filter((p) => p.bowling && p.bowling.p_bowls > 0.25).sort((x, y) => y.bowling!.overs - x.bowling!.overs).map((p) => (
-              <tr key={p.id}><td><PlayerName p={p} /></td><td className="num">{num(p.bowling!.overs, 1)}</td>
+              <tr key={p.id}><td><PlayerName p={p} /><span className="ph-line">{num(p.bowling!.overs, 1)} overs · 3+ {pct(p.bowling!.p_wickets["3"])} · {KIND[p.profile.bowling_kind ?? "unknown"]}</span></td>
+                <td className="num ph-hide">{num(p.bowling!.overs, 1)}</td>
                 <td className="num">{num(p.bowling!.wickets.mean, 2)}</td><td className="num"><P p={p.bowling!.p_wickets["2"]} width={40} /></td>
-                <td className="num">{pct(p.bowling!.p_wickets["3"])}</td><td className="num">{num(p.bowling!.economy, 2)}</td>
-                <td className="num">{pct(p.bowling!.p_best_bowler)}</td><td className="small muted">{KIND[p.profile.bowling_kind ?? "unknown"]}</td></tr>
+                <td className="num ph-hide">{pct(p.bowling!.p_wickets["3"])}</td><td className="num">{num(p.bowling!.economy, 2)}</td>
+                <td className="num">{pct(p.bowling!.p_best_bowler)}</td><td className="small muted ph-hide">{KIND[p.profile.bowling_kind ?? "unknown"]}</td></tr>
             ))}</tbody>
           </table></div>
         </div>
       ))}
     </div>
   );
+}
+
+/** A table header with a shorter label on phones (globals.css .ph-full / .ph-short). */
+export function Ph({ full, short }: { full: string; short: string }) {
+  return <><span className="ph-full">{full}</span><span className="ph-short">{short}</span></>;
 }
 
 /** A player's name; a newcomer with no past matches gets a "new" tag and a plain-words hover note. */
@@ -407,7 +427,7 @@ function Matchups({ doc }: { doc: MatchDoc }) {
     <div className="card">
       <h3>Batter v bowler<Info k="matchups" /></h3>
       <div className="table-wrap"><table>
-        <thead><tr><th>Bowler</th><th>Batter</th><th className="num">Dismissal share</th></tr></thead>
+        <thead><tr><th>Bowler</th><th>Batter</th><th className="num"><Ph full="Dismissal share" short="Share" /></th></tr></thead>
         <tbody>{s.matchups.slice(0, 25).map((m) => (
           <tr key={`${m.bowler}-${m.batter}`}><td>{names.get(m.bowler) ?? m.bowler}</td><td>{names.get(m.batter) ?? m.batter}</td><td className="num"><P p={m.p} width={120} /></td></tr>
         ))}</tbody>
@@ -471,7 +491,7 @@ function FantasyRatings({ doc }: { doc: MatchDoc }) {
     <div className="card">
       <div className="card-head"><h3>All players<Info k="fantasy-ratings" label="the fantasy ratings" /></h3><span className="small muted">{doc.match.xis ? "Playing XIs" : "Expected XIs"}</span></div>
       <div className="table-wrap"><table className="rank-table">
-        <thead><tr><th>Player</th><th>Team</th><th>Category</th><th className="num">Rating</th>
+        <thead><tr><th>Player</th><th>Team</th><th className="ph-hide">Category</th><th className="num">Rating</th>
           {hasSwap && <th className="swap-col">Best swap<Info k="fantasy-swap" label="the best swap" /></th>}</tr></thead>
         <tbody>{rows.map(([id, r]) => {
           const sw = r.swap && f.players[r.swap.id] ? r.swap : null;
@@ -479,9 +499,9 @@ function FantasyRatings({ doc }: { doc: MatchDoc }) {
                                                : <span className="small muted">—</span>;
           return (
             <tr key={id}>
-              <td>{r.name ?? id}{hasSwap && <div className="swap-line small">Swap: {cell(true)}</div>}</td>
+              <td>{r.name ?? id}<span className="ph-line">{ROLE[r.role ?? ""] ?? "—"}</span>{hasSwap && <div className="swap-line small">Swap: {cell(true)}</div>}</td>
               <td><span className="team-dot" style={{ background: COLORS[r.team] }} />{short[r.team]}</td>
-              <td className="small muted">{ROLE[r.role ?? ""] ?? "—"}</td>
+              <td className="small muted ph-hide">{ROLE[r.role ?? ""] ?? "—"}</td>
               <td className="num"><b>{rating(r.expected).toFixed(1)}</b><span className="small muted">/10</span></td>
               {hasSwap && <td className="swap-col">{cell(false)}</td>}
             </tr>

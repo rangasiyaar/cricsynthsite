@@ -106,11 +106,17 @@ export default function ResultDetail({ doc, heading = "h3", forecastHref }: { do
             ))}
           </div>
           <div className="table-wrap" style={{ marginTop: 14 }}><table className={`res-table${tab === "All" ? " res-with-tab" : ""}`}>
-            <thead><tr>{tab === "All" && <th>Tab</th>}<th>Projection</th><th>We said</th><th>What happened</th><th className="num">True?</th></tr></thead>
-            <tbody>{items.map((c, i) => (
-              <tr key={i}>{tab === "All" && <td className="small muted">{c.tab}</td>}<td>{c.check}</td><td>{c.projected}</td><td>{c.actual}</td>
-                <td className="num"><span className={`res-mark ${c.hit ? "hit" : "miss"}`} aria-label={c.hit ? "came true" : "missed"}>{c.hit ? "✓" : "✕"}</span></td></tr>
-            ))}</tbody>
+            <thead><tr>{tab === "All" && <th className="ph-hide">Tab</th>}<th>Projection</th><th>We said</th><th className="ph-hide">What happened</th><th className="num ph-hide">True?</th></tr></thead>
+            <tbody>{items.map((c, i) => {
+              const mark = <span className={`res-mark ${c.hit ? "hit" : "miss"}`} aria-label={c.hit ? "came true" : "missed"}>{c.hit ? "✓" : "✕"}</span>;
+              return (
+                <tr key={i}>{tab === "All" && <td className="small muted ph-hide">{c.tab}</td>}
+                  <td>{c.check}{tab === "All" && <span className="ph-line">{c.tab}</span>}</td>
+                  <td>{c.projected}<span className="ph-line ph-result">{mark} {c.actual}</span></td>
+                  <td className="ph-hide">{c.actual}</td>
+                  <td className="num ph-hide">{mark}</td></tr>
+              );
+            })}</tbody>
           </table></div>
           {doc.fantasy && <FantasyResultView f={doc.fantasy} doc={doc} />}
         </div>
