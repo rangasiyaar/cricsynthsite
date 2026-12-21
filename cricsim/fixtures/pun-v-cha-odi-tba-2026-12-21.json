@@ -12,30 +12,30 @@
   "city": "TBA",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Punjab won the toss and bat first.",
   "teams": [
     {
       "name": "Punjab",
       "short": "PUN",
       "players": [
-        "Abhishek Sharma",
-        "Prabhsimran Singh",
+        "Vishwanath Pratap Singh",
+        "Arjun Rajput",
         "Anmolpreet Singh",
         "Uday Saharan",
-        "Naman Dhir",
         "Ramandeep Singh",
         "Sanvir Singh",
+        "Anmol Malhotra",
         "Sukhdeep Singh Bajwa",
         "Harpreet Brar",
-        "Ashwani Kumar",
+        "Mayank Markande",
         "Gursimran Singh"
       ],
       "roles": [
         "BAT",
+        "AR",
+        "BAT",
         "WK",
-        "BAT",
-        "BAT",
-        "BAT",
+        "AR",
         "AR",
         "AR",
         "AR",
@@ -62,30 +62,30 @@
       "name": "Chhattisgarh",
       "short": "CHA",
       "players": [
-        "Rahul Pradhan",
-        "Sourabh Majumdar",
-        "Pratham Jachak",
-        "Aayush Pandey",
-        "Amandeep Khare",
         "Vikalp Tiwari",
-        "Vijay Yadav",
-        "Dharmendrasinh Jadeja",
-        "Dev Aditya Singh",
+        "Amandeep Khare",
+        "Rahul Pradhan",
+        "Aayush Pandey",
         "Ajay Mandal",
-        "Jayant Yadav"
+        "Mayank Verma",
+        "Dev Aditya Singh",
+        "Bharat Gondwani",
+        "Dharmendrasinh Jadeja",
+        "Jayant Yadav",
+        "Sourabh Majumdar"
       ],
       "roles": [
+        "AR",
+        "BAT",
         "WK",
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
-        "AR",
+        "BAT",
         "BOWL",
         "BOWL",
-        "AR",
-        "BOWL"
+        "BOWL",
+        "BOWL",
+        "BAT"
       ],
       "captain": "Vikalp Tiwari",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42268,
     "url": "https://khelnow.com/live-cricket-score/punjab-vs-chhattisgarh-vijay-hazare-trophy-elite-21st-december-2026-42268",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
