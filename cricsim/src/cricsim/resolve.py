@@ -345,6 +345,7 @@ def main(parquet: Path, fixture: Path, out: Path) -> None:
             if len(listed) >= 5:     # a full attack, else leave it to the players' records
                 team["bowlers"] = listed
                 team["bowlers_hint"] = True        # from roles, not a bowling plan (engine ROLE_HINT)
+                team["keepers"] = [by_name[n] for n, r in zip(team["players"], team["roles"]) if str(r).upper() == "WK"]
         team["players"] = ids
     if (fx.get("venue_search") or fx.get("venue")) and not fx.get("venue_id"):   # a pinned ground ID wins over the search
         city = fx.get("city") or (fx["venue"].rsplit(",", 1)[1] if "," in (fx.get("venue") or "") else None)

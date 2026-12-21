@@ -50,6 +50,8 @@ ROLE_HINT = False        # bowlers listed only by role (bowler / all-rounder) gu
                          # from bowling, and the listed bonus only goes to players with little record (live results:
                          # listed all-rounders were simulated to bowl in 98% of matches v 69% real, listed batters 4% v
                          # 18%); a variant until the bowling check backs it
+HINT_KEEPER_OVERS = 0.5  # role hint: a listed keeper who usually bowls less than this per match doesn't bowl (bowling
+                         # check: keepers were given overs in 14-23% of matches v 2% real)
 HINT_APPS = 5.0          # role hint: below this many matches in the format family a player's record is "little"
 PLAN_WEIGHT = 0.01       # each innings starts from a bowling plan: a bowler whose average weight is below this is
                          # only in it some of the time (backtest: 7.3 bowlers used v 6.2 real, wickets spread thin)
@@ -224,6 +226,11 @@ class _Tables:
             thin = (model.appearances[pw, fam].astype(np.float64) < sim.get("hint_apps", HINT_APPS)
                     if model.appearances is not None else np.ones(len(pw), bool))
             weights[listed & thin] += sim.get("listed_bonus", LISTED_BONUS)
+            keepers = spec.teams[1 - bat_team].keepers or []
+            if keepers:
+                usual = np.clip(share * per_decile, 0, None).sum(1)              # overs a match he usually bowls
+                keeper = np.array([p in keepers for p in bowlers])
+                allowed &= ~(keeper & (usual < sim.get("hint_keeper_overs", HINT_KEEPER_OVERS)))
         elif allowed_bowlers:
             listed = np.array([p in allowed_bowlers for p in bowlers])
             weights[listed] += sim.get("listed_bonus", LISTED_BONUS)

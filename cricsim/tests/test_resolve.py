@@ -216,7 +216,7 @@ def test_an_attack_from_listed_roles_is_marked_a_hint_and_a_bowling_plan_is_not(
     cands = [{"id": f"p{i}", "name": nm, "last": "2026-09-01", "n": 50, "names": {nm}} for i, nm in enumerate(names)]
     monkeypatch.setattr(resolve, "candidates", lambda con, parquet, team, gender: cands)
     monkeypatch.setenv("CRICSIM_PLAYER_MAP", str(tmp_path / "none.json"))
-    roles = ["BAT"] * 5 + ["AR"] * 2 + ["BOWL"] * 4
+    roles = ["WK"] + ["BAT"] * 4 + ["AR"] * 2 + ["BOWL"] * 4
     for team, hint, first in (({"name": "A", "players": names, "roles": roles}, True, 5),
                               ({"name": "A", "players": names, "bowlers": names[6:]}, None, 6)):
         fx = {"id": "x", "gender": "male", "teams": [team, {"name": "B", "players": []}]}
@@ -225,3 +225,4 @@ def test_an_attack_from_listed_roles_is_marked_a_hint_and_a_bowling_plan_is_not(
         out = json.loads((tmp_path / "out.json").read_text())["teams"][0]
         assert out["bowlers"] == [f"p{i}" for i in range(first, 11)]
         assert out.get("bowlers_hint") is hint
+        assert out.get("keepers") == (["p0"] if hint else None)

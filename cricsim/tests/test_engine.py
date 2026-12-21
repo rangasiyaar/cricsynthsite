@@ -823,6 +823,15 @@ def test_listed_roles_limit_or_hint_the_attack(world):
     finally:
         m.meta["sim"] = saved
     assert planned.get(main_bowler, 0) == 0
+    # a listed keeper with no bowling record stays out of a role-hint attack; one who bowls keeps bowling
+    keep = replace(base, teams=(base.teams[0], replace(field, bowlers=listed, bowlers_hint=True,
+                                                       keepers=[non_bowler, usual[1]])))
+    m.meta["sim"] = {**saved, "role_hint": True}
+    try:
+        kept, _ = sim_overs(simulate(m, keep, n=400, seed=9))
+    finally:
+        m.meta["sim"] = saved
+    assert kept.get(non_bowler, 0) == 0 and kept[usual[1]] > 1
 
 
 def test_bowling_check_compares_the_two_settings_by_role(world):

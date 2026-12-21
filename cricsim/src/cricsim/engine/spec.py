@@ -13,6 +13,8 @@ class TeamSpec:
     bowlers: list[str] | None = None            # who may bowl; default: anyone, weighted by history
     bowlers_hint: bool = False                  # `bowlers` comes from listed roles (bowlers and all-rounders), not a
                                                 # bowling plan: with the role-hint setting on it guides, it doesn't limit
+    keepers: list[str] | None = None            # listed wicket-keepers (role hint: kept out of the attack unless
+                                                # they have a bowling record)
     team_id: str | None = None
     bowling_xi: list[str] | None = None         # the 11 in the field when it differs from the batting 11
                                                 # (an Impact Player substitute); default: players
