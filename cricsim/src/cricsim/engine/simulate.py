@@ -46,10 +46,11 @@ PLAN_POWER = 2.0         # the next planned over goes to the bowler furthest bel
 MATCHUP = 0.0            # >0: captains bring on the bowler who suits the batter on strike: each bowler's weight for a
                          # new over × exp(MATCHUP × that pair's edge beyond the bowler's usual level; wickets up,
                          # boundaries down). Variant until the captains lab backs it (browser / MCP copies don't have it)
-ROLE_HINT = False        # bowlers listed only by role (bowler / all-rounder) guide, not limit: nobody else is barred
+ROLE_HINT = True         # bowlers listed only by role (bowler / all-rounder) guide, not limit: nobody else is barred
                          # from bowling, and the listed bonus only goes to players with little record (live results:
                          # listed all-rounders were simulated to bowl in 98% of matches v 69% real, listed batters 4% v
-                         # 18%); a variant until the bowling check backs it
+                         # 18%). Bowling check, 158 finished matches: overs closer to real for batters and all-rounders,
+                         # single XI 58.3% of the best v 57.2% (T20), 62.6% v 62.3% (one-day)
 HINT_KEEPER_OVERS = 0.5  # role hint: a listed keeper who usually bowls less than this per match doesn't bowl (bowling
                          # check: keepers were given overs in 14-23% of matches v 2% real)
 HINT_APPS = 5.0          # role hint: below this many matches in the format family a player's record is "little"
