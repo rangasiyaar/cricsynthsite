@@ -58,8 +58,8 @@ test("the Lab's batting runs for the innings a batter plays (as the published fo
   for (const p of rows) {
     const b = p.batting!;
     assert.ok(b.runs_if_bats, p.name);
-    assert.ok(b.runs_if_bats!.mean >= b.runs.mean - 1e-9, p.name);
+    assert.ok((b.runs_if_bats!.mean ?? 0) >= (b.runs.mean ?? 0) - 1e-9, p.name);
   }
   const low = rows.filter((p) => p.batting!.p_bats < 0.8);
-  assert.ok(low.every((p) => p.batting!.runs_if_bats!.mean > p.batting!.runs.mean), "lower order: higher when they bat");
+  assert.ok(low.every((p) => (p.batting!.runs_if_bats!.mean ?? 0) > (p.batting!.runs.mean ?? 0)), "lower order: higher when they bat");
 });
