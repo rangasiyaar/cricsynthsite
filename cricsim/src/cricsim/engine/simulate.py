@@ -46,6 +46,11 @@ PLAN_POWER = 2.0         # the next planned over goes to the bowler furthest bel
 MATCHUP = 0.0            # >0: captains bring on the bowler who suits the batter on strike: each bowler's weight for a
                          # new over × exp(MATCHUP × that pair's edge beyond the bowler's usual level; wickets up,
                          # boundaries down). Variant until the captains lab backs it (browser / MCP copies don't have it)
+ROLE_HINT = False        # bowlers listed only by role (bowler / all-rounder) guide, not limit: nobody else is barred
+                         # from bowling, and the listed bonus only goes to players with little record (live results:
+                         # listed all-rounders were simulated to bowl in 98% of matches v 69% real, listed batters 4% v
+                         # 18%); a variant until the bowling check backs it
+HINT_APPS = 5.0          # role hint: below this many matches in the format family a player's record is "little"
 PLAN_WEIGHT = 0.01       # each innings starts from a bowling plan: a bowler whose average weight is below this is
                          # only in it some of the time (backtest: 7.3 bowlers used v 6.2 real, wickets spread thin)
 
@@ -212,7 +217,14 @@ class _Tables:
         # captains lean on their frontline bowlers: sharpen the usage shares (backtest: wickets were spread too thin)
         weights = share ** sim.get("bowl_focus", BOWL_FOCUS) + PART_TIMER
         allowed = np.array([p not in sc.exclude_bowlers for p in bowlers])
-        if allowed_bowlers:
+        hint = (bat_team is not None and spec.teams[1 - bat_team].bowlers_hint and sim.get("role_hint", ROLE_HINT))
+        if allowed_bowlers and hint:
+            # listed by role only: a nudge for listed players we know little about; everyone may bowl
+            listed = np.array([p in allowed_bowlers for p in bowlers])
+            thin = (model.appearances[pw, fam].astype(np.float64) < sim.get("hint_apps", HINT_APPS)
+                    if model.appearances is not None else np.ones(len(pw), bool))
+            weights[listed & thin] += sim.get("listed_bonus", LISTED_BONUS)
+        elif allowed_bowlers:
             listed = np.array([p in allowed_bowlers for p in bowlers])
             weights[listed] += sim.get("listed_bonus", LISTED_BONUS)
             allowed &= listed

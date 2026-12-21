@@ -205,3 +205,23 @@ def test_feed_names_for_known_grounds(tmp_path):
     assert find_ground(con, tmp_path, "Junction Oval", "Hobart") == (None, None)
     assert find_ground(con, tmp_path, "Phillip Oval", "Canberra") == (None, None)          # not in the records
     assert find_ground(con, tmp_path, "Some New Stadium", "Brisbane") == (None, None)
+
+
+def test_an_attack_from_listed_roles_is_marked_a_hint_and_a_bowling_plan_is_not(tmp_path, monkeypatch):
+    import json
+
+    from cricsim import resolve
+    surnames = ["Adams", "Brown", "Clarke", "Dutta", "Evans", "Fraser", "Gupta", "Hughes", "Iqbal", "Jones", "Khan"]
+    names = [f"{s[0]}{s[1]} {s}" for s in surnames]
+    cands = [{"id": f"p{i}", "name": nm, "last": "2026-09-01", "n": 50, "names": {nm}} for i, nm in enumerate(names)]
+    monkeypatch.setattr(resolve, "candidates", lambda con, parquet, team, gender: cands)
+    monkeypatch.setenv("CRICSIM_PLAYER_MAP", str(tmp_path / "none.json"))
+    roles = ["BAT"] * 5 + ["AR"] * 2 + ["BOWL"] * 4
+    for team, hint, first in (({"name": "A", "players": names, "roles": roles}, True, 5),
+                              ({"name": "A", "players": names, "bowlers": names[6:]}, None, 6)):
+        fx = {"id": "x", "gender": "male", "teams": [team, {"name": "B", "players": []}]}
+        (tmp_path / "fx.json").write_text(json.dumps(fx))
+        resolve.main.callback(tmp_path, tmp_path / "fx.json", tmp_path / "out.json")
+        out = json.loads((tmp_path / "out.json").read_text())["teams"][0]
+        assert out["bowlers"] == [f"p{i}" for i in range(first, 11)]
+        assert out.get("bowlers_hint") is hint

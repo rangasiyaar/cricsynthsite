@@ -1,0 +1,75 @@
+name: Bowling check
+
+# Listed roles as a limit (live) v a hint (simulate.ROLE_HINT): re-runs finished matches whose attack came from the
+# fixture's listed roles both ways and sets overs and fantasy points by role against the scorecards
+# (cricsim.bowling_check). Results in the run summary. Run by hand.
+on:
+  workflow_dispatch:
+    inputs:
+      days: { description: "Finished matches from the last N days", default: "45" }
+      limit: { description: "At most this many matches (newest first)", default: "160" }
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 150
+    steps:
+      - uses: actions/checkout@v4
+      - uses: astral-sh/setup-uv@v5
+      - run: uv sync --all-extras
+      # the publish workflow's daily cache: same data and model as the forecasts
+      - name: Day key
+        id: day
+        run: echo "key=engine-$(date -u +%Y-%m-%d)-${{ hashFiles('cricsim/src/cricsim/engine/**', 'cricdata/src/**') }}" >> "$GITHUB_OUTPUT"
+      - uses: actions/cache@v4
+        id: cache
+        with:
+          path: |
+            data/parquet
+            data/models/latest
+          key: ${{ steps.day.outputs.key }}
+      - name: Data
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: |
+          uv run cricdata download --kind all --dest data/raw
+          uv run cricdata build --zip data/raw/all_json.zip --people data/raw/people.csv \
+            --names data/raw/names.csv --out data/parquet
+          uv run cricdata attributes --out data/parquet
+          rm -rf data/raw
+      - name: Fit (all data)
+        if: steps.cache.outputs.cache-hit != 'true'
+        run: uv run python -m cricsim.engine fit --parquet data/parquet --out data/models/latest --memory 3GB > /dev/null
+      - name: Resolve finished fixtures with listed roles
+        env: { DAYS: "${{ inputs.days }}", LIMIT: "${{ inputs.limit }}" }
+        run: |
+          [[ "$DAYS" =~ ^[0-9]+$ && "$LIMIT" =~ ^[0-9]+$ ]] || { echo "::error::days and limit must be numbers"; exit 1; }
+          mkdir -p data/coverage
+          python3 - "$DAYS" "$LIMIT" > picked.txt <<'EOF'
+          import json, sys, datetime, pathlib
+          days, limit = int(sys.argv[1]), int(sys.argv[2])
+          since = (datetime.date.today() - datetime.timedelta(days=days)).isoformat()
+          out = []
+          for f in pathlib.Path("cricsim/fixtures").glob("*.json"):
+              r = pathlib.Path("cricsim/results") / f.name
+              if not r.exists():
+                  continue
+              fx = json.loads(f.read_text())
+              if (fx.get("date") or "") < since or not json.loads(r.read_text()).get("innings"):
+                  continue
+              if any(len(t.get("roles") or []) == len(t.get("players") or []) > 0 and not t.get("bowlers") for t in fx["teams"]):
+                  out.append((fx.get("date") or "", f.stem))
+          for _, stem in sorted(out, reverse=True)[:limit]:
+              print(stem)
+          EOF
+          echo "$(wc -l < picked.txt) matches"
+          while read -r id; do
+            uv run python -m cricsim.resolve --parquet data/parquet --fixture "cricsim/fixtures/$id.json" \
+              --out "data/coverage/$id.json" > /dev/null 2>&1 || echo "skip $id (resolve failed)"
+          done < picked.txt
+      - name: Check
+        run: |
+          uv run python -m cricsim.bowling_check --model data/models/latest --coverage-dir data/coverage \
+            --out data/bowling-check.md | tee -a "$GITHUB_STEP_SUMMARY"

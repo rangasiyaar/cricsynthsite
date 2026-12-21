@@ -11,6 +11,8 @@ class TeamSpec:
     name: str
     players: list[str]                          # Cricsheet ids, batting order (11)
     bowlers: list[str] | None = None            # who may bowl; default: anyone, weighted by history
+    bowlers_hint: bool = False                  # `bowlers` comes from listed roles (bowlers and all-rounders), not a
+                                                # bowling plan: with the role-hint setting on it guides, it doesn't limit
     team_id: str | None = None
     bowling_xi: list[str] | None = None         # the 11 in the field when it differs from the batting 11
                                                 # (an Impact Player substitute); default: players

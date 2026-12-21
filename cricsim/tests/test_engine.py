@@ -787,3 +787,62 @@ def test_ball_context_subset(world):
     assert 60 < sims.parts[0].innings[0].runs.mean() < 260
     with pytest.raises(ValueError, match="unknown context"):
         fit(world["parquet"], FitConfig(context="partnership"))
+
+
+def test_listed_roles_limit_or_hint_the_attack(world):
+    """An attack listed by role (bowlers and all-rounders) limits who bowls as before; with the role-hint setting it
+    only guides, so the side's usual bowler left off the list still bowls and a listed batter who never bowls barely
+    does."""
+    from dataclasses import replace
+
+    from cricsim.bowling_check import sim_overs
+    m, w = world["model"], world["world"]
+    base = _spec(w)
+    field = base.teams[1]
+    overs0, _ = sim_overs(simulate(m, base, n=800, seed=9))
+    usual = sorted(field.players, key=lambda p: -overs0.get(p, 0))
+    main_bowler, non_bowler = usual[0], usual[-1]               # most overs; none at all
+    listed = [p for p in usual[1:6]] + [non_bowler]               # the list leaves out the main bowler
+    teams = (base.teams[0], replace(field, bowlers=listed, bowlers_hint=True))
+    spec = replace(base, teams=teams)
+    saved = dict(m.meta.get("sim") or {})
+    try:
+        m.meta["sim"] = {**saved, "role_hint": False}
+        limit, _ = sim_overs(simulate(m, spec, n=800, seed=9))
+        m.meta["sim"] = {**saved, "role_hint": True}
+        hint, _ = sim_overs(simulate(m, spec, n=800, seed=9))
+    finally:
+        m.meta["sim"] = saved
+    assert limit.get(main_bowler, 0) == 0 and hint[main_bowler] > 1.5      # barred v bowls his share
+    assert hint.get(non_bowler, 0) < limit[non_bowler]                     # listed but never bowls: less with the hint
+    # a bowling plan (not from roles) still limits the attack whatever the setting
+    plan = replace(base, teams=(base.teams[0], replace(field, bowlers=listed, bowlers_hint=False)))
+    m.meta["sim"] = {**saved, "role_hint": True}
+    try:
+        planned, _ = sim_overs(simulate(m, plan, n=400, seed=9))
+    finally:
+        m.meta["sim"] = saved
+    assert planned.get(main_bowler, 0) == 0
+
+
+def test_bowling_check_compares_the_two_settings_by_role(world):
+    from cricsim.bowling_check import SETTINGS, one_match, report
+    m, w = world["model"], world["world"]
+    base = _spec(w)
+    roles = ["WK"] + ["BAT"] * 4 + ["AR"] * 2 + ["BOWL"] * 4
+    cov = {"format": "T20", "gender": "male", "venue_id": base.venue_id, "comp_key": base.comp_key,
+           "teams": [{"name": t.name, "players": list(t.players), "roles": roles, "bowlers": list(t.players[5:]),
+                      "bowlers_hint": True} for t in base.teams]}
+    fixture = {"teams": [{"name": t.name, "players": list(t.players), "roles": roles} for t in base.teams]}
+    card = {"innings": [{"team": t.name,
+                         "batting": [{"name": p, "runs": 20, "balls": 15, "fours": 2, "sixes": 1, "dismissal": "c x b y"}
+                                     for p in t.players[:6]],
+                         "bowling": [{"name": p, "overs": "4", "runs": 30, "wickets": 1} for p in base.teams[1 - k].players[6:]]}
+                        for k, t in enumerate(base.teams)]}
+    r = one_match(m, cov, fixture, card, n=300)
+    assert r and set(r["settings"]) == set(SETTINGS)
+    rows = r["settings"]["listed roles as a hint"]["rows"]
+    assert len(rows) == 22 and {x["role"] for x in rows} == {"WK", "BAT", "AR", "BOWL"}
+    assert sum(x["real_overs"] for x in rows) == 40
+    md = report([r])
+    assert "## T20 (1 matches)" in md and "listed roles as a hint" in md and "| BOWL |" in md
