@@ -103,13 +103,13 @@ export function PlayerLadder({ s }: { s: Summary }) {
           const bats = t.players.filter((p) => p.batting && (p.batting.p_bats ?? 1) > 0.5);
           const bowls = t.players.filter((p) => p.bowling && (p.bowling.p_bowls ?? 0) > 0.5)
             .sort((a, b) => (b.bowling!.wickets.mean ?? 0) - (a.bowling!.wickets.mean ?? 0));
-          const max = Math.max(...bats.map((p) => p.batting!.runs.q["90"] ?? 0), 40);
+          const max = Math.max(...bats.map((p) => (p.batting!.runs_if_bats ?? p.batting!.runs).q["90"] ?? 0), 40);
           const sx = (v: number) => 4 + (v / max) * (W - 8);
           return (
             <div key={t.name}>
               <div className="cs-k" style={{ color: COLORS[k], marginBottom: 6 }}>{t.name}</div>
               {bats.map((p, i) => {
-                const q = p.batting!.runs.q;
+                const q = (p.batting!.runs_if_bats ?? p.batting!.runs).q;           // the innings he bats
                 return (
                   <div key={p.id} className="ladder-row">
                     <span className="ladder-name">{p.name}</span>

@@ -48,3 +48,18 @@ test("fantasy picks from the browser simulations", async () => {
     assert.ok(r.swap!.beats >= 0 && r.swap!.beats <= 1);
   }
 });
+
+test("the Lab's batting runs for the innings a batter plays (as the published forecast)", async () => {
+  const { summarizeFull } = await import("../lib/engine/full.ts");
+  const pack = JSON.parse(readFileSync(packFile, "utf8")) as Pack;
+  const s = summarizeFull(pack, simulateMatches(pack, 800, {}, 5));
+  const rows = s.teams.flatMap((t) => t.players).filter((p) => p.batting);
+  assert.ok(rows.length >= 20);
+  for (const p of rows) {
+    const b = p.batting!;
+    assert.ok(b.runs_if_bats, p.name);
+    assert.ok(b.runs_if_bats!.mean >= b.runs.mean - 1e-9, p.name);
+  }
+  const low = rows.filter((p) => p.batting!.p_bats < 0.8);
+  assert.ok(low.every((p) => p.batting!.runs_if_bats!.mean > p.batting!.runs.mean), "lower order: higher when they bat");
+});

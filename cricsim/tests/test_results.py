@@ -95,6 +95,15 @@ def test_score_checks_every_tab():
     assert item["Sri Lanka total (chasing)"]["hit"] is True                # 133 in 130–185
     assert item["Mohammad Imran dismisses BKG Mendis"]["hit"] is True      # listed duel
     assert rep["hits"] == sum(c["hit"] for c in rep["items"]) and 0 < rep["accuracy"] < 1
+    # a batter who batted is checked on his range for the innings he bats, when the forecast has one
+    d = doc()
+    runs = [c for c in rep["items"] if c["tab"] == "Players" and c["check"].endswith(" runs")]
+    for t in d["summary"]["teams"]:
+        for p in t["players"]:
+            p["batting"]["runs_if_bats"] = dist(40, 60, 90)
+    again = [c for c in score(d, card, FIXTURE)["items"] if c["tab"] == "Players" and c["check"].endswith(" runs")]
+    assert runs and all(c["projected"].startswith("2–45") for c in runs)
+    assert len(again) == len(runs) and all(c["projected"].startswith("40–90") for c in again)
 
 
 def test_run_freezes_started_matches_and_scores(tmp_path):

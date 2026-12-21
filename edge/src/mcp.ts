@@ -168,7 +168,11 @@ export const TOOLS: Tool[] = [
       const b = p.batting;
       if (b) {
         out.batting = { slot: b.slot, chance_bats: pct(b.p_bats), runs_avg: round(b.runs.mean, 1), runs_median: b.runs.q["50"] ?? null,
-          runs_80pct_range: range(b.runs), balls_median: b.balls.q["50"] ?? null, strike_rate: b.strike_rate,
+          runs_80pct_range: range(b.runs),
+          // the innings they bat (the figures above count matches where they never get in as 0)
+          ...(b.runs_if_bats ? { runs_when_batting: { avg: round(b.runs_if_bats.mean, 1), median: b.runs_if_bats.q["50"] ?? null,
+                                                       range_80pct: range(b.runs_if_bats) } } : {}),
+          balls_median: b.balls.q["50"] ?? null, strike_rate: b.strike_rate,
           chance_at_least: Object.fromEntries(Object.entries<number>(b.p_at_least).map(([k, v]) => [k, pct(v)])), duck: pct(b.p_duck),
           top_scorer: pct(b.p_top_scorer),
           how_out: Object.fromEntries(sortDesc(Object.entries<number>(b.how_out), (kv) => kv[1]).filter(([, v]) => v >= 0.02).map(([k, v]) => [k, pct(v)])),

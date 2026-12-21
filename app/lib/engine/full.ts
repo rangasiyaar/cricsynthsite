@@ -144,7 +144,8 @@ function players(pack: Pack, sims: MatchSim[], team: number): PlayerRow[] {
       let sr = 0, sb = 0;
       runs.forEach((v, i) => { if (batted[i]) { sr += v; sb += balls[i]; } });
       row.batting = {
-        slot: s + 1, p_bats: r(share(batted)), runs: dist(runs), balls: dist(balls), strike_rate: r((100 * sr) / Math.max(sb, 1), 1),
+        slot: s + 1, p_bats: r(share(batted)), runs: dist(runs),
+        runs_if_bats: dist(batted.some(Boolean) ? runs.filter((_, i) => batted[i]) : runs), balls: dist(balls), strike_rate: r((100 * sr) / Math.max(sb, 1), 1),
         p_at_least: Object.fromEntries(marks.map((t) => [String(t), r(share(runs.map((v) => v >= t)))])),
         p_duck: r(share(runs.map((v, i) => v === 0 && out[i] && batted[i]))), p_out: r(share(out)), how_out: how,
         dismissed_by: [...by.entries()].sort((a, b) => b[1] - a[1]).slice(0, 5)

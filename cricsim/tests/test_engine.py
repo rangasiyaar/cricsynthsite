@@ -100,6 +100,14 @@ def test_summary_shape_and_consistency(world):
     pal = list(opener["p_at_least"].values())
     assert all(a >= b for a, b in zip(pal, pal[1:]))
     assert opener["dismissed_by"] and s["matchups"]
+    # runs in the innings a batter plays: never below the all-matches figure, which counts "did not bat" as 0;
+    # the same for an opener (who nearly always bats), clearly higher for a No. 11
+    for p in s["teams"][0]["players"]:
+        b = p["batting"]
+        assert b["runs_if_bats"]["mean"] >= b["runs"]["mean"] - 1e-9
+        assert abs(b["runs_if_bats"]["mean"] * b["p_bats"] - b["runs"]["mean"]) < 0.06 + 0.002 * b["runs"]["mean"]
+    last = s["teams"][0]["players"][-1]["batting"]
+    assert last["p_bats"] < 0.9 and last["runs_if_bats"]["mean"] > last["runs"]["mean"] * 1.1
     bowlers = [p for p in s["teams"][1]["players"] if p.get("bowling", {}).get("p_bowls", 0) > 0.9]
     assert len(bowlers) >= 4
     json.dumps(s)                                             # JSON-able

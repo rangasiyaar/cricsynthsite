@@ -17,7 +17,7 @@ export type Fow = {
 export type PlayerRow = {
   id: string; name: string; known: boolean;
   batting?: {
-    slot: number; p_bats: number; runs: Dist; balls: Dist; strike_rate: number; p_at_least: Record<string, number>;
+    slot: number; p_bats: number; runs: Dist; runs_if_bats?: Dist; balls: Dist; strike_rate: number; p_at_least: Record<string, number>;
     p_duck: number; p_out: number; how_out: Record<string, number>;
     dismissed_by: { bowler: string; name: string; p: number }[]; p_top_scorer: number;
   };

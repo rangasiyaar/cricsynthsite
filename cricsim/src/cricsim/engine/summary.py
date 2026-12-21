@@ -162,6 +162,9 @@ def _players(sims: MatchSims, model: Model, team: int, mask) -> list[dict]:
             row["batting"] = {
                 "slot": int(np.median([s for _, _, s in br[p]])) + 1,
                 "p_bats": _r(batted.mean()), "runs": _dist(runs), "balls": _dist(balls),
+                # runs in the innings he bats (the range and median people read; "runs" also counts the matches
+                # where he never gets in as 0, which is what totals and fantasy points need)
+                "runs_if_bats": _dist(runs[batted]) if batted.any() else _dist(runs),
                 "strike_rate": _r(100 * runs[batted].sum() / max(balls[batted].sum(), 1), 1),
                 "p_at_least": {str(t): _r((runs >= t).mean()) for t in marks},
                 "p_duck": _r(((runs == 0) & out & batted).mean()), "p_out": _r(out.mean()),

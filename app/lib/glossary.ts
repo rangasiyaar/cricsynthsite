@@ -110,13 +110,13 @@ export const GLOSSARY = {
   // ── players ──
   "player-ranges": {
     title: "Player run ranges",
-    what: "How many runs each batter usually makes, and how many wickets each bowler usually takes.",
+    what: "How many runs each batter usually makes in the innings they bat, and how many wickets each bowler usually takes.",
     read: "The dot is the usual score. The thick bar is the range it lands in half the time, and the thin line shows a quiet day and a big day.",
   },
   "player-tables": {
     title: "Batting and bowling",
     what: "Every player in this match, from the times we play it out.",
-    read: "Batting: Runs (avg) is the average score, \"Likely\" the normal range, 30+ or 50+ the chance of getting there, Duck the chance of getting out for 0, Top scorer the chance of top-scoring for the team. Bowling: Overs is how many they usually bowl, Wickets (avg) their average wickets, 2+ and 3+ the chance of that many wickets, Economy the runs they give away per over, Best bowler the chance of being the team's best bowler.",
+    read: "Batting: Runs when batting is the average score in the innings they bat, and \"Likely\" the normal range for those innings; lower down the order, \"bats in 62%\" says how often they get to bat at all. 30+ or 50+ is the chance of getting there in the match, Duck the chance of getting out for 0, Top scorer the chance of top-scoring for the team. Bowling: Overs is how many they usually bowl, Wickets (avg) their average wickets, 2+ and 3+ the chance of that many wickets, Economy the runs they give away per over, Best bowler the chance of being the team's best bowler.",
   },
   "top-players": {
     title: "Top batters and bowlers",

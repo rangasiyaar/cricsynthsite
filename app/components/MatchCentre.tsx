@@ -378,13 +378,15 @@ function Players({ doc }: { doc: MatchDoc }) {
         <div key={t.name} className="card">
           <h3 style={{ color: COLORS[k] }}>{t.name}<Info k="player-tables" label="batting and bowling" /></h3>
           <div className="table-wrap"><table>
-            <thead><tr><th className="ph-hide">#</th><th>Batting</th><th className="num"><Ph full="Runs (avg)" short="Runs" /></th><th className="num ph-hide">Likely</th><th className="num">{m1}+</th><th className="num">{m2}+</th><th className="num ph-hide">Duck</th><th className="num"><Ph full="Top scorer" short="Top" /></th><th className="ph-hide">Most likely out to</th></tr></thead>
+            <thead><tr><th className="ph-hide">#</th><th>Batting</th><th className="num"><Ph full="Runs when batting" short="Runs" /></th><th className="num ph-hide">Likely</th><th className="num">{m1}+</th><th className="num">{m2}+</th><th className="num ph-hide">Duck</th><th className="num"><Ph full="Top scorer" short="Top" /></th><th className="ph-hide">Most likely out to</th></tr></thead>
             <tbody>{t.players.filter((p) => p.batting).sort((x, y) => x.batting!.slot - y.batting!.slot).map((p) => {
               const out = p.batting!.dismissed_by[0] ? `${p.batting!.dismissed_by[0].name} (${pct(p.batting!.dismissed_by[0].p)})` : "—";
+              const rb = p.batting!.runs_if_bats ?? p.batting!.runs;               // the innings he bats (older files: every match)
+              const bats = p.batting!.runs_if_bats && p.batting!.p_bats < 0.95 ? `bats in ${pct(p.batting!.p_bats)}` : null;
               return (
                 <tr key={p.id}><td className="mono ph-hide">{p.batting!.slot}</td>
-                  <td><span className="ph-only mono">{p.batting!.slot}. </span><PlayerName p={p} /><span className="ph-line">likely {range(p.batting!.runs.q, "25", "75")} · duck {pct(p.batting!.p_duck)} · out to {out}</span></td>
-                  <td className="num">{num(p.batting!.runs.mean, 1)}</td><td className="num ph-hide">{range(p.batting!.runs.q, "25", "75")}</td>
+                  <td><span className="ph-only mono">{p.batting!.slot}. </span><PlayerName p={p} />{bats && <span className="small muted ph-hide"> · {bats}</span>}<span className="ph-line">{bats && `${bats} · `}likely {range(rb.q, "25", "75")} · duck {pct(p.batting!.p_duck)} · out to {out}</span></td>
+                  <td className="num">{num(rb.mean, 1)}</td><td className="num ph-hide">{range(rb.q, "25", "75")}</td>
                   <td className="num"><P p={p.batting!.p_at_least[m1]} width={40} /></td><td className="num">{pct(p.batting!.p_at_least[m2])}</td>
                   <td className="num ph-hide">{pct(p.batting!.p_duck)}</td><td className="num">{pct(p.batting!.p_top_scorer)}</td>
                   <td className="ph-hide">{out}</td></tr>

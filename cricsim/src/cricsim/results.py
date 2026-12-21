@@ -301,7 +301,8 @@ def score(doc: dict, card: dict, fixture: dict | None = None) -> dict:
             batted.append((pid, b["runs"]))
             row = rows.get(pid, {}).get("batting")
             if row:
-                in_range("Players", f"{names.get(pid, b['name'])} runs", row["runs"], b["runs"])
+                # he batted, so his range for the innings he bats (older forecasts: the all-matches one)
+                in_range("Players", f"{names.get(pid, b['name'])} runs", row.get("runs_if_bats") or row["runs"], b["runs"])
         if batted:
             ranked = sorted(s["teams"][k]["players"], key=lambda p: -(p.get("batting") or {}).get("p_top_scorer", 0))[:3]
             top = max(r for _, r in batted)

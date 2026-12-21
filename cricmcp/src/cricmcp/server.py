@@ -167,6 +167,9 @@ def player_outlook(player: Annotated[str, Field(description="Player name (or par
         out["batting"] = {
             "slot": b["slot"], "chance_bats": _pct(b["p_bats"]), "runs_avg": round(b["runs"]["mean"], 1),
             "runs_median": b["runs"]["q"].get("50"), "runs_80pct_range": _range(b["runs"]),
+            # the innings they bat (the figures above count matches where they never get in as 0)
+            **({"runs_when_batting": {"avg": round(w["mean"], 1), "median": w["q"].get("50"), "range_80pct": _range(w)}}
+               if (w := b.get("runs_if_bats")) else {}),
             "balls_median": b["balls"]["q"].get("50"), "strike_rate": b["strike_rate"],
             "chance_at_least": {k: _pct(v) for k, v in b["p_at_least"].items()}, "duck": _pct(b["p_duck"]),
             "top_scorer": _pct(b["p_top_scorer"]),
