@@ -1,0 +1,432 @@
+{
+ "id": "meg-v-sikm-odi-indore-2026-12-21",
+ "innings": [
+  {
+   "team": "Sikkim",
+   "runs": 305,
+   "wickets": 7,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Nilesh Lamichaney",
+     "dismissal": "b Manish Sharma",
+     "runs": 32,
+     "balls": 62,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Amit Rajera",
+     "dismissal": "runout (S Das)",
+     "runs": 12,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ashish Thapa",
+     "dismissal": "c Srinivas Sharath b A Chowdhary",
+     "runs": 84,
+     "balls": 90,
+     "fours": 10,
+     "sixes": 0
+    },
+    {
+     "name": "Parth Palawat",
+     "dismissal": "c R Warbah b RR Biswa",
+     "runs": 67,
+     "balls": 83,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Gurinder Singh",
+     "dismissal": "c S Das b A Sen",
+     "runs": 63,
+     "balls": 35,
+     "fours": 4,
+     "sixes": 4
+    },
+    {
+     "name": "Kranthi Kumar",
+     "dismissal": "c (sub R Hynniewta) b A Chowdhary",
+     "runs": 12,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Satyajeet Bachhav",
+     "dismissal": "runout (S Das)",
+     "runs": 18,
+     "balls": 8,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Ankur Malik",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Palzor Tamang",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Swarajeet Das",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Akash Choudhary",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Agreas Sangma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Manish Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Akshay Karnewar",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Raj Biswa",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amiangshu Sen",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Amit Rajera",
+     "score": 30,
+     "over": "6.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Nilesh Lamichaney",
+     "score": 90,
+     "over": "17.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ashish Thapa",
+     "score": 195,
+     "over": "38.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Parth Palawat",
+     "score": 237,
+     "over": "44.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Kranthi Kumar",
+     "score": 272,
+     "over": "47.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Gurinder Singh",
+     "score": 293,
+     "over": "48.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Satyajeet Bachhav",
+     "score": 304,
+     "over": "49.4"
+    }
+   ],
+   "extras": {
+    "b": 3,
+    "lb": 0,
+    "w": 13,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 42
+  },
+  {
+   "team": "Meghalaya",
+   "runs": 254,
+   "wickets": 10,
+   "overs": "47.5",
+   "batting": [
+    {
+     "name": "Raj Biswa",
+     "dismissal": "c P Palawat b K Kumar",
+     "runs": 32,
+     "balls": 47,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Swarajeet Das",
+     "dismissal": "b SS Bachhav",
+     "runs": 27,
+     "balls": 26,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Jiwanjot Singh",
+     "dismissal": "c Lee Yong Lepcha b A Malik",
+     "runs": 58,
+     "balls": 74,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Josiah Momin",
+     "dismissal": "c K Kumar b Lee Yong Lepcha",
+     "runs": 19,
+     "balls": 31,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Srinivas Sharath",
+     "dismissal": "c K Kumar b G Singh",
+     "runs": 3,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Amiangshu Sen",
+     "dismissal": "b G Singh",
+     "runs": 34,
+     "balls": 41,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Manish Sharma",
+     "dismissal": "c SS Bachhav b A Malik",
+     "runs": 11,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Roshan Warbah",
+     "dismissal": "not out",
+     "runs": 25,
+     "balls": 23,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Akash Choudhary",
+     "dismissal": "lbw b G Singh",
+     "runs": 15,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Akshay Karnewar",
+     "dismissal": "c N Lamichaney b SS Bachhav",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Agreas Sangma",
+     "dismissal": "st Ashish Thapa b A Malik",
+     "runs": 8,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Palzor Tamang",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abishek Kumar",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Satyajeet Bachhav",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 24,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kranthi Kumar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lee Yong Lepcha",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gurinder Singh",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ankur Malik",
+     "overs": "9.5",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Swarajeet Das",
+     "score": 55,
+     "over": "10.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Raj Biswa",
+     "score": 75,
+     "over": "13.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Josiah Momin",
+     "score": 102,
+     "over": "22.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Srinivas Sharath",
+     "score": 107,
+     "over": "23.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Amiangshu Sen",
+     "score": 177,
+     "over": "36.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Jiwanjot Singh",
+     "score": 187,
+     "over": "37.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Manish Sharma",
+     "score": 210,
+     "over": "41.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Akash Choudhary",
+     "score": 229,
+     "over": "42.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Akshay Karnewar",
+     "score": 237,
+     "over": "44.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Agreas Sangma",
+     "score": 254,
+     "over": "47.5"
+    }
+   ],
+   "extras": {
+    "b": 8,
+    "lb": 11,
+    "w": 0,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
