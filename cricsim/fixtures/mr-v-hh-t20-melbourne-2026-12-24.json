@@ -1,0 +1,113 @@
+{
+  "id": "mr-v-hh-t20-melbourne-2026-12-24",
+  "title": "Melbourne Renegades v Hobart Hurricanes",
+  "date": "2026-12-24",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 11th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Junction Oval, Melbourne",
+  "venue_search": "junction oval",
+  "city": "Melbourne",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Melbourne Renegades",
+      "short": "MR",
+      "players": [
+        "Jake Fraser-McGurk",
+        "Josh Brown",
+        "Harry Dixon",
+        "Jonny Bairstow",
+        "Michael Bracewell",
+        "Will Sutherland",
+        "Ben Manenti",
+        "Tom Stewart Rogers",
+        "Sam Elliott",
+        "Matt Hennig",
+        "Callum Stow"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Will Sutherland",
+      "squad": [
+        "Jake Fraser-McGurk",
+        "Josh Brown",
+        "Harry Dixon",
+        "Jonny Bairstow",
+        "Michael Bracewell",
+        "Will Sutherland",
+        "Ben Manenti",
+        "Tom Stewart Rogers",
+        "Sam Elliott",
+        "Matt Hennig",
+        "Callum Stow"
+      ]
+    },
+    {
+      "name": "Hobart Hurricanes",
+      "short": "HH",
+      "players": [
+        "Will Prestwidge",
+        "Shai Hope",
+        "Beau Webster",
+        "Ben McDermott",
+        "Tim David",
+        "Nikhil Chaudhary",
+        "Nick Hobson",
+        "Rishad Hossain",
+        "Adam Zampa",
+        "Billy Stanlake",
+        "Marcus Bean"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ben McDermott",
+      "squad": [
+        "Will Prestwidge",
+        "Shai Hope",
+        "Beau Webster",
+        "Ben McDermott",
+        "Tim David",
+        "Nikhil Chaudhary",
+        "Nick Hobson",
+        "Rishad Hossain",
+        "Adam Zampa",
+        "Billy Stanlake",
+        "Marcus Bean"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40537,
+    "url": "https://khelnow.com/live-cricket-score/melbourne-renegades-vs-hobart-hurricanes-big-bash-league-24th-december-2026-40537",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}
