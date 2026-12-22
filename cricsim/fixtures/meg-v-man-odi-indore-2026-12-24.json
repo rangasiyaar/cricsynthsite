@@ -1,0 +1,113 @@
+{
+  "id": "meg-v-man-odi-indore-2026-12-24",
+  "title": "Meghalaya v Manipur",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 13th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Holkar Cricket Stadium, Indore",
+  "venue_search": "holkar cricket stadium",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Meghalaya",
+      "short": "MEG",
+      "players": [
+        "Raj Biswa",
+        "Jiwanjot Singh",
+        "Swarajeet Das",
+        "Josiah Momin",
+        "Srinivas Sharath",
+        "Amiangshu Sen",
+        "Manish Sharma",
+        "Akash Choudhary",
+        "Roshan Warbah",
+        "Agreas Sangma",
+        "Akshay Karnewar"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Srinivas Sharath",
+      "squad": [
+        "Raj Biswa",
+        "Jiwanjot Singh",
+        "Swarajeet Das",
+        "Josiah Momin",
+        "Srinivas Sharath",
+        "Amiangshu Sen",
+        "Manish Sharma",
+        "Akash Choudhary",
+        "Roshan Warbah",
+        "Agreas Sangma",
+        "Akshay Karnewar"
+      ]
+    },
+    {
+      "name": "Manipur",
+      "short": "MAN",
+      "players": [
+        "Bishworjit Konthoujam",
+        "Karnajit Yumnam",
+        "Suresh Singh",
+        "Langlonyamba Keishangbam",
+        "Pheiroijam Jotin Singh",
+        "Rex Rajkumar Singh",
+        "Chingakham Bidash",
+        "L Kishan Singha",
+        "Kangabam Priyojit Singh",
+        "Mohammad Sultan Siddiqui",
+        "Yumnam Chingkhei Nganba"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Bishworjit Konthoujam",
+      "squad": [
+        "Bishworjit Konthoujam",
+        "Karnajit Yumnam",
+        "Suresh Singh",
+        "Langlonyamba Keishangbam",
+        "Pheiroijam Jotin Singh",
+        "Rex Rajkumar Singh",
+        "Chingakham Bidash",
+        "L Kishan Singha",
+        "Kangabam Priyojit Singh",
+        "Mohammad Sultan Siddiqui",
+        "Yumnam Chingkhei Nganba"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42220,
+    "url": "https://khelnow.com/live-cricket-score/meghalaya-vs-manipur-vijay-hazare-trophy-plate-24th-december-2026-42220",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

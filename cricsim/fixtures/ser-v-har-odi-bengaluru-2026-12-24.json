@@ -1,0 +1,113 @@
+{
+  "id": "ser-v-har-odi-bengaluru-2026-12-24",
+  "title": "Services v Haryana",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "KSCA Cricket (2) Ground, Bengaluru",
+  "venue_search": "ksca cricket (2) ground",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Services",
+      "short": "SER",
+      "players": [
+        "Mudda Abhishek Reddy",
+        "Shubham Rohilla",
+        "Vikas Hathwala",
+        "Rajat Paliwal",
+        "Mohit Ahlawat",
+        "Vineet Dhankhar",
+        "Poonam Poonia",
+        "Pulkit Narang",
+        "Arjun Sharma",
+        "Mohit Kumar",
+        "Sachidanand Pandey"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Rajat Paliwal",
+      "squad": [
+        "Mudda Abhishek Reddy",
+        "Shubham Rohilla",
+        "Vikas Hathwala",
+        "Rajat Paliwal",
+        "Mohit Ahlawat",
+        "Vineet Dhankhar",
+        "Poonam Poonia",
+        "Pulkit Narang",
+        "Arjun Sharma",
+        "Mohit Kumar",
+        "Sachidanand Pandey"
+      ]
+    },
+    {
+      "name": "Haryana",
+      "short": "HAR",
+      "players": [
+        "Yashvardhan Dalal",
+        "Himanshu Rana",
+        "Lakshay Dalal",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Kanishk Chouhan",
+        "Rahul Tewatia",
+        "Samant Jakhar",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Yuzvendra Chahal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Nishant Sindhu",
+      "squad": [
+        "Yashvardhan Dalal",
+        "Himanshu Rana",
+        "Lakshay Dalal",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Kanishk Chouhan",
+        "Rahul Tewatia",
+        "Samant Jakhar",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Yuzvendra Chahal"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42292,
+    "url": "https://khelnow.com/live-cricket-score/services-vs-haryana-vijay-hazare-trophy-elite-24th-december-2026-42292",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

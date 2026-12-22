@@ -1,0 +1,113 @@
+{
+  "id": "nag-v-miz-odi-indore-2026-12-24",
+  "title": "Nagaland v Mizoram",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 15th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Neena Vinod Agarwal Sports Academy, Indore",
+  "venue_search": "neena vinod agarwal sports academy",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Nagaland",
+      "short": "NAG",
+      "players": [
+        "Sedezhalie Rupero",
+        "Hokaito Zhimomi",
+        "Chetan Bist",
+        "Hem Chetri",
+        "Rongsen Jonathan",
+        "Imliwati Lemtur",
+        "Akavi Yeptho",
+        "Mughavi Sumi",
+        "Nagaho Chishi",
+        "Khrievitso Kense",
+        "Anil Gupta"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Hokaito Zhimomi",
+      "squad": [
+        "Sedezhalie Rupero",
+        "Hokaito Zhimomi",
+        "Chetan Bist",
+        "Hem Chetri",
+        "Rongsen Jonathan",
+        "Imliwati Lemtur",
+        "Akavi Yeptho",
+        "Mughavi Sumi",
+        "Nagaho Chishi",
+        "Khrievitso Kense",
+        "Anil Gupta"
+      ]
+    },
+    {
+      "name": "Mizoram",
+      "short": "MIZ",
+      "players": [
+        "Manender Singh",
+        "Jehu Anderson",
+        "Chinmay Sutar",
+        "Johan Lalbiakkima",
+        "Vikash Kumar",
+        "Joseph Lalthankhuma",
+        "Khiangte Vanrotlinga",
+        "B Lalnunfela",
+        "Kuldip Yadav",
+        "Remruatdika Ralte",
+        "Lalthianawma"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Joseph Lalthankhuma",
+      "squad": [
+        "Manender Singh",
+        "Jehu Anderson",
+        "Chinmay Sutar",
+        "Johan Lalbiakkima",
+        "Vikash Kumar",
+        "Joseph Lalthankhuma",
+        "Khiangte Vanrotlinga",
+        "B Lalnunfela",
+        "Kuldip Yadav",
+        "Remruatdika Ralte",
+        "Lalthianawma"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42223,
+    "url": "https://khelnow.com/live-cricket-score/nagaland-vs-mizoram-vijay-hazare-trophy-plate-24th-december-2026-42223",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "del-v-cha-odi-ahmedabad-2026-12-24",
+  "title": "Delhi v Chhattisgarh",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Gujarat College Ground, Ahmedabad",
+  "venue_search": "gujarat college ground",
+  "city": "Ahmedabad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Delhi",
+      "short": "DEL",
+      "players": [
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Tejasvi Dahiya",
+        "Himmat Singh",
+        "Ayush Badoni",
+        "Harsh Tyagi",
+        "Sumit Mathur",
+        "Digvesh Singh Rathi",
+        "Money Grewal",
+        "Navdeep Saini",
+        "Ayush Doseja"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Yash Dhull",
+      "squad": [
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Tejasvi Dahiya",
+        "Himmat Singh",
+        "Ayush Badoni",
+        "Harsh Tyagi",
+        "Sumit Mathur",
+        "Digvesh Singh Rathi",
+        "Money Grewal",
+        "Navdeep Saini",
+        "Ayush Doseja"
+      ]
+    },
+    {
+      "name": "Chhattisgarh",
+      "short": "CHA",
+      "players": [
+        "Vikalp Tiwari",
+        "Amandeep Khare",
+        "Rahul Pradhan",
+        "Aayush Pandey",
+        "Ajay Mandal",
+        "Mayank Verma",
+        "Dev Aditya Singh",
+        "Bharat Gondwani",
+        "Dharmendrasinh Jadeja",
+        "Jayant Yadav",
+        "Sourabh Majumdar"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Vikalp Tiwari",
+      "squad": [
+        "Vikalp Tiwari",
+        "Amandeep Khare",
+        "Rahul Pradhan",
+        "Aayush Pandey",
+        "Ajay Mandal",
+        "Mayank Verma",
+        "Dev Aditya Singh",
+        "Bharat Gondwani",
+        "Dharmendrasinh Jadeja",
+        "Jayant Yadav",
+        "Sourabh Majumdar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42277,
+    "url": "https://khelnow.com/live-cricket-score/delhi-vs-chhattisgarh-vijay-hazare-trophy-elite-24th-december-2026-42277",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

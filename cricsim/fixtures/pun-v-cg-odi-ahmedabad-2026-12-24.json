@@ -1,0 +1,113 @@
+{
+  "id": "pun-v-cg-odi-ahmedabad-2026-12-24",
+  "title": "Punjab v Chandigarh",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "venue_search": "narendra modi stadium",
+  "city": "Ahmedabad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Vishwanath Pratap Singh",
+        "Arjun Rajput",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Sukhdeep Singh Bajwa",
+        "Anmol Malhotra",
+        "Harpreet Brar",
+        "Mayank Markande",
+        "Gursimran Singh"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Uday Saharan",
+      "squad": [
+        "Vishwanath Pratap Singh",
+        "Arjun Rajput",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Sukhdeep Singh Bajwa",
+        "Anmol Malhotra",
+        "Harpreet Brar",
+        "Mayank Markande",
+        "Gursimran Singh"
+      ]
+    },
+    {
+      "name": "Chandigarh",
+      "short": "CG",
+      "players": [
+        "Manan Vohra",
+        "Devang Kaushik",
+        "Sanyam Saini",
+        "Raj Angad Bawa",
+        "Arjit Pannu",
+        "Chiragvir Dhindsa",
+        "Mandeep Singh",
+        "Nishunk Birla",
+        "Hartejassvi Kapoor",
+        "Somit",
+        "Gurneet Singh"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Manan Vohra",
+      "squad": [
+        "Manan Vohra",
+        "Devang Kaushik",
+        "Sanyam Saini",
+        "Raj Angad Bawa",
+        "Arjit Pannu",
+        "Chiragvir Dhindsa",
+        "Mandeep Singh",
+        "Nishunk Birla",
+        "Hartejassvi Kapoor",
+        "Somit",
+        "Gurneet Singh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42279,
+    "url": "https://khelnow.com/live-cricket-score/punjab-vs-chandigarh-vijay-hazare-trophy-elite-24th-december-2026-42279",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

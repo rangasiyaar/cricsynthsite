@@ -1,0 +1,113 @@
+{
+  "id": "mp-v-bar-odi-rajkot-2026-12-24",
+  "title": "Madhya Pradesh v Baroda",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground A, Rajkot",
+  "venue_search": "sanosara cricket ground a",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Madhya Pradesh",
+      "short": "MP",
+      "players": [
+        "Shubham Sharma",
+        "Himanshu Mantri",
+        "Yash Dubey",
+        "Chanchal Rathore",
+        "Atharv Mahajan",
+        "Shivang Kumar",
+        "Saransh Jain",
+        "Arshad Khan",
+        "Aman Bhadoriya",
+        "Ravi Kiran",
+        "Rahul Batham"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Shubham Sharma",
+      "squad": [
+        "Shubham Sharma",
+        "Himanshu Mantri",
+        "Yash Dubey",
+        "Chanchal Rathore",
+        "Atharv Mahajan",
+        "Shivang Kumar",
+        "Saransh Jain",
+        "Arshad Khan",
+        "Aman Bhadoriya",
+        "Ravi Kiran",
+        "Rahul Batham"
+      ]
+    },
+    {
+      "name": "Baroda",
+      "short": "BAR",
+      "players": [
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Priyanshu Moliya",
+        "Krunal Pandya",
+        "Jitesh Sharma",
+        "Vishnu Solanki",
+        "Parikshit Patidar",
+        "Bhanu Pania",
+        "Aaryan Chavda",
+        "Raj Limbani",
+        "Safvan Patel"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Krunal Pandya",
+      "squad": [
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Priyanshu Moliya",
+        "Krunal Pandya",
+        "Jitesh Sharma",
+        "Vishnu Solanki",
+        "Parikshit Patidar",
+        "Bhanu Pania",
+        "Aaryan Chavda",
+        "Raj Limbani",
+        "Safvan Patel"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42288,
+    "url": "https://khelnow.com/live-cricket-score/madhya-pradesh-vs-baroda-vijay-hazare-trophy-elite-24th-december-2026-42288",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

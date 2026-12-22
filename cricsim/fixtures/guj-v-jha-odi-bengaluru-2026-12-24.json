@@ -1,0 +1,113 @@
+{
+  "id": "guj-v-jha-odi-bengaluru-2026-12-24",
+  "title": "Gujarat v Jharkhand",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "M.Chinnaswamy Stadium, Bengaluru",
+  "venue_search": "m.chinnaswamy stadium",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Gujarat",
+      "short": "GUJ",
+      "players": [
+        "Smit Patel",
+        "Aarya Desai",
+        "Chintan Gaja",
+        "Urvil Patel",
+        "Ahaan Poddar",
+        "Jaymeet Patel",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Ravi Bishnoi",
+        "Japgyana Bhatt",
+        "Jay Malusare"
+      ],
+      "roles": [
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR"
+      ],
+      "captain": "Urvil Patel",
+      "squad": [
+        "Smit Patel",
+        "Aarya Desai",
+        "Chintan Gaja",
+        "Urvil Patel",
+        "Ahaan Poddar",
+        "Jaymeet Patel",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Ravi Bishnoi",
+        "Japgyana Bhatt",
+        "Jay Malusare"
+      ]
+    },
+    {
+      "name": "Jharkhand",
+      "short": "JHA",
+      "players": [
+        "Kumar Kushagra",
+        "Shikhar Mohan",
+        "Utkarsh Singh",
+        "Virat Singh",
+        "Sharandeep Singh",
+        "Anukul Roy",
+        "Md Kounain Quraishi",
+        "Shubh Sharma",
+        "Sushant Mishra",
+        "Harsh Raj",
+        "Shubham Kumar Singh"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Kumar Kushagra",
+      "squad": [
+        "Kumar Kushagra",
+        "Shikhar Mohan",
+        "Utkarsh Singh",
+        "Virat Singh",
+        "Sharandeep Singh",
+        "Anukul Roy",
+        "Md Kounain Quraishi",
+        "Shubh Sharma",
+        "Sushant Mishra",
+        "Harsh Raj",
+        "Shubham Kumar Singh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42290,
+    "url": "https://khelnow.com/live-cricket-score/gujarat-vs-jharkhand-vijay-hazare-trophy-elite-24th-december-2026-42290",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

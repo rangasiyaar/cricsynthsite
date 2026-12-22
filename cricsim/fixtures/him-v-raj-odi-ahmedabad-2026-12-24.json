@@ -1,0 +1,113 @@
+{
+  "id": "him-v-raj-odi-ahmedabad-2026-12-24",
+  "title": "Himachal Pradesh v Rajasthan",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Narendra Modi Stadium B Ground, Ahmedabad",
+  "venue_search": "narendra modi stadium b ground",
+  "city": "Ahmedabad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Himachal Pradesh",
+      "short": "HIM",
+      "players": [
+        "Akash Vashist",
+        "Shubham Arora",
+        "Vaibhav Kalta",
+        "Nehal Wadhera",
+        "Aryaman Singh-I",
+        "Vipin Sharma",
+        "Arpit Guleria",
+        "Vaibhav Sharma",
+        "Ekant Sen",
+        "Rohit Kumar",
+        "Mridul Surroch"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Nehal Wadhera",
+      "squad": [
+        "Akash Vashist",
+        "Shubham Arora",
+        "Vaibhav Kalta",
+        "Nehal Wadhera",
+        "Aryaman Singh-I",
+        "Vipin Sharma",
+        "Arpit Guleria",
+        "Vaibhav Sharma",
+        "Ekant Sen",
+        "Rohit Kumar",
+        "Mridul Surroch"
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Ajayraj Singh",
+        "Sachin Yadav",
+        "Karan Lamba",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Raj Sharma",
+        "Mukul Choudhary",
+        "Manav Suthar",
+        "Syed Khaleel Ahmed",
+        "Mohit Changra ",
+        "Sharwan Godara"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Manav Suthar",
+      "squad": [
+        "Ajayraj Singh",
+        "Sachin Yadav",
+        "Karan Lamba",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Raj Sharma",
+        "Mukul Choudhary",
+        "Manav Suthar",
+        "Syed Khaleel Ahmed",
+        "Mohit Changra ",
+        "Sharwan Godara"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42284,
+    "url": "https://khelnow.com/live-cricket-score/himachal-pradesh-vs-rajasthan-vijay-hazare-trophy-elite-24th-december-2026-42284",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

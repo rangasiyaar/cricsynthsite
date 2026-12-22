@@ -1,0 +1,113 @@
+{
+  "id": "ga-v-mah-odi-anand-2026-12-24",
+  "title": "Goa v Maharashtra",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "ADSA Railways Cricket Ground, Anand",
+  "venue_search": "adsa railways cricket ground",
+  "city": "Anand",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Goa",
+      "short": "GA",
+      "players": [
+        "Manthan Khutkar",
+        "Snehal Kauthankar",
+        "Abhinav Tejrana",
+        "Yash Kasvankar",
+        "Lalit Yadav",
+        "Samar Dubhashi",
+        "Deepraj Gaonkar",
+        "Darshan Misal",
+        "Amulya Pandrekar",
+        "V Koushik",
+        "Ruthvik Naik"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Abhinav Tejrana",
+      "squad": [
+        "Manthan Khutkar",
+        "Snehal Kauthankar",
+        "Abhinav Tejrana",
+        "Yash Kasvankar",
+        "Lalit Yadav",
+        "Samar Dubhashi",
+        "Deepraj Gaonkar",
+        "Darshan Misal",
+        "Amulya Pandrekar",
+        "V Koushik",
+        "Ruthvik Naik"
+      ]
+    },
+    {
+      "name": "Maharashtra",
+      "short": "MAH",
+      "players": [
+        "Prithvi Shaw",
+        "Sahil Parakh",
+        "Ruturaj Gaikwad",
+        "Ankit Bawne",
+        "Arshin Kulkarni",
+        "Vicky Ostwal",
+        "Shamshuzama Kazi",
+        "Tanay Sanghvi",
+        "Pradeep Dadhe",
+        "Vivek Shelar",
+        "Anand Thenge"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Prithvi Shaw",
+      "squad": [
+        "Prithvi Shaw",
+        "Sahil Parakh",
+        "Ruturaj Gaikwad",
+        "Ankit Bawne",
+        "Arshin Kulkarni",
+        "Vicky Ostwal",
+        "Shamshuzama Kazi",
+        "Tanay Sanghvi",
+        "Pradeep Dadhe",
+        "Vivek Shelar",
+        "Anand Thenge"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42278,
+    "url": "https://khelnow.com/live-cricket-score/goa-vs-maharashtra-vijay-hazare-trophy-elite-24th-december-2026-42278",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

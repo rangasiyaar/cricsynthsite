@@ -1,0 +1,113 @@
+{
+  "id": "rai-v-tn-odi-rajkot-2026-12-24",
+  "title": "Railways v Tamil Nadu",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground B, Rajkot",
+  "venue_search": "sanosara cricket ground b",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Railways",
+      "short": "RAI",
+      "players": [
+        "Eshaan Goyal",
+        "Jayant Lakhan",
+        "Shivam Chaudhary",
+        "Suraj Ahuja",
+        "Upendra Yadav",
+        "Mohit Raut",
+        "Varun",
+        "Rahul Sharma",
+        "Zubair Ali",
+        "Pradhyumn Parikh",
+        "Harshal Jadhav"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR"
+      ],
+      "captain": "Shivam Chaudhary",
+      "squad": [
+        "Eshaan Goyal",
+        "Jayant Lakhan",
+        "Shivam Chaudhary",
+        "Suraj Ahuja",
+        "Upendra Yadav",
+        "Mohit Raut",
+        "Varun",
+        "Rahul Sharma",
+        "Zubair Ali",
+        "Pradhyumn Parikh",
+        "Harshal Jadhav"
+      ]
+    },
+    {
+      "name": "Tamil Nadu",
+      "short": "TN",
+      "players": [
+        "Sai Sudharsan",
+        "Balasubramaniam Sachin",
+        "Narayan Jagadeesan",
+        "Andre Siddarth",
+        "Sai Kishore",
+        "S Mohamed Ali",
+        "Sonu Yadav",
+        "Deepesh Devendran",
+        "Gurjapneet Singh",
+        "Pradosh Ranjan Paul",
+        "Jhatavedh Subramanyan"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Sai Sudharsan",
+      "squad": [
+        "Sai Sudharsan",
+        "Balasubramaniam Sachin",
+        "Narayan Jagadeesan",
+        "Andre Siddarth",
+        "Sai Kishore",
+        "S Mohamed Ali",
+        "Sonu Yadav",
+        "Deepesh Devendran",
+        "Gurjapneet Singh",
+        "Pradosh Ranjan Paul",
+        "Jhatavedh Subramanyan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42289,
+    "url": "https://khelnow.com/live-cricket-score/railways-vs-tamil-nadu-vijay-hazare-trophy-elite-24th-december-2026-42289",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

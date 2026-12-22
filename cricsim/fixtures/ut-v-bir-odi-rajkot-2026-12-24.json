@@ -1,0 +1,113 @@
+{
+  "id": "ut-v-bir-odi-rajkot-2026-12-24",
+  "title": "Uttarakhand v Bihar",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Niranjan Shah Stadium, Khandheri, Rajkot",
+  "venue_search": "niranjan shah stadium, khandheri",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Uttarakhand",
+      "short": "UT",
+      "players": [
+        "Kunal Chandela",
+        "Dega Nischal",
+        "Vijay Sharma",
+        "Lakshya Raichandani",
+        "Avneesh Sudha",
+        "Vaibhav Kandpal",
+        "Jagadeesha Suchith",
+        "Mayank Mishra",
+        "Aditya Rawat",
+        "Abhay Negi",
+        "Janmejay Joshi"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Kunal Chandela",
+      "squad": [
+        "Kunal Chandela",
+        "Dega Nischal",
+        "Vijay Sharma",
+        "Lakshya Raichandani",
+        "Avneesh Sudha",
+        "Vaibhav Kandpal",
+        "Jagadeesha Suchith",
+        "Mayank Mishra",
+        "Aditya Rawat",
+        "Abhay Negi",
+        "Janmejay Joshi"
+      ]
+    },
+    {
+      "name": "Bihar",
+      "short": "BIR",
+      "players": [
+        "Piyush Singh",
+        "Mangal Mahrour",
+        "Ayush Loharuka",
+        "Ashish Kumar",
+        "Altamish Ashraf",
+        "Ayush Ranjan",
+        "Mayank Kumar",
+        "Prashant Srivastava",
+        "Sakib Hussain",
+        "Amod Yadav",
+        "Mohammed Salahuddin Izhar"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Piyush Singh",
+      "squad": [
+        "Piyush Singh",
+        "Mangal Mahrour",
+        "Ayush Loharuka",
+        "Ashish Kumar",
+        "Altamish Ashraf",
+        "Ayush Ranjan",
+        "Mayank Kumar",
+        "Prashant Srivastava",
+        "Sakib Hussain",
+        "Amod Yadav",
+        "Mohammed Salahuddin Izhar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42286,
+    "url": "https://khelnow.com/live-cricket-score/uttarakhand-vs-bihar-vijay-hazare-trophy-elite-24th-december-2026-42286",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

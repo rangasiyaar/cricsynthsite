@@ -1,0 +1,113 @@
+{
+  "id": "arp-v-sikm-odi-indore-2026-12-24",
+  "title": "Arunachal Pradesh v Sikkim",
+  "date": "2026-12-24",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · 14th Match",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Emerald High School Ground, Indore",
+  "venue_search": "emerald high school ground",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Arunachal Pradesh",
+      "short": "ARP",
+      "players": [
+        "Neelam Obi",
+        "Myendung Singpho",
+        "Takam Jacob",
+        "Salil Malhotra",
+        "Amarjeet Sharma",
+        "Techi Neri",
+        "Kamsha Yangfo",
+        "Shuhel Akhtar Ansari",
+        "Nabam Josh",
+        "Mibom Mosu",
+        "Darge Bagra"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Neelam Obi",
+      "squad": [
+        "Neelam Obi",
+        "Myendung Singpho",
+        "Takam Jacob",
+        "Salil Malhotra",
+        "Amarjeet Sharma",
+        "Techi Neri",
+        "Kamsha Yangfo",
+        "Shuhel Akhtar Ansari",
+        "Nabam Josh",
+        "Mibom Mosu",
+        "Darge Bagra"
+      ]
+    },
+    {
+      "name": "Sikkim",
+      "short": "SIKM",
+      "players": [
+        "Nilesh Lamichaney",
+        "Amit Rajera",
+        "Ashish Thapa",
+        "Parth Palawat",
+        "Gurinder Singh",
+        "Kranthi Kumar",
+        "Satyajeet Bachhav",
+        "Ankur Malik",
+        "Palzor Tamang",
+        "Lee Yong Lepcha",
+        "Abishek Kumar"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Palzor Tamang",
+      "squad": [
+        "Nilesh Lamichaney",
+        "Amit Rajera",
+        "Ashish Thapa",
+        "Parth Palawat",
+        "Gurinder Singh",
+        "Kranthi Kumar",
+        "Satyajeet Bachhav",
+        "Ankur Malik",
+        "Palzor Tamang",
+        "Lee Yong Lepcha",
+        "Abishek Kumar"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42222,
+    "url": "https://khelnow.com/live-cricket-score/arunachal-pradesh-vs-sikkim-vijay-hazare-trophy-plate-24th-december-2026-42222",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}
