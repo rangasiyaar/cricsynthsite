@@ -1,0 +1,113 @@
+{
+  "id": "bgl-v-ker-odi-ranchi-2026-12-24",
+  "title": "Bengal v Kerala",
+  "date": "2026-12-24",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "JSCA Oval Ground, Ranchi",
+  "venue_search": "jsca oval ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Bengal",
+      "short": "BGL",
+      "players": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shakir Habib Gandhi",
+        "Sumanta Gupta",
+        "Karan Lal",
+        "Akash Deep",
+        "Mohammad Shami",
+        "Pradipta Pramanik",
+        "Sayan Ghosh",
+        "Prayas Ray Barman"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Mohammad Shami",
+      "squad": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shakir Habib Gandhi",
+        "Sumanta Gupta",
+        "Karan Lal",
+        "Akash Deep",
+        "Mohammad Shami",
+        "Pradipta Pramanik",
+        "Sayan Ghosh",
+        "Prayas Ray Barman"
+      ]
+    },
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Krishna Prasad",
+        "Mohammed Azharuddeen",
+        "Varun Nayanar",
+        "Akhil Scaria",
+        "Abhishek Pratap Nair",
+        "Salman Nizar",
+        "Sijomon Joseph",
+        "Jalaj Saxena",
+        "Nikhil Muraleedharan",
+        "Vaisakh Chandran",
+        "Eden Apple Tom"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "AR"
+      ],
+      "captain": "Krishna Prasad",
+      "squad": [
+        "Krishna Prasad",
+        "Mohammed Azharuddeen",
+        "Varun Nayanar",
+        "Akhil Scaria",
+        "Abhishek Pratap Nair",
+        "Salman Nizar",
+        "Sijomon Joseph",
+        "Jalaj Saxena",
+        "Nikhil Muraleedharan",
+        "Vaisakh Chandran",
+        "Eden Apple Tom"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42281,
+    "url": "https://khelnow.com/live-cricket-score/bengal-vs-kerala-vijay-hazare-trophy-elite-24th-december-2026-42281",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

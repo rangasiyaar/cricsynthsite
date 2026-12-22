@@ -1,0 +1,113 @@
+{
+  "id": "up-v-asm-odi-ranchi-2026-12-24",
+  "title": "Uttar Pradesh v Assam",
+  "date": "2026-12-24",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Usha Martin Ground, Ranchi",
+  "venue_search": "usha martin ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Uttar Pradesh",
+      "short": "UP",
+      "players": [
+        "Karan Sharma",
+        "Aryan Juyal",
+        "Priyam Garg",
+        "Rinku Singh",
+        "Sameer Rizvi",
+        "Vipraj Nigam",
+        "Dhruv Jurel",
+        "Kuldeep Yadav",
+        "Karan Chaudhary",
+        "Vaibhav Chaudhary",
+        "Kartik Tyagi"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Karan Sharma",
+      "squad": [
+        "Karan Sharma",
+        "Aryan Juyal",
+        "Priyam Garg",
+        "Rinku Singh",
+        "Sameer Rizvi",
+        "Vipraj Nigam",
+        "Dhruv Jurel",
+        "Kuldeep Yadav",
+        "Karan Chaudhary",
+        "Vaibhav Chaudhary",
+        "Kartik Tyagi"
+      ]
+    },
+    {
+      "name": "Assam",
+      "short": "ASM",
+      "players": [
+        "Denish Das",
+        "Sumit Ghadigaonkar",
+        "Akash Sengupta",
+        "Rishav Das",
+        "Jitumoni Kalita",
+        "Ayushman Malakar",
+        "Nibir Deka",
+        "Amlanjyoti Das",
+        "Mrinmoy Dutta",
+        "Rituraj Biswas",
+        "Saahil Jain"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Sumit Ghadigaonkar",
+      "squad": [
+        "Denish Das",
+        "Sumit Ghadigaonkar",
+        "Akash Sengupta",
+        "Rishav Das",
+        "Jitumoni Kalita",
+        "Ayushman Malakar",
+        "Nibir Deka",
+        "Amlanjyoti Das",
+        "Mrinmoy Dutta",
+        "Rituraj Biswas",
+        "Saahil Jain"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42282,
+    "url": "https://khelnow.com/live-cricket-score/uttar-pradesh-vs-assam-vijay-hazare-trophy-elite-24th-december-2026-42282",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

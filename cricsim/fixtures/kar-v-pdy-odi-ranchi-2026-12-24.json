@@ -1,0 +1,113 @@
+{
+  "id": "kar-v-pdy-odi-ranchi-2026-12-24",
+  "title": "Karnataka v Puducherry",
+  "date": "2026-12-24",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Taurian World School Ground, Ranchi",
+  "venue_search": "taurian world school ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Karnataka",
+      "short": "KAR",
+      "players": [
+        "Nikin Jose",
+        "Mayank Agarwal",
+        "Devdutt Padikkal",
+        "KV Aneesh",
+        "Anvay Dravid",
+        "Smaran-R",
+        "Shreyas Gopal",
+        "Manvanth Kumar",
+        "Shreesha Achar",
+        "Vidhwath Kaverappa",
+        "Prasidh Krishna"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Smaran-R",
+      "squad": [
+        "Nikin Jose",
+        "Mayank Agarwal",
+        "Devdutt Padikkal",
+        "KV Aneesh",
+        "Anvay Dravid",
+        "Smaran-R",
+        "Shreyas Gopal",
+        "Manvanth Kumar",
+        "Shreesha Achar",
+        "Vidhwath Kaverappa",
+        "Prasidh Krishna"
+      ]
+    },
+    {
+      "name": "Puducherry",
+      "short": "PDY",
+      "players": [
+        "Mohit Kale",
+        "Prasad Pawar",
+        "Gautam Dileep Shastry",
+        "Aman Hakim Khan",
+        "Shashank Singh",
+        "Ankit Sharma",
+        "Vasudevan Nitin Pranaav",
+        "Sagar Trivedi",
+        "Sagar Udeshi",
+        "Parth Vaghani",
+        "Karan Kannan"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Aman Hakim Khan",
+      "squad": [
+        "Mohit Kale",
+        "Prasad Pawar",
+        "Gautam Dileep Shastry",
+        "Aman Hakim Khan",
+        "Shashank Singh",
+        "Ankit Sharma",
+        "Vasudevan Nitin Pranaav",
+        "Sagar Trivedi",
+        "Sagar Udeshi",
+        "Parth Vaghani",
+        "Karan Kannan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42283,
+    "url": "https://khelnow.com/live-cricket-score/karnataka-vs-puducherry-vijay-hazare-trophy-elite-24th-december-2026-42283",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

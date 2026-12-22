@@ -1,0 +1,113 @@
+{
+  "id": "tri-v-odi-odi-ranchi-2026-12-24",
+  "title": "Tripura v Odisha",
+  "date": "2026-12-24",
+  "start_time": "08:45",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "JSCA International Stadium Complex, Ranchi",
+  "venue_search": "jsca international stadium complex",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tripura",
+      "short": "TRI",
+      "players": [
+        "Sentu Sarkar",
+        "Bikramjit Debnath",
+        "Rajat Dey",
+        "Bikramkumar Das",
+        "Sridam Paul",
+        "Abhijit Sarkar",
+        "Manisankar  Murasingh",
+        "Tanmay Ghosh",
+        "Mandeep Singh",
+        "Pravez Sultan",
+        "Ajoy Sarkar"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Manisankar  Murasingh",
+      "squad": [
+        "Sentu Sarkar",
+        "Bikramjit Debnath",
+        "Rajat Dey",
+        "Bikramkumar Das",
+        "Sridam Paul",
+        "Abhijit Sarkar",
+        "Manisankar  Murasingh",
+        "Tanmay Ghosh",
+        "Mandeep Singh",
+        "Pravez Sultan",
+        "Ajoy Sarkar"
+      ]
+    },
+    {
+      "name": "Odisha",
+      "short": "ODI",
+      "players": [
+        "Aditya Rout",
+        "Swastik Samal",
+        "Om T Munde",
+        "Subhranshu Senapati",
+        "Kartik Biswal",
+        "Rajesh Dhuper",
+        "Soumya Biswal",
+        "Rajesh Mohanty",
+        "Debabrata Pradhan",
+        "Pradeep Pradhan",
+        "Badal Biswal"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Swastik Samal",
+      "squad": [
+        "Aditya Rout",
+        "Swastik Samal",
+        "Om T Munde",
+        "Subhranshu Senapati",
+        "Kartik Biswal",
+        "Rajesh Dhuper",
+        "Soumya Biswal",
+        "Rajesh Mohanty",
+        "Debabrata Pradhan",
+        "Pradeep Pradhan",
+        "Badal Biswal"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42280,
+    "url": "https://khelnow.com/live-cricket-score/tripura-vs-odisha-vijay-hazare-trophy-elite-24th-december-2026-42280",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}
