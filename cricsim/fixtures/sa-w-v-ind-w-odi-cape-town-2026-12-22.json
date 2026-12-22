@@ -12,32 +12,32 @@
   "city": "Cape Town",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. India Women won the toss and bat first.",
   "teams": [
     {
       "name": "South Africa Women",
       "short": "SA-W",
       "players": [
         "Laura Wolvaardt",
-        "Tazmin Brits",
+        "Alexandra Candler",
         "Anneke Bosch",
         "Sune Luus",
         "Marizanne Kapp",
-        "Sinalo Jafta",
         "Annerie Dercksen",
+        "Yasmeen Khan",
         "Nadine de Klerk",
-        "Caitlin Wyngaard",
         "Ayabonga Khaka",
+        "Tumi Sekhukhune",
         "Nonkululeko Mlaba"
       ],
       "roles": [
         "BAT",
+        "AR",
         "BAT",
         "BAT",
-        "BAT",
+        "AR",
         "AR",
         "WK",
-        "AR",
         "AR",
         "BOWL",
         "BOWL",
@@ -65,14 +65,14 @@
         "Pratika Rawal",
         "Smriti Mandhana",
         "Shafali Verma",
-        "Harmanpreet Kaur",
         "Jemimah Rodrigues",
+        "Harmanpreet Kaur",
         "Deepti Sharma",
         "Richa Ghosh",
         "Prema Rawat",
         "Sayali Satghare",
-        "Shree Charani",
-        "Kranti Gaud"
+        "Jintimani Kalita",
+        "Shree Charani"
       ],
       "roles": [
         "BAT",
@@ -107,7 +107,8 @@
     "kn": 38355,
     "url": "https://khelnow.com/live-cricket-score/south-africa-women-vs-india-women-india-women-tour-of-south-africa-22nd-december-2026-38355",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "india-women-tour-of-south-africa-2026"
+  "series_id": "india-women-tour-of-south-africa-2026",
+  "batting_first": 1
 }
