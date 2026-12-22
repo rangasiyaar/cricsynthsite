@@ -12,38 +12,38 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. India won the toss and bowl first.",
   "teams": [
     {
       "name": "India",
       "short": "IND",
       "players": [
-        "Rohit Sharma",
-        "Shubman Gill",
-        "Virat Kohli",
+        "Abhishek Sharma",
+        "Vaibhav Sooryavanshi",
         "Ishan Kishan",
-        "KL Rahul",
-        "Washington Sundar",
-        "Nitish Kumar Reddy",
-        "Ravindra Jadeja",
-        "Gurnoor Singh Brar",
-        "Mohammed Siraj",
-        "Jasprit Bumrah"
+        "Shreyas Iyer",
+        "N. Tilak Varma",
+        "Naman Dhir",
+        "Shivam Dube",
+        "Axar Patel",
+        "Arshdeep Singh",
+        "Varun Chakaravarthy",
+        "Prince Yadav"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
         "WK",
-        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
         "AR",
         "AR",
         "BOWL",
         "BOWL",
         "BOWL"
       ],
-      "captain": "Shubman Gill",
+      "captain": "Shreyas Iyer",
       "squad": [
         "Rohit Sharma",
         "Shubman Gill",
@@ -63,22 +63,22 @@
       "short": "SL",
       "players": [
         "Pathum Nissanka",
-        "Kamindu Mendis",
+        "Lahiru Udara",
         "Kusal Mendis",
-        "Pavan Rathnayake",
+        "Kamindu Mendis",
         "Janith Liyanage",
         "Dasun Shanaka",
-        "Wanindu Hasaranga",
-        "Dunith Wellalage",
-        "Dushmantha Chameera",
-        "Asitha Fernando",
-        "Dilshan Madushanka"
+        "Chamindu Wickramasinghe",
+        "Tharindu Ratnayake",
+        "Maheesh Theekshana",
+        "Eshan Malinga",
+        "Nuwan Thushara"
       ],
       "roles": [
         "BAT",
-        "AR",
-        "WK",
         "BAT",
+        "WK",
+        "AR",
         "AR",
         "AR",
         "AR",
@@ -107,7 +107,8 @@
     "kn": 38225,
     "url": "https://khelnow.com/live-cricket-score/india-vs-sri-lanka-sri-lanka-tour-of-india-22nd-december-2026-38225",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "sri-lanka-tour-of-india-2026"
+  "series_id": "sri-lanka-tour-of-india-2026",
+  "batting_first": 1
 }
