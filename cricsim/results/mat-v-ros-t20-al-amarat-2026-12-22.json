@@ -1,0 +1,386 @@
+{
+ "id": "mat-v-ros-t20-al-amarat-2026-12-22",
+ "innings": [
+  {
+   "team": "Majees Titans",
+   "runs": 196,
+   "wickets": 5,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Abhinav Sharma",
+     "dismissal": "c H Ul Wahab b HA Shah",
+     "runs": 73,
+     "balls": 46,
+     "fours": 5,
+     "sixes": 4
+    },
+    {
+     "name": "Aamir Kaleem",
+     "dismissal": "c H Ul Wahab b M Nadeem",
+     "runs": 17,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Hammad Mirza",
+     "dismissal": "c A K Khan b S Raj",
+     "runs": 28,
+     "balls": 18,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Wasim Ali",
+     "dismissal": "lbw b S Raj",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vinayak Shukla",
+     "dismissal": "c & b S Raj",
+     "runs": 20,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Adnan Khan",
+     "dismissal": "not out",
+     "runs": 24,
+     "balls": 20,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Syed Amir Shah",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sagar Parmar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mohammed Nadeem",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Hassnain Ali Shah",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Madhav Nagulluri",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abdul Khaliq Khan",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 3
+    },
+    {
+     "name": "Sabin Raj",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aamir Kaleem",
+     "score": 37,
+     "over": "4.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Hammad Mirza",
+     "score": 89,
+     "over": "9.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Wasim Ali",
+     "score": 89,
+     "over": "9.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vinayak Shukla",
+     "score": 128,
+     "over": "13.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Abhinav Sharma",
+     "score": 158,
+     "over": "16.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 15,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 58
+  },
+  {
+   "team": "Royal Oman Stallions",
+   "runs": 196,
+   "wickets": 10,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Usman Shah",
+     "dismissal": "lbw b J Shafiq",
+     "runs": 8,
+     "balls": 5,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Mujibur Ali",
+     "dismissal": "b J Shafiq",
+     "runs": 6,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Hasnain Ul Wahab",
+     "dismissal": "c & b A Shah",
+     "runs": 27,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Sabin Raj",
+     "dismissal": "c & b W Ali",
+     "runs": 29,
+     "balls": 13,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Sami Khan",
+     "dismissal": "c V Shukla b A Kaleem",
+     "runs": 14,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Junaid Ahmad",
+     "dismissal": "c A Kaleem b UB Ullah",
+     "runs": 22,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Mohammed Nadeem",
+     "dismissal": "runout (H Mirza)",
+     "runs": 1,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sagar Parmar",
+     "dismissal": "b A Kaleem",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Madhav Nagulluri",
+     "dismissal": "not out",
+     "runs": 26,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Hassnain Ali Shah",
+     "dismissal": "c A Shah b J Shafiq",
+     "runs": 47,
+     "balls": 22,
+     "fours": 4,
+     "sixes": 4
+    },
+    {
+     "name": "Abdul Khaliq Khan",
+     "dismissal": "runout (H Mirza)",
+     "runs": 8,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jan Shafiq",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Hamd Ullah Khalil",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Aamir Kaleem",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Wasim Ali",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Syed Amir Shah",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ubaid Ullah",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Usman Shah",
+     "score": 10,
+     "over": "0.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mujibur Ali",
+     "score": 18,
+     "over": "2.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sabin Raj",
+     "score": 72,
+     "over": "5.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Hasnain Ul Wahab",
+     "score": 78,
+     "over": "6.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Junaid Ahmad",
+     "score": 108,
+     "over": "10.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sami Khan",
+     "score": 110,
+     "over": "11.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sagar Parmar",
+     "score": 110,
+     "over": "11.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Mohammed Nadeem",
+     "score": 112,
+     "over": "12.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Hassnain Ali Shah",
+     "score": 177,
+     "over": "18.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Abdul Khaliq Khan",
+     "score": 196,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 4,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}
