@@ -1,0 +1,113 @@
+{
+  "id": "ysg-v-mat-t20-al-amarat-2026-12-23",
+  "title": "Yalla Shabab Giants v Majees Titans",
+  "date": "2026-12-23",
+  "start_time": "20:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Oman D20 League · Final",
+  "comp_key": "oman-d20-league",
+  "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1), Al Amarat",
+  "venue_search": "al amerat cricket ground oman cricket (ministry turf 1)",
+  "city": "Al Amarat",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Yalla Shabab Giants",
+      "short": "YSG",
+      "players": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Shah Faisal",
+        "Farman Ullah",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Shravan Sharat Mohan Kurup",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat",
+        "Sanju Sanjeev"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Ameer Zeeshan Nazar",
+      "squad": [
+        "Aashish Mahesh",
+        "Ameer Zeeshan Nazar",
+        "Shah Faisal",
+        "Farman Ullah",
+        "Kamaleeshwaran Ambikapathy",
+        "Narayan Saishiv",
+        "Shravan Sharat Mohan Kurup",
+        "Usman Afridi",
+        "Yashas GL",
+        "Zohaib Amanat",
+        "Sanju Sanjeev"
+      ]
+    },
+    {
+      "name": "Majees Titans",
+      "short": "MAT",
+      "players": [
+        "Aamir Kaleem",
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hamd Ullah Khalil",
+        "Hammad Mirza",
+        "Jan Shafiq",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "AR"
+      ],
+      "captain": "Aamir Kaleem",
+      "squad": [
+        "Aamir Kaleem",
+        "Abhinav Sharma",
+        "Adnan Khan",
+        "Aryan Bisht",
+        "Hamd Ullah Khalil",
+        "Hammad Mirza",
+        "Jan Shafiq",
+        "Syed Amir Shah",
+        "Ubaid Ullah",
+        "Vinayak Shukla",
+        "Wasim Ali"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42335,
+    "url": "https://khelnow.com/live-cricket-score/yalla-shabab-giants-vs-tba-oman-d20-league-23rd-december-2026-42335",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "oman-d20-league-2026"
+}
