@@ -12,7 +12,7 @@
   "city": "Al Amarat",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Majees Titans won the toss and bowl first.",
   "teams": [
     {
       "name": "Yalla Shabab Giants",
@@ -20,28 +20,28 @@
       "players": [
         "Aashish Mahesh",
         "Ameer Zeeshan Nazar",
-        "Shah Faisal",
         "Farman Ullah",
-        "Kamaleeshwaran Ambikapathy",
-        "Narayan Saishiv",
-        "Shravan Sharat Mohan Kurup",
-        "Usman Afridi",
-        "Yashas GL",
         "Zohaib Amanat",
-        "Sanju Sanjeev"
+        "Sanju Sanjeev",
+        "Narayan Saishiv",
+        "Kamaleeshwaran Ambikapathy",
+        "Usman Afridi",
+        "Shravan Sharat Mohan Kurup",
+        "Shakeel Ahmed",
+        "Yashas GL"
       ],
       "roles": [
         "WK",
         "BAT",
         "BOWL",
-        "BOWL",
-        "AR",
-        "AR",
-        "AR",
-        "AR",
-        "BOWL",
         "BAT",
-        "BAT"
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
       ],
       "captain": "Ameer Zeeshan Nazar",
       "squad": [
@@ -62,30 +62,30 @@
       "name": "Majees Titans",
       "short": "MAT",
       "players": [
-        "Aamir Kaleem",
+        "Vinayak Shukla",
+        "Hammad Mirza",
         "Abhinav Sharma",
         "Adnan Khan",
-        "Aryan Bisht",
+        "Wasim Ali",
+        "Aamir Kaleem",
         "Hamd Ullah Khalil",
-        "Hammad Mirza",
-        "Jan Shafiq",
         "Syed Amir Shah",
         "Ubaid Ullah",
-        "Vinayak Shukla",
-        "Wasim Ali"
+        "Aryan Bisht",
+        "Jan Shafiq"
       ],
       "roles": [
-        "AR",
-        "BAT",
-        "BAT",
-        "BOWL",
-        "AR",
-        "BAT",
-        "BOWL",
-        "BOWL",
-        "BOWL",
         "WK",
-        "AR"
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
       ],
       "captain": "Aamir Kaleem",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42335,
     "url": "https://khelnow.com/live-cricket-score/yalla-shabab-giants-vs-tba-oman-d20-league-23rd-december-2026-42335",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "oman-d20-league-2026"
+  "series_id": "oman-d20-league-2026",
+  "batting_first": 0
 }
