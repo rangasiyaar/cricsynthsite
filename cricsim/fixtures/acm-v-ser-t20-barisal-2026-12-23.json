@@ -12,34 +12,34 @@
   "city": "Barisal",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Seven Rings won the toss and bowl first.",
   "teams": [
     {
       "name": "Acme",
       "short": "ACM",
       "players": [
+        "Mahmudullah",
         "Mahidul Islam Ankon",
         "Zawad Abrar",
         "Parvez Hossain Emon",
         "Shahadat Hossain Dipu",
-        "Alamin Hossain",
-        "Mahmudullah",
-        "Nayeem Hasan",
-        "Ahrar Amin",
         "Abdul Gaffar Saqlain",
         "Ripon Mondol",
-        "Mukidul Islam"
+        "Mukidul Islam",
+        "Mosaddek Hossain Saikat",
+        "Rakibul Hasan",
+        "Md Rubel"
       ],
       "roles": [
+        "AR",
         "WK",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "AR",
-        "AR",
-        "AR",
         "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -65,36 +65,37 @@
         "Khalid Hasan",
         "Maruf Mridha",
         "Aliss Al Islam"
-      ]
+      ],
+      "captain": "Mahmudullah"
     },
     {
       "name": "Seven Rings",
       "short": "SER",
       "players": [
-        "Mohammad Mithun",
+        "Mustafizur Rahman",
+        "Saif Hassan",
+        "Khaled Ahmed",
         "Zakir Hasan",
-        "MD Anamul Haque",
-        "Shadman Islam",
-        "Rayan Rafsan Rahman",
         "Shamim Hossain Patwari",
-        "Anisul Islam Emon",
-        "Taijul Islam",
-        "Mrittunjoy Chowdhury",
+        "Mohammad Mithun",
+        "Sheikh Paevez Jibon",
         "Mahfuzur Rahman Rabby",
-        "Saif Hassan"
+        "Anisul Islam Emon",
+        "Tafsir Arafat Tasib",
+        "Rohanat Doullah Borson"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
+        "BOWL",
         "AR",
         "BOWL",
+        "BAT",
+        "AR",
+        "WK",
         "BOWL",
         "BOWL",
-        "AR"
+        "AR",
+        "BAT",
+        "BOWL"
       ],
       "squad": [
         "Mohammad Mithun",
@@ -119,14 +120,16 @@
         "Khaled Ahmed",
         "Tafsir Arafat Tasib",
         "Ifran Hossain"
-      ]
+      ],
+      "captain": "Mustafizur Rahman"
     }
   ],
   "live": {
     "kn": 42336,
     "url": "https://khelnow.com/live-cricket-score/acme-vs-seven-rings-d3-t20-trophy-23rd-december-2026-42336",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "d3-t20-trophy-2026"
+  "series_id": "d3-t20-trophy-2026",
+  "batting_first": 0
 }
