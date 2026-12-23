@@ -1,0 +1,323 @@
+{
+ "id": "thi-v-uzk-t20i-bangkok-2026-12-23",
+ "innings": [
+  {
+   "team": "Uzbekistan",
+   "runs": 75,
+   "wickets": 10,
+   "overs": "16.1",
+   "batting": [
+    {
+     "name": "Shermukhammad Shermatov",
+     "dismissal": "c W Ngowhuad b A Lazarus",
+     "runs": 29,
+     "balls": 27,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Ali Mumtaz",
+     "dismissal": "c P Thongsa b A Wichakam",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Moiz Ul Aziz",
+     "dismissal": "c A Lazarus b Chanchai Pengkumta",
+     "runs": 2,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Syed Mansoor Syed",
+     "dismissal": "b Nopphon Senamontree",
+     "runs": 2,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nikhil",
+     "dismissal": "c (sub S Maliwan) b Nopphon Senamontree",
+     "runs": 14,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Luqman Hussan",
+     "dismissal": "c C Chatphaisan b Nopphon Senamontree",
+     "runs": 6,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Shivam Kumar",
+     "dismissal": "c (sub S Maliwan) b Nopphon Senamontree",
+     "runs": 9,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ujjwal Prakash",
+     "dismissal": "b A Lazarus",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Asadbek Musaev",
+     "dismissal": "b A Lazarus",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Muhammad Adil",
+     "dismissal": "runout (Chanchai Pengkumta)",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Asad Ullah",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Wiraphan Ngowhuad",
+     "overs": "2.1",
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Aruesanan Wichakam",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Chanchai Pengkumta",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Pattarapol Jirapatananukul",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nopphon Senamontree",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Austin Lazarus",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ali Mumtaz",
+     "score": 5,
+     "over": "1.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Moiz Ul Aziz",
+     "score": 13,
+     "over": "4.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Syed Mansoor Syed",
+     "score": 35,
+     "over": "8.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Shermukhammad Shermatov",
+     "score": 47,
+     "over": "9.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nikhil",
+     "score": 53,
+     "over": "10.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Luqman Hussan",
+     "score": 68,
+     "over": "14.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shivam Kumar",
+     "score": 69,
+     "over": "14.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Asadbek Musaev",
+     "score": 74,
+     "over": "15.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Ujjwal Prakash",
+     "score": 75,
+     "over": "15.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Muhammad Adil",
+     "score": 75,
+     "over": "16.1"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 0,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 16
+  },
+  {
+   "team": "Thailand",
+   "runs": 76,
+   "wickets": 1,
+   "overs": "6.4",
+   "batting": [
+    {
+     "name": "Phiriyapong Suanchuai",
+     "dismissal": "not out",
+     "runs": 17,
+     "balls": 19,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Pattarapol Jirapatananukul",
+     "dismissal": "b A Ullah",
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Yodsak Saranonnakkun",
+     "dismissal": "not out",
+     "runs": 29,
+     "balls": 17,
+     "fours": 5,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Muhammad Adil",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Asad Ullah",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Asadbek Musaev",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nikhil",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Luqman Hussan",
+     "overs": "0.4",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Pattarapol Jirapatananukul",
+     "score": 28,
+     "over": "1.5"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 4,
+    "w": 18,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Thailand won",
+ "winner": "Thailand"
+}
