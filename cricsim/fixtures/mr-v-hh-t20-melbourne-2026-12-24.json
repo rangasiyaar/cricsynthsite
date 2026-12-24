@@ -12,23 +12,23 @@
   "city": "Melbourne",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Melbourne Renegades won the toss and bowl first.",
   "teams": [
     {
       "name": "Melbourne Renegades",
       "short": "MR",
       "players": [
-        "Jake Fraser-McGurk",
         "Josh Brown",
+        "Jake Fraser-McGurk",
         "Harry Dixon",
         "Jonny Bairstow",
         "Michael Bracewell",
         "Will Sutherland",
         "Ben Manenti",
         "Tom Stewart Rogers",
-        "Sam Elliott",
         "Matt Hennig",
-        "Callum Stow"
+        "Callum Stow",
+        "Mustafizur Rahman"
       ],
       "roles": [
         "BAT",
@@ -107,7 +107,8 @@
     "kn": 40537,
     "url": "https://khelnow.com/live-cricket-score/melbourne-renegades-vs-hobart-hurricanes-big-bash-league-24th-december-2026-40537",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 1
 }
