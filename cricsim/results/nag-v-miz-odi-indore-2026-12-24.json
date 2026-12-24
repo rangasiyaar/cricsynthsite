@@ -1,0 +1,403 @@
+{
+ "id": "nag-v-miz-odi-indore-2026-12-24",
+ "innings": [
+  {
+   "team": "Mizoram",
+   "runs": 321,
+   "wickets": 7,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Manender Singh",
+     "dismissal": "c C Bist b S Kumar",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sahil Reza",
+     "dismissal": "c & b K Kense",
+     "runs": 11,
+     "balls": 34,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Johan Lalbiakkima",
+     "dismissal": "c S Rupero b S Kumar",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chinmay Sutar",
+     "dismissal": "not out",
+     "runs": 214,
+     "balls": 156,
+     "fours": 21,
+     "sixes": 7
+    },
+    {
+     "name": "Vikash Kumar",
+     "dismissal": "b K Kense",
+     "runs": 26,
+     "balls": 45,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Joseph Lalthankhuma",
+     "dismissal": "b K Kense",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Khiangte Vanrotlinga",
+     "dismissal": "lbw b R Jonathan",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jehu Anderson",
+     "dismissal": "c JB Ozukum b S Kumar",
+     "runs": 48,
+     "balls": 57,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Kuldip Yadav",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anil Gupta",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 80,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Saurav Kumar",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Khrievitso Kense",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 6
+    },
+    {
+     "name": "Imliwati Lemtur",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 73,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Joshua Ozukum",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Manender Singh",
+     "score": 1,
+     "over": "1.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Johan Lalbiakkima",
+     "score": 1,
+     "over": "1.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sahil Reza",
+     "score": 38,
+     "over": "9.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vikash Kumar",
+     "score": 116,
+     "over": "25.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Joseph Lalthankhuma",
+     "score": 117,
+     "over": "25.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Khiangte Vanrotlinga",
+     "score": 120,
+     "over": "26.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jehu Anderson",
+     "score": 289,
+     "over": "48.2"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 1,
+    "w": 14,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 39
+  },
+  {
+   "team": "Nagaland",
+   "runs": 317,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Joshua Ozukum",
+     "dismissal": "b K Yadav",
+     "runs": 7,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Hokaito Zhimomi",
+     "dismissal": "runout (KL Vanrotlinga)",
+     "runs": 111,
+     "balls": 92,
+     "fours": 7,
+     "sixes": 5
+    },
+    {
+     "name": "Zipa Pohena",
+     "dismissal": "c K Yadav b J Lalbiakkima",
+     "runs": 26,
+     "balls": 24,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Rongsen Jonathan",
+     "dismissal": "c Manender Singh b K Yadav",
+     "runs": 104,
+     "balls": 117,
+     "fours": 8,
+     "sixes": 1
+    },
+    {
+     "name": "Chetan Bist",
+     "dismissal": "c KL Vanrotlinga b C Sutar",
+     "runs": 23,
+     "balls": 22,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Nchumbemo Humtsoe",
+     "dismissal": "c J Anderson b C Sutar",
+     "runs": 5,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sedezhalie Rupero",
+     "dismissal": "runout (KL Vanrotlinga)",
+     "runs": 23,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Imliwati Lemtur",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Khrievitso Kense",
+     "dismissal": "runout (KL Vanrotlinga)",
+     "runs": 6,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Saurav Kumar",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Khiangte Vanrotlinga",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Kuldip Yadav",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sahil Reza",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lalthianawma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 76,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Johan Lalbiakkima",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chinmay Sutar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "B Lalnunfela",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Joshua Ozukum",
+     "score": 14,
+     "over": "3.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Zipa Pohena",
+     "score": 66,
+     "over": "11.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Hokaito Zhimomi",
+     "score": 192,
+     "over": "31.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Chetan Bist",
+     "score": 241,
+     "over": "39.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Nchumbemo Humtsoe",
+     "score": 267,
+     "over": "43.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Rongsen Jonathan",
+     "score": 306,
+     "over": "48.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sedezhalie Rupero",
+     "score": 309,
+     "over": "49.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Khrievitso Kense",
+     "score": 315,
+     "over": "49.4"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 4,
+    "w": 1,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
