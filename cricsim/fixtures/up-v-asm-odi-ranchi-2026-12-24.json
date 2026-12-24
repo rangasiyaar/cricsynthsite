@@ -12,38 +12,38 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Uttar Pradesh won the toss and bat first.",
   "teams": [
     {
       "name": "Uttar Pradesh",
       "short": "UP",
       "players": [
-        "Karan Sharma",
-        "Aryan Juyal",
-        "Priyam Garg",
-        "Rinku Singh",
-        "Sameer Rizvi",
-        "Vipraj Nigam",
         "Dhruv Jurel",
-        "Kuldeep Yadav",
+        "Aryan Juyal",
         "Karan Chaudhary",
-        "Vaibhav Chaudhary",
-        "Kartik Tyagi"
+        "Sameer Rizvi",
+        "Rinku Singh",
+        "Priyam Garg",
+        "Abhishek Goswami",
+        "Vipraj Nigam",
+        "Kunal Tyagi",
+        "Kuldeep Yadav",
+        "Zeeshan Ansari"
       ],
       "roles": [
-        "AR",
         "WK",
         "BAT",
         "BAT",
         "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "AR",
-        "BAT",
         "BOWL",
-        "BAT",
         "BOWL",
         "BOWL"
       ],
-      "captain": "Karan Sharma",
+      "captain": "Rinku Singh",
       "squad": [
         "Karan Sharma",
         "Aryan Juyal",
@@ -62,30 +62,30 @@
       "name": "Assam",
       "short": "ASM",
       "players": [
-        "Denish Das",
         "Sumit Ghadigaonkar",
-        "Akash Sengupta",
-        "Rishav Das",
-        "Jitumoni Kalita",
-        "Ayushman Malakar",
+        "Saurav Dihingia",
         "Nibir Deka",
-        "Amlanjyoti Das",
-        "Mrinmoy Dutta",
+        "Akash Sengupta",
+        "Jitumoni Kalita",
+        "Saahil Jain",
+        "Ayushman Malakar",
+        "Denish Das",
         "Rituraj Biswas",
-        "Saahil Jain"
+        "Amlanjyoti Das",
+        "Mrinmoy Dutta"
       ],
       "roles": [
-        "BOWL",
         "WK",
         "BAT",
+        "AR",
+        "BAT",
         "BAT",
         "BAT",
         "AR",
-        "AR",
         "BOWL",
         "BOWL",
         "BOWL",
-        "BAT"
+        "BOWL"
       ],
       "captain": "Sumit Ghadigaonkar",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42282,
     "url": "https://khelnow.com/live-cricket-score/uttar-pradesh-vs-assam-vijay-hazare-trophy-elite-24th-december-2026-42282",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
