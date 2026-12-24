@@ -1,0 +1,343 @@
+{
+ "id": "jk-v-sau-odi-bengaluru-2026-12-24",
+ "innings": [
+  {
+   "team": "Jammu & Kashmir",
+   "runs": 290,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Qamran Iqbal",
+     "dismissal": "b C Sakariya",
+     "runs": 29,
+     "balls": 26,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Shubham Khajuria",
+     "dismissal": "c H Pangalia b C Sakariya",
+     "runs": 29,
+     "balls": 23,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Yawer Hassan",
+     "dismissal": "c Harvik Desai b PN Mankad",
+     "runs": 44,
+     "balls": 61,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Shubham Pundir",
+     "dismissal": "c Y Chudasama b PN Mankad",
+     "runs": 46,
+     "balls": 49,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Abdul Samad",
+     "dismissal": "c A Panwar b Y Chudasama",
+     "runs": 25,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Kanhaiya Wadhawan",
+     "dismissal": "not out",
+     "runs": 50,
+     "balls": 60,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Auqib Nabi Dar",
+     "dismissal": "c C Sakariya b PN Mankad",
+     "runs": 3,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vanshaj Sharma",
+     "dismissal": "c C Sakariya b A Panwar",
+     "runs": 21,
+     "balls": 28,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Brijesh Sharma",
+     "dismissal": "c H Pangalia b CS Jani",
+     "runs": 22,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Waseem Bashir",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chetan Sakariya",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 2,
+     "no_balls": 2,
+     "wides": 2
+    },
+    {
+     "name": "Ankur Panwar",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Parth Bhut",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chirag Jani",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Prerak Mankad",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Yuvraj Chudasama",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shubham Khajuria",
+     "score": 48,
+     "over": "6.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Qamran Iqbal",
+     "score": 62,
+     "over": "8.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Shubham Pundir",
+     "score": 151,
+     "over": "24.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Yawer Hassan",
+     "score": 173,
+     "over": "28.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Abdul Samad",
+     "score": 185,
+     "over": "29.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Auqib Nabi Dar",
+     "score": 192,
+     "over": "32.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Vanshaj Sharma",
+     "score": 232,
+     "over": "40.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Brijesh Sharma",
+     "score": 285,
+     "over": "48.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 8,
+    "w": 7,
+    "nb": 3,
+    "p": 0
+   },
+   "powerplay_runs": 74
+  },
+  {
+   "team": "Saurashtra",
+   "runs": 294,
+   "wickets": 4,
+   "overs": "48.2",
+   "batting": [
+    {
+     "name": "Vishvaraj Jadeja",
+     "dismissal": "b V Sharma",
+     "runs": 85,
+     "balls": 64,
+     "fours": 8,
+     "sixes": 4
+    },
+    {
+     "name": "Harvik Desai",
+     "dismissal": "c K Wadhawan b B Sharma",
+     "runs": 85,
+     "balls": 98,
+     "fours": 6,
+     "sixes": 4
+    },
+    {
+     "name": "Prerak Mankad",
+     "dismissal": "c K Wadhawan b W Bashir",
+     "runs": 68,
+     "balls": 62,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Samar Gajjar",
+     "dismissal": "c Y Hassan b V Kumar",
+     "runs": 10,
+     "balls": 23,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chirag Jani",
+     "dismissal": "not out",
+     "runs": 25,
+     "balls": 25,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Hetvik Kotak",
+     "dismissal": "not out",
+     "runs": 16,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Auqib Nabi Dar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 72,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Waseem Bashir",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 59,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Vanshaj Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Brijesh Sharma",
+     "overs": "8.2",
+     "maidens": 0,
+     "runs": 65,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Vishal Kumar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Vishvaraj Jadeja",
+     "score": 150,
+     "over": "22.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Harvik Desai",
+     "score": 189,
+     "over": "31.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Samar Gajjar",
+     "score": 234,
+     "over": "38.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Prerak Mankad",
+     "score": 262,
+     "over": "43.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
