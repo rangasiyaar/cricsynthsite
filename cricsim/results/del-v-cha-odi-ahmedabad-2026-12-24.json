@@ -1,0 +1,449 @@
+{
+ "id": "del-v-cha-odi-ahmedabad-2026-12-24",
+ "innings": [
+  {
+   "team": "Delhi",
+   "runs": 371,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Priyansh Arya",
+     "dismissal": "runout (A Pandey)",
+     "runs": 77,
+     "balls": 72,
+     "fours": 9,
+     "sixes": 2
+    },
+    {
+     "name": "Yash Dhull",
+     "dismissal": "c DA Singh b J Yadav",
+     "runs": 11,
+     "balls": 16,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ayush Doseja",
+     "dismissal": "lbw b J Yadav",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ayush Badoni",
+     "dismissal": "c (sub P Yadav) b J Yadav",
+     "runs": 110,
+     "balls": 84,
+     "fours": 10,
+     "sixes": 4
+    },
+    {
+     "name": "Rishabh Pant",
+     "dismissal": "c B Gondwani b DA Singh",
+     "runs": 69,
+     "balls": 67,
+     "fours": 6,
+     "sixes": 4
+    },
+    {
+     "name": "Tejasvi Dahiya",
+     "dismissal": "c DA Singh b DA Jadeja",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Dev Lakra",
+     "dismissal": "not out",
+     "runs": 57,
+     "balls": 32,
+     "fours": 2,
+     "sixes": 5
+    },
+    {
+     "name": "Harsh Tyagi",
+     "dismissal": "c J Yadav b DA Singh",
+     "runs": 24,
+     "balls": 18,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "dismissal": "lbw b S Majumdar",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Navdeep Saini",
+     "dismissal": "b S Majumdar",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Money Grewal",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sourabh Majumdar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 74,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Dev Aditya Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 105,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Jayant Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Dharmendrasinh Jadeja",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Bharat Gondwani",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ajay Mandal",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Vikalp Tiwari",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Yash Dhull",
+     "score": 40,
+     "over": "5.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ayush Doseja",
+     "score": 42,
+     "over": "5.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Priyansh Arya",
+     "score": 151,
+     "over": "23.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ayush Badoni",
+     "score": 282,
+     "over": "39.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Tejasvi Dahiya",
+     "score": 283,
+     "over": "40.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Rishabh Pant",
+     "score": 287,
+     "over": "41.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Harsh Tyagi",
+     "score": 348,
+     "over": "47.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Digvesh Singh Rathi",
+     "score": 349,
+     "over": "48.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Navdeep Saini",
+     "score": 357,
+     "over": "48.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 17,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 71
+  },
+  {
+   "team": "Chhattisgarh",
+   "runs": 372,
+   "wickets": 8,
+   "overs": "48.5",
+   "batting": [
+    {
+     "name": "Aayush Pandey",
+     "dismissal": "c & b DS Rathi",
+     "runs": 36,
+     "balls": 30,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Jayant Yadav",
+     "dismissal": "c Priyansh Arya b M Grewal",
+     "runs": 10,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Vikalp Tiwari",
+     "dismissal": "runout (Y Dhull)",
+     "runs": 28,
+     "balls": 20,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Sanjeet Desai",
+     "dismissal": "lbw b DS Rathi",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ajay Mandal",
+     "dismissal": "b Priyansh Arya",
+     "runs": 99,
+     "balls": 84,
+     "fours": 16,
+     "sixes": 2
+    },
+    {
+     "name": "Rahul Pradhan",
+     "dismissal": "c Y Dhull b Priyansh Arya",
+     "runs": 84,
+     "balls": 83,
+     "fours": 10,
+     "sixes": 3
+    },
+    {
+     "name": "Pratham Jachak",
+     "dismissal": "b NA Saini",
+     "runs": 22,
+     "balls": 20,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Dev Aditya Singh",
+     "dismissal": "c Y Dhull b NA Saini",
+     "runs": 24,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Bharat Gondwani",
+     "dismissal": "not out",
+     "runs": 38,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Dharmendrasinh Jadeja",
+     "dismissal": "not out",
+     "runs": 16,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Navdeep Saini",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Dev Lakra",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Money Grewal",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 88,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ayush Badoni",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Priyansh Arya",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Harsh Tyagi",
+     "overs": "7.5",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Yash Dhull",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jayant Yadav",
+     "score": 25,
+     "over": "2.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Aayush Pandey",
+     "score": 70,
+     "over": "8.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sanjeet Desai",
+     "score": 77,
+     "over": "10.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vikalp Tiwari",
+     "score": 77,
+     "over": "10.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ajay Mandal",
+     "score": 266,
+     "over": "37.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Rahul Pradhan",
+     "score": 277,
+     "over": "39.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Pratham Jachak",
+     "score": 314,
+     "over": "44.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Dev Aditya Singh",
+     "score": 315,
+     "over": "44.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 9,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
