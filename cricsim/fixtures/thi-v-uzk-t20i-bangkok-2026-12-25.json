@@ -1,0 +1,113 @@
+{
+  "id": "thi-v-uzk-t20i-bangkok-2026-12-25",
+  "title": "Thailand v Uzbekistan",
+  "date": "2026-12-25",
+  "start_time": "08:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Uzbekistan tour of Thailand · 3rd Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Terdthai Cricket Ground, Bangkok",
+  "venue_search": "terdthai cricket ground",
+  "city": "Bangkok",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Thailand",
+      "short": "THI",
+      "players": [
+        "Phiriyapong Suanchuai",
+        "Austin Lazarus",
+        "Yodsak Saranonnakkun",
+        "Pattarapol Jirapatananukul",
+        "Satarut Rungrueang",
+        "Jandre Coetzee",
+        "Chaloemwong Chatphaisan",
+        "Phatummakan Donkaew",
+        "Nopphon Senamontree",
+        "Wiraphan Ngowhuad",
+        "Sarawut Maliwan"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Austin Lazarus",
+      "squad": [
+        "Phiriyapong Suanchuai",
+        "Austin Lazarus",
+        "Yodsak Saranonnakkun",
+        "Pattarapol Jirapatananukul",
+        "Satarut Rungrueang",
+        "Jandre Coetzee",
+        "Chaloemwong Chatphaisan",
+        "Phatummakan Donkaew",
+        "Nopphon Senamontree",
+        "Wiraphan Ngowhuad",
+        "Sarawut Maliwan"
+      ]
+    },
+    {
+      "name": "Uzbekistan",
+      "short": "UZK",
+      "players": [
+        "Ujjwal Prakash",
+        "Nikhil",
+        "Shermukhammad Shermatov",
+        "Shivam Kumar",
+        "Syed Mansoor Syed",
+        "Ali Mumtaz",
+        "Asadbek Musaev",
+        "Luqman Hussan",
+        "Asad Ullah",
+        "Muhammad Adil",
+        "Gaybullaev Azizovich"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Shermukhammad Shermatov",
+      "squad": [
+        "Ujjwal Prakash",
+        "Nikhil",
+        "Shermukhammad Shermatov",
+        "Shivam Kumar",
+        "Syed Mansoor Syed",
+        "Ali Mumtaz",
+        "Asadbek Musaev",
+        "Luqman Hussan",
+        "Asad Ullah",
+        "Muhammad Adil",
+        "Gaybullaev Azizovich"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42353,
+    "url": "https://khelnow.com/live-cricket-score/thailand-vs-uzbekistan-uzbekistan-tour-of-thailand-25th-december-2026-42353",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "uzbekistan-tour-of-thailand-2026"
+}
