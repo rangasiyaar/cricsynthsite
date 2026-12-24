@@ -1,0 +1,428 @@
+{
+ "id": "bgl-v-ker-odi-ranchi-2026-12-24",
+ "innings": [
+  {
+   "team": "Bengal",
+   "runs": 424,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Abishek Porel",
+     "dismissal": "c (sub KB Nair) b A Scaria",
+     "runs": 183,
+     "balls": 142,
+     "fours": 18,
+     "sixes": 6
+    },
+    {
+     "name": "Abhimanyu Easwaran",
+     "dismissal": "c A P Nair b E A Tom",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sudip Kumar Gharami",
+     "dismissal": "c K Prasad b A Scaria",
+     "runs": 44,
+     "balls": 41,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Subham Chatterjee",
+     "dismissal": "runout (A Scaria)",
+     "runs": 42,
+     "balls": 26,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Shakir Habib Gandhi",
+     "dismissal": "b A Praveen",
+     "runs": 19,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Sumanta Gupta",
+     "dismissal": "c (sub A Joseph) b S Joseph",
+     "runs": 10,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Karan Lal",
+     "dismissal": "c S Nizar b S Joseph",
+     "runs": 75,
+     "balls": 43,
+     "fours": 2,
+     "sixes": 8
+    },
+    {
+     "name": "Pradipta Pramanik",
+     "dismissal": "b A Scaria",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sayed Irfan Aftab",
+     "dismissal": "not out",
+     "runs": 30,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Mukesh Kumar",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nikhil Muraleedharan",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 0,
+     "no_balls": 2,
+     "wides": 1
+    },
+    {
+     "name": "Eden Apple Tom",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 75,
+     "wickets": 1,
+     "no_balls": 3,
+     "wides": 1
+    },
+    {
+     "name": "Abijith Praveen",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 75,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akhil Scaria",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 69,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jalaj Saxena",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sijomon Joseph",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 78,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 5
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhimanyu Easwaran",
+     "score": 10,
+     "over": "1.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sudip Kumar Gharami",
+     "score": 105,
+     "over": "13.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Subham Chatterjee",
+     "score": 161,
+     "over": "21.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Shakir Habib Gandhi",
+     "score": 199,
+     "over": "27.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sumanta Gupta",
+     "score": 225,
+     "over": "33.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Karan Lal",
+     "score": 389,
+     "over": "46.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Pradipta Pramanik",
+     "score": 390,
+     "over": "47.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Abishek Porel",
+     "score": 391,
+     "over": "47.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 11,
+    "nb": 5,
+    "p": 0
+   },
+   "powerplay_runs": 71
+  },
+  {
+   "team": "Kerala",
+   "runs": 276,
+   "wickets": 10,
+   "overs": "35.1",
+   "batting": [
+    {
+     "name": "Mohammed Azharuddeen",
+     "dismissal": "c S Mandal b SI Aftab",
+     "runs": 39,
+     "balls": 36,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Jalaj Saxena",
+     "dismissal": "b SI Aftab",
+     "runs": 37,
+     "balls": 26,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Abhishek Pratap Nair",
+     "dismissal": "c SK Gharami b SI Aftab",
+     "runs": 8,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Krishna Prasad",
+     "dismissal": "c A Porel b K Lal",
+     "runs": 31,
+     "balls": 29,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Salman Nizar",
+     "dismissal": "b K Lal",
+     "runs": 15,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Abijith Praveen",
+     "dismissal": "lbw b K Lal",
+     "runs": 15,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Akhil Scaria",
+     "dismissal": "b PJ Pramanik",
+     "runs": 6,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Krishna Devan",
+     "dismissal": "c Shakir Habib Gandhi b S Mandal",
+     "runs": 68,
+     "balls": 35,
+     "fours": 1,
+     "sixes": 8
+    },
+    {
+     "name": "Nikhil Muraleedharan",
+     "dismissal": "c M Kumar b PJ Pramanik",
+     "runs": 35,
+     "balls": 23,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Sijomon Joseph",
+     "dismissal": "c A Porel b PJ Pramanik",
+     "runs": 8,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Eden Apple Tom",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mukesh Kumar",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Soumyadip Mandal",
+     "overs": "7.1",
+     "maidens": 0,
+     "runs": 72,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Sayed Irfan Aftab",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Pradipta Pramanik",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 52,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Karan Lal",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sumanta Gupta",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jalaj Saxena",
+     "score": 65,
+     "over": "7.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Abhishek Pratap Nair",
+     "score": 79,
+     "over": "9.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mohammed Azharuddeen",
+     "score": 102,
+     "over": "13.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Krishna Prasad",
+     "score": 132,
+     "over": "17.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Salman Nizar",
+     "score": 153,
+     "over": "21.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Abijith Praveen",
+     "score": 154,
+     "over": "21.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Akhil Scaria",
+     "score": 190,
+     "over": "24.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Nikhil Muraleedharan",
+     "score": 255,
+     "over": "31.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Sijomon Joseph",
+     "score": 265,
+     "over": "33.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Krishna Devan",
+     "score": 276,
+     "over": "35.1"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 6,
+    "w": 3,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
