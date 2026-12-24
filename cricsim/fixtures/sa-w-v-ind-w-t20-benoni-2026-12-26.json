@@ -1,0 +1,113 @@
+{
+  "id": "sa-w-v-ind-w-t20-benoni-2026-12-26",
+  "title": "South Africa Women v India Women",
+  "date": "2026-12-26",
+  "start_time": "21:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "India Women tour of South Africa · 1st Match",
+  "comp_key": "india-women-tour-of-south-africa",
+  "venue": "Willowmoore Park, Benoni",
+  "venue_search": "willowmoore park",
+  "city": "Benoni",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "South Africa Women",
+      "short": "SA-W",
+      "players": [
+        "Laura Wolvaardt",
+        "Alexandra Candler",
+        "Anneke Bosch",
+        "Sune Luus",
+        "Marizanne Kapp",
+        "Annerie Dercksen",
+        "Yasmeen Khan",
+        "Nadine de Klerk",
+        "Ayabonga Khaka",
+        "Tumi Sekhukhune",
+        "Nonkululeko Mlaba"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Laura Wolvaardt",
+      "squad": [
+        "Laura Wolvaardt",
+        "Alexandra Candler",
+        "Anneke Bosch",
+        "Sune Luus",
+        "Marizanne Kapp",
+        "Annerie Dercksen",
+        "Yasmeen Khan",
+        "Nadine de Klerk",
+        "Ayabonga Khaka",
+        "Tumi Sekhukhune",
+        "Nonkululeko Mlaba"
+      ]
+    },
+    {
+      "name": "India Women",
+      "short": "IND-W",
+      "players": [
+        "Pratika Rawal",
+        "Smriti Mandhana",
+        "Shafali Verma",
+        "Jemimah Rodrigues",
+        "Harmanpreet Kaur",
+        "Deepti Sharma",
+        "Richa Ghosh",
+        "Prema Rawat",
+        "Sayali Satghare",
+        "Jintimani Kalita",
+        "Shree Charani"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Smriti Mandhana",
+      "squad": [
+        "Pratika Rawal",
+        "Smriti Mandhana",
+        "Shafali Verma",
+        "Jemimah Rodrigues",
+        "Harmanpreet Kaur",
+        "Deepti Sharma",
+        "Richa Ghosh",
+        "Prema Rawat",
+        "Sayali Satghare",
+        "Jintimani Kalita",
+        "Shree Charani"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 41701,
+    "url": "https://khelnow.com/live-cricket-score/south-africa-women-vs-india-women-india-women-tour-of-south-africa-26th-december-2026-41701",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "india-women-tour-of-south-africa-2026"
+}
