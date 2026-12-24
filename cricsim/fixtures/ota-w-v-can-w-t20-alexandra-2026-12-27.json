@@ -1,0 +1,113 @@
+{
+  "id": "ota-w-v-can-w-t20-alexandra-2026-12-27",
+  "title": "Otago Sparks v Canterbury Magicians",
+  "date": "2026-12-27",
+  "start_time": "05:00",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Women's Super Smash · 3rd Match",
+  "comp_key": "women-s-super-smash",
+  "venue": "Molyneux Park, Alexandra",
+  "venue_search": "molyneux park",
+  "city": "Alexandra",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Otago Sparks",
+      "short": "OTA-W",
+      "players": [
+        "Abby Fookes",
+        "Suzie Bates",
+        "Saffron Wilson",
+        "Anna Browning",
+        "Anika Todd",
+        "Poppy Jay Watkins",
+        "Emma Black",
+        "Harriett Cuttance",
+        "Hannah OConnor",
+        "Chloe Deerness",
+        "Louisa KotKamp"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Suzie Bates",
+      "squad": [
+        "Abby Fookes",
+        "Suzie Bates",
+        "Saffron Wilson",
+        "Anna Browning",
+        "Anika Todd",
+        "Poppy Jay Watkins",
+        "Emma Black",
+        "Harriett Cuttance",
+        "Hannah OConnor",
+        "Chloe Deerness",
+        "Louisa KotKamp"
+      ]
+    },
+    {
+      "name": "Canterbury Magicians",
+      "short": "CAN-W",
+      "players": [
+        "Kate Anderson",
+        "Olivia Gain",
+        "Kate Chandler",
+        "Hannah Ryan",
+        "Abigale Gerken",
+        "Kate Irwin",
+        "Ciara Hartland",
+        "Samantha Borcoski",
+        "Abby McKissock",
+        "Sarah Asmussen",
+        "Gabby Sullivan"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kate Anderson",
+      "squad": [
+        "Kate Anderson",
+        "Olivia Gain",
+        "Kate Chandler",
+        "Hannah Ryan",
+        "Abigale Gerken",
+        "Kate Irwin",
+        "Ciara Hartland",
+        "Samantha Borcoski",
+        "Abby McKissock",
+        "Sarah Asmussen",
+        "Gabby Sullivan"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42141,
+    "url": "https://khelnow.com/live-cricket-score/otago-sparks-vs-canterbury-magicians-women's-super-smash-26th-december-2026-42141",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "women-s-super-smash-2026"
+}

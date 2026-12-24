@@ -1,0 +1,113 @@
+{
+  "id": "ah-w-v-nb-w-t20-auckland-2026-12-27",
+  "title": "Auckland Hearts v Northern Brave Women",
+  "date": "2026-12-27",
+  "start_time": "05:00",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Women's Super Smash · 2nd Match",
+  "comp_key": "women-s-super-smash",
+  "venue": "Eden Park Outer Oval, Auckland",
+  "venue_search": "eden park outer oval",
+  "city": "Auckland",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Auckland Hearts",
+      "short": "AH-W",
+      "players": [
+        "Elizabeth Buchanan",
+        "Ella Drumm",
+        "Bella Armstrong",
+        "Ayaan Lambat",
+        "Josie Penfold",
+        "Kat Thomas",
+        "Olivia Anderson",
+        "Molly Penfold",
+        "Talia Nicole Hurley",
+        "Amie Hucker",
+        "Eve Meachen"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "AR"
+      ],
+      "captain": "Bella Armstrong",
+      "squad": [
+        "Elizabeth Buchanan",
+        "Ella Drumm",
+        "Bella Armstrong",
+        "Ayaan Lambat",
+        "Josie Penfold",
+        "Kat Thomas",
+        "Olivia Anderson",
+        "Molly Penfold",
+        "Talia Nicole Hurley",
+        "Amie Hucker",
+        "Eve Meachen"
+      ]
+    },
+    {
+      "name": "Northern Brave Women",
+      "short": "NB-W",
+      "players": [
+        "Jess Watkin",
+        "Tash Wakelin",
+        "Annie Ewart",
+        "Caitlin Gurrey",
+        "Marina Lamplough",
+        "Holly Topp",
+        "Marama Downes",
+        "Skye Elizabeth Bowden",
+        "Carol Agafili",
+        "Kayley Knight",
+        "Sophie Court"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Jess Watkin",
+      "squad": [
+        "Jess Watkin",
+        "Tash Wakelin",
+        "Annie Ewart",
+        "Caitlin Gurrey",
+        "Marina Lamplough",
+        "Holly Topp",
+        "Marama Downes",
+        "Skye Elizabeth Bowden",
+        "Carol Agafili",
+        "Kayley Knight",
+        "Sophie Court"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42140,
+    "url": "https://khelnow.com/live-cricket-score/auckland-hearts-vs-northern-brave-women-women's-super-smash-26th-december-2026-42140",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "women-s-super-smash-2026"
+}
