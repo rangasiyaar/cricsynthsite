@@ -12,7 +12,7 @@
   "city": "Cuttack",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sri Lanka won the toss and bowl first.",
   "teams": [
     {
       "name": "India",
@@ -26,9 +26,9 @@
         "Naman Dhir",
         "Shivam Dube",
         "Axar Patel",
+        "Prince Yadav",
         "Arshdeep Singh",
-        "Varun Chakaravarthy",
-        "Prince Yadav"
+        "Varun Chakaravarthy"
       ],
       "roles": [
         "BAT",
@@ -62,26 +62,26 @@
       "name": "Sri Lanka",
       "short": "SL",
       "players": [
-        "Pathum Nissanka",
         "Lahiru Udara",
+        "Sineth Jayawardena",
         "Kusal Mendis",
         "Kamindu Mendis",
-        "Janith Liyanage",
         "Dasun Shanaka",
-        "Chamindu Wickramasinghe",
+        "Janith Liyanage",
         "Tharindu Ratnayake",
-        "Maheesh Theekshana",
+        "Dushmantha Chameera",
         "Eshan Malinga",
+        "Vijayakanth Viyaskanth",
         "Nuwan Thushara"
       ],
       "roles": [
         "BAT",
-        "BAT",
+        "AR",
         "WK",
+        "BAT",
         "AR",
         "AR",
-        "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "BOWL",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 38227,
     "url": "https://khelnow.com/live-cricket-score/india-vs-sri-lanka-sri-lanka-tour-of-india-24th-december-2026-38227",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "sri-lanka-tour-of-india-2026"
+  "series_id": "sri-lanka-tour-of-india-2026",
+  "batting_first": 0
 }
