@@ -1,0 +1,425 @@
+{
+ "id": "guj-v-jha-odi-bengaluru-2026-12-24",
+ "innings": [
+  {
+   "team": "Jharkhand",
+   "runs": 310,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Shikhar Mohan",
+     "dismissal": "lbw b C Gaja",
+     "runs": 35,
+     "balls": 39,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Utkarsh Singh",
+     "dismissal": "c J Patel b A Desai",
+     "runs": 101,
+     "balls": 124,
+     "fours": 10,
+     "sixes": 2
+    },
+    {
+     "name": "Sharandeep Singh",
+     "dismissal": "c U Patel b AR Sharma",
+     "runs": 15,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Kumar Kushagra",
+     "dismissal": "c A Poddar b V Jayswal",
+     "runs": 32,
+     "balls": 38,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Virat Singh",
+     "dismissal": "c A Desai b V Jayswal",
+     "runs": 9,
+     "balls": 18,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anukul Roy",
+     "dismissal": "c empty & b R Bishnoi",
+     "runs": 55,
+     "balls": 32,
+     "fours": 5,
+     "sixes": 3
+    },
+    {
+     "name": "Md Kounain Quraishi",
+     "dismissal": "lbw b R Bishnoi",
+     "runs": 3,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shubh Sharma",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 15,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Sushant Mishra",
+     "dismissal": "c A Poddar b Japgyana Bhatt",
+     "runs": 11,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Arzan Nagwaswalla",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 82,
+     "wickets": 0,
+     "no_balls": 2,
+     "wides": 3
+    },
+    {
+     "name": "Chintan Gaja",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Japgyana Bhatt",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Vishal Jayswal",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 41,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Aarya Desai",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shikhar Mohan",
+     "score": 67,
+     "over": "11.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sharandeep Singh",
+     "score": 103,
+     "over": "17.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kumar Kushagra",
+     "score": 194,
+     "over": "32.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Virat Singh",
+     "score": 214,
+     "over": "38.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Utkarsh Singh",
+     "score": 241,
+     "over": "41.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Md Kounain Quraishi",
+     "score": 247,
+     "over": "43.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Anukul Roy",
+     "score": 292,
+     "over": "47.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sushant Mishra",
+     "score": 310,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 7,
+    "w": 17,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 73
+  },
+  {
+   "team": "Gujarat",
+   "runs": 307,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Smit Patel",
+     "dismissal": "b SK Singh",
+     "runs": 30,
+     "balls": 28,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Aarya Desai",
+     "dismissal": "lbw b H Raj",
+     "runs": 99,
+     "balls": 103,
+     "fours": 8,
+     "sixes": 4
+    },
+    {
+     "name": "Urvil Patel",
+     "dismissal": "c SK Singh b U Singh",
+     "runs": 36,
+     "balls": 36,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Jaymeet Patel",
+     "dismissal": "c Shubh Sharma b U Singh",
+     "runs": 64,
+     "balls": 66,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Ahaan Poddar",
+     "dismissal": "c (sub S Raj) b S Mishra",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "dismissal": "c SK Singh b AS Roy",
+     "runs": 21,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Vishal Jayswal",
+     "dismissal": "c AS Roy b U Singh",
+     "runs": 7,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Chintan Gaja",
+     "dismissal": "b AS Roy",
+     "runs": 5,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "dismissal": "b AS Roy",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Japgyana Bhatt",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Arzan Nagwaswalla",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sushant Mishra",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shubham Kumar Singh",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Harsh Raj",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Anukul Roy",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Utkarsh Singh",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 40,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Md Kounain Quraishi",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Smit Patel",
+     "score": 45,
+     "over": "8.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Urvil Patel",
+     "score": 132,
+     "over": "20.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aarya Desai",
+     "score": 206,
+     "over": "33.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ahaan Poddar",
+     "score": 215,
+     "over": "34.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ashutosh Sharma",
+     "score": 257,
+     "over": "40.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Vishal Jayswal",
+     "score": 266,
+     "over": "41.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Chintan Gaja",
+     "score": 279,
+     "over": "44.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Ravi Bishnoi",
+     "score": 279,
+     "over": "44.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Jaymeet Patel",
+     "score": 281,
+     "over": "45.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 8,
+    "w": 4,
+    "nb": 3,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Jharkhand won",
+ "winner": "Jharkhand"
+}
