@@ -12,34 +12,34 @@
   "city": "Indore",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Arunachal Pradesh won the toss and bowl first.",
   "teams": [
     {
       "name": "Arunachal Pradesh",
       "short": "ARP",
       "players": [
-        "Neelam Obi",
-        "Myendung Singpho",
-        "Takam Jacob",
-        "Salil Malhotra",
-        "Amarjeet Sharma",
-        "Techi Neri",
         "Kamsha Yangfo",
+        "Neelam Obi",
+        "Salil Malhotra",
+        "Chandan Kumar Singh",
+        "Amarjeet Sharma",
         "Shuhel Akhtar Ansari",
-        "Nabam Josh",
+        "Takam Jacob",
+        "Techi Neri",
         "Mibom Mosu",
-        "Darge Bagra"
+        "Darge Bagra",
+        "Myendung Singpho"
       ],
       "roles": [
-        "BAT",
-        "BOWL",
-        "AR",
-        "BAT",
-        "AR",
-        "BOWL",
         "WK",
-        "AR",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -62,23 +62,23 @@
       "name": "Sikkim",
       "short": "SIKM",
       "players": [
-        "Nilesh Lamichaney",
-        "Amit Rajera",
         "Ashish Thapa",
         "Parth Palawat",
+        "Nilesh Lamichaney",
+        "Ankur Malik",
         "Gurinder Singh",
         "Kranthi Kumar",
-        "Satyajeet Bachhav",
-        "Ankur Malik",
-        "Palzor Tamang",
+        "Amit Rajera",
         "Lee Yong Lepcha",
+        "Palzor Tamang",
+        "Satyajeet Bachhav",
         "Abishek Kumar"
       ],
       "roles": [
-        "BAT",
-        "AR",
         "WK",
         "BAT",
+        "BAT",
+        "AR",
         "AR",
         "AR",
         "AR",
@@ -107,7 +107,8 @@
     "kn": 42222,
     "url": "https://khelnow.com/live-cricket-score/arunachal-pradesh-vs-sikkim-vijay-hazare-trophy-plate-24th-december-2026-42222",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-plate-2026"
+  "series_id": "vijay-hazare-trophy-plate-2026",
+  "batting_first": 1
 }

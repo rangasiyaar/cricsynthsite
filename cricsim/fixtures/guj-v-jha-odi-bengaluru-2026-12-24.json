@@ -12,7 +12,7 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Gujarat won the toss and bowl first.",
   "teams": [
     {
       "name": "Gujarat",
@@ -20,27 +20,27 @@
       "players": [
         "Smit Patel",
         "Aarya Desai",
-        "Chintan Gaja",
         "Urvil Patel",
-        "Ahaan Poddar",
         "Jaymeet Patel",
+        "Ahaan Poddar",
         "Ashutosh Sharma",
         "Vishal Jayswal",
+        "Chintan Gaja",
         "Ravi Bishnoi",
-        "Japgyana Bhatt",
-        "Jay Malusare"
+        "Arzan Nagwaswalla",
+        "Japgyana Bhatt"
       ],
       "roles": [
         "BOWL",
         "BAT",
-        "BOWL",
         "WK",
-        "AR",
         "BAT",
+        "AR",
         "BAT",
         "AR",
         "BOWL",
-        "AR",
+        "BOWL",
+        "BOWL",
         "AR"
       ],
       "captain": "Urvil Patel",
@@ -62,27 +62,27 @@
       "name": "Jharkhand",
       "short": "JHA",
       "players": [
-        "Kumar Kushagra",
         "Shikhar Mohan",
         "Utkarsh Singh",
         "Virat Singh",
         "Sharandeep Singh",
-        "Anukul Roy",
-        "Md Kounain Quraishi",
+        "Kumar Kushagra",
         "Shubh Sharma",
+        "Md Kounain Quraishi",
+        "Anukul Roy",
         "Sushant Mishra",
         "Harsh Raj",
         "Shubham Kumar Singh"
       ],
       "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
         "WK",
-        "BAT",
-        "AR",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
         "BOWL",
+        "AR",
+        "AR",
         "BOWL",
         "BAT",
         "AR"
@@ -107,7 +107,8 @@
     "kn": 42290,
     "url": "https://khelnow.com/live-cricket-score/gujarat-vs-jharkhand-vijay-hazare-trophy-elite-24th-december-2026-42290",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
