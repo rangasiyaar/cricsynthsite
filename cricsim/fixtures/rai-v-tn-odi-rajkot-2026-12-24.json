@@ -12,36 +12,36 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Railways won the toss and bowl first.",
   "teams": [
     {
       "name": "Railways",
       "short": "RAI",
       "players": [
-        "Eshaan Goyal",
-        "Jayant Lakhan",
         "Shivam Chaudhary",
-        "Suraj Ahuja",
         "Upendra Yadav",
+        "Jayant Lakhan",
+        "Eshaan Goyal",
+        "Jamshed Alam",
         "Mohit Raut",
         "Varun",
-        "Rahul Sharma",
         "Zubair Ali",
-        "Pradhyumn Parikh",
-        "Harshal Jadhav"
+        "Harshal Jadhav",
+        "Kush Marathe",
+        "Damandeep Singh"
       ],
       "roles": [
-        "BAT",
-        "BAT",
         "AR",
         "WK",
         "BAT",
         "BAT",
         "BOWL",
+        "BAT",
         "BOWL",
         "BAT",
         "AR",
-        "AR"
+        "BAT",
+        "BAT"
       ],
       "captain": "Shivam Chaudhary",
       "squad": [
@@ -67,12 +67,12 @@
         "Narayan Jagadeesan",
         "Andre Siddarth",
         "Sai Kishore",
-        "S Mohamed Ali",
-        "Sonu Yadav",
-        "Deepesh Devendran",
-        "Gurjapneet Singh",
         "Pradosh Ranjan Paul",
-        "Jhatavedh Subramanyan"
+        "Sonu Yadav",
+        "Sunny Sandhu",
+        "S Ajith Ram",
+        "Jhatavedh Subramanyan",
+        "Deepesh Devendran"
       ],
       "roles": [
         "BAT",
@@ -80,11 +80,11 @@
         "WK",
         "BAT",
         "BOWL",
-        "AR",
-        "AR",
-        "BOWL",
-        "BOWL",
         "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Sai Sudharsan",
@@ -107,7 +107,8 @@
     "kn": 42289,
     "url": "https://khelnow.com/live-cricket-score/railways-vs-tamil-nadu-vijay-hazare-trophy-elite-24th-december-2026-42289",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
