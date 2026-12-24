@@ -1,0 +1,113 @@
+{
+  "id": "ch-w-v-wb-w-t20-palmerston-north-2026-12-27",
+  "title": "Central Hinds v Wellington Blaze",
+  "date": "2026-12-27",
+  "start_time": "04:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Women's Super Smash · 1st Match",
+  "comp_key": "women-s-super-smash",
+  "venue": "Fitzherbert Park, Palmerston North",
+  "venue_search": "fitzherbert park",
+  "city": "Palmerston North",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Central Hinds",
+      "short": "CH-W",
+      "players": [
+        "Emma McLeod",
+        "Georgia Kate Atkinson",
+        "Cate Pedersen",
+        "Yasmeen Kareem",
+        "Kerry-Anne Tomlinson",
+        "Kate Gaging",
+        "Ashtuti Kumar",
+        "Aniela Apperley",
+        "Elizabeth Cohr",
+        "Grace Foreman",
+        "Jessica Ogden"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Emma McLeod",
+      "squad": [
+        "Emma McLeod",
+        "Georgia Kate Atkinson",
+        "Cate Pedersen",
+        "Yasmeen Kareem",
+        "Kerry-Anne Tomlinson",
+        "Kate Gaging",
+        "Ashtuti Kumar",
+        "Aniela Apperley",
+        "Elizabeth Cohr",
+        "Grace Foreman",
+        "Jessica Ogden"
+      ]
+    },
+    {
+      "name": "Wellington Blaze",
+      "short": "WB-W",
+      "players": [
+        "Rebecca Burns",
+        "Hannah Francis",
+        "Isy Parry",
+        "Isla McKenzie",
+        "Xara Jetly",
+        "Neha Ramanathan",
+        "Sam Mackinder",
+        "Jessica Simmons",
+        "Rachel Bryant",
+        "Natasha Codyre",
+        "Nicole Baird"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Rebecca Burns",
+      "squad": [
+        "Rebecca Burns",
+        "Hannah Francis",
+        "Isy Parry",
+        "Isla McKenzie",
+        "Xara Jetly",
+        "Neha Ramanathan",
+        "Sam Mackinder",
+        "Jessica Simmons",
+        "Rachel Bryant",
+        "Natasha Codyre",
+        "Nicole Baird"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42139,
+    "url": "https://khelnow.com/live-cricket-score/central-hinds-vs-wellington-blaze-women's-super-smash-26th-december-2026-42139",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "women-s-super-smash-2026"
+}
