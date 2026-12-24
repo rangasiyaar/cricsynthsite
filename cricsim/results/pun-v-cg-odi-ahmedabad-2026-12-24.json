@@ -1,0 +1,427 @@
+{
+ "id": "pun-v-cg-odi-ahmedabad-2026-12-24",
+ "innings": [
+  {
+   "team": "Punjab",
+   "runs": 269,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Harnoor Pannu",
+     "dismissal": "c M Vohra b R Angad Bawa",
+     "runs": 10,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Arjun Rajput",
+     "dismissal": "c R Angad Bawa b J Singh Sandhu",
+     "runs": 14,
+     "balls": 29,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Anmolpreet Singh",
+     "dismissal": "c M Vohra b N Birla",
+     "runs": 61,
+     "balls": 71,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Uday Saharan",
+     "dismissal": "c Arjit Pannu b M Singh",
+     "runs": 92,
+     "balls": 93,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Ramandeep Singh",
+     "dismissal": "c Devang Kaushik b R Angad Bawa",
+     "runs": 35,
+     "balls": 36,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Sanvir Singh",
+     "dismissal": "c Arjit Pannu b M Singh",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anmol Malhotra",
+     "dismissal": "not out",
+     "runs": 27,
+     "balls": 35,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Harpreet Brar",
+     "dismissal": "not out",
+     "runs": 17,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mandeep Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Jagjit Singh Sandhu",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 50,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Raj Angad Bawa",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Nishunk Birla",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Somit",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chiragvir Dhindsa",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Devang Kaushik",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Harnoor Pannu",
+     "score": 21,
+     "over": "8.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Arjun Rajput",
+     "score": 29,
+     "over": "9.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Uday Saharan",
+     "score": 181,
+     "over": "35.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Anmolpreet Singh",
+     "score": 183,
+     "over": "36.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sanvir Singh",
+     "score": 188,
+     "over": "37.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ramandeep Singh",
+     "score": 232,
+     "over": "45.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 32
+  },
+  {
+   "team": "Chandigarh",
+   "runs": 226,
+   "wickets": 10,
+   "overs": "49.1",
+   "batting": [
+    {
+     "name": "Gurneet Singh",
+     "dismissal": "c M Markande b H Brar",
+     "runs": 15,
+     "balls": 26,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Manan Vohra",
+     "dismissal": "b G Singh",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Devang Kaushik",
+     "dismissal": "c RM Singh b M Markande",
+     "runs": 79,
+     "balls": 88,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Arjit Pannu",
+     "dismissal": "c M Markande b G Singh",
+     "runs": 62,
+     "balls": 86,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Sanyam Saini",
+     "dismissal": "c H Brar b M Markande",
+     "runs": 2,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Raj Angad Bawa",
+     "dismissal": "c M Markande b H Brar",
+     "runs": 35,
+     "balls": 47,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Jagjit Singh Sandhu",
+     "dismissal": "c RM Singh b G Singh",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nishunk Birla",
+     "dismissal": "c S Singh b G Singh",
+     "runs": 6,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chiragvir Dhindsa",
+     "dismissal": "c AP Singh b G Singh",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Somit",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mandeep Singh",
+     "dismissal": "b RM Singh",
+     "runs": 10,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Harpreet Brar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gursimran Singh",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Jasan Jindal",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Sanvir Singh",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mayank Markande",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Arjun Rajput",
+     "overs": "5",
+     "maidens": 1,
+     "runs": 33,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Uday Saharan",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ramandeep Singh",
+     "overs": "0.1",
+     "maidens": 0,
+     "runs": 0,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Manan Vohra",
+     "score": 4,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Gurneet Singh",
+     "score": 53,
+     "over": "9.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Devang Kaushik",
+     "score": 141,
+     "over": "28.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sanyam Saini",
+     "score": 145,
+     "over": "30.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Raj Angad Bawa",
+     "score": 203,
+     "over": "42.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Arjit Pannu",
+     "score": 203,
+     "over": "43.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jagjit Singh Sandhu",
+     "score": 204,
+     "over": "43.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Chiragvir Dhindsa",
+     "score": 204,
+     "over": "43.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Nishunk Birla",
+     "score": 213,
+     "over": "47.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Mandeep Singh",
+     "score": 226,
+     "over": "49.1"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 2,
+    "w": 8,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
