@@ -12,23 +12,23 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Uttarakhand won the toss and bowl first.",
   "teams": [
     {
       "name": "Uttarakhand",
       "short": "UT",
       "players": [
         "Kunal Chandela",
-        "Dega Nischal",
-        "Vijay Sharma",
+        "Saurabh Rawat",
         "Lakshya Raichandani",
         "Avneesh Sudha",
         "Vaibhav Kandpal",
         "Jagadeesha Suchith",
-        "Mayank Mishra",
-        "Aditya Rawat",
         "Abhay Negi",
-        "Janmejay Joshi"
+        "Mayank Mishra",
+        "Harsh Rana",
+        "Janmejay Joshi",
+        "Devendra Singh Bora"
       ],
       "roles": [
         "AR",
@@ -36,11 +36,11 @@
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
         "BOWL",
+        "BAT",
         "AR",
-        "BOWL",
         "BAT",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Kunal Chandela",
@@ -62,30 +62,30 @@
       "name": "Bihar",
       "short": "BIR",
       "players": [
-        "Piyush Singh",
         "Mangal Mahrour",
-        "Ayush Loharuka",
         "Ashish Kumar",
+        "Piyush Singh",
+        "Bipin Saurav",
+        "Ayush Loharuka",
         "Altamish Ashraf",
-        "Ayush Ranjan",
-        "Mayank Kumar",
-        "Prashant Srivastava",
         "Sakib Hussain",
-        "Amod Yadav",
-        "Mohammed Salahuddin Izhar"
+        "Prashant Singh",
+        "Suraj Rathore",
+        "Vasudev Prasad Singh",
+        "Aditya Raj"
       ],
       "roles": [
+        "AR",
+        "BOWL",
         "BOWL",
         "WK",
         "BAT",
-        "BOWL",
         "AR",
         "BOWL",
-        "BOWL",
+        "BAT",
         "AR",
-        "BOWL",
-        "BOWL",
-        "BOWL"
+        "AR",
+        "AR"
       ],
       "captain": "Piyush Singh",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42286,
     "url": "https://khelnow.com/live-cricket-score/uttarakhand-vs-bihar-vijay-hazare-trophy-elite-24th-december-2026-42286",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
