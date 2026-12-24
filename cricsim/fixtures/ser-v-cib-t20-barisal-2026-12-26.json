@@ -1,0 +1,113 @@
+{
+  "id": "ser-v-cib-t20-barisal-2026-12-26",
+  "title": "Seven Rings v Citizens Bank",
+  "date": "2026-12-26",
+  "start_time": "12:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 5th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Kobi Jibanananda Das Stadium, Barisal",
+  "venue_search": "kobi jibanananda das stadium",
+  "city": "Barisal",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Seven Rings",
+      "short": "SER",
+      "players": [
+        "Mushfiqur Rahim",
+        "Saif Hassan",
+        "Khaled Ahmed",
+        "Zakir Hasan",
+        "Shamim Hossain Patwari",
+        "Mohammad Mithun",
+        "Sheikh Paevez Jibon",
+        "Mahfuzur Rahman Rabby",
+        "Anisul Islam Emon",
+        "Tafsir Arafat Tasib",
+        "Rohanat Doullah Borson"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Mushfiqur Rahim",
+      "squad": [
+        "Mushfiqur Rahim",
+        "Saif Hassan",
+        "Khaled Ahmed",
+        "Zakir Hasan",
+        "Shamim Hossain Patwari",
+        "Mohammad Mithun",
+        "Sheikh Paevez Jibon",
+        "Mahfuzur Rahman Rabby",
+        "Anisul Islam Emon",
+        "Tafsir Arafat Tasib",
+        "Rohanat Doullah Borson"
+      ]
+    },
+    {
+      "name": "Citizens Bank",
+      "short": "CIB",
+      "players": [
+        "Mohammad Naim Sheikh",
+        "Azizul Hakim Tamim",
+        "Jishan Alam",
+        "Aminul Islam Biplob",
+        "Irfan Shukkur",
+        "Jaker Ali Anik",
+        "Tofael Ahmed",
+        "Hasan Murad",
+        "Sumon Khan",
+        "Shafiqul Islam",
+        "Leon Islam"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Irfan Shukkur",
+      "squad": [
+        "Mohammad Naim Sheikh",
+        "Azizul Hakim Tamim",
+        "Jishan Alam",
+        "Aminul Islam Biplob",
+        "Irfan Shukkur",
+        "Jaker Ali Anik",
+        "Tofael Ahmed",
+        "Hasan Murad",
+        "Sumon Khan",
+        "Shafiqul Islam",
+        "Leon Islam"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42340,
+    "url": "https://khelnow.com/live-cricket-score/seven-rings-vs-citizens-bank-d3-t20-trophy-26th-december-2026-42340",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
