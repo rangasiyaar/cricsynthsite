@@ -1,0 +1,457 @@
+{
+ "id": "tri-v-odi-odi-ranchi-2026-12-24",
+ "innings": [
+  {
+   "team": "Tripura",
+   "runs": 321,
+   "wickets": 10,
+   "overs": "49.1",
+   "batting": [
+    {
+     "name": "Bikramkumar Das",
+     "dismissal": "b S Baral",
+     "runs": 25,
+     "balls": 35,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Tanmay Ghosh",
+     "dismissal": "c B Samal b S Baral",
+     "runs": 62,
+     "balls": 60,
+     "fours": 8,
+     "sixes": 1
+    },
+    {
+     "name": "Sridam Paul",
+     "dismissal": "c S Baral b S Samal",
+     "runs": 28,
+     "balls": 36,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Mandeep Singh",
+     "dismissal": "c S Baral b DB Pradhan",
+     "runs": 40,
+     "balls": 49,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Manisankar  Murasingh",
+     "dismissal": "c G Choudhury b DB Pradhan",
+     "runs": 127,
+     "balls": 81,
+     "fours": 15,
+     "sixes": 3
+    },
+    {
+     "name": "Rajat Dey",
+     "dismissal": "c Rajesh Mohanty b S Baral",
+     "runs": 9,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Bikramjit Debnath",
+     "dismissal": "c Rajesh Mohanty b DB Pradhan",
+     "runs": 11,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sentu Sarkar",
+     "dismissal": "c DB Pradhan b K Biswal",
+     "runs": 4,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abhijit Sarkar",
+     "dismissal": "c Rajesh Mohanty b K Biswal",
+     "runs": 6,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Pravez Sultan",
+     "dismissal": "runout (SP Senapati)",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chiranjit Paul",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Debabrata Pradhan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Rajesh Mohanty",
+     "overs": "9.1",
+     "maidens": 1,
+     "runs": 63,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sambit Baral",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Sayed Tufayl Ahmad",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Om T Munde",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Swastik Samal",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kartik Biswal",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Bikramkumar Das",
+     "score": 41,
+     "over": "8.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sridam Paul",
+     "score": 102,
+     "over": "19.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Tanmay Ghosh",
+     "score": 135,
+     "over": "25.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Mandeep Singh",
+     "score": 188,
+     "over": "33.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rajat Dey",
+     "score": 257,
+     "over": "42.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Bikramjit Debnath",
+     "score": 285,
+     "over": "45.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Manisankar  Murasingh",
+     "score": 312,
+     "over": "47.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Abhijit Sarkar",
+     "score": 319,
+     "over": "48.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Sentu Sarkar",
+     "score": 320,
+     "over": "48.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Pravez Sultan",
+     "score": 321,
+     "over": "49.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 44
+  },
+  {
+   "team": "Odisha",
+   "runs": 296,
+   "wickets": 10,
+   "overs": "48",
+   "batting": [
+    {
+     "name": "Aditya Rout",
+     "dismissal": "c BB Debnath b MB Murasingh",
+     "runs": 21,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Swastik Samal",
+     "dismissal": "c RA Dey b MB Murasingh",
+     "runs": 15,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Gourav Choudhury",
+     "dismissal": "c RA Dey b P Sultan",
+     "runs": 72,
+     "balls": 73,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Subhranshu Senapati",
+     "dismissal": "c MB Murasingh b BB Debnath",
+     "runs": 16,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kartik Biswal",
+     "dismissal": "b C Paul",
+     "runs": 19,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sambit Baral",
+     "dismissal": "c Sentu Sarkar b AK Sarkar",
+     "runs": 47,
+     "balls": 43,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Om T Munde",
+     "dismissal": "lbw b C Paul",
+     "runs": 36,
+     "balls": 37,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Bikram Samal",
+     "dismissal": "c P Sultan b BB Debnath",
+     "runs": 10,
+     "balls": 22,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rajesh Mohanty",
+     "dismissal": "c (sub A Sarkar) b MB Murasingh",
+     "runs": 29,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Debabrata Pradhan",
+     "dismissal": "not out",
+     "runs": 20,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sayed Tufayl Ahmad",
+     "dismissal": "c C Paul b MB Murasingh",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Manisankar  Murasingh",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Abhijit Sarkar",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Pravez Sultan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Bikramjit Debnath",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chiranjit Paul",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Mandeep Singh",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aditya Rout",
+     "score": 38,
+     "over": "4.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Swastik Samal",
+     "score": 43,
+     "over": "6.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Subhranshu Senapati",
+     "score": 82,
+     "over": "14.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Kartik Biswal",
+     "score": 110,
+     "over": "17.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sambit Baral",
+     "score": 198,
+     "over": "30.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Gourav Choudhury",
+     "score": 206,
+     "over": "33.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Bikram Samal",
+     "score": 231,
+     "over": "38.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Om T Munde",
+     "score": 256,
+     "over": "42.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Rajesh Mohanty",
+     "score": 294,
+     "over": "47.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Sayed Tufayl Ahmad",
+     "score": 296,
+     "over": "47.6"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 1,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
