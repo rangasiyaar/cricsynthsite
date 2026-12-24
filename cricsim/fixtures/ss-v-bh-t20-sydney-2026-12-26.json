@@ -1,0 +1,113 @@
+{
+  "id": "ss-v-bh-t20-sydney-2026-12-26",
+  "title": "Sydney Sixers v Brisbane Heat",
+  "date": "2026-12-26",
+  "start_time": "12:35",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 12th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Sydney Cricket Ground, Sydney",
+  "venue_search": "sydney cricket ground",
+  "city": "Sydney",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Sydney Sixers",
+      "short": "SS",
+      "players": [
+        "Oliver Davies",
+        "Josh Philippe",
+        "Lachlan Shaw",
+        "Jack Edwards",
+        "Jordan Silk",
+        "Joel Davies",
+        "Ben Dwarshuis",
+        "Chris Jordan",
+        "Sean Abbott",
+        "Jafer Chohan",
+        "Jake Scott"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Jack Edwards",
+      "squad": [
+        "Oliver Davies",
+        "Josh Philippe",
+        "Lachlan Shaw",
+        "Jack Edwards",
+        "Jordan Silk",
+        "Joel Davies",
+        "Ben Dwarshuis",
+        "Chris Jordan",
+        "Sean Abbott",
+        "Jafer Chohan",
+        "Jake Scott"
+      ]
+    },
+    {
+      "name": "Brisbane Heat",
+      "short": "BH",
+      "players": [
+        "Usman Khawaja",
+        "Hugh Weibgen",
+        "Tim Robinson",
+        "Nathan McSweeney",
+        "Marnus Labuschagne",
+        "Bevon Jacobs",
+        "Max Bryant",
+        "Gurinder Sandhu",
+        "Callum Vidler",
+        "Spencer Johnson",
+        "Tom Balkin"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Nathan McSweeney",
+      "squad": [
+        "Usman Khawaja",
+        "Hugh Weibgen",
+        "Tim Robinson",
+        "Nathan McSweeney",
+        "Marnus Labuschagne",
+        "Bevon Jacobs",
+        "Max Bryant",
+        "Gurinder Sandhu",
+        "Callum Vidler",
+        "Spencer Johnson",
+        "Tom Balkin"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40540,
+    "url": "https://khelnow.com/live-cricket-score/sydney-sixers-vs-brisbane-heat-big-bash-league-26th-december-2026-40540",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}
