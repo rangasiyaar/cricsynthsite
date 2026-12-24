@@ -12,7 +12,7 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Kerala won the toss and bowl first.",
   "teams": [
     {
       "name": "Bengal",
@@ -22,28 +22,28 @@
         "Abhimanyu Easwaran",
         "Sudip Kumar Gharami",
         "Shakir Habib Gandhi",
-        "Sumanta Gupta",
         "Karan Lal",
-        "Akash Deep",
-        "Mohammad Shami",
         "Pradipta Pramanik",
-        "Sayan Ghosh",
-        "Prayas Ray Barman"
+        "Subham Chatterjee",
+        "Sumanta Gupta",
+        "Sayed Irfan Aftab",
+        "Mukesh Kumar",
+        "Soumyadip Mandal"
       ],
       "roles": [
         "WK",
         "BAT",
         "BAT",
         "BAT",
-        "AR",
         "BAT",
         "BOWL",
+        "BAT",
+        "AR",
         "BOWL",
         "BOWL",
-        "BOWL",
-        "BAT"
+        "BOWL"
       ],
-      "captain": "Mohammad Shami",
+      "captain": "Abishek Porel",
       "squad": [
         "Abishek Porel",
         "Abhimanyu Easwaran",
@@ -63,31 +63,31 @@
       "short": "KER",
       "players": [
         "Krishna Prasad",
+        "Krishna Devan",
         "Mohammed Azharuddeen",
-        "Varun Nayanar",
         "Akhil Scaria",
-        "Abhishek Pratap Nair",
         "Salman Nizar",
-        "Sijomon Joseph",
-        "Jalaj Saxena",
+        "Abhishek Pratap Nair",
         "Nikhil Muraleedharan",
-        "Vaisakh Chandran",
-        "Eden Apple Tom"
+        "Abijith Praveen",
+        "Eden Apple Tom",
+        "Jalaj Saxena",
+        "Sijomon Joseph"
       ],
       "roles": [
         "BAT",
-        "WK",
         "BAT",
         "BAT",
         "BAT",
         "BAT",
-        "BOWL",
+        "BAT",
         "AR",
         "AR",
         "AR",
-        "AR"
+        "AR",
+        "BOWL"
       ],
-      "captain": "Krishna Prasad",
+      "captain": "Nikhil Muraleedharan",
       "squad": [
         "Krishna Prasad",
         "Mohammed Azharuddeen",
@@ -107,7 +107,8 @@
     "kn": 42281,
     "url": "https://khelnow.com/live-cricket-score/bengal-vs-kerala-vijay-hazare-trophy-elite-24th-december-2026-42281",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
