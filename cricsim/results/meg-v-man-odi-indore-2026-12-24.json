@@ -1,0 +1,403 @@
+{
+ "id": "meg-v-man-odi-indore-2026-12-24",
+ "innings": [
+  {
+   "team": "Meghalaya",
+   "runs": 288,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Raj Biswa",
+     "dismissal": "c PJ Singh b MD Sultan Karim",
+     "runs": 67,
+     "balls": 86,
+     "fours": 8,
+     "sixes": 3
+    },
+    {
+     "name": "Swarajeet Das",
+     "dismissal": "lbw b PJ Singh",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jiwanjot Singh",
+     "dismissal": "c PJ Singh b BS Konthoujam",
+     "runs": 131,
+     "balls": 131,
+     "fours": 17,
+     "sixes": 1
+    },
+    {
+     "name": "Josiah Momin",
+     "dismissal": "b LK Singha",
+     "runs": 4,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Srinivas Sharath",
+     "dismissal": "b BS Konthoujam",
+     "runs": 46,
+     "balls": 57,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Akash Choudhary",
+     "dismissal": "c Rex Rajkumar b BS Konthoujam",
+     "runs": 17,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Roshan Warbah",
+     "dismissal": "not out",
+     "runs": 8,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Pheiroijam Jotin Singh",
+     "overs": "9",
+     "maidens": 4,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Rex Rajkumar Singh",
+     "overs": "9",
+     "maidens": 2,
+     "runs": 55,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Chingakham Bidash",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Bishworjit Konthoujam",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "L Kishan Singha",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sultan Karim",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Swarajeet Das",
+     "score": 1,
+     "over": "0.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Raj Biswa",
+     "score": 116,
+     "over": "24.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Josiah Momin",
+     "score": 129,
+     "over": "27.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Jiwanjot Singh",
+     "score": 262,
+     "over": "47.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Srinivas Sharath",
+     "score": 265,
+     "over": "47.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Akash Choudhary",
+     "score": 288,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 9,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 43
+  },
+  {
+   "team": "Manipur",
+   "runs": 259,
+   "wickets": 10,
+   "overs": "49.3",
+   "batting": [
+    {
+     "name": "Karnajit Yumnam",
+     "dismissal": "runout (R Warbah)",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Suresh Singh",
+     "dismissal": "st Srinivas Sharath b Manish Sharma",
+     "runs": 45,
+     "balls": 87,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Al Bashid Muhammed",
+     "dismissal": "runout (A Sen)",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Langlonyamba Keishangbam",
+     "dismissal": "c Srinivas Sharath b C Sangma",
+     "runs": 2,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kangabam Priyojit Singh",
+     "dismissal": "b A Chowdhary",
+     "runs": 24,
+     "balls": 38,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Pheiroijam Jotin Singh",
+     "dismissal": "c (sub K Lyngdoh) b Agreas Sangma",
+     "runs": 112,
+     "balls": 84,
+     "fours": 14,
+     "sixes": 2
+    },
+    {
+     "name": "Chingakham Bidash",
+     "dismissal": "c R Warbah b C Sangma",
+     "runs": 17,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "L Kishan Singha",
+     "dismissal": "c Srinivas Sharath b A Chowdhary",
+     "runs": 6,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rex Rajkumar Singh",
+     "dismissal": "c C Sangma b A Chowdhary",
+     "runs": 26,
+     "balls": 25,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Sultan Karim",
+     "dismissal": "c A Chowdhary b S Das",
+     "runs": 16,
+     "balls": 18,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Bishworjit Konthoujam",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chengkam Sangma",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 51,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Swarajeet Das",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Agreas Sangma",
+     "overs": "7.3",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akash Choudhary",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Manish Sharma",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 52,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amiangshu Sen",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 7,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Raj Biswa",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Karnajit Yumnam",
+     "score": 9,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Al Bashid Muhammed",
+     "score": 11,
+     "over": "2.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Langlonyamba Keishangbam",
+     "score": 18,
+     "over": "6.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Kangabam Priyojit Singh",
+     "score": 59,
+     "over": "17.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Suresh Singh",
+     "score": 112,
+     "over": "30.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Chingakham Bidash",
+     "score": 156,
+     "over": "34.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "L Kishan Singha",
+     "score": 167,
+     "over": "35.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Rex Rajkumar Singh",
+     "score": 221,
+     "over": "43.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Sultan Karim",
+     "score": 257,
+     "over": "48.2"
+    },
+    {
+     "wicket": 10,
+     "batter": "Pheiroijam Jotin Singh",
+     "score": 259,
+     "over": "49.3"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 6,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Meghalaya won by 29 runs",
+ "winner": "Meghalaya"
+}
