@@ -1,0 +1,113 @@
+{
+  "id": "ps-v-ms-t20-perth-2026-12-26",
+  "title": "Perth Scorchers v Melbourne Stars",
+  "date": "2026-12-26",
+  "start_time": "15:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 13th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Perth Stadium, Perth",
+  "venue_search": "perth stadium",
+  "city": "Perth",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Perth Scorchers",
+      "short": "PS",
+      "players": [
+        "Mitchell Marsh",
+        "Cooper Connolly",
+        "Zak Crawley",
+        "Aaron Hardie",
+        "Ashton Turner",
+        "Will Malajczuk",
+        "Ashton Agar",
+        "Jhye Richardson",
+        "Lance Morris",
+        "Mahli Beardman",
+        "Joel Curtis"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "WK"
+      ],
+      "captain": "Ashton Turner",
+      "squad": [
+        "Mitchell Marsh",
+        "Cooper Connolly",
+        "Zak Crawley",
+        "Aaron Hardie",
+        "Ashton Turner",
+        "Will Malajczuk",
+        "Ashton Agar",
+        "Jhye Richardson",
+        "Lance Morris",
+        "Mahli Beardman",
+        "Joel Curtis"
+      ]
+    },
+    {
+      "name": "Melbourne Stars",
+      "short": "MS",
+      "players": [
+        "Paul Walter",
+        "Sam Harper",
+        "Macalister Wright",
+        "Blake Macdonald",
+        "Matthew Spoors",
+        "Hilton Cartwright",
+        "Glenn Maxwell",
+        "Jamie Overton",
+        "Craig Overton",
+        "Todd Murphy",
+        "Peter Siddle"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Peter Siddle",
+      "squad": [
+        "Paul Walter",
+        "Sam Harper",
+        "Macalister Wright",
+        "Blake Macdonald",
+        "Matthew Spoors",
+        "Hilton Cartwright",
+        "Glenn Maxwell",
+        "Jamie Overton",
+        "Craig Overton",
+        "Todd Murphy",
+        "Peter Siddle"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40543,
+    "url": "https://khelnow.com/live-cricket-score/perth-scorchers-vs-melbourne-stars-big-bash-league-26th-december-2026-40543",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}

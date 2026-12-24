@@ -1,0 +1,367 @@
+{
+ "id": "mum-v-hyd-odi-bengaluru-2026-12-24",
+ "innings": [
+  {
+   "team": "Hyderabad (India)",
+   "runs": 230,
+   "wickets": 10,
+   "overs": "48.1",
+   "batting": [
+    {
+     "name": "Abhirath Reddy",
+     "dismissal": "c Hardik Tamore b TK Kotian",
+     "runs": 32,
+     "balls": 41,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Aravelly Avanish",
+     "dismissal": "c S Khan b I Umair",
+     "runs": 7,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rahul Gahlaut-Singh",
+     "dismissal": "c & b M Khan",
+     "runs": 34,
+     "balls": 39,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Kodimela Himateja",
+     "dismissal": "c S Yadav b M Khan",
+     "runs": 5,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aelgani Varun Goud",
+     "dismissal": "b S Shedge",
+     "runs": 71,
+     "balls": 77,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Gadugu Ganesh",
+     "dismissal": "c S Khan b S Shedge",
+     "runs": 38,
+     "balls": 45,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "T Ravi Teja",
+     "dismissal": "c Hardik Tamore b S Shedge",
+     "runs": 2,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chama Milind",
+     "dismissal": "c SZ Mulani b I Umair",
+     "runs": 10,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aniketh Reddy",
+     "dismissal": "c TK Kotian b I Umair",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "dismissal": "c M Khan b S Shedge",
+     "runs": 12,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Irfan Umair",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Onkar Tukaram Tarmale",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Suryansh Shedge",
+     "overs": "9.1",
+     "maidens": 1,
+     "runs": 44,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Musheer Khan",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tanush Kotian",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shams Mulani",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aravelly Avanish",
+     "score": 33,
+     "over": "6.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Abhirath Reddy",
+     "score": 70,
+     "over": "13.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kodimela Himateja",
+     "score": 83,
+     "over": "16.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Rahul Gahlaut-Singh",
+     "score": 94,
+     "over": "20.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Gadugu Ganesh",
+     "score": 155,
+     "over": "33.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "T Ravi Teja",
+     "score": 163,
+     "over": "35.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Chama Milind",
+     "score": 203,
+     "over": "41.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Aniketh Reddy",
+     "score": 205,
+     "over": "41.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Aelgani Varun Goud",
+     "score": 224,
+     "over": "44.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Nitin Sai Yadav",
+     "score": 230,
+     "over": "48.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 10,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 55
+  },
+  {
+   "team": "Mumbai",
+   "runs": 233,
+   "wickets": 3,
+   "overs": "37",
+   "batting": [
+    {
+     "name": "Yashasvi Jaiswal",
+     "dismissal": "not out",
+     "runs": 133,
+     "balls": 106,
+     "fours": 11,
+     "sixes": 5
+    },
+    {
+     "name": "Angkrish Raghuvanshi",
+     "dismissal": "c RG Singh b CV Milind",
+     "runs": 15,
+     "balls": 14,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Musheer Khan",
+     "dismissal": "c AV Goud b T Ravi Teja",
+     "runs": 50,
+     "balls": 78,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Surya Kumar Yadav",
+     "dismissal": "c A Avanish b T Ravi Teja",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sarfaraz Khan",
+     "dismissal": "not out",
+     "runs": 26,
+     "balls": 23,
+     "fours": 2,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chama Milind",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "T Ravi Teja",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Aniketh Reddy",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aelgani Varun Goud",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gadugu Ganesh",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Angkrish Raghuvanshi",
+     "score": 20,
+     "over": "3.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Musheer Khan",
+     "score": 165,
+     "over": "28.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Surya Kumar Yadav",
+     "score": 165,
+     "over": "28.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 6,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
