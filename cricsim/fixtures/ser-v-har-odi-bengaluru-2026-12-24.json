@@ -12,34 +12,34 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Haryana won the toss and bowl first.",
   "teams": [
     {
       "name": "Services",
       "short": "SER",
       "players": [
+        "Mohit Ahlawat",
+        "Amit Shukla",
+        "Vineet Dhankhar",
+        "Rajat Paliwal",
         "Mudda Abhishek Reddy",
         "Shubham Rohilla",
+        "Gaurav Sharma",
         "Vikas Hathwala",
-        "Rajat Paliwal",
-        "Mohit Ahlawat",
-        "Vineet Dhankhar",
-        "Poonam Poonia",
-        "Pulkit Narang",
+        "Amarjeet Singh",
         "Arjun Sharma",
-        "Mohit Kumar",
         "Sachidanand Pandey"
       ],
       "roles": [
         "WK",
         "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "AR",
         "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "BOWL",
-        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -63,26 +63,26 @@
       "short": "HAR",
       "players": [
         "Yashvardhan Dalal",
+        "Samant Jakhar",
         "Himanshu Rana",
         "Lakshay Dalal",
         "Nishant Sindhu",
         "Parth Vats",
-        "Kanishk Chouhan",
         "Rahul Tewatia",
-        "Samant Jakhar",
         "Anshul Kamboj",
         "Ganesh Suthar",
+        "Kanishk Chouhan",
         "Yuzvendra Chahal"
       ],
       "roles": [
         "WK",
         "BAT",
         "BAT",
-        "AR",
-        "AR",
-        "AR",
-        "AR",
         "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
         "AR",
         "AR",
         "BOWL"
@@ -107,7 +107,8 @@
     "kn": 42292,
     "url": "https://khelnow.com/live-cricket-score/services-vs-haryana-vijay-hazare-trophy-elite-24th-december-2026-42292",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
