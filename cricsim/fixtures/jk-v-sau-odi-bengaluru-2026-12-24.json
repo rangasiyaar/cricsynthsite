@@ -12,7 +12,7 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Jammu & Kashmir won the toss and bat first.",
   "teams": [
     {
       "name": "Jammu & Kashmir",
@@ -20,28 +20,28 @@
       "players": [
         "Qamran Iqbal",
         "Shubham Khajuria",
-        "Yawer Hassan",
-        "Musaif Aijaz",
         "Kanhaiya Wadhawan",
+        "Yawer Hassan",
         "Abdul Samad",
+        "Vanshaj Sharma",
         "Vishal Kumar",
         "Auqib Nabi Dar",
+        "Shubham Pundir",
         "Brijesh Sharma",
-        "Sunil Ram Kumar",
-        "Shubham Pundir"
+        "Waseem Bashir"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
         "WK",
         "BAT",
+        "BAT",
         "BOWL",
         "BOWL",
         "BOWL",
         "BOWL",
-        "BOWL"
+        "BOWL",
+        "AR"
       ],
       "squad": [
         "Qamran Iqbal",
@@ -55,36 +55,37 @@
         "Brijesh Sharma",
         "Sunil Ram Kumar",
         "Shubham Pundir"
-      ]
+      ],
+      "captain": "Shubham Khajuria"
     },
     {
       "name": "Saurashtra",
       "short": "SAU",
       "players": [
-        "Vishvaraj Jadeja",
+        "Chetan Sakariya",
         "Harvik Desai",
         "Chirag Jani",
-        "Ruchit Ahir",
+        "Vishvaraj Jadeja",
         "Prerak Mankad",
         "Samar Gajjar",
         "Ankur Panwar",
-        "Chetan Sakariya",
         "Parth Bhut",
-        "Hetvik Kotak",
-        "Parswaraj Rana"
+        "Yuvraj Chudasama",
+        "Harvansh Singh Pangalia",
+        "Hetvik Kotak"
       ],
       "roles": [
-        "BAT",
+        "BOWL",
         "WK",
         "AR",
         "BAT",
         "AR",
         "AR",
         "BOWL",
-        "BOWL",
         "AR",
+        "BOWL",
         "BAT",
-        "AR"
+        "BAT"
       ],
       "captain": "Harvik Desai",
       "squad": [
@@ -106,7 +107,8 @@
     "kn": 42285,
     "url": "https://khelnow.com/live-cricket-score/jammu-&-kashmir-vs-saurashtra-vijay-hazare-trophy-elite-24th-december-2026-42285",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
