@@ -1,0 +1,113 @@
+{
+  "id": "guj-v-mum-odi-bengaluru-2026-12-27",
+  "title": "Gujarat v Mumbai",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "KSCA Cricket (2) Ground, Bengaluru",
+  "venue_search": "ksca cricket (2) ground",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Gujarat",
+      "short": "GUJ",
+      "players": [
+        "Smit Patel",
+        "Aarya Desai",
+        "Urvil Patel",
+        "Jaymeet Patel",
+        "Ahaan Poddar",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Chintan Gaja",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla",
+        "Japgyana Bhatt"
+      ],
+      "roles": [
+        "BOWL",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Urvil Patel",
+      "squad": [
+        "Smit Patel",
+        "Aarya Desai",
+        "Urvil Patel",
+        "Jaymeet Patel",
+        "Ahaan Poddar",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Chintan Gaja",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla",
+        "Japgyana Bhatt"
+      ]
+    },
+    {
+      "name": "Mumbai",
+      "short": "MUM",
+      "players": [
+        "Sarfaraz Khan",
+        "Surya Kumar Yadav",
+        "Yashasvi Jaiswal",
+        "Shams Mulani",
+        "Tanush Kotian",
+        "Suryansh Shedge",
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Hardik Tamore",
+        "Irfan Umair",
+        "Onkar Tukaram Tarmale"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sarfaraz Khan",
+      "squad": [
+        "Sarfaraz Khan",
+        "Surya Kumar Yadav",
+        "Yashasvi Jaiswal",
+        "Shams Mulani",
+        "Tanush Kotian",
+        "Suryansh Shedge",
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Hardik Tamore",
+        "Irfan Umair",
+        "Onkar Tukaram Tarmale"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42308,
+    "url": "https://khelnow.com/live-cricket-score/gujarat-vs-mumbai-vijay-hazare-trophy-elite-27th-december-2026-42308",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

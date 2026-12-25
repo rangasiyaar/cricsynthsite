@@ -1,0 +1,113 @@
+{
+  "id": "ut-v-and-odi-rajkot-2026-12-27",
+  "title": "Uttarakhand v Andhra",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground A, Rajkot",
+  "venue_search": "sanosara cricket ground a",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Uttarakhand",
+      "short": "UT",
+      "players": [
+        "Kunal Chandela",
+        "Saurabh Rawat",
+        "Lakshya Raichandani",
+        "Avneesh Sudha",
+        "Vaibhav Kandpal",
+        "Jagadeesha Suchith",
+        "Abhay Negi",
+        "Mayank Mishra",
+        "Harsh Rana",
+        "Janmejay Joshi",
+        "Devendra Singh Bora"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Kunal Chandela",
+      "squad": [
+        "Kunal Chandela",
+        "Saurabh Rawat",
+        "Lakshya Raichandani",
+        "Avneesh Sudha",
+        "Vaibhav Kandpal",
+        "Jagadeesha Suchith",
+        "Abhay Negi",
+        "Mayank Mishra",
+        "Harsh Rana",
+        "Janmejay Joshi",
+        "Devendra Singh Bora"
+      ]
+    },
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "CR Gnaneshwar",
+        "M Hemanth Reddy",
+        "Ricky Bhui",
+        "Ashwin Hebbar",
+        "Tripurana Vijay",
+        "Satyanarayana Raju",
+        "Saurabh Kumar",
+        "Nitish Kumar Reddy",
+        "SDNV Prasad",
+        "Shaik Rasheed",
+        "KS Narasimha Raju"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "WK",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Ricky Bhui",
+      "squad": [
+        "CR Gnaneshwar",
+        "M Hemanth Reddy",
+        "Ricky Bhui",
+        "Ashwin Hebbar",
+        "Tripurana Vijay",
+        "Satyanarayana Raju",
+        "Saurabh Kumar",
+        "Nitish Kumar Reddy",
+        "SDNV Prasad",
+        "Shaik Rasheed",
+        "KS Narasimha Raju"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42304,
+    "url": "https://khelnow.com/live-cricket-score/uttarakhand-vs-andhra-vijay-hazare-trophy-elite-27th-december-2026-42304",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

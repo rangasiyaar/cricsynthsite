@@ -1,0 +1,113 @@
+{
+  "id": "rai-v-mp-odi-rajkot-2026-12-27",
+  "title": "Railways v Madhya Pradesh",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground B, Rajkot",
+  "venue_search": "sanosara cricket ground b",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Railways",
+      "short": "RAI",
+      "players": [
+        "Shivam Chaudhary",
+        "Upendra Yadav",
+        "Jayant Lakhan",
+        "Eshaan Goyal",
+        "Jamshed Alam",
+        "Mohit Raut",
+        "Varun",
+        "Zubair Ali",
+        "Harshal Jadhav",
+        "Kush Marathe",
+        "Damandeep Singh"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Shivam Chaudhary",
+      "squad": [
+        "Shivam Chaudhary",
+        "Upendra Yadav",
+        "Jayant Lakhan",
+        "Eshaan Goyal",
+        "Jamshed Alam",
+        "Mohit Raut",
+        "Varun",
+        "Zubair Ali",
+        "Harshal Jadhav",
+        "Kush Marathe",
+        "Damandeep Singh"
+      ]
+    },
+    {
+      "name": "Madhya Pradesh",
+      "short": "MP",
+      "players": [
+        "Saksham Purohit",
+        "Yash Dubey",
+        "Shubham Sharma",
+        "Atharv Mahajan",
+        "Chanchal Rathore",
+        "Shivang Kumar",
+        "Saransh Jain",
+        "Arshad Khan",
+        "Ravi Kiran",
+        "Rahul Batham",
+        "Kumar Kartikeya"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Shubham Sharma",
+      "squad": [
+        "Saksham Purohit",
+        "Yash Dubey",
+        "Shubham Sharma",
+        "Atharv Mahajan",
+        "Chanchal Rathore",
+        "Shivang Kumar",
+        "Saransh Jain",
+        "Arshad Khan",
+        "Ravi Kiran",
+        "Rahul Batham",
+        "Kumar Kartikeya"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42305,
+    "url": "https://khelnow.com/live-cricket-score/railways-vs-madhya-pradesh-vijay-hazare-trophy-elite-27th-december-2026-42305",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

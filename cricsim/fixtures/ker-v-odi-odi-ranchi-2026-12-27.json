@@ -1,0 +1,113 @@
+{
+  "id": "ker-v-odi-odi-ranchi-2026-12-27",
+  "title": "Kerala v Odisha",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "JSCA Oval Ground, Ranchi",
+  "venue_search": "jsca oval ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Krishna Prasad",
+        "Krishna Devan",
+        "Mohammed Azharuddeen",
+        "Akhil Scaria",
+        "Salman Nizar",
+        "Abhishek Pratap Nair",
+        "Nikhil Muraleedharan",
+        "Abijith Praveen",
+        "Eden Apple Tom",
+        "Jalaj Saxena",
+        "Sijomon Joseph"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Nikhil Muraleedharan",
+      "squad": [
+        "Krishna Prasad",
+        "Krishna Devan",
+        "Mohammed Azharuddeen",
+        "Akhil Scaria",
+        "Salman Nizar",
+        "Abhishek Pratap Nair",
+        "Nikhil Muraleedharan",
+        "Abijith Praveen",
+        "Eden Apple Tom",
+        "Jalaj Saxena",
+        "Sijomon Joseph"
+      ]
+    },
+    {
+      "name": "Odisha",
+      "short": "ODI",
+      "players": [
+        "Aditya Rout",
+        "Swastik Samal",
+        "Gourav Choudhury",
+        "Om T Munde",
+        "Subhranshu Senapati",
+        "Kartik Biswal",
+        "Sambit Baral",
+        "Bikram Samal",
+        "Rajesh Mohanty",
+        "Debabrata Pradhan",
+        "Sayed Tufayl Ahmad"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Swastik Samal",
+      "squad": [
+        "Aditya Rout",
+        "Swastik Samal",
+        "Gourav Choudhury",
+        "Om T Munde",
+        "Subhranshu Senapati",
+        "Kartik Biswal",
+        "Sambit Baral",
+        "Bikram Samal",
+        "Rajesh Mohanty",
+        "Debabrata Pradhan",
+        "Sayed Tufayl Ahmad"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42297,
+    "url": "https://khelnow.com/live-cricket-score/kerala-vs-odisha-vijay-hazare-trophy-elite-27th-december-2026-42297",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

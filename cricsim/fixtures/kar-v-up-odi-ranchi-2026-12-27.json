@@ -1,0 +1,113 @@
+{
+  "id": "kar-v-up-odi-ranchi-2026-12-27",
+  "title": "Karnataka v Uttar Pradesh",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Taurian World School Ground, Ranchi",
+  "venue_search": "taurian world school ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Karnataka",
+      "short": "KAR",
+      "players": [
+        "Nikin Jose",
+        "Mayank Agarwal",
+        "KV Aneesh",
+        "Smaran-R",
+        "Vidhwath Kaverappa",
+        "Prasidh Krishna",
+        "Manvanth Kumar",
+        "Shreyas Gopal",
+        "Shreesha Achar",
+        "Anvay Dravid",
+        "Devdutt Padikkal"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "BAT"
+      ],
+      "captain": "Smaran-R",
+      "squad": [
+        "Nikin Jose",
+        "Mayank Agarwal",
+        "KV Aneesh",
+        "Smaran-R",
+        "Vidhwath Kaverappa",
+        "Prasidh Krishna",
+        "Manvanth Kumar",
+        "Shreyas Gopal",
+        "Shreesha Achar",
+        "Anvay Dravid",
+        "Devdutt Padikkal"
+      ]
+    },
+    {
+      "name": "Uttar Pradesh",
+      "short": "UP",
+      "players": [
+        "Dhruv Jurel",
+        "Aryan Juyal",
+        "Karan Chaudhary",
+        "Sameer Rizvi",
+        "Rinku Singh",
+        "Priyam Garg",
+        "Abhishek Goswami",
+        "Vipraj Nigam",
+        "Kunal Tyagi",
+        "Kuldeep Yadav",
+        "Zeeshan Ansari"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Rinku Singh",
+      "squad": [
+        "Dhruv Jurel",
+        "Aryan Juyal",
+        "Karan Chaudhary",
+        "Sameer Rizvi",
+        "Rinku Singh",
+        "Priyam Garg",
+        "Abhishek Goswami",
+        "Vipraj Nigam",
+        "Kunal Tyagi",
+        "Kuldeep Yadav",
+        "Zeeshan Ansari"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42299,
+    "url": "https://khelnow.com/live-cricket-score/karnataka-vs-uttar-pradesh-vijay-hazare-trophy-elite-27th-december-2026-42299",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,113 @@
+{
+  "id": "tn-v-bar-odi-rajkot-2026-12-27",
+  "title": "Tamil Nadu v Baroda",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Niranjan Shah Stadium C, Rajkot",
+  "venue_search": "niranjan shah stadium c",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tamil Nadu",
+      "short": "TN",
+      "players": [
+        "Sai Sudharsan",
+        "Balasubramaniam Sachin",
+        "Narayan Jagadeesan",
+        "Andre Siddarth",
+        "Sai Kishore",
+        "Pradosh Ranjan Paul",
+        "Sonu Yadav",
+        "Sunny Sandhu",
+        "S Ajith Ram",
+        "Jhatavedh Subramanyan",
+        "Deepesh Devendran"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sai Sudharsan",
+      "squad": [
+        "Sai Sudharsan",
+        "Balasubramaniam Sachin",
+        "Narayan Jagadeesan",
+        "Andre Siddarth",
+        "Sai Kishore",
+        "Pradosh Ranjan Paul",
+        "Sonu Yadav",
+        "Sunny Sandhu",
+        "S Ajith Ram",
+        "Jhatavedh Subramanyan",
+        "Deepesh Devendran"
+      ]
+    },
+    {
+      "name": "Baroda",
+      "short": "BAR",
+      "players": [
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Priyanshu Moliya",
+        "Jitesh Sharma",
+        "Krunal Pandya",
+        "Bhanu Pania",
+        "Vishnu Solanki",
+        "Aaryan Chavda",
+        "Atit Sheth",
+        "Rasikh Salam Dar",
+        "Raj Limbani"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Krunal Pandya",
+      "squad": [
+        "Shivalik Sharma",
+        "Shashwat Rawat",
+        "Priyanshu Moliya",
+        "Jitesh Sharma",
+        "Krunal Pandya",
+        "Bhanu Pania",
+        "Vishnu Solanki",
+        "Aaryan Chavda",
+        "Atit Sheth",
+        "Rasikh Salam Dar",
+        "Raj Limbani"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42302,
+    "url": "https://khelnow.com/live-cricket-score/tamil-nadu-vs-baroda-vijay-hazare-trophy-elite-27th-december-2026-42302",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

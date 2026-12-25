@@ -1,0 +1,113 @@
+{
+  "id": "sau-v-har-odi-bengaluru-2026-12-27",
+  "title": "Saurashtra v Haryana",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "M.Chinnaswamy Stadium, Bengaluru",
+  "venue_search": "m.chinnaswamy stadium",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Saurashtra",
+      "short": "SAU",
+      "players": [
+        "Chetan Sakariya",
+        "Harvik Desai",
+        "Chirag Jani",
+        "Vishvaraj Jadeja",
+        "Prerak Mankad",
+        "Samar Gajjar",
+        "Ankur Panwar",
+        "Parth Bhut",
+        "Yuvraj Chudasama",
+        "Harvansh Singh Pangalia",
+        "Hetvik Kotak"
+      ],
+      "roles": [
+        "BOWL",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Harvik Desai",
+      "squad": [
+        "Chetan Sakariya",
+        "Harvik Desai",
+        "Chirag Jani",
+        "Vishvaraj Jadeja",
+        "Prerak Mankad",
+        "Samar Gajjar",
+        "Ankur Panwar",
+        "Parth Bhut",
+        "Yuvraj Chudasama",
+        "Harvansh Singh Pangalia",
+        "Hetvik Kotak"
+      ]
+    },
+    {
+      "name": "Haryana",
+      "short": "HAR",
+      "players": [
+        "Yashvardhan Dalal",
+        "Samant Jakhar",
+        "Himanshu Rana",
+        "Lakshay Dalal",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Rahul Tewatia",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Kanishk Chouhan",
+        "Yuzvendra Chahal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Nishant Sindhu",
+      "squad": [
+        "Yashvardhan Dalal",
+        "Samant Jakhar",
+        "Himanshu Rana",
+        "Lakshay Dalal",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Rahul Tewatia",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Kanishk Chouhan",
+        "Yuzvendra Chahal"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42306,
+    "url": "https://khelnow.com/live-cricket-score/saurashtra-vs-haryana-vijay-hazare-trophy-elite-27th-december-2026-42306",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

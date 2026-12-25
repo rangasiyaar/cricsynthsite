@@ -1,0 +1,113 @@
+{
+  "id": "tri-v-bgl-odi-ranchi-2026-12-27",
+  "title": "Tripura v Bengal",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Usha Martin Ground, Ranchi",
+  "venue_search": "usha martin ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Tripura",
+      "short": "TRI",
+      "players": [
+        "Bikramkumar Das",
+        "Tanmay Ghosh",
+        "Sridam Paul",
+        "Rajat Dey",
+        "Mandeep Singh",
+        "Manisankar  Murasingh",
+        "Sentu Sarkar",
+        "Bikramjit Debnath",
+        "Pravez Sultan",
+        "Chiranjit Paul",
+        "Abhijit Sarkar"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Manisankar  Murasingh",
+      "squad": [
+        "Bikramkumar Das",
+        "Tanmay Ghosh",
+        "Sridam Paul",
+        "Rajat Dey",
+        "Mandeep Singh",
+        "Manisankar  Murasingh",
+        "Sentu Sarkar",
+        "Bikramjit Debnath",
+        "Pravez Sultan",
+        "Chiranjit Paul",
+        "Abhijit Sarkar"
+      ]
+    },
+    {
+      "name": "Bengal",
+      "short": "BGL",
+      "players": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shakir Habib Gandhi",
+        "Karan Lal",
+        "Pradipta Pramanik",
+        "Subham Chatterjee",
+        "Sumanta Gupta",
+        "Sayed Irfan Aftab",
+        "Mukesh Kumar",
+        "Soumyadip Mandal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Abishek Porel",
+      "squad": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shakir Habib Gandhi",
+        "Karan Lal",
+        "Pradipta Pramanik",
+        "Subham Chatterjee",
+        "Sumanta Gupta",
+        "Sayed Irfan Aftab",
+        "Mukesh Kumar",
+        "Soumyadip Mandal"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42298,
+    "url": "https://khelnow.com/live-cricket-score/tripura-vs-bengal-vijay-hazare-trophy-elite-27th-december-2026-42298",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

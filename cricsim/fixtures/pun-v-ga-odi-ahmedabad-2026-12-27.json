@@ -1,0 +1,113 @@
+{
+  "id": "pun-v-ga-odi-ahmedabad-2026-12-27",
+  "title": "Punjab v Goa",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Narendra Modi Stadium, Ahmedabad",
+  "venue_search": "narendra modi stadium",
+  "city": "Ahmedabad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Harnoor Pannu",
+        "Arjun Rajput",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Harpreet Brar",
+        "Anmol Malhotra",
+        "Mayank Markande",
+        "Gursimran Singh",
+        "Jasan Jindal"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Uday Saharan",
+      "squad": [
+        "Harnoor Pannu",
+        "Arjun Rajput",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Harpreet Brar",
+        "Anmol Malhotra",
+        "Mayank Markande",
+        "Gursimran Singh",
+        "Jasan Jindal"
+      ]
+    },
+    {
+      "name": "Goa",
+      "short": "GA",
+      "players": [
+        "Darshan Misal",
+        "Snehal Kauthankar",
+        "Deepraj Gaonkar",
+        "Samar Dubhashi",
+        "Manthan Khutkar",
+        "Amulya Pandrekar",
+        "Lalit Yadav",
+        "Abhinav Tejrana",
+        "Yash Kasvankar",
+        "V Koushik",
+        "Ruthvik Naik"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Abhinav Tejrana",
+      "squad": [
+        "Darshan Misal",
+        "Snehal Kauthankar",
+        "Deepraj Gaonkar",
+        "Samar Dubhashi",
+        "Manthan Khutkar",
+        "Amulya Pandrekar",
+        "Lalit Yadav",
+        "Abhinav Tejrana",
+        "Yash Kasvankar",
+        "V Koushik",
+        "Ruthvik Naik"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42295,
+    "url": "https://khelnow.com/live-cricket-score/punjab-vs-goa-vijay-hazare-trophy-elite-27th-december-2026-42295",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

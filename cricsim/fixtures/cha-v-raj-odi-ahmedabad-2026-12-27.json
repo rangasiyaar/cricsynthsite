@@ -1,0 +1,113 @@
+{
+  "id": "cha-v-raj-odi-ahmedabad-2026-12-27",
+  "title": "Chhattisgarh v Rajasthan",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Gujarat College Ground, Ahmedabad",
+  "venue_search": "gujarat college ground",
+  "city": "Ahmedabad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Chhattisgarh",
+      "short": "CHA",
+      "players": [
+        "Rahul Pradhan",
+        "Sanjeet Desai",
+        "Sourabh Majumdar",
+        "Aayush Pandey",
+        "Amandeep Khare",
+        "Vikalp Tiwari",
+        "Ajay Mandal",
+        "Dharmendrasinh Jadeja",
+        "Dev Aditya Singh",
+        "Jayant Yadav",
+        "Bharat Gondwani"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Vikalp Tiwari",
+      "squad": [
+        "Rahul Pradhan",
+        "Sanjeet Desai",
+        "Sourabh Majumdar",
+        "Aayush Pandey",
+        "Amandeep Khare",
+        "Vikalp Tiwari",
+        "Ajay Mandal",
+        "Dharmendrasinh Jadeja",
+        "Dev Aditya Singh",
+        "Jayant Yadav",
+        "Bharat Gondwani"
+      ]
+    },
+    {
+      "name": "Rajasthan",
+      "short": "RAJ",
+      "players": [
+        "Sachin Yadav",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Karan Lamba",
+        "Raj Sharma",
+        "Mukul Choudhary",
+        "Manav Suthar",
+        "Divya Pratap Singh",
+        "Mohit Gupta",
+        "Sharwan Godara",
+        "Ansh Chaturvedi"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Manav Suthar",
+      "squad": [
+        "Sachin Yadav",
+        "Mahipal Lomror",
+        "Kartik Sharma",
+        "Karan Lamba",
+        "Raj Sharma",
+        "Mukul Choudhary",
+        "Manav Suthar",
+        "Divya Pratap Singh",
+        "Mohit Gupta",
+        "Sharwan Godara",
+        "Ansh Chaturvedi"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42293,
+    "url": "https://khelnow.com/live-cricket-score/chhattisgarh-vs-rajasthan-vijay-hazare-trophy-elite-27th-december-2026-42293",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}
