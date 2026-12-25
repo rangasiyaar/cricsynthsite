@@ -1,0 +1,113 @@
+{
+  "id": "sikm-v-meg-odi-indore-2026-12-27",
+  "title": "Sikkim v Meghalaya",
+  "date": "2026-12-27",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Plate · Final",
+  "comp_key": "vijay-hazare-trophy-plate",
+  "venue": "Holkar Cricket Stadium, Indore",
+  "venue_search": "holkar cricket stadium",
+  "city": "Indore",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Sikkim",
+      "short": "SIKM",
+      "players": [
+        "Ashish Thapa",
+        "Parth Palawat",
+        "Nilesh Lamichaney",
+        "Ankur Malik",
+        "Gurinder Singh",
+        "Kranthi Kumar",
+        "Amit Rajera",
+        "Lee Yong Lepcha",
+        "Palzor Tamang",
+        "Satyajeet Bachhav",
+        "Abishek Kumar"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Lee Yong Lepcha",
+      "squad": [
+        "Ashish Thapa",
+        "Parth Palawat",
+        "Nilesh Lamichaney",
+        "Ankur Malik",
+        "Gurinder Singh",
+        "Kranthi Kumar",
+        "Amit Rajera",
+        "Lee Yong Lepcha",
+        "Palzor Tamang",
+        "Satyajeet Bachhav",
+        "Abishek Kumar"
+      ]
+    },
+    {
+      "name": "Meghalaya",
+      "short": "MEG",
+      "players": [
+        "Raj Biswa",
+        "Swarajeet Das",
+        "Jiwanjot Singh",
+        "Josiah Momin",
+        "Srinivas Sharath",
+        "Roshan Warbah",
+        "Amiangshu Sen",
+        "Akash Choudhary",
+        "Manish Sharma",
+        "Chengkam Sangma",
+        "Agreas Sangma"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Srinivas Sharath",
+      "squad": [
+        "Raj Biswa",
+        "Swarajeet Das",
+        "Jiwanjot Singh",
+        "Josiah Momin",
+        "Srinivas Sharath",
+        "Roshan Warbah",
+        "Amiangshu Sen",
+        "Akash Choudhary",
+        "Manish Sharma",
+        "Chengkam Sangma",
+        "Agreas Sangma"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42225,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-vijay-hazare-trophy-plate-27th-december-2026-42225",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-plate-2026"
+}
