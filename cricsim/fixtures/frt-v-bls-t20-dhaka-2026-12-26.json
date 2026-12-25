@@ -1,0 +1,112 @@
+{
+  "id": "frt-v-bls-t20-dhaka-2026-12-26",
+  "title": "Fortune v Blue Star",
+  "date": "2026-12-26",
+  "start_time": "17:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 6th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+  "venue_search": "shere bangla national stadium, mirpur",
+  "city": "Dhaka",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Fortune",
+      "short": "FRT",
+      "players": [
+        "Akbar Ali",
+        "Towhid Hridoy",
+        "Najmul Hossain Shanto",
+        "Tanzid Hasan Tamim",
+        "Shabbir Roman",
+        "Shykat Ali",
+        "Tanvir Islam",
+        "Ebadot Hossain",
+        "Shadhin Islam",
+        "Abdullah Al Mamun",
+        "Mohammad Musfik Hasan"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Towhid Hridoy",
+      "squad": [
+        "Akbar Ali",
+        "Towhid Hridoy",
+        "Najmul Hossain Shanto",
+        "Tanzid Hasan Tamim",
+        "Shabbir Roman",
+        "Shykat Ali",
+        "Tanvir Islam",
+        "Ebadot Hossain",
+        "Shadhin Islam",
+        "Abdullah Al Mamun",
+        "Mohammad Musfik Hasan"
+      ]
+    },
+    {
+      "name": "Blue Star",
+      "short": "BLS",
+      "players": [
+        "Nurul Hasan",
+        "Anamul Haque Bijoy",
+        "Adil Bin Siddik",
+        "Iftakhar Hossain Ifti",
+        "Abu Hider",
+        "Mahedi Hasan",
+        "Kalam Siddiki Aleen",
+        "Hasan Mahmud",
+        "Nahid Rana",
+        "Sofor Ali",
+        "Rahim Ahmed"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "squad": [
+        "Nurul Hasan",
+        "Anamul Haque Bijoy",
+        "Adil Bin Siddik",
+        "Iftakhar Hossain Ifti",
+        "Abu Hider",
+        "Mahedi Hasan",
+        "Kalam Siddiki Aleen",
+        "Hasan Mahmud",
+        "Nahid Rana",
+        "Sofor Ali",
+        "Rahim Ahmed"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42341,
+    "url": "https://khelnow.com/live-cricket-score/fortune-vs-blue-star-d3-t20-trophy-26th-december-2026-42341",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
