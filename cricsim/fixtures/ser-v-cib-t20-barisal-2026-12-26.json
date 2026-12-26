@@ -12,34 +12,34 @@
   "city": "Barisal",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Citizens Bank won the toss and bowl first.",
   "teams": [
     {
       "name": "Seven Rings",
       "short": "SER",
       "players": [
         "Mushfiqur Rahim",
-        "Saif Hassan",
-        "Khaled Ahmed",
         "Zakir Hasan",
-        "Shamim Hossain Patwari",
-        "Mohammad Mithun",
-        "Sheikh Paevez Jibon",
         "Mahfuzur Rahman Rabby",
         "Anisul Islam Emon",
-        "Tafsir Arafat Tasib",
-        "Rohanat Doullah Borson"
+        "Mohammad Mithun",
+        "Rohanat Doullah Borson",
+        "Saif Hassan",
+        "Shamim Hossain Patwari",
+        "Sheikh Paevez Jibon",
+        "Khaled Ahmed",
+        "Tafsir Arafat Tasib"
       ],
       "roles": [
-        "BAT",
-        "AR",
-        "BOWL",
-        "BAT",
-        "AR",
         "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
         "BOWL",
         "AR",
         "AR",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -62,30 +62,30 @@
       "name": "Citizens Bank",
       "short": "CIB",
       "players": [
-        "Mohammad Naim Sheikh",
-        "Azizul Hakim Tamim",
-        "Jishan Alam",
-        "Aminul Islam Biplob",
         "Irfan Shukkur",
-        "Jaker Ali Anik",
+        "Mohammad Naim Sheikh",
+        "Jishan Alam",
+        "Azizul Hakim Tamim",
+        "Aminul Islam Biplob",
         "Tofael Ahmed",
-        "Hasan Murad",
         "Sumon Khan",
+        "Hasan Murad",
         "Shafiqul Islam",
-        "Leon Islam"
+        "Leon Islam",
+        "Jaker Ali Anik"
       ],
       "roles": [
         "BAT",
-        "AR",
         "BAT",
         "AR",
-        "BAT",
-        "WK",
+        "AR",
+        "AR",
         "AR",
         "BOWL",
         "BOWL",
+        "BAT",
         "BOWL",
-        "BOWL"
+        "WK"
       ],
       "captain": "Irfan Shukkur",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42340,
     "url": "https://khelnow.com/live-cricket-score/seven-rings-vs-citizens-bank-d3-t20-trophy-26th-december-2026-42340",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "d3-t20-trophy-2026"
+  "series_id": "d3-t20-trophy-2026",
+  "batting_first": 0
 }
