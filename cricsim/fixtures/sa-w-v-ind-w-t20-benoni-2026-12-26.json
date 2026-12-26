@@ -12,33 +12,33 @@
   "city": "Benoni",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. India Women won the toss and bowl first.",
   "teams": [
     {
       "name": "South Africa Women",
       "short": "SA-W",
       "players": [
         "Laura Wolvaardt",
-        "Alexandra Candler",
-        "Anneke Bosch",
-        "Sune Luus",
+        "Tazmin Brits",
+        "Faye Tunnicliffe",
         "Marizanne Kapp",
         "Annerie Dercksen",
-        "Yasmeen Khan",
+        "Chloe Tryon",
         "Nadine de Klerk",
+        "Sinalo Jafta",
+        "Caitlin Wyngaard",
         "Ayabonga Khaka",
-        "Tumi Sekhukhune",
         "Nonkululeko Mlaba"
       ],
       "roles": [
         "BAT",
+        "BAT",
+        "BAT",
         "AR",
-        "BAT",
-        "BAT",
+        "AR",
         "AR",
         "AR",
         "WK",
-        "AR",
         "BOWL",
         "BOWL",
         "BOWL"
@@ -62,28 +62,28 @@
       "name": "India Women",
       "short": "IND-W",
       "players": [
-        "Pratika Rawal",
         "Smriti Mandhana",
         "Shafali Verma",
         "Jemimah Rodrigues",
         "Harmanpreet Kaur",
-        "Deepti Sharma",
         "Richa Ghosh",
+        "Deepti Sharma",
+        "Amanjot Kaur",
         "Prema Rawat",
-        "Sayali Satghare",
-        "Jintimani Kalita",
-        "Shree Charani"
+        "Shree Charani",
+        "Nandani Sharma",
+        "Renuka Thakur"
       ],
       "roles": [
         "BAT",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "AR",
         "WK",
-        "BOWL",
         "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -107,7 +107,8 @@
     "kn": 41701,
     "url": "https://khelnow.com/live-cricket-score/south-africa-women-vs-india-women-india-women-tour-of-south-africa-26th-december-2026-41701",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "india-women-tour-of-south-africa-2026"
+  "series_id": "india-women-tour-of-south-africa-2026",
+  "batting_first": 0
 }
