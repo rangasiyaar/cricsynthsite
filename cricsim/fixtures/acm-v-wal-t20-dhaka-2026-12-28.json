@@ -1,0 +1,113 @@
+{
+  "id": "acm-v-wal-t20-dhaka-2026-12-28",
+  "title": "Acme v Walton",
+  "date": "2026-12-28",
+  "start_time": "12:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 7th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+  "venue_search": "shere bangla national stadium, mirpur",
+  "city": "Dhaka",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Acme",
+      "short": "ACM",
+      "players": [
+        "Mahmudullah",
+        "Zawad Abrar",
+        "Parvez Hossain Emon",
+        "Shahadat Hossain Dipu",
+        "Mahidul Islam Ankon",
+        "Abdul Gaffar Saqlain",
+        "Ripon Mondol",
+        "Mukidul Islam",
+        "Rakibul Hasan",
+        "Md Rubel",
+        "Mosaddek Hossain Saikat"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Mahmudullah",
+      "squad": [
+        "Mahmudullah",
+        "Zawad Abrar",
+        "Parvez Hossain Emon",
+        "Shahadat Hossain Dipu",
+        "Mahidul Islam Ankon",
+        "Abdul Gaffar Saqlain",
+        "Ripon Mondol",
+        "Mukidul Islam",
+        "Rakibul Hasan",
+        "Md Rubel",
+        "Mosaddek Hossain Saikat"
+      ]
+    },
+    {
+      "name": "Walton",
+      "short": "WAL",
+      "players": [
+        "Litton Das",
+        "Habibur Rahman Sohan",
+        "Ariful Islam",
+        "SM Meherob Hasan",
+        "Mehidy Hasan Miraz",
+        "Samiun Basir Ratul",
+        "Rizwan Chowdhury",
+        "Nasum Ahmed",
+        "Taskin Ahmed",
+        "Iqbal Hasan Emon",
+        "Rejaur Rahman Raja"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Mehidy Hasan Miraz",
+      "squad": [
+        "Litton Das",
+        "Habibur Rahman Sohan",
+        "Ariful Islam",
+        "SM Meherob Hasan",
+        "Mehidy Hasan Miraz",
+        "Samiun Basir Ratul",
+        "Rizwan Chowdhury",
+        "Nasum Ahmed",
+        "Taskin Ahmed",
+        "Iqbal Hasan Emon",
+        "Rejaur Rahman Raja"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42342,
+    "url": "https://khelnow.com/live-cricket-score/acme-vs-walton-d3-t20-trophy-28th-december-2026-42342",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
