@@ -1,0 +1,113 @@
+{
+  "id": "bh-v-as-t20-brisbane-2026-12-28",
+  "title": "Brisbane Heat v Adelaide Strikers",
+  "date": "2026-12-28",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 15th Match",
+  "comp_key": "big-bash-league",
+  "venue": "The Gabba, Brisbane",
+  "venue_search": "the gabba",
+  "city": "Brisbane",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Brisbane Heat",
+      "short": "BH",
+      "players": [
+        "Hugh Weibgen",
+        "Jack Wildermuth",
+        "Tim Robinson",
+        "Nathan McSweeney",
+        "Marnus Labuschagne",
+        "Bevon Jacobs",
+        "Tom Curran",
+        "Gurinder Sandhu",
+        "Tom Balkin",
+        "Spencer Johnson",
+        "Jimmy Peirson"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "WK"
+      ],
+      "captain": "Nathan McSweeney",
+      "squad": [
+        "Hugh Weibgen",
+        "Jack Wildermuth",
+        "Tim Robinson",
+        "Nathan McSweeney",
+        "Marnus Labuschagne",
+        "Bevon Jacobs",
+        "Tom Curran",
+        "Gurinder Sandhu",
+        "Tom Balkin",
+        "Spencer Johnson",
+        "Jimmy Peirson"
+      ]
+    },
+    {
+      "name": "Adelaide Strikers",
+      "short": "AS",
+      "players": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Nathan McAndrew",
+        "Haris Rauf",
+        "Lloyd Pope",
+        "Harry Nielsen"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "WK"
+      ],
+      "captain": "Matthew Short",
+      "squad": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Nathan McAndrew",
+        "Haris Rauf",
+        "Lloyd Pope",
+        "Harry Nielsen"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40549,
+    "url": "https://khelnow.com/live-cricket-score/brisbane-heat-vs-adelaide-strikers-big-bash-league-28th-december-2026-40549",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}
