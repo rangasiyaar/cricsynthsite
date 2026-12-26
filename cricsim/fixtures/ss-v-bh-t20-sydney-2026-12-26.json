@@ -12,7 +12,7 @@
   "city": "Sydney",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sydney Sixers won the toss and bat first.",
   "teams": [
     {
       "name": "Sydney Sixers",
@@ -62,30 +62,30 @@
       "name": "Brisbane Heat",
       "short": "BH",
       "players": [
-        "Usman Khawaja",
         "Hugh Weibgen",
+        "Jack Wildermuth",
         "Tim Robinson",
         "Nathan McSweeney",
         "Marnus Labuschagne",
         "Bevon Jacobs",
-        "Max Bryant",
+        "Tom Curran",
         "Gurinder Sandhu",
-        "Callum Vidler",
+        "Tom Balkin",
         "Spencer Johnson",
-        "Tom Balkin"
+        "Jimmy Peirson"
       ],
       "roles": [
-        "BAT",
+        "AR",
         "AR",
         "BAT",
         "AR",
         "BAT",
         "BAT",
-        "BAT",
+        "AR",
         "BOWL",
+        "AR",
         "BOWL",
-        "BOWL",
-        "AR"
+        "WK"
       ],
       "captain": "Nathan McSweeney",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 40540,
     "url": "https://khelnow.com/live-cricket-score/sydney-sixers-vs-brisbane-heat-big-bash-league-26th-december-2026-40540",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 0
 }
