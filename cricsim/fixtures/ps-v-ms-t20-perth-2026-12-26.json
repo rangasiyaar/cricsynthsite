@@ -12,7 +12,7 @@
   "city": "Perth",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Perth Scorchers won the toss and bowl first.",
   "teams": [
     {
       "name": "Perth Scorchers",
@@ -62,30 +62,30 @@
       "name": "Melbourne Stars",
       "short": "MS",
       "players": [
-        "Paul Walter",
         "Sam Harper",
-        "Macalister Wright",
+        "Thomas Fraser Rogers",
+        "Hilton Cartwright",
         "Blake Macdonald",
         "Matthew Spoors",
-        "Hilton Cartwright",
         "Glenn Maxwell",
         "Jamie Overton",
         "Craig Overton",
-        "Todd Murphy",
-        "Peter Siddle"
+        "Liam Hatcher",
+        "Peter Siddle",
+        "Macalister Wright"
       ],
       "roles": [
-        "AR",
         "WK",
         "BAT",
         "BAT",
-        "BOWL",
         "BAT",
+        "BOWL",
         "AR",
         "AR",
         "AR",
         "BOWL",
-        "BOWL"
+        "BOWL",
+        "BAT"
       ],
       "captain": "Peter Siddle",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 40543,
     "url": "https://khelnow.com/live-cricket-score/perth-scorchers-vs-melbourne-stars-big-bash-league-26th-december-2026-40543",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 1
 }
