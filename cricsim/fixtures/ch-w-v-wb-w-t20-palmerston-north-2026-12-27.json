@@ -12,38 +12,38 @@
   "city": "Palmerston North",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Wellington Blaze won the toss and bat first.",
   "teams": [
     {
       "name": "Central Hinds",
       "short": "CH-W",
       "players": [
-        "Emma McLeod",
+        "Gaby Lewis",
         "Georgia Kate Atkinson",
-        "Cate Pedersen",
-        "Yasmeen Kareem",
+        "Flora Devonshire",
+        "Grace Scrivens",
+        "Emma McLeod",
         "Kerry-Anne Tomlinson",
+        "Hannah Rowe",
+        "Rosemary Mair",
         "Kate Gaging",
         "Ashtuti Kumar",
-        "Aniela Apperley",
-        "Elizabeth Cohr",
-        "Grace Foreman",
-        "Jessica Ogden"
+        "Aniela Apperley"
       ],
       "roles": [
         "BAT",
         "AR",
+        "AR",
         "BAT",
+        "AR",
+        "BAT",
+        "AR",
         "BOWL",
-        "BAT",
         "WK",
         "BOWL",
-        "BOWL",
-        "BOWL",
-        "BOWL",
-        "AR"
+        "BOWL"
       ],
-      "captain": "Emma McLeod",
+      "captain": "Hannah Rowe",
       "squad": [
         "Emma McLeod",
         "Georgia Kate Atkinson",
@@ -62,32 +62,32 @@
       "name": "Wellington Blaze",
       "short": "WB-W",
       "players": [
+        "Georgia Plimmer",
+        "Ellyse Perry",
+        "Tahlia Wilson",
+        "Jess Kerr",
         "Rebecca Burns",
-        "Hannah Francis",
-        "Isy Parry",
+        "Anvi Verma",
         "Isla McKenzie",
+        "Isy Parry",
         "Xara Jetly",
-        "Neha Ramanathan",
-        "Sam Mackinder",
         "Jessica Simmons",
-        "Rachel Bryant",
-        "Natasha Codyre",
         "Nicole Baird"
       ],
       "roles": [
         "BAT",
         "AR",
-        "AR",
-        "BOWL",
-        "AR",
         "WK",
-        "BAT",
         "AR",
+        "BAT",
         "BOWL",
         "BOWL",
+        "AR",
+        "AR",
+        "AR",
         "AR"
       ],
-      "captain": "Rebecca Burns",
+      "captain": "Jess Kerr",
       "squad": [
         "Rebecca Burns",
         "Hannah Francis",
@@ -107,7 +107,8 @@
     "kn": 42139,
     "url": "https://khelnow.com/live-cricket-score/central-hinds-vs-wellington-blaze-women's-super-smash-26th-december-2026-42139",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "women-s-super-smash-2026"
+  "series_id": "women-s-super-smash-2026",
+  "batting_first": 1
 }
