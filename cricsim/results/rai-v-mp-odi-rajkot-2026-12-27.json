@@ -1,0 +1,349 @@
+{
+ "id": "rai-v-mp-odi-rajkot-2026-12-27",
+ "innings": [
+  {
+   "team": "Madhya Pradesh",
+   "runs": 323,
+   "wickets": 6,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Saksham Purohit",
+     "dismissal": "c K Marathe b M Raut",
+     "runs": 120,
+     "balls": 115,
+     "fours": 13,
+     "sixes": 2
+    },
+    {
+     "name": "Yash Dubey",
+     "dismissal": "lbw b M Raut",
+     "runs": 11,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Chanchal Rathore",
+     "dismissal": "b D Singh",
+     "runs": 78,
+     "balls": 86,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Shubham Sharma",
+     "dismissal": "c D Singh b J Alam",
+     "runs": 43,
+     "balls": 40,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Atharv Mahajan",
+     "dismissal": "c Eshaan Goyal b S Chaudhary",
+     "runs": 12,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shivang Kumar",
+     "dismissal": "c (sub P Parikh) b Varun",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rahul Batham",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Aman Bhadoriya",
+     "dismissal": "not out",
+     "runs": 16,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Varun",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Mohit Raut",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jamshed Alam",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 61,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Zubair Ali",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Damandeep Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Shivam Chaudhary",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Yash Dubey",
+     "score": 53,
+     "over": "7.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Chanchal Rathore",
+     "score": 187,
+     "over": "33.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Saksham Purohit",
+     "score": 239,
+     "over": "40.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Atharv Mahajan",
+     "score": 258,
+     "over": "43.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Shivang Kumar",
+     "score": 261,
+     "over": "44.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shubham Sharma",
+     "score": 293,
+     "over": "47.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 7,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 61
+  },
+  {
+   "team": "Railways",
+   "runs": 324,
+   "wickets": 5,
+   "overs": "49.1",
+   "batting": [
+    {
+     "name": "Eshaan Goyal",
+     "dismissal": "c S Sharma b S Kumar",
+     "runs": 66,
+     "balls": 75,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Jayant Lakhan",
+     "dismissal": "st S Purohit b K Kartikeya",
+     "runs": 98,
+     "balls": 112,
+     "fours": 5,
+     "sixes": 5
+    },
+    {
+     "name": "Harshal Jadhav",
+     "dismissal": "lbw b S Jain",
+     "runs": 16,
+     "balls": 20,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Upendra Yadav",
+     "dismissal": "not out",
+     "runs": 100,
+     "balls": 55,
+     "fours": 9,
+     "sixes": 6
+    },
+    {
+     "name": "Shivam Chaudhary",
+     "dismissal": "b A Bhadoriya",
+     "runs": 8,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Zubair Ali",
+     "dismissal": "c K Kartikeya b S Kumar",
+     "runs": 22,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Mohit Raut",
+     "dismissal": "not out",
+     "runs": 11,
+     "balls": 8,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ravi Kiran",
+     "overs": "6.1",
+     "maidens": 0,
+     "runs": 65,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rahul Batham",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Kumar Kartikeya",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 46,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Saransh Jain",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shivang Kumar",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 69,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Aman Bhadoriya",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shubham Sharma",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Eshaan Goyal",
+     "score": 130,
+     "over": "24.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Harshal Jadhav",
+     "score": 156,
+     "over": "30.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jayant Lakhan",
+     "score": 203,
+     "over": "38.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Shivam Chaudhary",
+     "score": 216,
+     "over": "41.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Zubair Ali",
+     "score": 265,
+     "over": "44.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Railways won",
+ "winner": "Railways"
+}
