@@ -1,0 +1,288 @@
+{
+ "id": "ch-w-v-wb-w-t20-palmerston-north-2026-12-27",
+ "innings": [
+  {
+   "team": "Wellington Blaze",
+   "runs": 156,
+   "wickets": 5,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Georgia Plimmer",
+     "dismissal": "not out",
+     "runs": 81,
+     "balls": 59,
+     "fours": 14,
+     "sixes": 0
+    },
+    {
+     "name": "Ellyse Perry",
+     "dismissal": "b F Devonshire",
+     "runs": 23,
+     "balls": 25,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Tahlia Wilson",
+     "dismissal": "b HM Rowe",
+     "runs": 39,
+     "balls": 23,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Jess Kerr",
+     "dismissal": "c HM Rowe b G Scrivens",
+     "runs": 5,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rebecca Burns",
+     "dismissal": "c HM Rowe b R Mair",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anvi Verma",
+     "dismissal": "runout (GH Lewis)",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Rosemary Mair",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Hannah Rowe",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Grace Scrivens",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ashtuti Kumar",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Flora Devonshire",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aniela Apperley",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Ellyse Perry",
+     "score": 72,
+     "over": "10.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Tahlia Wilson",
+     "score": 145,
+     "over": "17.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jess Kerr",
+     "score": 152,
+     "over": "18.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Rebecca Burns",
+     "score": 155,
+     "over": "19.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Anvi Verma",
+     "score": 156,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 46
+  },
+  {
+   "team": "Central Hinds",
+   "runs": 161,
+   "wickets": 3,
+   "overs": "18.3",
+   "batting": [
+    {
+     "name": "Georgia Kate Atkinson",
+     "dismissal": "b EA Perry",
+     "runs": 3,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Gaby Lewis",
+     "dismissal": "b XA Jetly",
+     "runs": 60,
+     "balls": 47,
+     "fours": 12,
+     "sixes": 0
+    },
+    {
+     "name": "Flora Devonshire",
+     "dismissal": "c I McKenzie b A Verma",
+     "runs": 47,
+     "balls": 29,
+     "fours": 8,
+     "sixes": 0
+    },
+    {
+     "name": "Grace Scrivens",
+     "dismissal": "not out",
+     "runs": 25,
+     "balls": 16,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Emma McLeod",
+     "dismissal": "not out",
+     "runs": 18,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jess Kerr",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ellyse Perry",
+     "overs": "3.3",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Xara Jetly",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nicole Baird",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Anvi Verma",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jessica Simmons",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Georgia Kate Atkinson",
+     "score": 3,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Flora Devonshire",
+     "score": 117,
+     "over": "13.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Gaby Lewis",
+     "score": 127,
+     "over": "14.4"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 1,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
