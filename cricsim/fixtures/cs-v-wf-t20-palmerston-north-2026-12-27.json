@@ -12,38 +12,38 @@
   "city": "Palmerston North",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Central Districts won the toss and bat first.",
   "teams": [
     {
       "name": "Central Districts",
       "short": "CS",
       "players": [
-        "Dane Cleaver",
+        "Llew Johnson",
         "Curtis Heaphy",
+        "Dane Cleaver",
         "Tom Bruce",
-        "Oscar Mabin",
-        "Brad Schmulian",
-        "Jake Gibson",
-        "Taylor Bettelheim",
         "Josh Clarkson",
-        "Brett Randell",
-        "Raymond Toole",
-        "Angus Schaw"
+        "Sam Cassidy",
+        "Angus Schaw",
+        "Jake Gibson",
+        "Jayden Lennox",
+        "Ajaz Patel",
+        "Brett Randell"
       ],
       "roles": [
+        "BAT",
+        "BAT",
         "WK",
         "BAT",
-        "BAT",
-        "BAT",
         "AR",
         "AR",
-        "AR",
+        "BOWL",
         "AR",
         "BOWL",
         "BOWL",
         "BOWL"
       ],
-      "captain": "Dane Cleaver",
+      "captain": "Tom Bruce",
       "squad": [
         "Dane Cleaver",
         "Curtis Heaphy",
@@ -62,32 +62,32 @@
       "name": "Wellington Firebirds",
       "short": "WF",
       "players": [
-        "Callum McLachlan",
-        "Gareth Severin",
         "Nick Greenwood",
-        "Sam Mycock",
-        "Jesse Tashkoff",
         "Sam Morgan",
-        "Ryan Tsourgas",
-        "Liam Dudding",
+        "Muhammad Arslan Abbas",
+        "Jesse Tashkoff",
+        "Oscar Jackson",
+        "Gareth Severin",
+        "Callum McLachlan",
         "Henry Shipley",
-        "Amogh Paranjpe",
-        "Muhammad Arslan Abbas"
+        "Peter Younghusband",
+        "James Hartshorn",
+        "Yahya Zeb"
       ],
       "roles": [
-        "WK",
-        "BAT",
         "BAT",
         "BAT",
         "AR",
+        "AR",
+        "AR",
         "BAT",
+        "WK",
         "BOWL",
-        "BOWL",
-        "BOWL",
-        "BOWL",
-        "AR"
+        "AR",
+        "BAT",
+        "BOWL"
       ],
-      "captain": "Gareth Severin",
+      "captain": "James Hartshorn",
       "squad": [
         "Callum McLachlan",
         "Gareth Severin",
@@ -107,7 +107,8 @@
     "kn": 42355,
     "url": "https://khelnow.com/live-cricket-score/central-districts-vs-wellington-firebirds-super-smash-27th-december-2026-42355",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "super-smash-2026"
+  "series_id": "super-smash-2026",
+  "batting_first": 0
 }
