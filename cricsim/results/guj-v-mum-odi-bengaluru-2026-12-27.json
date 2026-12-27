@@ -1,0 +1,453 @@
+{
+ "id": "guj-v-mum-odi-bengaluru-2026-12-27",
+ "innings": [
+  {
+   "team": "Gujarat",
+   "runs": 346,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Smit Patel",
+     "dismissal": "c Hardik Tamore b TU Deshpande",
+     "runs": 16,
+     "balls": 18,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Aarya Desai",
+     "dismissal": "c S Khan b TK Kotian",
+     "runs": 120,
+     "balls": 111,
+     "fours": 8,
+     "sixes": 5
+    },
+    {
+     "name": "Urvil Patel",
+     "dismissal": "lbw b M Khan",
+     "runs": 37,
+     "balls": 28,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Jaymeet Patel",
+     "dismissal": "c Y Jaiswal b TU Deshpande",
+     "runs": 48,
+     "balls": 42,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Ahaan Poddar",
+     "dismissal": "c S Khan b SZ Mulani",
+     "runs": 22,
+     "balls": 29,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Priyesh Patel",
+     "dismissal": "runout ( (sub S Yadav ))",
+     "runs": 21,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "dismissal": "c S Shedge b TU Deshpande",
+     "runs": 43,
+     "balls": 25,
+     "fours": 3,
+     "sixes": 4
+    },
+    {
+     "name": "Vishal Jayswal",
+     "dismissal": "c S Shedge b I Umair",
+     "runs": 16,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Japgyana Bhatt",
+     "dismissal": "c Hardik Tamore b I Umair",
+     "runs": 2,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Arzan Nagwaswalla",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tushar Deshpande",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 80,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Irfan Umair",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Musheer Khan",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Shams Mulani",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tanush Kotian",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Suryansh Shedge",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Smit Patel",
+     "score": 24,
+     "over": "4.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Urvil Patel",
+     "score": 105,
+     "over": "14.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jaymeet Patel",
+     "score": 201,
+     "over": "28.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ahaan Poddar",
+     "score": 233,
+     "over": "35.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Priyesh Patel",
+     "score": 272,
+     "over": "40.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Aarya Desai",
+     "score": 273,
+     "over": "41.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Vishal Jayswal",
+     "score": 311,
+     "over": "45.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Japgyana Bhatt",
+     "score": 320,
+     "over": "47.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Ashutosh Sharma",
+     "score": 336,
+     "over": "48.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 7,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 73
+  },
+  {
+   "team": "Mumbai",
+   "runs": 211,
+   "wickets": 10,
+   "overs": "36.3",
+   "batting": [
+    {
+     "name": "Yashasvi Jaiswal",
+     "dismissal": "lbw b A Nagwaswalla",
+     "runs": 16,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Angkrish Raghuvanshi",
+     "dismissal": "b R Bishnoi",
+     "runs": 31,
+     "balls": 29,
+     "fours": 7,
+     "sixes": 0
+    },
+    {
+     "name": "Musheer Khan",
+     "dismissal": "c P Patel b R Bishnoi",
+     "runs": 86,
+     "balls": 71,
+     "fours": 11,
+     "sixes": 1
+    },
+    {
+     "name": "Suved Parkar",
+     "dismissal": "c A Nagwaswalla b J Patel",
+     "runs": 18,
+     "balls": 24,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sarfaraz Khan",
+     "dismissal": "c Japgyana Bhatt b V Jayswal",
+     "runs": 11,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Suryansh Shedge",
+     "dismissal": "c U Patel b V Jayswal",
+     "runs": 18,
+     "balls": 23,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Shams Mulani",
+     "dismissal": "b R Bishnoi",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hardik Tamore",
+     "dismissal": "runout (A Poddar)",
+     "runs": 10,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tanush Kotian",
+     "dismissal": "c Japgyana Bhatt b A Desai",
+     "runs": 7,
+     "balls": 22,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tushar Deshpande",
+     "dismissal": "c A Desai b R Bishnoi",
+     "runs": 1,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Irfan Umair",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Arzan Nagwaswalla",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Japgyana Bhatt",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "overs": "6.3",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Vishal Jayswal",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "overs": "2.5",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Jaymeet Patel",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Aarya Desai",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Yashasvi Jaiswal",
+     "score": 16,
+     "over": "2.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Angkrish Raghuvanshi",
+     "score": 66,
+     "over": "9.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Suved Parkar",
+     "score": 120,
+     "over": "17.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sarfaraz Khan",
+     "score": 143,
+     "over": "20.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Musheer Khan",
+     "score": 186,
+     "over": "26.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shams Mulani",
+     "score": 188,
+     "over": "26.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Suryansh Shedge",
+     "score": 188,
+     "over": "27.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Hardik Tamore",
+     "score": 205,
+     "over": "33.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Tanush Kotian",
+     "score": 211,
+     "over": "35.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Tushar Deshpande",
+     "score": 211,
+     "over": "36.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 11,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Gujarat won",
+ "winner": "Gujarat"
+}
