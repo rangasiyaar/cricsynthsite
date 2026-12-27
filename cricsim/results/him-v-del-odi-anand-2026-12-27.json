@@ -1,0 +1,459 @@
+{
+ "id": "him-v-del-odi-anand-2026-12-27",
+ "innings": [
+  {
+   "team": "Delhi",
+   "runs": 379,
+   "wickets": 10,
+   "overs": "49.5",
+   "batting": [
+    {
+     "name": "Priyansh Arya",
+     "dismissal": "c S Arora b R Kumar",
+     "runs": 6,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Yash Dhull",
+     "dismissal": "c (sub V Sharma) b A Guleria",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anmol Sharma",
+     "dismissal": "c (sub J Rana) b R Kumar",
+     "runs": 177,
+     "balls": 140,
+     "fours": 17,
+     "sixes": 9
+    },
+    {
+     "name": "Ayush Doseja",
+     "dismissal": "lbw b A Guleria",
+     "runs": 2,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ayush Badoni",
+     "dismissal": "c (sub V Sharma) b A Guleria",
+     "runs": 72,
+     "balls": 67,
+     "fours": 9,
+     "sixes": 1
+    },
+    {
+     "name": "Tejasvi Dahiya",
+     "dismissal": "c M Surroch b A Guleria",
+     "runs": 87,
+     "balls": 66,
+     "fours": 9,
+     "sixes": 4
+    },
+    {
+     "name": "Dev Lakra",
+     "dismissal": "c empty & b R Kumar",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sumit Mathur",
+     "dismissal": "runout (R Kumar)",
+     "runs": 6,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "dismissal": "c A Guleria b M Negi",
+     "runs": 18,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Divansh Rawat",
+     "dismissal": "runout (R Kumar)",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aman Chaudhary",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Rohit Kumar",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 103,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Arpit Guleria",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aryaman Singh-I",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Akash Vashist",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 77,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Mukul Negi",
+     "overs": "9.5",
+     "maidens": 0,
+     "runs": 90,
+     "wickets": 1,
+     "no_balls": 2,
+     "wides": 0
+    },
+    {
+     "name": "Mridul Surroch",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Priyansh Arya",
+     "score": 6,
+     "over": "0.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yash Dhull",
+     "score": 8,
+     "over": "1.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ayush Doseja",
+     "score": 20,
+     "over": "3.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ayush Badoni",
+     "score": 149,
+     "over": "25.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Anmol Sharma",
+     "score": 339,
+     "over": "46.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Dev Lakra",
+     "score": 339,
+     "over": "46.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sumit Mathur",
+     "score": 354,
+     "over": "47.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Tejasvi Dahiya",
+     "score": 359,
+     "over": "48.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Digvesh Singh Rathi",
+     "score": 379,
+     "over": "49.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Divansh Rawat",
+     "score": 379,
+     "over": "49.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 2,
+    "nb": 3,
+    "p": 0
+   },
+   "powerplay_runs": 42
+  },
+  {
+   "team": "Himachal Pradesh",
+   "runs": 342,
+   "wickets": 10,
+   "overs": "48.5",
+   "batting": [
+    {
+     "name": "Vaibhav Sharma",
+     "dismissal": "c Tejasvi Dahiya b D Rawat",
+     "runs": 12,
+     "balls": 9,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Shubham Arora",
+     "dismissal": "c Priyansh Arya b A Badoni",
+     "runs": 2,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ekant Sen",
+     "dismissal": "c A Chaudhary b D Rawat",
+     "runs": 72,
+     "balls": 77,
+     "fours": 9,
+     "sixes": 2
+    },
+    {
+     "name": "Nehal Wadhera",
+     "dismissal": "lbw b DS Rathi",
+     "runs": 19,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Vaibhav Kalta",
+     "dismissal": "st Tejasvi Dahiya b Priyansh Arya",
+     "runs": 104,
+     "balls": 78,
+     "fours": 8,
+     "sixes": 5
+    },
+    {
+     "name": "Akash Vashist",
+     "dismissal": "lbw b DS Rathi",
+     "runs": 45,
+     "balls": 45,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Mridul Surroch",
+     "dismissal": "c Ayush Doseja b A Chaudhary",
+     "runs": 37,
+     "balls": 37,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Mukul Negi",
+     "dismissal": "lbw b A Chaudhary",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aryaman Singh-I",
+     "dismissal": "c S Mathur b A Chaudhary",
+     "runs": 9,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Arpit Guleria",
+     "dismissal": "c (sub H Tyagi) b A Chaudhary",
+     "runs": 10,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rohit Kumar",
+     "dismissal": "not out",
+     "runs": 14,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Divansh Rawat",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 74,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ayush Badoni",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Aman Chaudhary",
+     "overs": "9.5",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Digvesh Singh Rathi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Dev Lakra",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sumit Mathur",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Priyansh Arya",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Vaibhav Sharma",
+     "score": 18,
+     "over": "2.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Shubham Arora",
+     "score": 25,
+     "over": "3.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Nehal Wadhera",
+     "score": 69,
+     "over": "9.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ekant Sen",
+     "score": 183,
+     "over": "24.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Vaibhav Kalta",
+     "score": 250,
+     "over": "35.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Akash Vashist",
+     "score": 289,
+     "over": "41.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Mukul Negi",
+     "score": 292,
+     "over": "42.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Aryaman Singh-I",
+     "score": 304,
+     "over": "44.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Mridul Surroch",
+     "score": 321,
+     "over": "46.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Arpit Guleria",
+     "score": 342,
+     "over": "48.5"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 2,
+    "w": 13,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Delhi won",
+ "winner": "Delhi"
+}
