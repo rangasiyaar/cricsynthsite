@@ -12,23 +12,23 @@
   "city": "Pune",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. India won the toss and bat first.",
   "teams": [
     {
       "name": "India",
       "short": "IND",
       "players": [
-        "Abhishek Sharma",
         "Vaibhav Sooryavanshi",
+        "Abhishek Sharma",
         "Ishan Kishan",
         "Shreyas Iyer",
         "N. Tilak Varma",
         "Naman Dhir",
         "Shivam Dube",
         "Axar Patel",
-        "Prince Yadav",
-        "Arshdeep Singh",
-        "Varun Chakaravarthy"
+        "Gurnoor Singh Brar",
+        "Varun Chakaravarthy",
+        "Mohammed Siraj"
       ],
       "roles": [
         "BAT",
@@ -36,7 +36,7 @@
         "WK",
         "BAT",
         "BAT",
-        "AR",
+        "BAT",
         "AR",
         "AR",
         "BOWL",
@@ -62,16 +62,16 @@
       "name": "Sri Lanka",
       "short": "SL",
       "players": [
-        "Lahiru Udara",
+        "Pathum Nissanka",
         "Sineth Jayawardena",
         "Kusal Mendis",
         "Kamindu Mendis",
         "Dasun Shanaka",
         "Janith Liyanage",
+        "Chamindu Wickramasinghe",
         "Tharindu Ratnayake",
-        "Dushmantha Chameera",
-        "Eshan Malinga",
         "Vijayakanth Viyaskanth",
+        "Eshan Malinga",
         "Nuwan Thushara"
       ],
       "roles": [
@@ -81,7 +81,7 @@
         "BAT",
         "AR",
         "AR",
-        "BOWL",
+        "AR",
         "BOWL",
         "BOWL",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 38229,
     "url": "https://khelnow.com/live-cricket-score/india-vs-sri-lanka-sri-lanka-tour-of-india-27th-december-2026-38229",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "sri-lanka-tour-of-india-2026"
+  "series_id": "sri-lanka-tour-of-india-2026",
+  "batting_first": 0
 }
