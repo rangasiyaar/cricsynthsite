@@ -1,0 +1,466 @@
+{
+ "id": "hyd-v-jha-odi-bengaluru-2026-12-27",
+ "innings": [
+  {
+   "team": "Jharkhand",
+   "runs": 388,
+   "wickets": 10,
+   "overs": "49.2",
+   "batting": [
+    {
+     "name": "Shikhar Mohan",
+     "dismissal": "c A Avanish b T Ravi Teja",
+     "runs": 15,
+     "balls": 15,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Utkarsh Singh",
+     "dismissal": "c A Dev Goud b CR Readdi",
+     "runs": 146,
+     "balls": 124,
+     "fours": 14,
+     "sixes": 6
+    },
+    {
+     "name": "Sharandeep Singh",
+     "dismissal": "c G Ganesh b Shanmukha Ashwin",
+     "runs": 21,
+     "balls": 34,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Kumar Kushagra",
+     "dismissal": "c AV Goud b CR Readdi",
+     "runs": 131,
+     "balls": 89,
+     "fours": 13,
+     "sixes": 3
+    },
+    {
+     "name": "Anukul Roy",
+     "dismissal": "c AV Goud b CR Readdi",
+     "runs": 39,
+     "balls": 18,
+     "fours": 0,
+     "sixes": 5
+    },
+    {
+     "name": "Virat Singh",
+     "dismissal": "b A Dev Goud",
+     "runs": 5,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shubh Sharma",
+     "dismissal": "c A Reddy b T Ravi Teja",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Md Kounain Quraishi",
+     "dismissal": "runout (G Ganesh)",
+     "runs": 6,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Sushant Mishra",
+     "dismissal": "c A Avanish b A Dev Goud",
+     "runs": 4,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Shubham Kumar Singh",
+     "dismissal": "b T Ravi Teja",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Harsh Raj",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Shanmukha Ashwin",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 74,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 71,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "T Ravi Teja",
+     "overs": "8.2",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 82,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 8
+    },
+    {
+     "name": "Abhirath Reddy",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gadugu Ganesh",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Aelgani Varun Goud",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aniketh Reddy",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shikhar Mohan",
+     "score": 17,
+     "over": "3.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sharandeep Singh",
+     "score": 73,
+     "over": "16.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kumar Kushagra",
+     "score": 326,
+     "over": "43.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Utkarsh Singh",
+     "score": 331,
+     "over": "43.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Virat Singh",
+     "score": 368,
+     "over": "46.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Anukul Roy",
+     "score": 376,
+     "over": "47.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Md Kounain Quraishi",
+     "score": 383,
+     "over": "48.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sushant Mishra",
+     "score": 388,
+     "over": "48.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Shubh Sharma",
+     "score": 388,
+     "over": "49.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Shubham Kumar Singh",
+     "score": 388,
+     "over": "49.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 19,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 47
+  },
+  {
+   "team": "Hyderabad (India)",
+   "runs": 388,
+   "wickets": 10,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Aman Rao Perala",
+     "dismissal": "c S Mohan b U Singh",
+     "runs": 105,
+     "balls": 99,
+     "fours": 10,
+     "sixes": 1
+    },
+    {
+     "name": "Abhirath Reddy",
+     "dismissal": "c empty & b S Mishra",
+     "runs": 120,
+     "balls": 72,
+     "fours": 14,
+     "sixes": 4
+    },
+    {
+     "name": "Aravelly Avanish",
+     "dismissal": "c S Mohan b H Raj",
+     "runs": 26,
+     "balls": 31,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Kodimela Himateja",
+     "dismissal": "c AS Roy b U Singh",
+     "runs": 21,
+     "balls": 15,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Gadugu Ganesh",
+     "dismissal": "c Shubh Sharma b U Singh",
+     "runs": 17,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Aelgani Varun Goud",
+     "dismissal": "c U Singh b H Raj",
+     "runs": 28,
+     "balls": 22,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "T Ravi Teja",
+     "dismissal": "c AS Roy b SK Singh",
+     "runs": 37,
+     "balls": 22,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Aniketh Reddy",
+     "dismissal": "c U Singh b H Raj",
+     "runs": 9,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Shanmukha Ashwin",
+     "dismissal": "b H Raj",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "dismissal": "runout ( (sub S Raj ))",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sushant Mishra",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 92,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Shubham Kumar Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 77,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Harsh Raj",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 70,
+     "wickets": 4,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Anukul Roy",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Utkarsh Singh",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 76,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Md Kounain Quraishi",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhirath Reddy",
+     "score": 200,
+     "over": "22.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Aravelly Avanish",
+     "score": 254,
+     "over": "32.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aman Rao Perala",
+     "score": 275,
+     "over": "35.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Kodimela Himateja",
+     "score": 291,
+     "over": "37.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Gadugu Ganesh",
+     "score": 315,
+     "over": "41.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Aelgani Varun Goud",
+     "score": 359,
+     "over": "45.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "T Ravi Teja",
+     "score": 370,
+     "over": "46.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Aniketh Reddy",
+     "score": 387,
+     "over": "49.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Shanmukha Ashwin",
+     "score": 387,
+     "over": "49.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Chinntla Rakshann Readdi",
+     "score": 388,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 10,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ]
+}
