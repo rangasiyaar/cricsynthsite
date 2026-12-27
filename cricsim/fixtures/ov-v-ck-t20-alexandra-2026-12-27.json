@@ -12,38 +12,38 @@
   "city": "Alexandra",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Otago Volts won the toss and bat first.",
   "teams": [
     {
       "name": "Otago Volts",
       "short": "OV",
       "players": [
-        "Max Chu",
+        "Jacob Cumming",
         "Jack Boyle",
         "Thorn Parkes",
+        "Max Chu",
         "Tom Jones",
-        "Luke Georgeson",
-        "Mason Clarke",
-        "Jarrod McKay",
+        "Troy Johnson",
         "Ben Lockrose",
-        "Thomas O'Connor",
-        "Jacob Cumming",
-        "Kaleb Duncan McKay"
+        "Zac Cumming",
+        "Danru Ferns",
+        "Matthew Bacon",
+        "Jarrod McKay"
       ],
       "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
         "WK",
-        "BAT",
-        "BAT",
         "BAT",
         "AR",
         "BOWL",
+        "AR",
         "BOWL",
         "BOWL",
-        "BOWL",
-        "BAT",
-        "AR"
+        "BOWL"
       ],
-      "captain": "Luke Georgeson",
+      "captain": "Max Chu",
       "squad": [
         "Max Chu",
         "Jack Boyle",
@@ -62,17 +62,17 @@
       "name": "Canterbury Kings",
       "short": "CK",
       "players": [
-        "Rhys Mariu",
+        "Chad Bowes",
         "Mitchell Hay",
-        "Leo Carter",
-        "Scott Janet",
-        "Lachie Harper",
         "Matt Boyle",
+        "Rhys Mariu",
+        "Leo Carter",
         "Cole McConchie",
-        "Cameron Paul",
         "Angus McKenzie",
-        "Travis Muller",
-        "Fraser Sheat"
+        "Lachie Harper",
+        "Matt Rowe",
+        "Fraser Sheat",
+        "Raunaq Kapur"
       ],
       "roles": [
         "BAT",
@@ -80,14 +80,14 @@
         "BAT",
         "BAT",
         "BAT",
+        "AR",
+        "BOWL",
         "BAT",
-        "AR",
-        "AR",
         "BOWL",
         "BOWL",
-        "BOWL"
+        "BAT"
       ],
-      "captain": "Rhys Mariu",
+      "captain": "Cole McConchie",
       "squad": [
         "Rhys Mariu",
         "Mitchell Hay",
@@ -107,7 +107,8 @@
     "kn": 42357,
     "url": "https://khelnow.com/live-cricket-score/otago-volts-vs-canterbury-kings-super-smash-27th-december-2026-42357",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "super-smash-2026"
+  "series_id": "super-smash-2026",
+  "batting_first": 0
 }
