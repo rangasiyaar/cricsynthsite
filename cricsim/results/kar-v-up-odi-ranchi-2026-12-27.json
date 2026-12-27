@@ -1,0 +1,400 @@
+{
+ "id": "kar-v-up-odi-ranchi-2026-12-27",
+ "innings": [
+  {
+   "team": "Uttar Pradesh",
+   "runs": 263,
+   "wickets": 10,
+   "overs": "48.1",
+   "batting": [
+    {
+     "name": "Abhishek Goswami",
+     "dismissal": "b M Kumar",
+     "runs": 53,
+     "balls": 65,
+     "fours": 2,
+     "sixes": 4
+    },
+    {
+     "name": "Prince Yadav",
+     "dismissal": "c D Padikkal b M Kumar",
+     "runs": 76,
+     "balls": 90,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Dhruv Jurel",
+     "dismissal": "c K Nair b Prasidh Krishna",
+     "runs": 12,
+     "balls": 22,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rinku Singh",
+     "dismissal": "c A Dravid b Prasidh Krishna",
+     "runs": 57,
+     "balls": 43,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Sameer Rizvi",
+     "dismissal": "c A Dravid b M Kumar",
+     "runs": 1,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Priyam Garg",
+     "dismissal": "c KV Aneesh b Vidhwath Kaverappa",
+     "runs": 27,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Prashant Veer",
+     "dismissal": "lbw b Prasidh Krishna",
+     "runs": 18,
+     "balls": 17,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Vipraj Nigam",
+     "dismissal": "b S Achar",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kuldeep Yadav",
+     "dismissal": "c Vidhwath Kaverappa b Prasidh Krishna",
+     "runs": 9,
+     "balls": 18,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kartik Tyagi",
+     "dismissal": "b Prasidh Krishna",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Karan Chaudhary",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Prasidh Krishna",
+     "overs": "9.1",
+     "maidens": 1,
+     "runs": 49,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Vidhwath Kaverappa",
+     "overs": "9",
+     "maidens": 1,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Shreesha Achar",
+     "overs": "9",
+     "maidens": 2,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shreyas Gopal",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Manvanth Kumar",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nikin Jose",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhishek Goswami",
+     "score": 83,
+     "over": "19.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Dhruv Jurel",
+     "score": 117,
+     "over": "25.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Prince Yadav",
+     "score": 170,
+     "over": "32.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sameer Rizvi",
+     "score": 172,
+     "over": "34.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rinku Singh",
+     "score": 224,
+     "over": "40.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Priyam Garg",
+     "score": 233,
+     "over": "41.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Vipraj Nigam",
+     "score": 234,
+     "over": "42.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Prashant Veer",
+     "score": 257,
+     "over": "46.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Kartik Tyagi",
+     "score": 260,
+     "over": "46.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Kuldeep Yadav",
+     "score": 263,
+     "over": "48.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 40
+  },
+  {
+   "team": "Karnataka",
+   "runs": 268,
+   "wickets": 6,
+   "overs": "49.1",
+   "batting": [
+    {
+     "name": "Nikin Jose",
+     "dismissal": "c S Rizvi b K Yadav",
+     "runs": 117,
+     "balls": 139,
+     "fours": 9,
+     "sixes": 3
+    },
+    {
+     "name": "Devdutt Padikkal",
+     "dismissal": "c PK Garg b P Veer",
+     "runs": 10,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Karun Nair",
+     "dismissal": "c D Jurel b K Yadav",
+     "runs": 26,
+     "balls": 36,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "KV Aneesh",
+     "dismissal": "lbw b P Yadav",
+     "runs": 36,
+     "balls": 32,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Smaran-R",
+     "dismissal": "c (sub A Juyal) b P Yadav",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Shreyas Gopal",
+     "dismissal": "c P Veer b K Yadav",
+     "runs": 37,
+     "balls": 51,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Manvanth Kumar",
+     "dismissal": "not out",
+     "runs": 22,
+     "balls": 19,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Anvay Dravid",
+     "dismissal": "not out",
+     "runs": 12,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Karan Chaudhary",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Prashant Veer",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kuldeep Yadav",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vipraj Nigam",
+     "overs": "9.1",
+     "maidens": 0,
+     "runs": 63,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kartik Tyagi",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Prince Yadav",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Devdutt Padikkal",
+     "score": 22,
+     "over": "3.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Karun Nair",
+     "score": 66,
+     "over": "15.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "KV Aneesh",
+     "score": 127,
+     "over": "24.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Smaran-R",
+     "score": 131,
+     "over": "24.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Shreyas Gopal",
+     "score": 232,
+     "over": "44.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Nikin Jose",
+     "score": 249,
+     "over": "46.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 1,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
