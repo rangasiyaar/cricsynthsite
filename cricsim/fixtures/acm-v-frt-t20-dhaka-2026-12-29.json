@@ -1,0 +1,113 @@
+{
+  "id": "acm-v-frt-t20-dhaka-2026-12-29",
+  "title": "Acme v Fortune",
+  "date": "2026-12-29",
+  "start_time": "17:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 10th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+  "venue_search": "shere bangla national stadium, mirpur",
+  "city": "Dhaka",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Acme",
+      "short": "ACM",
+      "players": [
+        "Mahmudullah",
+        "Zawad Abrar",
+        "Parvez Hossain Emon",
+        "Shahadat Hossain Dipu",
+        "Mahidul Islam Ankon",
+        "Abdul Gaffar Saqlain",
+        "Ripon Mondol",
+        "Mukidul Islam",
+        "Rakibul Hasan",
+        "Md Rubel",
+        "Mosaddek Hossain Saikat"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Mahmudullah",
+      "squad": [
+        "Mahmudullah",
+        "Zawad Abrar",
+        "Parvez Hossain Emon",
+        "Shahadat Hossain Dipu",
+        "Mahidul Islam Ankon",
+        "Abdul Gaffar Saqlain",
+        "Ripon Mondol",
+        "Mukidul Islam",
+        "Rakibul Hasan",
+        "Md Rubel",
+        "Mosaddek Hossain Saikat"
+      ]
+    },
+    {
+      "name": "Fortune",
+      "short": "FRT",
+      "players": [
+        "Akbar Ali",
+        "Towhid Hridoy",
+        "Abdullah Al Mamun",
+        "Ebadot Hossain",
+        "Mohammad Musfik Hasan",
+        "Najmul Hossain Shanto",
+        "Shabbir Roman",
+        "Shadhin Islam",
+        "Shykat Ali",
+        "Tanvir Islam",
+        "Tanzid Hasan Tamim"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Towhid Hridoy",
+      "squad": [
+        "Akbar Ali",
+        "Towhid Hridoy",
+        "Abdullah Al Mamun",
+        "Ebadot Hossain",
+        "Mohammad Musfik Hasan",
+        "Najmul Hossain Shanto",
+        "Shabbir Roman",
+        "Shadhin Islam",
+        "Shykat Ali",
+        "Tanvir Islam",
+        "Tanzid Hasan Tamim"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42345,
+    "url": "https://khelnow.com/live-cricket-score/acme-vs-fortune-d3-t20-trophy-29th-december-2026-42345",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
