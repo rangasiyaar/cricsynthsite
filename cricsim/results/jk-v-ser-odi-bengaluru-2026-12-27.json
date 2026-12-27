@@ -1,0 +1,441 @@
+{
+ "id": "jk-v-ser-odi-bengaluru-2026-12-27",
+ "innings": [
+  {
+   "team": "Jammu & Kashmir",
+   "runs": 368,
+   "wickets": 10,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Qamran Iqbal",
+     "dismissal": "c (sub P Narang) b AP Sharma",
+     "runs": 122,
+     "balls": 117,
+     "fours": 12,
+     "sixes": 2
+    },
+    {
+     "name": "Shubham Khajuria",
+     "dismissal": "c AP Sharma b A Shukla",
+     "runs": 183,
+     "balls": 139,
+     "fours": 14,
+     "sixes": 9
+    },
+    {
+     "name": "Abdul Samad",
+     "dismissal": "c A Shukla b S Pandey",
+     "runs": 33,
+     "balls": 17,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Shubham Pundir",
+     "dismissal": "c A Singh b S Pandey",
+     "runs": 6,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Auqib Nabi Dar",
+     "dismissal": "c S Rohilla b S Pandey",
+     "runs": 5,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Yawer Hassan",
+     "dismissal": "runout (M Ahlawat)",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kanhaiya Wadhawan",
+     "dismissal": "b S Pandey",
+     "runs": 4,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Vanshaj Sharma",
+     "dismissal": "c A Reddy b A Singh",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Waseem Bashir",
+     "dismissal": "c RS Paliwal b A Singh",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sunil Ram Kumar",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vishal Kumar",
+     "dismissal": "runout (S Rohilla)",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sachidanand Pandey",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Amarjeet Singh",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 56,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Arjun Sharma",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Gaurav Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 73,
+     "wickets": 0,
+     "no_balls": 2,
+     "wides": 1
+    },
+    {
+     "name": "Amit Shukla",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 79,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vineet Dhankhar",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shubham Khajuria",
+     "score": 298,
+     "over": "41.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Qamran Iqbal",
+     "score": 314,
+     "over": "42.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Shubham Pundir",
+     "score": 325,
+     "over": "44.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Abdul Samad",
+     "score": 356,
+     "over": "46.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Auqib Nabi Dar",
+     "score": 361,
+     "over": "48.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Yawer Hassan",
+     "score": 361,
+     "over": "48.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Kanhaiya Wadhawan",
+     "score": 365,
+     "over": "48.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Waseem Bashir",
+     "score": 366,
+     "over": "49.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Vanshaj Sharma",
+     "score": 367,
+     "over": "49.5"
+    },
+    {
+     "wicket": 10,
+     "batter": "Vishal Kumar",
+     "score": 368,
+     "over": "49.6"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 2,
+    "nb": 7,
+    "p": 0
+   },
+   "powerplay_runs": 62
+  },
+  {
+   "team": "Services",
+   "runs": 238,
+   "wickets": 10,
+   "overs": "40.1",
+   "batting": [
+    {
+     "name": "Mudda Abhishek Reddy",
+     "dismissal": "c W Bashir b V Sharma",
+     "runs": 48,
+     "balls": 40,
+     "fours": 7,
+     "sixes": 1
+    },
+    {
+     "name": "Shubham Rohilla",
+     "dismissal": "c V Sharma b S Kumar",
+     "runs": 29,
+     "balls": 24,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Vineet Dhankhar",
+     "dismissal": "b S Kumar",
+     "runs": 7,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Rajat Paliwal",
+     "dismissal": "c S Pundir b W Bashir",
+     "runs": 15,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mohit Ahlawat",
+     "dismissal": "c Q Iqbal b W Bashir",
+     "runs": 57,
+     "balls": 55,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Arjun Sharma",
+     "dismissal": "c Q Iqbal b V Sharma",
+     "runs": 28,
+     "balls": 31,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Amit Shukla",
+     "dismissal": "c V Sharma b V Kumar",
+     "runs": 15,
+     "balls": 21,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Gaurav Sharma",
+     "dismissal": "not out",
+     "runs": 23,
+     "balls": 17,
+     "fours": 1,
+     "sixes": 2
+    },
+    {
+     "name": "Sachidanand Pandey",
+     "dismissal": "b V Sharma",
+     "runs": 9,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Amarjeet Singh",
+     "dismissal": "b V Sharma",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vikas Hathwala",
+     "dismissal": "c A Samad b V Kumar",
+     "runs": 1,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Auqib Nabi Dar",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 3
+    },
+    {
+     "name": "Sunil Ram Kumar",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vanshaj Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Waseem Bashir",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vishal Kumar",
+     "overs": "8.1",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shubham Rohilla",
+     "score": 57,
+     "over": "7.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Vineet Dhankhar",
+     "score": 69,
+     "over": "9.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mudda Abhishek Reddy",
+     "score": 99,
+     "over": "14.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Rajat Paliwal",
+     "score": 115,
+     "over": "17.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Arjun Sharma",
+     "score": 163,
+     "over": "26.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Mohit Ahlawat",
+     "score": 205,
+     "over": "33.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Amit Shukla",
+     "score": 207,
+     "over": "34.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sachidanand Pandey",
+     "score": 228,
+     "over": "37.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Amarjeet Singh",
+     "score": 228,
+     "over": "37.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Vikas Hathwala",
+     "score": 238,
+     "over": "40.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 3,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Jammu & Kashmir won",
+ "winner": "Jammu & Kashmir"
+}
