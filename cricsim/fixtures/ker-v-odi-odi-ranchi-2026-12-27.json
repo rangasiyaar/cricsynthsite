@@ -12,38 +12,38 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Odisha won the toss and bowl first.",
   "teams": [
     {
       "name": "Kerala",
       "short": "KER",
       "players": [
         "Krishna Prasad",
-        "Krishna Devan",
         "Mohammed Azharuddeen",
         "Akhil Scaria",
+        "Varun Nayanar",
         "Salman Nizar",
-        "Abhishek Pratap Nair",
-        "Nikhil Muraleedharan",
+        "Krishna Devan",
         "Abijith Praveen",
-        "Eden Apple Tom",
-        "Jalaj Saxena",
-        "Sijomon Joseph"
+        "Harikrishnan MU",
+        "Sijomon Joseph",
+        "Nikhil Muraleedharan",
+        "Pavan Raj"
       ],
       "roles": [
         "BAT",
-        "BAT",
+        "WK",
         "BAT",
         "BAT",
         "BAT",
         "BAT",
         "AR",
-        "AR",
-        "AR",
+        "BOWL",
+        "BOWL",
         "AR",
         "BOWL"
       ],
-      "captain": "Nikhil Muraleedharan",
+      "captain": "Krishna Prasad",
       "squad": [
         "Krishna Prasad",
         "Krishna Devan",
@@ -62,32 +62,32 @@
       "name": "Odisha",
       "short": "ODI",
       "players": [
-        "Aditya Rout",
         "Swastik Samal",
         "Gourav Choudhury",
-        "Om T Munde",
-        "Subhranshu Senapati",
+        "Aditya Rout",
         "Kartik Biswal",
+        "Subhranshu Senapati",
+        "Anil Parida",
         "Sambit Baral",
         "Bikram Samal",
         "Rajesh Mohanty",
-        "Debabrata Pradhan",
-        "Sayed Tufayl Ahmad"
+        "Ashutosh Chhuria",
+        "Badal Biswal"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
         "WK",
-        "BOWL",
+        "BAT",
+        "BAT",
         "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
         "BOWL"
       ],
-      "captain": "Swastik Samal",
+      "captain": "Gourav Choudhury",
       "squad": [
         "Aditya Rout",
         "Swastik Samal",
@@ -107,7 +107,8 @@
     "kn": 42297,
     "url": "https://khelnow.com/live-cricket-score/kerala-vs-odisha-vijay-hazare-trophy-elite-27th-december-2026-42297",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }

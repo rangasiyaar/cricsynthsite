@@ -12,36 +12,36 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Karnataka won the toss and bowl first.",
   "teams": [
     {
       "name": "Karnataka",
       "short": "KAR",
       "players": [
+        "Devdutt Padikkal",
         "Nikin Jose",
-        "Mayank Agarwal",
+        "Karun Nair",
         "KV Aneesh",
         "Smaran-R",
-        "Vidhwath Kaverappa",
-        "Prasidh Krishna",
-        "Manvanth Kumar",
-        "Shreyas Gopal",
-        "Shreesha Achar",
         "Anvay Dravid",
-        "Devdutt Padikkal"
+        "Manvanth Kumar",
+        "Prasidh Krishna",
+        "Vidhwath Kaverappa",
+        "Shreyas Gopal",
+        "Shreesha Achar"
       ],
       "roles": [
         "BAT",
         "BAT",
         "BAT",
         "BAT",
-        "BOWL",
-        "BOWL",
+        "BAT",
+        "WK",
         "AR",
         "BOWL",
         "BOWL",
-        "WK",
-        "BAT"
+        "BOWL",
+        "BOWL"
       ],
       "captain": "Smaran-R",
       "squad": [
@@ -62,32 +62,32 @@
       "name": "Uttar Pradesh",
       "short": "UP",
       "players": [
-        "Dhruv Jurel",
-        "Aryan Juyal",
-        "Karan Chaudhary",
-        "Sameer Rizvi",
-        "Rinku Singh",
-        "Priyam Garg",
         "Abhishek Goswami",
+        "Prince Yadav",
+        "Madhav Kaushik",
+        "Rinku Singh",
+        "Sameer Rizvi",
+        "Dhruv Jurel",
+        "Prashant Veer",
         "Vipraj Nigam",
-        "Kunal Tyagi",
         "Kuldeep Yadav",
-        "Zeeshan Ansari"
+        "Karan Chaudhary",
+        "Kartik Tyagi"
       ],
       "roles": [
-        "WK",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "BAT",
         "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
         "BOWL",
-        "BOWL",
+        "BAT",
         "BOWL"
       ],
-      "captain": "Rinku Singh",
+      "captain": "Dhruv Jurel",
       "squad": [
         "Dhruv Jurel",
         "Aryan Juyal",
@@ -107,7 +107,8 @@
     "kn": 42299,
     "url": "https://khelnow.com/live-cricket-score/karnataka-vs-uttar-pradesh-vijay-hazare-trophy-elite-27th-december-2026-42299",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }

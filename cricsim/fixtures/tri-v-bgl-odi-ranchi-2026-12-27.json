@@ -12,7 +12,7 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Bengal won the toss and bowl first.",
   "teams": [
     {
       "name": "Tripura",
@@ -20,30 +20,30 @@
       "players": [
         "Bikramkumar Das",
         "Tanmay Ghosh",
-        "Sridam Paul",
+        "Udiyan Bose",
         "Rajat Dey",
         "Mandeep Singh",
         "Manisankar  Murasingh",
-        "Sentu Sarkar",
+        "Nirupam  Sen",
         "Bikramjit Debnath",
         "Pravez Sultan",
-        "Chiranjit Paul",
+        "Sandip Sarkar",
         "Abhijit Sarkar"
       ],
       "roles": [
         "BAT",
-        "AR",
-        "AR",
-        "BAT",
-        "BAT",
-        "BOWL",
         "WK",
         "BAT",
-        "AR",
+        "BAT",
+        "BAT",
         "BOWL",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
         "AR"
       ],
-      "captain": "Manisankar  Murasingh",
+      "captain": "Udiyan Bose",
       "squad": [
         "Bikramkumar Das",
         "Tanmay Ghosh",
@@ -62,32 +62,32 @@
       "name": "Bengal",
       "short": "BGL",
       "players": [
-        "Abishek Porel",
         "Abhimanyu Easwaran",
+        "Abishek Porel",
         "Sudip Kumar Gharami",
         "Shakir Habib Gandhi",
+        "Sumanta Gupta",
         "Karan Lal",
         "Pradipta Pramanik",
         "Subham Chatterjee",
-        "Sumanta Gupta",
         "Sayed Irfan Aftab",
-        "Mukesh Kumar",
+        "Sayan Ghosh",
         "Soumyadip Mandal"
       ],
       "roles": [
+        "BAT",
         "WK",
         "BAT",
         "BAT",
-        "BAT",
+        "AR",
         "BAT",
         "BOWL",
         "BAT",
-        "AR",
         "BOWL",
         "BOWL",
         "BOWL"
       ],
-      "captain": "Abishek Porel",
+      "captain": "Sudip Kumar Gharami",
       "squad": [
         "Abishek Porel",
         "Abhimanyu Easwaran",
@@ -107,7 +107,8 @@
     "kn": 42298,
     "url": "https://khelnow.com/live-cricket-score/tripura-vs-bengal-vijay-hazare-trophy-elite-27th-december-2026-42298",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
