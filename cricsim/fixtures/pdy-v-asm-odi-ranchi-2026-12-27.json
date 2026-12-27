@@ -12,38 +12,38 @@
   "city": "Ranchi",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Puducherry won the toss and bowl first.",
   "teams": [
     {
       "name": "Puducherry",
       "short": "PDY",
       "players": [
         "Mohit Kale",
-        "Prasad Pawar",
-        "Paras Ratnaparkhe",
-        "Shashank Singh",
-        "Aman Hakim Khan",
+        "Vijai Raja",
         "Ankit Sharma",
-        "Parth Vaghani",
         "Sagar Trivedi",
-        "Sagar Udeshi",
-        "Karan Kannan",
-        "Vasudevan Nitin Pranaav"
+        "Shashank Singh",
+        "Logesh Prabagaran",
+        "Prasad Pawar",
+        "Aman Hakim Khan",
+        "Adil Ayub Tunda",
+        "S Parameeswaran",
+        "Nithiyananda Raman"
       ],
       "roles": [
-        "BAT",
         "WK",
-        "BAT",
-        "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "AR",
         "AR",
         "BAT",
+        "BAT",
+        "AR",
         "BOWL",
-        "BAT"
+        "BAT",
+        "BOWL"
       ],
-      "captain": "Aman Hakim Khan",
+      "captain": "Vijai Raja",
       "squad": [
         "Mohit Kale",
         "Prasad Pawar",
@@ -62,32 +62,32 @@
       "name": "Assam",
       "short": "ASM",
       "players": [
-        "Sumit Ghadigaonkar",
-        "Saurav Dihingia",
         "Nibir Deka",
-        "Akash Sengupta",
-        "Jitumoni Kalita",
-        "Saahil Jain",
-        "Ayushman Malakar",
+        "Saurav Dihingia",
+        "Sumit Ghadigaonkar",
         "Denish Das",
+        "Jitumoni Kalita",
         "Rituraj Biswas",
-        "Amlanjyoti Das",
-        "Mrinmoy Dutta"
+        "Ayush Agarwal",
+        "Avinov Choudhury",
+        "Mrinmoy Dutta",
+        "Akash Sengupta",
+        "Ayushman Malakar"
       ],
       "roles": [
-        "WK",
-        "BAT",
         "AR",
         "BAT",
         "BAT",
+        "BOWL",
         "BAT",
-        "AR",
+        "BOWL",
+        "BAT",
         "BOWL",
         "BOWL",
-        "BOWL",
-        "BOWL"
+        "BAT",
+        "AR"
       ],
-      "captain": "Sumit Ghadigaonkar",
+      "captain": "Denish Das",
       "squad": [
         "Sumit Ghadigaonkar",
         "Saurav Dihingia",
@@ -107,7 +107,8 @@
     "kn": 42296,
     "url": "https://khelnow.com/live-cricket-score/puducherry-vs-assam-vijay-hazare-trophy-elite-27th-december-2026-42296",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
