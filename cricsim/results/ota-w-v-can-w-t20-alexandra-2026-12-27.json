@@ -1,0 +1,420 @@
+{
+ "id": "ota-w-v-can-w-t20-alexandra-2026-12-27",
+ "innings": [
+  {
+   "team": "Canterbury Magicians",
+   "runs": 142,
+   "wickets": 9,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Kate Anderson",
+     "dismissal": "lbw b E Black",
+     "runs": 9,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Olivia Gain",
+     "dismissal": "c PM Inglis b E Carson",
+     "runs": 16,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Izzy Sharp",
+     "dismissal": "b HJ Darlington",
+     "runs": 75,
+     "balls": 59,
+     "fours": 10,
+     "sixes": 0
+    },
+    {
+     "name": "Bridget Patterson",
+     "dismissal": "c HJ Darlington b L KotKamp",
+     "runs": 12,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abigale Gerken",
+     "dismissal": "b A Browning",
+     "runs": 9,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Eleanor Larosa",
+     "dismissal": "c SW Bates b E Black",
+     "runs": 6,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kate Chandler",
+     "dismissal": "st PM Inglis b PJ Watkins",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ciara Hartland",
+     "dismissal": "runout (HJ Darlington / IR James)",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sarah Asmussen",
+     "dismissal": "not out",
+     "runs": 3,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Gabby Sullivan",
+     "dismissal": "runout (S Wilson / IR James)",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Poppy Jay Watkins",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Emma Black",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Hannah Darlington",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Eden Carson",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Louisa KotKamp",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Anna Browning",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Suzie Bates",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Kate Anderson",
+     "score": 15,
+     "over": "1.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Olivia Gain",
+     "score": 39,
+     "over": "5.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Bridget Patterson",
+     "score": 70,
+     "over": "10.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Abigale Gerken",
+     "score": 96,
+     "over": "13.6"
+    },
+    {
+     "wicket": 5,
+     "batter": "Eleanor Larosa",
+     "score": 123,
+     "over": "17.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Kate Chandler",
+     "score": 130,
+     "over": "18.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Izzy Sharp",
+     "score": 139,
+     "over": "19.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Ciara Hartland",
+     "score": 140,
+     "over": "19.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Gabby Sullivan",
+     "score": 142,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 5,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 41
+  },
+  {
+   "team": "Otago Sparks",
+   "runs": 126,
+   "wickets": 7,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Bella James",
+     "dismissal": "c KG Anderson b S Cornelius",
+     "runs": 5,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Saffron Wilson",
+     "dismissal": "st O Gain b SR Asmussen",
+     "runs": 26,
+     "balls": 28,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Anna Browning",
+     "dismissal": "st O Gain b SR Asmussen",
+     "runs": 3,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Suzie Bates",
+     "dismissal": "c S Cornelius b GES Sullivan",
+     "runs": 21,
+     "balls": 25,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Polly Inglis",
+     "dismissal": "st O Gain b SR Asmussen",
+     "runs": 16,
+     "balls": 10,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Anika Todd",
+     "dismissal": "c BE Patterson b K Chandler",
+     "runs": 8,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hannah Darlington",
+     "dismissal": "runout (E Larosa)",
+     "runs": 20,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Poppy Jay Watkins",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Eden Carson",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Eleanor Larosa",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Gabby Sullivan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Stella Cornelius",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Kate Anderson",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sarah Asmussen",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Kate Chandler",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ciara Hartland",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Bella James",
+     "score": 18,
+     "over": "2.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Anna Browning",
+     "score": 39,
+     "over": "6.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Saffron Wilson",
+     "score": 49,
+     "over": "8.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Polly Inglis",
+     "score": 80,
+     "over": "12.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Suzie Bates",
+     "score": 89,
+     "over": "14.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Anika Todd",
+     "score": 93,
+     "over": "15.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Hannah Darlington",
+     "score": 122,
+     "over": "19.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 11,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Canterbury Magicians won",
+ "winner": "Canterbury Magicians"
+}
