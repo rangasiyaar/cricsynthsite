@@ -1,0 +1,113 @@
+{
+  "id": "har-v-mum-odi-bengaluru-2026-12-29",
+  "title": "Haryana v Mumbai",
+  "date": "2026-12-29",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "KSCA Cricket Ground, Bengaluru",
+  "venue_search": "ksca cricket ground",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Haryana",
+      "short": "HAR",
+      "players": [
+        "Yashvardhan Dalal",
+        "Samant Jakhar",
+        "Himanshu Rana",
+        "Lakshay Dalal",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Rahul Tewatia",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Kanishk Chouhan",
+        "Yuzvendra Chahal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Nishant Sindhu",
+      "squad": [
+        "Yashvardhan Dalal",
+        "Samant Jakhar",
+        "Himanshu Rana",
+        "Lakshay Dalal",
+        "Nishant Sindhu",
+        "Parth Vats",
+        "Rahul Tewatia",
+        "Anshul Kamboj",
+        "Ganesh Suthar",
+        "Kanishk Chouhan",
+        "Yuzvendra Chahal"
+      ]
+    },
+    {
+      "name": "Mumbai",
+      "short": "MUM",
+      "players": [
+        "Sarfaraz Khan",
+        "Surya Kumar Yadav",
+        "Yashasvi Jaiswal",
+        "Shams Mulani",
+        "Tanush Kotian",
+        "Suryansh Shedge",
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Hardik Tamore",
+        "Irfan Umair",
+        "Onkar Tukaram Tarmale"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sarfaraz Khan",
+      "squad": [
+        "Sarfaraz Khan",
+        "Surya Kumar Yadav",
+        "Yashasvi Jaiswal",
+        "Shams Mulani",
+        "Tanush Kotian",
+        "Suryansh Shedge",
+        "Angkrish Raghuvanshi",
+        "Musheer Khan",
+        "Hardik Tamore",
+        "Irfan Umair",
+        "Onkar Tukaram Tarmale"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42324,
+    "url": "https://khelnow.com/live-cricket-score/haryana-vs-mumbai-vijay-hazare-trophy-elite-29th-december-2026-42324",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

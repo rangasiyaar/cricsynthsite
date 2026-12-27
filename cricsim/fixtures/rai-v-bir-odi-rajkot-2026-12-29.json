@@ -1,0 +1,113 @@
+{
+  "id": "rai-v-bir-odi-rajkot-2026-12-29",
+  "title": "Railways v Bihar",
+  "date": "2026-12-29",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group A",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Sanosara Cricket Ground A, Rajkot",
+  "venue_search": "sanosara cricket ground a",
+  "city": "Rajkot",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Railways",
+      "short": "RAI",
+      "players": [
+        "Shivam Chaudhary",
+        "Upendra Yadav",
+        "Jayant Lakhan",
+        "Eshaan Goyal",
+        "Jamshed Alam",
+        "Mohit Raut",
+        "Varun",
+        "Zubair Ali",
+        "Harshal Jadhav",
+        "Kush Marathe",
+        "Damandeep Singh"
+      ],
+      "roles": [
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Shivam Chaudhary",
+      "squad": [
+        "Shivam Chaudhary",
+        "Upendra Yadav",
+        "Jayant Lakhan",
+        "Eshaan Goyal",
+        "Jamshed Alam",
+        "Mohit Raut",
+        "Varun",
+        "Zubair Ali",
+        "Harshal Jadhav",
+        "Kush Marathe",
+        "Damandeep Singh"
+      ]
+    },
+    {
+      "name": "Bihar",
+      "short": "BIR",
+      "players": [
+        "Mangal Mahrour",
+        "Ashish Kumar",
+        "Piyush Singh",
+        "Bipin Saurav",
+        "Ayush Loharuka",
+        "Altamish Ashraf",
+        "Sakib Hussain",
+        "Prashant Singh",
+        "Suraj Rathore",
+        "Vasudev Prasad Singh",
+        "Aditya Raj"
+      ],
+      "roles": [
+        "AR",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "AR",
+        "AR"
+      ],
+      "captain": "Piyush Singh",
+      "squad": [
+        "Mangal Mahrour",
+        "Ashish Kumar",
+        "Piyush Singh",
+        "Bipin Saurav",
+        "Ayush Loharuka",
+        "Altamish Ashraf",
+        "Sakib Hussain",
+        "Prashant Singh",
+        "Suraj Rathore",
+        "Vasudev Prasad Singh",
+        "Aditya Raj"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42321,
+    "url": "https://khelnow.com/live-cricket-score/railways-vs-bihar-vijay-hazare-trophy-elite-29th-december-2026-42321",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

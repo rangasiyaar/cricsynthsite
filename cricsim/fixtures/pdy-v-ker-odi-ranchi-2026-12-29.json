@@ -1,0 +1,113 @@
+{
+  "id": "pdy-v-ker-odi-ranchi-2026-12-29",
+  "title": "Puducherry v Kerala",
+  "date": "2026-12-29",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Taurian World School Ground, Ranchi",
+  "venue_search": "taurian world school ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Puducherry",
+      "short": "PDY",
+      "players": [
+        "Mohit Kale",
+        "Prasad Pawar",
+        "Paras Ratnaparkhe",
+        "Shashank Singh",
+        "Aman Hakim Khan",
+        "Ankit Sharma",
+        "Parth Vaghani",
+        "Sagar Trivedi",
+        "Sagar Udeshi",
+        "Karan Kannan",
+        "Vasudevan Nitin Pranaav"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Aman Hakim Khan",
+      "squad": [
+        "Mohit Kale",
+        "Prasad Pawar",
+        "Paras Ratnaparkhe",
+        "Shashank Singh",
+        "Aman Hakim Khan",
+        "Ankit Sharma",
+        "Parth Vaghani",
+        "Sagar Trivedi",
+        "Sagar Udeshi",
+        "Karan Kannan",
+        "Vasudevan Nitin Pranaav"
+      ]
+    },
+    {
+      "name": "Kerala",
+      "short": "KER",
+      "players": [
+        "Krishna Prasad",
+        "Krishna Devan",
+        "Mohammed Azharuddeen",
+        "Akhil Scaria",
+        "Salman Nizar",
+        "Abhishek Pratap Nair",
+        "Nikhil Muraleedharan",
+        "Abijith Praveen",
+        "Eden Apple Tom",
+        "Jalaj Saxena",
+        "Sijomon Joseph"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Nikhil Muraleedharan",
+      "squad": [
+        "Krishna Prasad",
+        "Krishna Devan",
+        "Mohammed Azharuddeen",
+        "Akhil Scaria",
+        "Salman Nizar",
+        "Abhishek Pratap Nair",
+        "Nikhil Muraleedharan",
+        "Abijith Praveen",
+        "Eden Apple Tom",
+        "Jalaj Saxena",
+        "Sijomon Joseph"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42315,
+    "url": "https://khelnow.com/live-cricket-score/puducherry-vs-kerala-vijay-hazare-trophy-elite-29th-december-2026-42315",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

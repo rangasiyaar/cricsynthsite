@@ -1,0 +1,113 @@
+{
+  "id": "asm-v-bgl-odi-ranchi-2026-12-29",
+  "title": "Assam v Bengal",
+  "date": "2026-12-29",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group D",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "JSCA Oval Ground, Ranchi",
+  "venue_search": "jsca oval ground",
+  "city": "Ranchi",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Assam",
+      "short": "ASM",
+      "players": [
+        "Sumit Ghadigaonkar",
+        "Saurav Dihingia",
+        "Nibir Deka",
+        "Akash Sengupta",
+        "Jitumoni Kalita",
+        "Saahil Jain",
+        "Ayushman Malakar",
+        "Denish Das",
+        "Rituraj Biswas",
+        "Amlanjyoti Das",
+        "Mrinmoy Dutta"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Sumit Ghadigaonkar",
+      "squad": [
+        "Sumit Ghadigaonkar",
+        "Saurav Dihingia",
+        "Nibir Deka",
+        "Akash Sengupta",
+        "Jitumoni Kalita",
+        "Saahil Jain",
+        "Ayushman Malakar",
+        "Denish Das",
+        "Rituraj Biswas",
+        "Amlanjyoti Das",
+        "Mrinmoy Dutta"
+      ]
+    },
+    {
+      "name": "Bengal",
+      "short": "BGL",
+      "players": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shakir Habib Gandhi",
+        "Karan Lal",
+        "Pradipta Pramanik",
+        "Subham Chatterjee",
+        "Sumanta Gupta",
+        "Sayed Irfan Aftab",
+        "Mukesh Kumar",
+        "Soumyadip Mandal"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Abishek Porel",
+      "squad": [
+        "Abishek Porel",
+        "Abhimanyu Easwaran",
+        "Sudip Kumar Gharami",
+        "Shakir Habib Gandhi",
+        "Karan Lal",
+        "Pradipta Pramanik",
+        "Subham Chatterjee",
+        "Sumanta Gupta",
+        "Sayed Irfan Aftab",
+        "Mukesh Kumar",
+        "Soumyadip Mandal"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42313,
+    "url": "https://khelnow.com/live-cricket-score/assam-vs-bengal-vijay-hazare-trophy-elite-29th-december-2026-42313",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

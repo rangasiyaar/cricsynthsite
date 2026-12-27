@@ -1,0 +1,113 @@
+{
+  "id": "mah-v-del-odi-ahmedabad-2026-12-29",
+  "title": "Maharashtra v Delhi",
+  "date": "2026-12-29",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group C",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Gujarat College Ground, Ahmedabad",
+  "venue_search": "gujarat college ground",
+  "city": "Ahmedabad",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Maharashtra",
+      "short": "MAH",
+      "players": [
+        "Prithvi Shaw",
+        "Ankit Bawne",
+        "Ruturaj Gaikwad",
+        "Niraj Joshi",
+        "Rushikesh Sonavne",
+        "Vivek Shelar",
+        "Arshin Kulkarni",
+        "Siddhesh Veer",
+        "Vicky Ostwal",
+        "Pradeep Dadhe",
+        "Vaibhav Darkunde"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Prithvi Shaw",
+      "squad": [
+        "Prithvi Shaw",
+        "Ankit Bawne",
+        "Ruturaj Gaikwad",
+        "Niraj Joshi",
+        "Rushikesh Sonavne",
+        "Vivek Shelar",
+        "Arshin Kulkarni",
+        "Siddhesh Veer",
+        "Vicky Ostwal",
+        "Pradeep Dadhe",
+        "Vaibhav Darkunde"
+      ]
+    },
+    {
+      "name": "Delhi",
+      "short": "DEL",
+      "players": [
+        "Rishabh Pant",
+        "Tejasvi Dahiya",
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Ayush Badoni",
+        "Ayush Doseja",
+        "Dev Lakra",
+        "Harsh Tyagi",
+        "Navdeep Saini",
+        "Money Grewal",
+        "Digvesh Singh Rathi"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Ayush Badoni",
+      "squad": [
+        "Rishabh Pant",
+        "Tejasvi Dahiya",
+        "Priyansh Arya",
+        "Yash Dhull",
+        "Ayush Badoni",
+        "Ayush Doseja",
+        "Dev Lakra",
+        "Harsh Tyagi",
+        "Navdeep Saini",
+        "Money Grewal",
+        "Digvesh Singh Rathi"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42310,
+    "url": "https://khelnow.com/live-cricket-score/maharashtra-vs-delhi-vijay-hazare-trophy-elite-29th-december-2026-42310",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

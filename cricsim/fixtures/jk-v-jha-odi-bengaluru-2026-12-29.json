@@ -1,0 +1,112 @@
+{
+  "id": "jk-v-jha-odi-bengaluru-2026-12-29",
+  "title": "Jammu & Kashmir v Jharkhand",
+  "date": "2026-12-29",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Group B",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "KSCA Cricket (2) Ground, Bengaluru",
+  "venue_search": "ksca cricket (2) ground",
+  "city": "Bengaluru",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Jammu & Kashmir",
+      "short": "JK",
+      "players": [
+        "Qamran Iqbal",
+        "Shubham Khajuria",
+        "Kanhaiya Wadhawan",
+        "Yawer Hassan",
+        "Abdul Samad",
+        "Vanshaj Sharma",
+        "Vishal Kumar",
+        "Auqib Nabi Dar",
+        "Shubham Pundir",
+        "Brijesh Sharma",
+        "Waseem Bashir"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "squad": [
+        "Qamran Iqbal",
+        "Shubham Khajuria",
+        "Kanhaiya Wadhawan",
+        "Yawer Hassan",
+        "Abdul Samad",
+        "Vanshaj Sharma",
+        "Vishal Kumar",
+        "Auqib Nabi Dar",
+        "Shubham Pundir",
+        "Brijesh Sharma",
+        "Waseem Bashir"
+      ]
+    },
+    {
+      "name": "Jharkhand",
+      "short": "JHA",
+      "players": [
+        "Shikhar Mohan",
+        "Utkarsh Singh",
+        "Virat Singh",
+        "Sharandeep Singh",
+        "Kumar Kushagra",
+        "Shubh Sharma",
+        "Md Kounain Quraishi",
+        "Anukul Roy",
+        "Sushant Mishra",
+        "Harsh Raj",
+        "Shubham Kumar Singh"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "WK",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR"
+      ],
+      "captain": "Kumar Kushagra",
+      "squad": [
+        "Shikhar Mohan",
+        "Utkarsh Singh",
+        "Virat Singh",
+        "Sharandeep Singh",
+        "Kumar Kushagra",
+        "Shubh Sharma",
+        "Md Kounain Quraishi",
+        "Anukul Roy",
+        "Sushant Mishra",
+        "Harsh Raj",
+        "Shubham Kumar Singh"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42317,
+    "url": "https://khelnow.com/live-cricket-score/jammu-&-kashmir-vs-jharkhand-vijay-hazare-trophy-elite-29th-december-2026-42317",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}
