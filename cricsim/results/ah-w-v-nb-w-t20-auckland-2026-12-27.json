@@ -1,0 +1,332 @@
+{
+ "id": "ah-w-v-nb-w-t20-auckland-2026-12-27",
+ "innings": [
+  {
+   "team": "Auckland Hearts",
+   "runs": 112,
+   "wickets": 9,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Bella Armstrong",
+     "dismissal": "c JM Watkin b NH Patel",
+     "runs": 6,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Elizabeth Buchanan",
+     "dismissal": "c C Gurrey b M Downes",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Brooke Halliday",
+     "dismissal": "c T Wakelin b K Knight",
+     "runs": 19,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Ayaan Lambat",
+     "dismissal": "b NH Patel",
+     "runs": 2,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Josie Penfold",
+     "dismissal": "b JM Watkin",
+     "runs": 8,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kat Thomas",
+     "dismissal": "not out",
+     "runs": 48,
+     "balls": 31,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Ella Drumm",
+     "dismissal": "c SE Bowden b T Wakelin",
+     "runs": 5,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Molly Penfold",
+     "dismissal": "st H Topp b S Glenn",
+     "runs": 8,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Amie Hucker",
+     "dismissal": "runout (SE Bowden)",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Fran Jonas",
+     "dismissal": "runout ( (sub C Agafili ))",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Marama Downes",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nensi Patel",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 5,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Kayley Knight",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sarah Glenn",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jess Watkin",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Tash Wakelin",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Elizabeth Buchanan",
+     "score": 5,
+     "over": "0.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Bella Armstrong",
+     "score": 8,
+     "over": "1.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ayaan Lambat",
+     "score": 26,
+     "over": "5.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Brooke Halliday",
+     "score": 45,
+     "over": "8.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Josie Penfold",
+     "score": 47,
+     "over": "9.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ella Drumm",
+     "score": 61,
+     "over": "13.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Molly Penfold",
+     "score": 97,
+     "over": "17.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Amie Hucker",
+     "score": 101,
+     "over": "18.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Fran Jonas",
+     "score": 112,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 26
+  },
+  {
+   "team": "Northern Brave Women",
+   "runs": 114,
+   "wickets": 2,
+   "overs": "12.1",
+   "batting": [
+    {
+     "name": "Jess Watkin",
+     "dismissal": "not out",
+     "runs": 39,
+     "balls": 26,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Tash Wakelin",
+     "dismissal": "c B Halliday b A Hucker",
+     "runs": 6,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Eve Wolland",
+     "dismissal": "c B Halliday b F Jonas",
+     "runs": 34,
+     "balls": 20,
+     "fours": 6,
+     "sixes": 0
+    },
+    {
+     "name": "Caitlin Gurrey",
+     "dismissal": "not out",
+     "runs": 29,
+     "balls": 18,
+     "fours": 4,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Talia Nicole Hurley",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Amie Hucker",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Josie Penfold",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Molly Penfold",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Bella Armstrong",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Fran Jonas",
+     "overs": "2.1",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Tash Wakelin",
+     "score": 10,
+     "over": "1.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Eve Wolland",
+     "score": 80,
+     "over": "8.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 5,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Northern Brave Women won by 8 wickets",
+ "winner": "Northern Brave Women"
+}
