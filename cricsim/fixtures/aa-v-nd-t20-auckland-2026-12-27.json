@@ -12,7 +12,7 @@
   "city": "Auckland",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Auckland Aces won the toss and bowl first.",
   "teams": [
     {
       "name": "Auckland Aces",
@@ -22,25 +22,25 @@
         "Sean Solia",
         "Lachlan Stackpole",
         "Dale Phillips",
-        "Max O'Dowd",
+        "Jimmy Neesham",
         "Simon Keene",
-        "Jaskaran Sandhu",
-        "Angus Olliver",
         "Ryan Harrison",
-        "Luke Watson",
-        "Samrath Singh"
+        "Siddhesh Dixit",
+        "Jock McKenzie",
+        "Ben Lister",
+        "Angus Olliver"
       ],
       "roles": [
         "WK",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
         "AR",
         "AR",
         "BOWL",
-        "BOWL",
         "AR",
+        "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Sean Solia",
@@ -64,28 +64,28 @@
       "short": "ND",
       "players": [
         "Ben Pomare",
-        "Robert O Donnell",
-        "Josh Brown",
         "Joe Carter",
-        "Michael Sclanders",
-        "Henry Cooper",
-        "Brett Hampton",
+        "Robert O Donnell",
+        "Xavier Bell",
         "Nick Kelly",
+        "Katene Dalton Clarke",
+        "Scott Kuggeleijn",
+        "Brett Hampton",
+        "Zak Gibson",
         "Tim Pringle",
-        "Kristian Clarke",
-        "Zak Gibson"
+        "Kristian Clarke"
       ],
       "roles": [
         "WK",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
         "AR",
+        "BAT",
         "AR",
         "AR",
         "BOWL",
+        "AR",
         "BOWL"
       ],
       "captain": "Robert O Donnell",
@@ -108,7 +108,8 @@
     "kn": 42356,
     "url": "https://khelnow.com/live-cricket-score/auckland-aces-vs-northern-districts-super-smash-27th-december-2026-42356",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "super-smash-2026"
+  "series_id": "super-smash-2026",
+  "batting_first": 1
 }
