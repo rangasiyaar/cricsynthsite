@@ -12,7 +12,7 @@
   "city": "Sydney",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Melbourne Renegades won the toss and bowl first.",
   "teams": [
     {
       "name": "Sydney Thunder",
@@ -20,28 +20,28 @@
       "players": [
         "David Warner",
         "Cameron Bancroft",
-        "Nic Maddinson",
+        "Matthew Gilkes",
         "Sam Billings",
+        "Hugo Burdon",
         "Aidan O’Connor",
         "Chris Green",
         "Daniel Sams",
         "Thomas Andrews",
         "Lockie Ferguson",
-        "Trent Boult",
-        "Hugo Burdon"
+        "Trent Boult"
       ],
       "roles": [
         "BAT",
         "BAT",
         "BAT",
         "WK",
+        "BAT",
         "AR",
         "BOWL",
         "AR",
         "BOWL",
         "BOWL",
-        "BOWL",
-        "BAT"
+        "BOWL"
       ],
       "captain": "David Warner",
       "squad": [
@@ -62,7 +62,6 @@
       "name": "Melbourne Renegades",
       "short": "MR",
       "players": [
-        "Josh Brown",
         "Jake Fraser-McGurk",
         "Harry Dixon",
         "Jonny Bairstow",
@@ -72,10 +71,10 @@
         "Tom Stewart Rogers",
         "Matt Hennig",
         "Callum Stow",
-        "Mustafizur Rahman"
+        "Mustafizur Rahman",
+        "Harry Manenti"
       ],
       "roles": [
-        "BAT",
         "BAT",
         "AR",
         "WK",
@@ -85,7 +84,8 @@
         "AR",
         "BOWL",
         "BOWL",
-        "BOWL"
+        "BOWL",
+        "AR"
       ],
       "captain": "Will Sutherland",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 40546,
     "url": "https://khelnow.com/live-cricket-score/sydney-thunder-vs-melbourne-renegades-big-bash-league-27th-december-2026-40546",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 0
 }
