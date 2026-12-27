@@ -12,34 +12,34 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Bihar won the toss and bowl first.",
   "teams": [
     {
       "name": "Vidarbha",
       "short": "VID",
       "players": [
-        "Harsh Dubey",
         "Atharva Taide",
+        "Harsh Dubey",
         "Danish Malewar",
         "Dhruv Shorey",
         "Ravikumar Samarth",
         "Yash Rathod",
-        "Parth Rekhade",
-        "Yash Thakur",
         "Vaibhav Chouksey",
+        "Saurabh Dubey",
+        "Parth Rekhade",
         "Darshan Nalkande",
         "Nachiket Bhute"
       ],
       "roles": [
+        "BAT",
         "AR",
         "BAT",
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "BOWL",
-        "AR",
         "WK",
+        "BOWL",
+        "BOWL",
         "AR",
         "AR"
       ],
@@ -62,30 +62,30 @@
       "name": "Bihar",
       "short": "BIR",
       "players": [
-        "Mangal Mahrour",
-        "Ashish Kumar",
         "Piyush Singh",
-        "Bipin Saurav",
+        "Mangal Mahrour",
         "Ayush Loharuka",
-        "Altamish Ashraf",
-        "Sakib Hussain",
-        "Prashant Singh",
+        "Ashish Kumar",
+        "Alok Kumar",
+        "Ayush Ranjan",
         "Suraj Rathore",
+        "Amod Yadav",
+        "Aditya Raj",
         "Vasudev Prasad Singh",
-        "Aditya Raj"
+        "Prashant Singh"
       ],
       "roles": [
+        "BOWL",
         "AR",
-        "BOWL",
-        "BOWL",
-        "WK",
         "BAT",
-        "AR",
         "BOWL",
         "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
         "AR",
         "AR",
-        "AR"
+        "BAT"
       ],
       "captain": "Piyush Singh",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42303,
     "url": "https://khelnow.com/live-cricket-score/vidarbha-vs-bihar-vijay-hazare-trophy-elite-27th-december-2026-42303",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
