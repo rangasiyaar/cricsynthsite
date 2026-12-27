@@ -1,0 +1,367 @@
+{
+ "id": "ker-v-odi-odi-ranchi-2026-12-27",
+ "innings": [
+  {
+   "team": "Kerala",
+   "runs": 203,
+   "wickets": 10,
+   "overs": "40.2",
+   "batting": [
+    {
+     "name": "Krishna Prasad",
+     "dismissal": "c A Rout b A Chhuria",
+     "runs": 7,
+     "balls": 17,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Mohammed Azharuddeen",
+     "dismissal": "c B Samal b Rajesh Mohanty",
+     "runs": 16,
+     "balls": 16,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Varun Nayanar",
+     "dismissal": "c A Rout b Rajesh Mohanty",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Salman Nizar",
+     "dismissal": "c A Rout b A Chhuria",
+     "runs": 5,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Akhil Scaria",
+     "dismissal": "not out",
+     "runs": 81,
+     "balls": 99,
+     "fours": 8,
+     "sixes": 2
+    },
+    {
+     "name": "Sijomon Joseph",
+     "dismissal": "runout (K Biswal)",
+     "runs": 10,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Abijith Praveen",
+     "dismissal": "c A Rout b K Biswal",
+     "runs": 61,
+     "balls": 72,
+     "fours": 2,
+     "sixes": 4
+    },
+    {
+     "name": "Krishna Devan",
+     "dismissal": "c A Chhuria b K Biswal",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nikhil Muraleedharan",
+     "dismissal": "c & b K Biswal",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Harikrishnan MU",
+     "dismissal": "c S Baral b A Chhuria",
+     "runs": 0,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Pavan Raj",
+     "dismissal": "c A Rout b Rajesh Mohanty",
+     "runs": 8,
+     "balls": 5,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Rajesh Mohanty",
+     "overs": "7.2",
+     "maidens": 1,
+     "runs": 31,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ashutosh Chhuria",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 43,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Sambit Baral",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Swastik Samal",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Badal Biswal",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Kartik Biswal",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Krishna Prasad",
+     "score": 17,
+     "over": "3.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Varun Nayanar",
+     "score": 18,
+     "over": "4.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Salman Nizar",
+     "score": 25,
+     "over": "5.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Mohammed Azharuddeen",
+     "score": 29,
+     "over": "6.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sijomon Joseph",
+     "score": 51,
+     "over": "11.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Abijith Praveen",
+     "score": 161,
+     "over": "31.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Krishna Devan",
+     "score": 161,
+     "over": "31.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Nikhil Muraleedharan",
+     "score": 164,
+     "over": "33.1"
+    },
+    {
+     "wicket": 9,
+     "batter": "Harikrishnan MU",
+     "score": 165,
+     "over": "34.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Pavan Raj",
+     "score": 203,
+     "over": "40.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 10,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 41
+  },
+  {
+   "team": "Odisha",
+   "runs": 206,
+   "wickets": 3,
+   "overs": "35.4",
+   "batting": [
+    {
+     "name": "Aditya Rout",
+     "dismissal": "c Mohammed Azharuddeen b N Muraleedharan",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Swastik Samal",
+     "dismissal": "c Mohammed Azharuddeen b P Raj",
+     "runs": 58,
+     "balls": 54,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Gourav Choudhury",
+     "dismissal": "runout (V Nayanar)",
+     "runs": 51,
+     "balls": 61,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Subhranshu Senapati",
+     "dismissal": "not out",
+     "runs": 59,
+     "balls": 61,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Kartik Biswal",
+     "dismissal": "not out",
+     "runs": 34,
+     "balls": 36,
+     "fours": 4,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nikhil Muraleedharan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Pavan Raj",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Akhil Scaria",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Harikrishnan MU",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sijomon Joseph",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Abijith Praveen",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Krishna Devan",
+     "overs": "1.4",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aditya Rout",
+     "score": 0,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Swastik Samal",
+     "score": 109,
+     "over": "19.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Gourav Choudhury",
+     "score": 115,
+     "over": "21.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
