@@ -1,0 +1,113 @@
+{
+  "id": "cs-v-wf-t20-palmerston-north-2026-12-27",
+  "title": "Central Districts v Wellington Firebirds",
+  "date": "2026-12-27",
+  "start_time": "08:15",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super Smash · 1st Match",
+  "comp_key": "super-smash",
+  "venue": "Fitzherbert Park, Palmerston North",
+  "venue_search": "fitzherbert park",
+  "city": "Palmerston North",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Central Districts",
+      "short": "CS",
+      "players": [
+        "Dane Cleaver",
+        "Curtis Heaphy",
+        "Tom Bruce",
+        "Oscar Mabin",
+        "Brad Schmulian",
+        "Jake Gibson",
+        "Taylor Bettelheim",
+        "Josh Clarkson",
+        "Brett Randell",
+        "Raymond Toole",
+        "Angus Schaw"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Dane Cleaver",
+      "squad": [
+        "Dane Cleaver",
+        "Curtis Heaphy",
+        "Tom Bruce",
+        "Oscar Mabin",
+        "Brad Schmulian",
+        "Jake Gibson",
+        "Taylor Bettelheim",
+        "Josh Clarkson",
+        "Brett Randell",
+        "Raymond Toole",
+        "Angus Schaw"
+      ]
+    },
+    {
+      "name": "Wellington Firebirds",
+      "short": "WF",
+      "players": [
+        "Callum McLachlan",
+        "Gareth Severin",
+        "Nick Greenwood",
+        "Sam Mycock",
+        "Jesse Tashkoff",
+        "Sam Morgan",
+        "Ryan Tsourgas",
+        "Liam Dudding",
+        "Henry Shipley",
+        "Amogh Paranjpe",
+        "Muhammad Arslan Abbas"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Gareth Severin",
+      "squad": [
+        "Callum McLachlan",
+        "Gareth Severin",
+        "Nick Greenwood",
+        "Sam Mycock",
+        "Jesse Tashkoff",
+        "Sam Morgan",
+        "Ryan Tsourgas",
+        "Liam Dudding",
+        "Henry Shipley",
+        "Amogh Paranjpe",
+        "Muhammad Arslan Abbas"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42355,
+    "url": "https://khelnow.com/live-cricket-score/central-districts-vs-wellington-firebirds-super-smash-27th-december-2026-42355",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "super-smash-2026"
+}

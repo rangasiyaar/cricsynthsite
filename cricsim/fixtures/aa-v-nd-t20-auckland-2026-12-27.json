@@ -1,0 +1,114 @@
+{
+  "id": "aa-v-nd-t20-auckland-2026-12-27",
+  "title": "Auckland Aces v Northern Districts",
+  "date": "2026-12-27",
+  "start_time": "08:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super Smash · 2nd Match",
+  "comp_key": "super-smash",
+  "venue": "Eden Park Outer Oval, Auckland",
+  "venue_search": "eden park outer oval",
+  "city": "Auckland",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Auckland Aces",
+      "short": "AA",
+      "players": [
+        "Cam Fletcher",
+        "Sean Solia",
+        "Lachlan Stackpole",
+        "Dale Phillips",
+        "Max O'Dowd",
+        "Simon Keene",
+        "Jaskaran Sandhu",
+        "Angus Olliver",
+        "Ryan Harrison",
+        "Luke Watson",
+        "Samrath Singh"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Sean Solia",
+      "squad": [
+        "Cam Fletcher",
+        "Sean Solia",
+        "Lachlan Stackpole",
+        "Dale Phillips",
+        "Max O'Dowd",
+        "Simon Keene",
+        "Jaskaran Sandhu",
+        "Angus Olliver",
+        "Ryan Harrison",
+        "Luke Watson",
+        "Samrath Singh",
+        "Siddesh Dixit"
+      ]
+    },
+    {
+      "name": "Northern Districts",
+      "short": "ND",
+      "players": [
+        "Ben Pomare",
+        "Robert O Donnell",
+        "Josh Brown",
+        "Joe Carter",
+        "Michael Sclanders",
+        "Henry Cooper",
+        "Brett Hampton",
+        "Nick Kelly",
+        "Tim Pringle",
+        "Kristian Clarke",
+        "Zak Gibson"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Robert O Donnell",
+      "squad": [
+        "Ben Pomare",
+        "Robert O Donnell",
+        "Josh Brown",
+        "Joe Carter",
+        "Michael Sclanders",
+        "Henry Cooper",
+        "Brett Hampton",
+        "Nick Kelly",
+        "Tim Pringle",
+        "Kristian Clarke",
+        "Zak Gibson"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42356,
+    "url": "https://khelnow.com/live-cricket-score/auckland-aces-vs-northern-districts-super-smash-27th-december-2026-42356",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "super-smash-2026"
+}
