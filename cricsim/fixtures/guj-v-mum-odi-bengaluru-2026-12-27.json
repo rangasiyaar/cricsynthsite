@@ -12,7 +12,7 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Mumbai won the toss and bowl first.",
   "teams": [
     {
       "name": "Gujarat",
@@ -23,9 +23,9 @@
         "Urvil Patel",
         "Jaymeet Patel",
         "Ahaan Poddar",
+        "Priyesh Patel",
         "Ashutosh Sharma",
         "Vishal Jayswal",
-        "Chintan Gaja",
         "Ravi Bishnoi",
         "Arzan Nagwaswalla",
         "Japgyana Bhatt"
@@ -37,8 +37,8 @@
         "BAT",
         "AR",
         "BAT",
+        "BAT",
         "AR",
-        "BOWL",
         "BOWL",
         "BOWL",
         "AR"
@@ -63,28 +63,28 @@
       "short": "MUM",
       "players": [
         "Sarfaraz Khan",
-        "Surya Kumar Yadav",
         "Yashasvi Jaiswal",
+        "Tushar Deshpande",
         "Shams Mulani",
         "Tanush Kotian",
         "Suryansh Shedge",
         "Angkrish Raghuvanshi",
         "Musheer Khan",
         "Hardik Tamore",
-        "Irfan Umair",
-        "Onkar Tukaram Tarmale"
+        "Suved Parkar",
+        "Irfan Umair"
       ],
       "roles": [
         "BAT",
         "BAT",
-        "BAT",
+        "BOWL",
         "AR",
         "AR",
         "BAT",
         "BAT",
         "AR",
         "WK",
-        "BOWL",
+        "BAT",
         "BOWL"
       ],
       "captain": "Sarfaraz Khan",
@@ -107,7 +107,8 @@
     "kn": 42308,
     "url": "https://khelnow.com/live-cricket-score/gujarat-vs-mumbai-vijay-hazare-trophy-elite-27th-december-2026-42308",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
