@@ -12,38 +12,38 @@
   "city": "Anand",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Delhi won the toss and bat first.",
   "teams": [
     {
       "name": "Himachal Pradesh",
       "short": "HIM",
       "players": [
-        "Vaibhav Kalta",
-        "Ekant Sen",
-        "Shubham Arora",
-        "Vaibhav Sharma",
-        "Nehal Wadhera",
         "Akash Vashist",
+        "Shubham Arora",
+        "Vaibhav Kalta",
+        "Nehal Wadhera",
         "Aryaman Singh-I",
-        "Mridul Surroch",
-        "Vipin Sharma",
         "Arpit Guleria",
-        "Rohit Kumar"
+        "Mukul Negi",
+        "Rohit Kumar",
+        "Vaibhav Sharma",
+        "Ekant Sen",
+        "Mridul Surroch"
       ],
       "roles": [
+        "AR",
+        "BAT",
         "WK",
         "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
         "AR",
         "BOWL",
-        "BOWL",
-        "BOWL",
-        "AR"
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL"
       ],
-      "captain": "Mridul Surroch",
+      "captain": "Nehal Wadhera",
       "squad": [
         "Vaibhav Kalta",
         "Ekant Sen",
@@ -62,30 +62,30 @@
       "name": "Delhi",
       "short": "DEL",
       "players": [
-        "Rishabh Pant",
-        "Tejasvi Dahiya",
         "Priyansh Arya",
         "Yash Dhull",
+        "Anmol Sharma",
         "Ayush Badoni",
         "Ayush Doseja",
+        "Tejasvi Dahiya",
         "Dev Lakra",
-        "Harsh Tyagi",
-        "Navdeep Saini",
-        "Money Grewal",
-        "Digvesh Singh Rathi"
+        "Digvesh Singh Rathi",
+        "Sumit Mathur",
+        "Aman Chaudhary",
+        "Divansh Rawat"
       ],
       "roles": [
         "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "WK",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
-        "AR",
         "AR",
         "BOWL",
         "BOWL",
-        "BOWL"
+        "AR",
+        "AR"
       ],
       "captain": "Ayush Badoni",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42294,
     "url": "https://khelnow.com/live-cricket-score/himachal-pradesh-vs-delhi-vijay-hazare-trophy-elite-27th-december-2026-42294",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
