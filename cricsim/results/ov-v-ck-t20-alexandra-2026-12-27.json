@@ -1,0 +1,341 @@
+{
+ "id": "ov-v-ck-t20-alexandra-2026-12-27",
+ "innings": [
+  {
+   "team": "Otago Volts",
+   "runs": 176,
+   "wickets": 8,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Jack Boyle",
+     "dismissal": "c M Boyle b CE McConchie",
+     "runs": 3,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jacob Cumming",
+     "dismissal": "c LJ Carter b A McKenzie",
+     "runs": 27,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Thorn Parkes",
+     "dismissal": "c CE McConchie b R Kapur",
+     "runs": 9,
+     "balls": 9,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Max Chu",
+     "dismissal": "c CJ Bowes b Lachie Harper",
+     "runs": 10,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Tom Jones",
+     "dismissal": "c empty & b R Kapur",
+     "runs": 41,
+     "balls": 23,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Troy Johnson",
+     "dismissal": "not out",
+     "runs": 56,
+     "balls": 32,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Ben Lockrose",
+     "dismissal": "b FW Sheat",
+     "runs": 13,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Zac Cumming",
+     "dismissal": "c M Boyle b A McKenzie",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Danru Ferns",
+     "dismissal": "c Mitchell Hay b A McKenzie",
+     "runs": 7,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Fraser Sheat",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Lachie Harper",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Cole McConchie",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Angus McKenzie",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Raunaq Kapur",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Matt Boyle",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Matt Rowe",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jack Boyle",
+     "score": 29,
+     "over": "3.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Jacob Cumming",
+     "score": 33,
+     "over": "4.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Thorn Parkes",
+     "score": 48,
+     "over": "6.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Max Chu",
+     "score": 54,
+     "over": "8.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Tom Jones",
+     "score": 103,
+     "over": "13.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ben Lockrose",
+     "score": 157,
+     "over": "18.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Zac Cumming",
+     "score": 168,
+     "over": "19.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Danru Ferns",
+     "score": 176,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 41
+  },
+  {
+   "team": "Canterbury Kings",
+   "runs": 177,
+   "wickets": 3,
+   "overs": "16.1",
+   "batting": [
+    {
+     "name": "Chad Bowes",
+     "dismissal": "c Z Cumming b J McKay",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mitchell Hay",
+     "dismissal": "c M Bacon b J McKay",
+     "runs": 35,
+     "balls": 15,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Matt Boyle",
+     "dismissal": "not out",
+     "runs": 108,
+     "balls": 50,
+     "fours": 9,
+     "sixes": 7
+    },
+    {
+     "name": "Rhys Mariu",
+     "dismissal": "st MW Chu b BNJ Lockrose",
+     "runs": 7,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Leo Carter",
+     "dismissal": "not out",
+     "runs": 23,
+     "balls": 23,
+     "fours": 2,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jarrod McKay",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Danru Ferns",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Matthew Bacon",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Troy Johnson",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ben Lockrose",
+     "overs": "3.1",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Zac Cumming",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Chad Bowes",
+     "score": 0,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mitchell Hay",
+     "score": 56,
+     "over": "4.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Rhys Mariu",
+     "score": 92,
+     "over": "7.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Canterbury Kings won",
+ "winner": "Canterbury Kings"
+}
