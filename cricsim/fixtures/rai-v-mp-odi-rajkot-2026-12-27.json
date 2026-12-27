@@ -12,7 +12,7 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Railways won the toss and bowl first.",
   "teams": [
     {
       "name": "Railways",
@@ -22,9 +22,9 @@
         "Upendra Yadav",
         "Jayant Lakhan",
         "Eshaan Goyal",
-        "Jamshed Alam",
         "Mohit Raut",
         "Varun",
+        "Jamshed Alam",
         "Zubair Ali",
         "Harshal Jadhav",
         "Kush Marathe",
@@ -35,13 +35,13 @@
         "WK",
         "BAT",
         "BAT",
-        "BOWL",
         "BAT",
+        "BOWL",
         "BOWL",
         "BAT",
         "AR",
         "BAT",
-        "BAT"
+        "AR"
       ],
       "captain": "Shivam Chaudhary",
       "squad": [
@@ -65,26 +65,26 @@
         "Saksham Purohit",
         "Yash Dubey",
         "Shubham Sharma",
-        "Atharv Mahajan",
         "Chanchal Rathore",
+        "Atharv Mahajan",
         "Shivang Kumar",
         "Saransh Jain",
-        "Arshad Khan",
-        "Ravi Kiran",
+        "Kumar Kartikeya",
         "Rahul Batham",
-        "Kumar Kartikeya"
+        "Aman Bhadoriya",
+        "Ravi Kiran"
       ],
       "roles": [
-        "BAT",
         "WK",
+        "BAT",
         "AR",
         "BAT",
         "BAT",
-        "AR",
         "AR",
         "AR",
         "BOWL",
         "AR",
+        "BOWL",
         "BOWL"
       ],
       "captain": "Shubham Sharma",
@@ -107,7 +107,8 @@
     "kn": 42305,
     "url": "https://khelnow.com/live-cricket-score/railways-vs-madhya-pradesh-vijay-hazare-trophy-elite-27th-december-2026-42305",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }

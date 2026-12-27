@@ -12,32 +12,32 @@
   "city": "Ahmedabad",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Maharashtra won the toss and bowl first.",
   "teams": [
     {
       "name": "Chandigarh",
       "short": "CG",
       "players": [
         "Manan Vohra",
-        "Devang Kaushik",
         "Gurneet Singh",
+        "Devang Kaushik",
         "Sanyam Saini",
-        "Raj Angad Bawa",
-        "Arjit Pannu",
-        "Chiragvir Dhindsa",
-        "Somit",
+        "Nipun Sharda",
+        "Mohit Soni",
+        "Aarush Bhandari",
+        "Hardik Choudhary",
         "Nishunk Birla",
         "Mandeep Singh",
         "Jagjit Singh Sandhu"
       ],
       "roles": [
         "BAT",
-        "AR",
-        "AR",
-        "BAT",
-        "AR",
         "WK",
         "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
         "AR",
         "BOWL",
         "BAT",
@@ -63,31 +63,31 @@
       "short": "MAH",
       "players": [
         "Prithvi Shaw",
-        "Ankit Bawne",
         "Ruturaj Gaikwad",
-        "Niraj Joshi",
         "Rushikesh Sonavne",
-        "Vivek Shelar",
-        "Arshin Kulkarni",
+        "Ankit Bawne",
         "Siddhesh Veer",
+        "Arshin Kulkarni",
+        "Niraj Joshi",
         "Vicky Ostwal",
-        "Pradeep Dadhe",
-        "Vaibhav Darkunde"
+        "Vaibhav Darkunde",
+        "Tanay Sanghvi",
+        "Vivek Shelar"
       ],
       "roles": [
-        "BAT",
-        "BAT",
         "WK",
         "BAT",
         "BAT",
         "BAT",
+        "BOWL",
         "AR",
+        "BAT",
         "BOWL",
         "BOWL",
-        "BOWL",
-        "BOWL"
+        "BAT",
+        "BAT"
       ],
-      "captain": "Prithvi Shaw",
+      "captain": "Ruturaj Gaikwad",
       "squad": [
         "Prithvi Shaw",
         "Ankit Bawne",
@@ -107,7 +107,8 @@
     "kn": 42300,
     "url": "https://khelnow.com/live-cricket-score/chandigarh-vs-maharashtra-vijay-hazare-trophy-elite-27th-december-2026-42300",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }

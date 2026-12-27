@@ -12,38 +12,38 @@
   "city": "Rajkot",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Tamil Nadu won the toss and bat first.",
   "teams": [
     {
       "name": "Tamil Nadu",
       "short": "TN",
       "players": [
-        "Sai Sudharsan",
-        "Balasubramaniam Sachin",
+        "Pradosh Ranjan Paul",
         "Narayan Jagadeesan",
         "Andre Siddarth",
+        "Balasubramaniam Sachin",
         "Sai Kishore",
-        "Pradosh Ranjan Paul",
         "Sonu Yadav",
-        "Sunny Sandhu",
-        "S Ajith Ram",
+        "S Mohamed Ali",
+        "Gurjapneet Singh",
+        "Deepesh Devendran",
         "Jhatavedh Subramanyan",
-        "Deepesh Devendran"
+        "Athish SR"
       ],
       "roles": [
         "BAT",
-        "BAT",
         "WK",
         "BAT",
-        "BOWL",
         "BAT",
+        "BOWL",
         "AR",
         "AR",
         "BOWL",
         "BOWL",
-        "BOWL"
+        "BOWL",
+        "BAT"
       ],
-      "captain": "Sai Sudharsan",
+      "captain": "Pradosh Ranjan Paul",
       "squad": [
         "Sai Sudharsan",
         "Balasubramaniam Sachin",
@@ -62,29 +62,29 @@
       "name": "Baroda",
       "short": "BAR",
       "players": [
-        "Shivalik Sharma",
-        "Shashwat Rawat",
-        "Priyanshu Moliya",
-        "Jitesh Sharma",
         "Krunal Pandya",
-        "Bhanu Pania",
-        "Vishnu Solanki",
-        "Aaryan Chavda",
+        "Jitesh Sharma",
         "Atit Sheth",
+        "Shashwat Rawat",
+        "Shivalik Sharma",
+        "Vishnu Solanki",
+        "Priyanshu Moliya",
+        "Parikshit Patidar",
         "Rasikh Salam Dar",
+        "Aaryan Chavda",
         "Raj Limbani"
       ],
       "roles": [
         "AR",
-        "BAT",
-        "BAT",
         "WK",
         "AR",
         "BAT",
+        "AR",
         "BAT",
         "BAT",
         "AR",
         "BOWL",
+        "BAT",
         "AR"
       ],
       "captain": "Krunal Pandya",
@@ -107,7 +107,8 @@
     "kn": 42302,
     "url": "https://khelnow.com/live-cricket-score/tamil-nadu-vs-baroda-vijay-hazare-trophy-elite-27th-december-2026-42302",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
