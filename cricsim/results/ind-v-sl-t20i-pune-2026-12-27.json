@@ -1,0 +1,400 @@
+{
+ "id": "ind-v-sl-t20i-pune-2026-12-27",
+ "innings": [
+  {
+   "team": "India",
+   "runs": 259,
+   "wickets": 6,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Vaibhav Sooryavanshi",
+     "dismissal": "lbw b V Viyaskanth",
+     "runs": 66,
+     "balls": 25,
+     "fours": 5,
+     "sixes": 7
+    },
+    {
+     "name": "Abhishek Sharma",
+     "dismissal": "c D Shanaka b KTH Ratnayake",
+     "runs": 6,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Ishan Kishan",
+     "dismissal": "c S Jayawardena b E  Malinga",
+     "runs": 15,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Shreyas Iyer",
+     "dismissal": "c P Nissanka b KTH Ratnayake",
+     "runs": 51,
+     "balls": 26,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "N. Tilak Varma",
+     "dismissal": "c J Liyanage b E  Malinga",
+     "runs": 54,
+     "balls": 31,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Naman Dhir",
+     "dismissal": "not out",
+     "runs": 30,
+     "balls": 15,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Shivam Dube",
+     "dismissal": "c J Liyanage b D Shanaka",
+     "runs": 28,
+     "balls": 13,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Axar Patel",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nuwan Thushara",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 46,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Chamindu Wickramasinghe",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "no_balls": 2,
+     "wides": 1
+    },
+    {
+     "name": "Tharindu Ratnayake",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Eshan Malinga",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Janith Liyanage",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Vijayakanth Viyaskanth",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Dasun Shanaka",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhishek Sharma",
+     "score": 52,
+     "over": "2.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ishan Kishan",
+     "score": 68,
+     "over": "3.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Vaibhav Sooryavanshi",
+     "score": 105,
+     "over": "6.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Shreyas Iyer",
+     "score": 196,
+     "over": "14.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "N. Tilak Varma",
+     "score": 200,
+     "over": "15.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Shivam Dube",
+     "score": 258,
+     "over": "19.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 5,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 102
+  },
+  {
+   "team": "Sri Lanka",
+   "runs": 242,
+   "wickets": 10,
+   "overs": "19.4",
+   "batting": [
+    {
+     "name": "Pathum Nissanka",
+     "dismissal": "b M Siraj",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sineth Jayawardena",
+     "dismissal": "c (sub S Ahamad) b V Chakaravarthy",
+     "runs": 41,
+     "balls": 24,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Kusal Mendis",
+     "dismissal": "c I Kishan b GS Brar",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kamindu Mendis",
+     "dismissal": "c Naman Dhir b M Siraj",
+     "runs": 6,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Dasun Shanaka",
+     "dismissal": "c I Kishan b S Dube",
+     "runs": 76,
+     "balls": 29,
+     "fours": 6,
+     "sixes": 7
+    },
+    {
+     "name": "Janith Liyanage",
+     "dismissal": "c GS Brar b Axar Patel",
+     "runs": 28,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Chamindu Wickramasinghe",
+     "dismissal": "c (sub S Ahamad) b S Dube",
+     "runs": 48,
+     "balls": 18,
+     "fours": 2,
+     "sixes": 5
+    },
+    {
+     "name": "Tharindu Ratnayake",
+     "dismissal": "c Axar Patel b V Chakaravarthy",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vijayakanth Viyaskanth",
+     "dismissal": "b Axar Patel",
+     "runs": 34,
+     "balls": 15,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Eshan Malinga",
+     "dismissal": "runout (Axar Patel / Naman Dhir)",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nuwan Thushara",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Gurnoor Singh Brar",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Mohammed Siraj",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shivam Dube",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 56,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Varun Chakaravarthy",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Axar Patel",
+     "overs": "3.4",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Pathum Nissanka",
+     "score": 11,
+     "over": "1.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kusal Mendis",
+     "score": 14,
+     "over": "2.1"
+    },
+    {
+     "wicket": 3,
+     "batter": "Kamindu Mendis",
+     "score": 21,
+     "over": "3.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sineth Jayawardena",
+     "score": 80,
+     "over": "8.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Janith Liyanage",
+     "score": 150,
+     "over": "13.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Dasun Shanaka",
+     "score": 172,
+     "over": "14.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Tharindu Ratnayake",
+     "score": 173,
+     "over": "15.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Chamindu Wickramasinghe",
+     "score": 233,
+     "over": "18.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Eshan Malinga",
+     "score": 242,
+     "over": "19.3"
+    },
+    {
+     "wicket": 10,
+     "batter": "Vijayakanth Viyaskanth",
+     "score": 242,
+     "over": "19.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 2,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
