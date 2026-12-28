@@ -1,0 +1,113 @@
+{
+  "id": "ck-v-aa-t20-christchurch-2026-12-30",
+  "title": "Canterbury Kings v Auckland Aces",
+  "date": "2026-12-30",
+  "start_time": "08:15",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super Smash · 4th Match",
+  "comp_key": "super-smash",
+  "venue": "Hagley Oval, Christchurch",
+  "venue_search": "hagley oval",
+  "city": "Christchurch",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Canterbury Kings",
+      "short": "CK",
+      "players": [
+        "Chad Bowes",
+        "Mitchell Hay",
+        "Matt Boyle",
+        "Rhys Mariu",
+        "Leo Carter",
+        "Cole McConchie",
+        "Angus McKenzie",
+        "Lachie Harper",
+        "Matt Rowe",
+        "Fraser Sheat",
+        "Raunaq Kapur"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "captain": "Cole McConchie",
+      "squad": [
+        "Chad Bowes",
+        "Mitchell Hay",
+        "Matt Boyle",
+        "Rhys Mariu",
+        "Leo Carter",
+        "Cole McConchie",
+        "Angus McKenzie",
+        "Lachie Harper",
+        "Matt Rowe",
+        "Fraser Sheat",
+        "Raunaq Kapur"
+      ]
+    },
+    {
+      "name": "Auckland Aces",
+      "short": "AA",
+      "players": [
+        "Cam Fletcher",
+        "Sean Solia",
+        "Lachlan Stackpole",
+        "Dale Phillips",
+        "Jimmy Neesham",
+        "Simon Keene",
+        "Ryan Harrison",
+        "Siddhesh Dixit",
+        "Jock McKenzie",
+        "Ben Lister",
+        "Angus Olliver"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Cam Fletcher",
+        "Sean Solia",
+        "Lachlan Stackpole",
+        "Dale Phillips",
+        "Jimmy Neesham",
+        "Simon Keene",
+        "Ryan Harrison",
+        "Siddhesh Dixit",
+        "Jock McKenzie",
+        "Ben Lister",
+        "Angus Olliver",
+        "Adithya Ashok"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42358,
+    "url": "https://khelnow.com/live-cricket-score/canterbury-kings-vs-auckland-aces-super-smash-30th-december-2026-42358",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "super-smash-2026"
+}
