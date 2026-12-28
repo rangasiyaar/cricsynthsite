@@ -1,0 +1,113 @@
+{
+  "id": "ser-v-wal-t20-barisal-2026-12-30",
+  "title": "Seven Rings v Walton",
+  "date": "2026-12-30",
+  "start_time": "17:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 11th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Kobi Jibanananda Das Stadium, Barisal",
+  "venue_search": "kobi jibanananda das stadium",
+  "city": "Barisal",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Seven Rings",
+      "short": "SER",
+      "players": [
+        "Anisul Islam Emon",
+        "Zakir Hasan",
+        "Saif Hassan",
+        "Mushfiqur Rahim",
+        "Mohammad Mithun",
+        "Shamim Hossain Patwari",
+        "Khaled Ahmed",
+        "Mahfuzur Rahman Rabby",
+        "Sheikh Paevez Jibon",
+        "Rohanat Doullah Borson",
+        "Tafsir Arafat Tasib"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Mushfiqur Rahim",
+      "squad": [
+        "Anisul Islam Emon",
+        "Zakir Hasan",
+        "Saif Hassan",
+        "Mushfiqur Rahim",
+        "Mohammad Mithun",
+        "Shamim Hossain Patwari",
+        "Khaled Ahmed",
+        "Mahfuzur Rahman Rabby",
+        "Sheikh Paevez Jibon",
+        "Rohanat Doullah Borson",
+        "Tafsir Arafat Tasib"
+      ]
+    },
+    {
+      "name": "Walton",
+      "short": "WAL",
+      "players": [
+        "Litton Das",
+        "Habibur Rahman Sohan",
+        "Ariful Islam",
+        "SM Meherob Hasan",
+        "Mehidy Hasan Miraz",
+        "Samiun Basir Ratul",
+        "Rizwan Chowdhury",
+        "Nasum Ahmed",
+        "Iqbal Hasan Emon",
+        "Rony Talukdar",
+        "Rejaur Rahman Raja"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL"
+      ],
+      "captain": "Mehidy Hasan Miraz",
+      "squad": [
+        "Litton Das",
+        "Habibur Rahman Sohan",
+        "Ariful Islam",
+        "SM Meherob Hasan",
+        "Mehidy Hasan Miraz",
+        "Samiun Basir Ratul",
+        "Rizwan Chowdhury",
+        "Nasum Ahmed",
+        "Iqbal Hasan Emon",
+        "Rony Talukdar",
+        "Rejaur Rahman Raja"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42346,
+    "url": "https://khelnow.com/live-cricket-score/seven-rings-vs-walton-d3-t20-trophy-30th-december-2026-42346",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
