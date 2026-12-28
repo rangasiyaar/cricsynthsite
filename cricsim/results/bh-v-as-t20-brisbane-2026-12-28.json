@@ -1,0 +1,389 @@
+{
+ "id": "bh-v-as-t20-brisbane-2026-12-28",
+ "innings": [
+  {
+   "team": "Brisbane Heat",
+   "runs": 198,
+   "wickets": 8,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Tim Robinson",
+     "dismissal": "c MW Short b L Bangs",
+     "runs": 17,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Hugh Weibgen",
+     "dismissal": "c M Chapman b NJ McAndrew",
+     "runs": 13,
+     "balls": 11,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nathan McSweeney",
+     "dismissal": "runout (H Nielsen / MW Harvey)",
+     "runs": 26,
+     "balls": 20,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Marnus Labuschagne",
+     "dismissal": "c NJ McAndrew b H Rauf",
+     "runs": 25,
+     "balls": 20,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Bevon Jacobs",
+     "dismissal": "c H Rauf b L Pope",
+     "runs": 58,
+     "balls": 27,
+     "fours": 3,
+     "sixes": 6
+    },
+    {
+     "name": "Max Bryant",
+     "dismissal": "not out",
+     "runs": 33,
+     "balls": 14,
+     "fours": 4,
+     "sixes": 2
+    },
+    {
+     "name": "Jack Wildermuth",
+     "dismissal": "c B Stokes b L Pope",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tom Curran",
+     "dismissal": "c L Pope b L Bangs",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Xavier Bartlett",
+     "dismissal": "c L Pope b L Bangs",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Spencer Johnson",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Jerrssis Wadia",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nathan McAndrew",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ben Stokes",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Lachlan Bangs",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 3,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Lloyd Pope",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Liam Scott",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Haris Rauf",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Hugh Weibgen",
+     "score": 25,
+     "over": "3.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Tim Robinson",
+     "score": 40,
+     "over": "5.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Nathan McSweeney",
+     "score": 69,
+     "over": "8.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Marnus Labuschagne",
+     "score": 138,
+     "over": "14.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Bevon Jacobs",
+     "score": 161,
+     "over": "16.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Jack Wildermuth",
+     "score": 163,
+     "over": "16.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Tom Curran",
+     "score": 164,
+     "over": "17.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Xavier Bartlett",
+     "score": 170,
+     "over": "17.6"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 0,
+    "w": 13,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 46
+  },
+  {
+   "team": "Adelaide Strikers",
+   "runs": 195,
+   "wickets": 6,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Matthew Short",
+     "dismissal": "c SH Johnson b XC Bartlett",
+     "runs": 6,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Ben Stokes",
+     "dismissal": "c CA Vidler b SH Johnson",
+     "runs": 25,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Mackenzie Harvey",
+     "dismissal": "c & b SH Johnson",
+     "runs": 35,
+     "balls": 18,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Liam Scott",
+     "dismissal": "c JJ Peirson b CA Vidler",
+     "runs": 13,
+     "balls": 14,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Mark Chapman",
+     "dismissal": "not out",
+     "runs": 79,
+     "balls": 48,
+     "fours": 7,
+     "sixes": 3
+    },
+    {
+     "name": "Jason Sangha",
+     "dismissal": "c XC Bartlett b SH Johnson",
+     "runs": 14,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Jerrssis Wadia",
+     "dismissal": "c TK Curran b XC Bartlett",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lachlan Bangs",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Xavier Bartlett",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Spencer Johnson",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Callum Vidler",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Tom Curran",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nathan McSweeney",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jack Wildermuth",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 16,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Matthew Short",
+     "score": 7,
+     "over": "0.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ben Stokes",
+     "score": 67,
+     "over": "6.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mackenzie Harvey",
+     "score": 72,
+     "over": "6.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Liam Scott",
+     "score": 97,
+     "over": "10.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Jason Sangha",
+     "score": 140,
+     "over": "14.3"
+    },
+    {
+     "wicket": 6,
+     "batter": "Jerrssis Wadia",
+     "score": 157,
+     "over": "15.5"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
