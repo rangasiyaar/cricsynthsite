@@ -1,0 +1,114 @@
+{
+  "id": "nd-v-cs-t20-hamilton-2026-12-30",
+  "title": "Northern Districts v Central Districts",
+  "date": "2026-12-30",
+  "start_time": "10:15",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super Smash · 6th Match",
+  "comp_key": "super-smash",
+  "venue": "Seddon Park, Hamilton",
+  "venue_search": "seddon park",
+  "city": "Hamilton",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Northern Districts",
+      "short": "ND",
+      "players": [
+        "Ben Pomare",
+        "Joe Carter",
+        "Robert O Donnell",
+        "Xavier Bell",
+        "Nick Kelly",
+        "Katene Dalton Clarke",
+        "Scott Kuggeleijn",
+        "Brett Hampton",
+        "Zak Gibson",
+        "Tim Pringle",
+        "Kristian Clarke"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Robert O Donnell",
+      "squad": [
+        "Ben Pomare",
+        "Joe Carter",
+        "Robert O Donnell",
+        "Xavier Bell",
+        "Nick Kelly",
+        "Katene Dalton Clarke",
+        "Scott Kuggeleijn",
+        "Brett Hampton",
+        "Zak Gibson",
+        "Tim Pringle",
+        "Kristian Clarke",
+        "Josh Brown"
+      ]
+    },
+    {
+      "name": "Central Districts",
+      "short": "CS",
+      "players": [
+        "Llew Johnson",
+        "Curtis Heaphy",
+        "Dane Cleaver",
+        "Tom Bruce",
+        "Josh Clarkson",
+        "Sam Cassidy",
+        "Angus Schaw",
+        "Jake Gibson",
+        "Jayden Lennox",
+        "Ajaz Patel",
+        "Brett Randell"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Tom Bruce",
+      "squad": [
+        "Llew Johnson",
+        "Curtis Heaphy",
+        "Dane Cleaver",
+        "Tom Bruce",
+        "Josh Clarkson",
+        "Sam Cassidy",
+        "Angus Schaw",
+        "Jake Gibson",
+        "Jayden Lennox",
+        "Ajaz Patel",
+        "Brett Randell"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42360,
+    "url": "https://khelnow.com/live-cricket-score/northern-districts-vs-central-districts-super-smash-30th-december-2026-42360",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "super-smash-2026"
+}
