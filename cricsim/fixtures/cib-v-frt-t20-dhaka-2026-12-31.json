@@ -1,0 +1,113 @@
+{
+  "id": "cib-v-frt-t20-dhaka-2026-12-31",
+  "title": "Citizens Bank v Fortune",
+  "date": "2026-12-31",
+  "start_time": "12:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 12th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+  "venue_search": "shere bangla national stadium, mirpur",
+  "city": "Dhaka",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Citizens Bank",
+      "short": "CIB",
+      "players": [
+        "Jishan Alam",
+        "Mohammad Naim Sheikh",
+        "Azizul Hakim Tamim",
+        "Aminul Islam Biplob",
+        "Irfan Shukkur",
+        "Jaker Ali Anik",
+        "Tofael Ahmed",
+        "Shafiqul Islam",
+        "Sumon Khan",
+        "Leon Islam",
+        "Hasan Murad"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Irfan Shukkur",
+      "squad": [
+        "Jishan Alam",
+        "Mohammad Naim Sheikh",
+        "Azizul Hakim Tamim",
+        "Aminul Islam Biplob",
+        "Irfan Shukkur",
+        "Jaker Ali Anik",
+        "Tofael Ahmed",
+        "Shafiqul Islam",
+        "Sumon Khan",
+        "Leon Islam",
+        "Hasan Murad"
+      ]
+    },
+    {
+      "name": "Fortune",
+      "short": "FRT",
+      "players": [
+        "Akbar Ali",
+        "Najmul Hossain Shanto",
+        "Abdullah Al Mamun",
+        "Ebadot Hossain",
+        "Mohammad Musfik Hasan",
+        "Shabbir Roman",
+        "Shadhin Islam",
+        "Shykat Ali",
+        "Tanvir Islam",
+        "Tanzid Hasan Tamim",
+        "Towhid Hridoy"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BAT"
+      ],
+      "captain": "Towhid Hridoy",
+      "squad": [
+        "Akbar Ali",
+        "Najmul Hossain Shanto",
+        "Abdullah Al Mamun",
+        "Ebadot Hossain",
+        "Mohammad Musfik Hasan",
+        "Shabbir Roman",
+        "Shadhin Islam",
+        "Shykat Ali",
+        "Tanvir Islam",
+        "Tanzid Hasan Tamim",
+        "Towhid Hridoy"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42347,
+    "url": "https://khelnow.com/live-cricket-score/citizens-bank-vs-fortune-d3-t20-trophy-31st-december-2026-42347",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
