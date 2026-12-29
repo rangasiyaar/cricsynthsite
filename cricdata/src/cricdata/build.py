@@ -105,6 +105,10 @@ def extra_people(zips: list[Path]) -> dict[str, str]:
     return out
 
 
+# Names the register lists under the wrong person: (player_id, name). Craig Overton's name is on his twin Jamie's record.
+WRONG_ALIASES = {("59559bc2", "Craig Overton")}
+
+
 def build_players(people_csv: Path, names_csv: Path | None, out: Path, extra: dict[str, str] | None = None) -> int:
     """Cricsheet register: people.csv (IDs + cross-site keys) and names.csv (alternate names), plus `extra` players
     from recent matches it hasn't registered yet (id → name)."""
@@ -112,7 +116,8 @@ def build_players(people_csv: Path, names_csv: Path | None, out: Path, extra: di
     if names_csv and names_csv.exists():
         with names_csv.open(newline="", encoding="utf-8") as fh:
             for row in csv.DictReader(fh):
-                aliases.setdefault(row["identifier"], []).append(row["name"])
+                if (row["identifier"], row["name"]) not in WRONG_ALIASES:
+                    aliases.setdefault(row["identifier"], []).append(row["name"])
     rows = []
     with people_csv.open(newline="", encoding="utf-8") as fh:
         for row in csv.DictReader(fh):

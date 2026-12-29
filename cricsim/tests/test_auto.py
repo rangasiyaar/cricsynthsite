@@ -181,3 +181,19 @@ def test_a_side_new_to_the_season_takes_its_latest_xi_from_the_records(tmp_path)
     last_xis._cache["xis"][f"{kn.team_key('India', 'male')}|T20"] = xi("India")
     (fixtures / name).unlink()
     assert auto.run(fixtures, results, now=DAY_BEFORE, page=pages.get) == []
+
+
+def test_two_matches_in_a_day_are_both_covered(tmp_path):
+    fixtures, results = tmp_path / "fixtures", tmp_path / "results"
+    fixtures.mkdir()
+    results.mkdir()
+    later = URL.replace("7-00-am-40100", "11-30-am-40101")
+    twice = URL.replace("7-00-am-40100", "7-00-am-40102")                  # the first match again, under another page
+    pages = {**_pages(), later: page(match_id=40101, start=START + int(4.5 * 3600)), twice: page(match_id=40102)}
+    pages[kn.SITEMAP] = sitemap(PREV_NZ, URL, later, twice)
+    second = NAME.replace("-2026-10-30", "-2-2026-10-30")
+    assert sorted(auto.run(fixtures, results, now=DAY_BEFORE, page=pages.get)) == sorted([NAME, second])
+    a, b = (json.loads((fixtures / n).read_text()) for n in (NAME, second))
+    assert (a["live"]["kn"], a["start_time"], b["live"]["kn"], b["start_time"]) == (40100, "12:30", 40101, "17:00")
+    assert b["id"] == second[:-5] and b["id"][-10:] == b["date"]
+    assert auto.run(fixtures, results, now=DAY_BEFORE, page=pages.get) == []          # nothing new on the next pass

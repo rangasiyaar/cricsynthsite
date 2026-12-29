@@ -25,6 +25,10 @@ try:                                    # same city spellings as the data build
 except ImportError:                     # pragma: no cover
     def canonical_city(city):
         return city
+try:                                    # names the register lists under the wrong person
+    from cricdata.build import WRONG_ALIASES
+except ImportError:                     # pragma: no cover
+    WRONG_ALIASES = set()
 
 
 def _norm(s: str) -> str:
@@ -52,7 +56,7 @@ def candidates(con, parquet: Path, team: str | None, gender: str) -> list[dict]:
         GROUP BY x.player_id""", [team, team, gender]).fetchall()
     out = []
     for pid, scored, last, n, reg, uniq, aliases in rows:
-        names = {x for x in [scored, reg, uniq, *(aliases or [])] if x}
+        names = {x for x in [scored, reg, uniq, *(aliases or [])] if x and (pid, x) not in WRONG_ALIASES}
         out.append({"id": pid, "name": scored or reg, "last": str(last), "n": n, "names": names})
     return out
 
@@ -87,7 +91,9 @@ def match_name(name: str, cands: list[dict], taken: set[str] = frozenset(), shor
     pool = [c for c in cands if c["id"] not in taken]
     exact = [c for c in pool if any(_keys(x)[0] == full for x in c["names"])]
     if exact:
-        return max(exact, key=lambda c: (c["last"], c["n"])), "exact"
+        # listed under two players: the one whose scorecard name agrees ("C Overton" for "Craig", not "J Overton")
+        agree = [c for c in exact if _loose(name, c["name"])] if len(exact) > 1 else []
+        return max(agree or exact, key=lambda c: (c["last"], c["n"])), "exact"
     loose = [c for c in pool if any(_loose(name, x) for x in c["names"])]
     if loose:
         return max(loose, key=lambda c: (c["last"], c["n"])), "surname+initial"

@@ -122,6 +122,12 @@ def same_teams(fx: dict, i: dict) -> bool:
     return max(min(s(a, t1), s(b, t2)), min(s(a, t2), s(b, t1))) >= 1
 
 
+def second_match(fx: dict, i: dict) -> bool:
+    """The same sides' other match of the day (double-headers): it starts at least two hours from the one we have."""
+    k = kickoff(fx)
+    return bool(k) and abs(i["start"] - k) >= timedelta(hours=2)
+
+
 def linked(fixtures: dict[str, dict], i: dict) -> str | None:
     """The fixture already covering this match: same page id, or the same two sides on the same day."""
     day = i["start"].astimezone(IST).date().isoformat()
@@ -353,8 +359,12 @@ def run(fixtures_dir: Path, results_dir: Path, now: datetime | None = None, page
             elif (h := _history_side(t["name"], i.get("gender") or "male", fmt)):
                 sq[t["id"]] = {"xi": [], "squad": _as_squad(h)}  # the side's latest XI in the records (a new season)
         fx = new_fixture(i, fmt, sq, previous)
-        if fx and f"{fx['id']}.json" in fixtures:
-            continue                                          # the same match listed twice
+        if fx and (first := fixtures.get(f"{fx['id']}.json")):
+            if not second_match(first, i):
+                continue                                      # the same match listed twice
+            fx["id"] = f"{fx['id'][:-10]}2-{fx['id'][-10:]}"      # two matches in a day; ids still end in the date
+            if f"{fx['id']}.json" in fixtures:
+                continue
         if fx:
             fx["series_id"] = series_.assign(fx, list(fixtures.values()))     # set once; the series page's address
             save(f"{fx['id']}.json", fx, "new fixture")

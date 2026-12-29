@@ -226,3 +226,29 @@ def test_an_attack_from_listed_roles_is_marked_a_hint_and_a_bowling_plan_is_not(
         assert out["bowlers"] == [f"p{i}" for i in range(first, 11)]
         assert out.get("bowlers_hint") is hint
         assert out.get("keepers") == (["p0"] if hint else None)
+
+
+def test_a_name_listed_under_two_players_goes_to_the_one_whose_initials_agree():
+    jamie = {"id": "jo", "name": "J Overton", "last": "2026-12-26", "n": 9, "names": {"J Overton", "Craig Overton"}}
+    craig = {"id": "co", "name": "C Overton", "last": "2026-12-26", "n": 3, "names": {"C Overton", "Craig Overton"}}
+    assert match_name("Craig Overton", [jamie, craig])[0]["id"] == "co"
+    assert match_name("Jamie Overton", [jamie, craig], {"co"})[0]["id"] == "jo"
+
+
+def test_the_registers_wrong_overton_name_is_ignored(tmp_path):
+    from datetime import date
+
+    import duckdb
+
+    from cricsim.resolve import candidates
+    con = duckdb.connect()
+    for d in ("match_players", "matches", "players"):
+        (tmp_path / d).mkdir()
+    con.execute(f"""COPY (SELECT * FROM (VALUES (1, '59559bc2', 'J Overton', 'Melbourne Stars'), (1, 'e9987a94', 'C Overton', 'Melbourne Stars'))
+        t(match_id, player_id, name, team)) TO '{tmp_path}/match_players/a.parquet'""")
+    con.execute(f"COPY (SELECT 1 AS match_id, DATE '{date(2026, 12, 26)}' AS match_date, 'male' AS gender) TO '{tmp_path}/matches/a.parquet'")
+    con.execute(f"""COPY (SELECT * FROM (VALUES ('59559bc2', 'J Overton', 'J Overton', ['Craig Overton', 'Jamie Overton']),
+        ('e9987a94', 'C Overton', 'C Overton', ['C Overton'])) t(player_id, name, unique_name, aliases)) TO '{tmp_path}/players/a.parquet'""")
+    cands = candidates(con, tmp_path, "Melbourne Stars", "male")
+    assert match_name("Craig Overton", cands)[0]["id"] == "e9987a94"
+    assert match_name("Jamie Overton", cands)[0]["id"] == "59559bc2"
