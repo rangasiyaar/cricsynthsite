@@ -12,38 +12,38 @@
   "city": "Hobart",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Hobart Hurricanes won the toss and bowl first.",
   "teams": [
     {
       "name": "Hobart Hurricanes",
       "short": "HH",
       "players": [
-        "Will Prestwidge",
         "Shai Hope",
+        "Will Prestwidge",
         "Beau Webster",
         "Ben McDermott",
         "Tim David",
         "Nikhil Chaudhary",
         "Nick Hobson",
+        "Nathan Ellis",
         "Rishad Hossain",
         "Adam Zampa",
-        "Billy Stanlake",
-        "Marcus Bean"
+        "Billy Stanlake"
       ],
       "roles": [
-        "BOWL",
         "WK",
-        "AR",
-        "BAT",
-        "BAT",
-        "AR",
-        "BAT",
-        "AR",
         "BOWL",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
         "BOWL",
         "BOWL"
       ],
-      "captain": "Ben McDermott",
+      "captain": "Nathan Ellis",
       "squad": [
         "Will Prestwidge",
         "Shai Hope",
@@ -62,8 +62,9 @@
       "name": "Melbourne Stars",
       "short": "MS",
       "players": [
-        "Sam Harper",
+        "Finn Allen",
         "Thomas Fraser Rogers",
+        "Macalister Wright",
         "Hilton Cartwright",
         "Blake Macdonald",
         "Matthew Spoors",
@@ -71,11 +72,11 @@
         "Jamie Overton",
         "Craig Overton",
         "Liam Hatcher",
-        "Peter Siddle",
-        "Macalister Wright"
+        "Peter Siddle"
       ],
       "roles": [
-        "WK",
+        "BAT",
+        "BAT",
         "BAT",
         "BAT",
         "BAT",
@@ -84,8 +85,7 @@
         "AR",
         "AR",
         "BOWL",
-        "BOWL",
-        "BAT"
+        "BOWL"
       ],
       "captain": "Peter Siddle",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 40552,
     "url": "https://khelnow.com/live-cricket-score/hobart-hurricanes-vs-melbourne-stars-big-bash-league-29th-december-2026-40552",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 1
 }
