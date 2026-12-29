@@ -31,6 +31,8 @@ jobs:
           print(len(ms), "matches:", Counter(m["info"]["event"]["name"] for m in ms).most_common(30))
           ids = [r for m in ms for r in m["info"]["registry"]["people"].values()]
           print(f"players linked to the register: {sum(not r.startswith('kn:') for r in ids)}/{len(ids)}")
+          people = {(n, r, t) for m in ms for t, ns in m["info"]["players"].items() for n in ns if (r := m["info"]["registry"]["people"].get(n))}
+          print("no record of their own:", sorted(f"{n} ({t})" for n, r, t in people if r.startswith("kn:")))
           print("quality:", Counter(m["meta"].get("quality") for m in ms), " fixes:", Counter(f for m in ms for f in m["meta"].get("fixes", [])))
           # why innings were skipped: one row each, and the pattern behind each cause
           sk = json.load(open("data/khelnow/skips.json"))

@@ -289,3 +289,22 @@ def test_scorecard_runs_refuses_big_or_unexplained_changes():
     k["batsmen"][0]["balls_faced"] = str(int(k["batsmen"][0]["balls_faced"]) + 1)   # and a ball faced: not this case
     k["equations"]["runs"] = int(k["equations"]["runs"]) + 2
     assert kn.to_cricsheet(d, fixes=True) is None
+
+
+def test_players_are_linked_to_the_record_they_already_have():
+    """A known player without a link starts again as a near-newcomer (Rishabh Pant for Delhi, Dec 2026)."""
+    d = kn.data_of(page(status=2, inns=_inns(), winner=IND_ID, margin="9 wickets"))
+    side = kn.team_key("New Zealand", "male")
+    link = lambda roster, **kw: kn.link_players(d, {side: roster}, kw.pop("known", {}), **kw).get(pid(NZ_ID, 0))    # Tim Seifert
+    assert link({"T Seifert": "a"}) == "a"
+    assert link({"TL Seifert": "a", "DJT Seifert": "b"}) == "a"                    # first initial before any initial
+    assert link({"TL Seifert": "a", "TB Seifert": "b"}) is None                    # two it could be: neither
+    assert link({"TL Seifert": "a", "TB Seifert": "b"}, full={"b": {"Tim Seifert"}}) == "b"     # the full name settles it
+    assert link({}, older={side: {"T Seifert": "a"}}) == "a"                       # last played for the side years ago
+    club = kn.team_key("Kolkata Knight Riders", "male")
+    assert link({}, older={club: {"TL Seifert": "a"}}, full={"a": {"Tim Seifert"}}) == "a"      # known elsewhere only
+    assert link({}, older={club: {"TL Seifert": "a"}}) is None                     # an initial isn't enough elsewhere
+    assert link({}, older={club: {"TL Seifert": "a", "T Seifert": "b"}}, full={"a": {"Tim Seifert"}, "b": {"Tim Seifert"}}) is None
+    assert link({}, older={kn.team_key("Kolkata", "female"): {"TL Seifert": "a"}}, full={"a": {"Tim Seifert"}}) is None
+    both = kn.link_players(d, {side: {"T Seifert": "a", "FH Allen": "a"}}, {})
+    assert pid(NZ_ID, 0) not in both and pid(NZ_ID, 1) not in both                 # one record, two players: neither

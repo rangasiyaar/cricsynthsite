@@ -606,11 +606,16 @@ def team_key(name: str, gender: str) -> str:
     return gender + "|" + " ".join(sorted(set(re.sub(r"[^a-z0-9 ]", " ", s).split()) - TEAM_NOISE))
 
 
-def _cricsheet_index(zip_path: Path, since: date) -> tuple[list[tuple[date, set[str], set[str]]], dict[str, dict[str, str]]]:
+LINK_YEARS = 6            # how far back a player's own record may be: domestic seasons can be missing for years
+
+
+def _cricsheet_index(zip_path: Path, since: date) -> tuple[list[tuple[date, set[str], set[str]]], dict[str, dict[str, str]], dict[str, dict[str, str]]]:
     """From the Cricsheet zip: (date, team tokens A, team tokens B) for every match since `since` (to skip matches it
-    has), and per team name the register id of every player who played for it in the last three years."""
-    have, roster = [], {}
-    cutoff = since - timedelta(days=3 * 365)
+    has), per team name the register id of every player who played for it in the last three years, and the same over
+    LINK_YEARS (for linking players only)."""
+    have, roster, older = [], {}, {}
+    recent = since - timedelta(days=3 * 365)
+    cutoff = since - timedelta(days=LINK_YEARS * 365)
     with zipfile.ZipFile(zip_path) as zf:
         for n in zf.namelist():
             if not n.endswith(".json"):
@@ -628,11 +633,23 @@ def _cricsheet_index(zip_path: Path, since: date) -> tuple[list[tuple[date, set[
                 have.append((day, set(tokens(teams[0])) - GENERIC, set(tokens(teams[1])) - GENERIC))
             reg = (inf.get("registry") or {}).get("people") or {}
             for team, names in (inf.get("players") or {}).items():
-                r = roster.setdefault(team_key(team, inf.get("gender") or "male"), {})
-                for nm in names:
-                    if nm in reg:
-                        r[nm] = reg[nm]
-    return have, roster
+                key = team_key(team, inf.get("gender") or "male")
+                for rows in ([roster, older] if day >= recent else [older]):
+                    rows.setdefault(key, {}).update({nm: reg[nm] for nm in names if nm in reg})
+    return have, roster, older
+
+
+def full_names(names_csv: Path | None) -> dict[str, set[str]]:
+    """Register id → the other names the register lists for the player ("RR Pant": "Rishabh Pant")."""
+    out: dict[str, set[str]] = {}
+    if names_csv and names_csv.exists():
+        import csv
+        from cricdata.build import WRONG_ALIASES
+        with names_csv.open(newline="", encoding="utf-8") as fh:
+            for r in csv.DictReader(fh):
+                if (r["identifier"], r["name"]) not in WRONG_ALIASES:
+                    out.setdefault(r["identifier"], set()).add(r["name"])
+    return out
 
 
 def _in_cricsheet(i: dict, have) -> bool:
@@ -658,21 +675,47 @@ def covered(i: dict, roster: dict[str, dict[str, str]]) -> bool:
     return all(team_key(t["name"], i["gender"]) in roster for t in i["teams"])
 
 
-def link_players(d: dict, roster: dict[str, dict[str, str]], known: dict[str, str]) -> dict[str, str]:
-    """Khel Now player id → Cricsheet register id for this match's XIs: the saved links, else the one player of the
-    same name (surname + initial) who played for that team in the last three years."""
-    i, out = info(d), {}
+def _find(name: str, cand: dict[str, str], full: dict[str, set[str]]) -> str | None:
+    """The one player of a side a page name can be: by full name (the scorecard's or the register's), then surname with
+    the same first initial ("Matthew Short": "MW Short", not "DJM Short"), then surname with that initial anywhere."""
+    want = tokens(name)
+    initial = lambda nm: (t := tokens(nm)) and want and t[-1] == want[-1] and t[0][0] == want[0][0]     # noqa: E731
+    for test in (lambda nm, rid: any(tokens(x) == want for x in (nm, *full.get(rid, ()))),
+                 lambda nm, rid: initial(nm), lambda nm, rid: _same_person(name, nm)):
+        fits = {rid for nm, rid in cand.items() if test(nm, rid)}
+        if fits:
+            return fits.pop() if len(fits) == 1 else None
+    return None
+
+
+def link_players(d: dict, roster: dict[str, dict[str, str]], known: dict[str, str], older: dict[str, dict[str, str]] | None = None,
+                 full: dict[str, set[str]] | None = None) -> dict[str, str]:
+    """Khel Now player id → Cricsheet register id for this match's XIs: the saved links, else the player's record for
+    that team in the last three years, else in the last LINK_YEARS, else the only player anywhere (same gender, same
+    years) with exactly that full name: a national player's state or county side may have no record of them.
+    Without a link a known player starts again as a near-newcomer, which made forecasts far too sure of the other side."""
+    i, out, older, full = info(d), {}, older or {}, full or {}
     keys = {t["id"]: team_key(t["name"], i["gender"]) for t in i["teams"]}
-    for tid, s in squads(d).items():
-        cand = roster.get(keys.get(tid, ""), {})
-        for p in s["xi"]:
-            if p["pid"] in known:
-                out[p["pid"]] = known[p["pid"]]
-                continue
-            fits = {rid for nm, rid in cand.items() if _same_person(p["name"], nm)}
-            if len(fits) == 1:
-                out[p["pid"]] = fits.pop()
-    return out
+    everyone: dict[str, set[str]] = {}
+    for key, r in older.items():
+        if key.startswith(i["gender"] + "|"):
+            for nm, rid in r.items():
+                for x in (nm, *full.get(rid, ())):
+                    everyone.setdefault(" ".join(tokens(x)), set()).add(rid)
+    for tid, sq in squads(d).items():
+        key = keys.get(tid, "")
+        for p in sq["xi"]:
+            words = tokens(p["name"])
+            rid = known.get(p["pid"]) or _find(p["name"], roster.get(key, {}), full) or _find(p["name"], older.get(key, {}), full)
+            if not rid and len(words) >= 2 and len(words[0]) > 1:
+                same = everyone.get(" ".join(words), set())
+                rid = next(iter(same)) if len(same) == 1 else None
+            if rid:
+                out[p["pid"]] = rid
+    seen: dict[str, int] = {}
+    for rid in out.values():
+        seen[rid] = seen.get(rid, 0) + 1
+    return {pid: rid for pid, rid in out.items() if seen[rid] == 1 or pid in known}      # one record can't be two players
 
 
 # ── why an innings doesn't add up (read-only diagnosis for the bridge check) ──────────────────────────────────────
@@ -752,7 +795,8 @@ def bridge(cricsheet_zip: Path, cache: Path, out_zip: Path, days: int = 21, page
     links_path = cache / "links.json"
     known = json.loads(links_path.read_text()) if links_path.exists() else {}
     since = (now - timedelta(days=days)).date()
-    have, roster = _cricsheet_index(cricsheet_zip, since)
+    have, roster, older = _cricsheet_index(cricsheet_zip, since)
+    full = full_names(cricsheet_zip.with_name("names.csv"))       # downloaded next to the zip
     entries = [e for e in sitemap(safe(page, SITEMAP)) if e["date"] and since <= e["date"] < now.date()]
     stats = {"pages": len(entries), "fetched": 0, "not_covered": 0, "in_cricsheet": 0, "written": 0, "skipped": 0}
     causes: dict[str, int] = {}
@@ -781,7 +825,7 @@ def bridge(cricsheet_zip: Path, cache: Path, out_zip: Path, days: int = 21, page
         if _in_cricsheet(i, have):
             stats["in_cricsheet"] += 1
             continue
-        reg = link_players(d, roster, known)
+        reg = link_players(d, roster, known, older, full)
         known.update(reg)
         cs = to_cricsheet(d, reg)
         if cs:
