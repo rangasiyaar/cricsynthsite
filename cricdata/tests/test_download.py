@@ -38,3 +38,10 @@ def test_gives_up_and_keeps_the_file_we_had(tmp_path, monkeypatch):
 def test_other_files_are_saved_as_they_come(tmp_path, monkeypatch):
     _serve(monkeypatch, [b"identifier,name\n"])
     assert download.fetch("people", tmp_path).read_text() == "identifier,name\n"
+
+
+def test_a_web_page_in_place_of_the_file_is_quoted(tmp_path, monkeypatch):
+    _serve(monkeypatch, [b"<html><style>p{}</style><h1>Back soon</h1></html>"] * (len(download.WAITS) + 1))
+    monkeypatch.setattr(download, "MIN_BYTES", {"all": 500})
+    with pytest.raises(RuntimeError, match="'Back soon'"):
+        download.fetch("all", tmp_path, sleep=lambda s: None)

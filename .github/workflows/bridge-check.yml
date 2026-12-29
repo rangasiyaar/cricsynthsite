@@ -32,6 +32,11 @@ jobs:
           ids = [r for m in ms for r in m["info"]["registry"]["people"].values()]
           print(f"players linked to the register: {sum(not r.startswith('kn:') for r in ids)}/{len(ids)}")
           people = {(n, r, t) for m in ms for t, ns in m["info"]["players"].items() for n in ns if (r := m["info"]["registry"]["people"].get(n))}
+          links = json.load(open("data/khelnow/links.json")); names = {}
+          import csv
+          for r in csv.DictReader(open("data/raw/people.csv", encoding="utf-8")): names[r["identifier"]] = r["name"]
+          print("linked by a different name:", sorted({f"{n} = {names.get(r, r)} {r} ({t})" for n, r, t in people
+                                                       if not r.startswith("kn:") and n.split()[0][:3].lower() != names.get(r, "").split(" ")[0][:3].lower()}))
           print("no record of their own:", sorted(f"{n} ({t})" for n, r, t in people if r.startswith("kn:")))
           print("quality:", Counter(m["meta"].get("quality") for m in ms), " fixes:", Counter(f for m in ms for f in m["meta"].get("fixes", [])))
           # why innings were skipped: one row each, and the pattern behind each cause

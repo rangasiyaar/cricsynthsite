@@ -606,6 +606,7 @@ def team_key(name: str, gender: str) -> str:
     return gender + "|" + " ".join(sorted(set(re.sub(r"[^a-z0-9 ]", " ", s).split()) - TEAM_NOISE))
 
 
+LINKS = Path(__file__).with_name("player_links.json")
 LINK_YEARS = 6            # how far back a player's own record may be: domestic seasons can be missing for years
 
 
@@ -715,7 +716,10 @@ def link_players(d: dict, roster: dict[str, dict[str, str]], known: dict[str, st
     seen: dict[str, int] = {}
     for rid in out.values():
         seen[rid] = seen.get(rid, 0) + 1
-    return {pid: rid for pid, rid in out.items() if seen[rid] == 1 or pid in known}      # one record can't be two players
+    # one record can't be two players; the same player listed twice (a corrected team sheet) keeps it by full name
+    named = {p["pid"] for sq in squads(d).values() for p in sq["xi"]
+             if any(tokens(x) == tokens(p["name"]) for x in full.get(out.get(p["pid"], ""), ()))}
+    return {pid: rid for pid, rid in out.items() if seen[rid] == 1 or pid in known or pid in named}
 
 
 # ── why an innings doesn't add up (read-only diagnosis for the bridge check) ──────────────────────────────────────
@@ -794,6 +798,7 @@ def bridge(cricsheet_zip: Path, cache: Path, out_zip: Path, days: int = 21, page
     cache.mkdir(parents=True, exist_ok=True)
     links_path = cache / "links.json"
     known = json.loads(links_path.read_text()) if links_path.exists() else {}
+    known.update({k: v for k, v in json.loads(LINKS.read_text()).items() if not k.startswith("_")})       # checked by hand
     since = (now - timedelta(days=days)).date()
     have, roster, older = _cricsheet_index(cricsheet_zip, since)
     full = full_names(cricsheet_zip.with_name("names.csv"))       # downloaded next to the zip

@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import logging
+import re
 import time
 import urllib.error
 import urllib.request
@@ -31,7 +32,9 @@ def _problem(kind: str, f: Path) -> str | None:
     """What is wrong with a downloaded file, if anything."""
     size = f.stat().st_size
     if size < MIN_BYTES.get(kind, 1):
-        return f"only {size} bytes, starting {f.read_bytes()[:80]!r}"
+        body = f.read_text(errors="replace")            # a web page in place of the file: keep what it says
+        words = " ".join(re.sub(r"<(script|style)\b.*?</\1>|<[^>]+>", " ", body, flags=re.S | re.I).split())
+        return f"only {size} bytes: {words[:600]!r}"
     if f.name.endswith(".zip.part") and not zipfile.is_zipfile(f):
         return f"not a zip file ({size} bytes)"
     return None

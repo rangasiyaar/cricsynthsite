@@ -308,3 +308,10 @@ def test_players_are_linked_to_the_record_they_already_have():
     assert link({}, older={kn.team_key("Kolkata", "female"): {"TL Seifert": "a"}}, full={"a": {"Tim Seifert"}}) is None
     both = kn.link_players(d, {side: {"T Seifert": "a", "FH Allen": "a"}}, {})
     assert pid(NZ_ID, 0) not in both and pid(NZ_ID, 1) not in both                 # one record, two players: neither
+    twice = kn.link_players(d, {side: {"T Seifert": "a", "FH Allen": "a"}}, {}, full={"a": {"Tim Seifert"}})
+    assert twice.get(pid(NZ_ID, 0)) == "a" and pid(NZ_ID, 1) not in twice          # the full name keeps it
+
+
+def test_links_checked_by_hand_are_well_formed():
+    links = {k: v for k, v in json.loads(kn.LINKS.read_text()).items() if not k.startswith("_")}
+    assert links and all(k.isdigit() and len(v) == 8 for k, v in links.items()) and len(set(links.values())) == len(links)
