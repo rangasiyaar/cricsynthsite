@@ -1,0 +1,113 @@
+{
+  "id": "acm-v-bls-t20-barisal-2026-12-31",
+  "title": "Acme v Blue Star",
+  "date": "2026-12-31",
+  "start_time": "17:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 13th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Kobi Jibanananda Das Stadium, Barisal",
+  "venue_search": "kobi jibanananda das stadium",
+  "city": "Barisal",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Acme",
+      "short": "ACM",
+      "players": [
+        "Mahmudullah",
+        "Zawad Abrar",
+        "Parvez Hossain Emon",
+        "Ahrar Amin",
+        "Abdul Gaffar Saqlain",
+        "Ripon Mondol",
+        "Rakibul Hasan",
+        "Md Rubel",
+        "Khalid Hasan",
+        "Ruyel Miah",
+        "Mosaddek Hossain Saikat"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Mahmudullah",
+      "squad": [
+        "Mahmudullah",
+        "Zawad Abrar",
+        "Parvez Hossain Emon",
+        "Ahrar Amin",
+        "Abdul Gaffar Saqlain",
+        "Ripon Mondol",
+        "Rakibul Hasan",
+        "Md Rubel",
+        "Khalid Hasan",
+        "Ruyel Miah",
+        "Mosaddek Hossain Saikat"
+      ]
+    },
+    {
+      "name": "Blue Star",
+      "short": "BLS",
+      "players": [
+        "Nurul Hasan",
+        "Anamul Haque Bijoy",
+        "Afif Hossain",
+        "Mahfijul Islam",
+        "Mahmudul Hasan Joy",
+        "Abu Hider",
+        "Mahedi Hasan",
+        "Nahid Rana",
+        "Sofor Ali",
+        "Anamul Haque Anam",
+        "Easin Hossain"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Nurul Hasan",
+      "squad": [
+        "Nurul Hasan",
+        "Anamul Haque Bijoy",
+        "Afif Hossain",
+        "Mahfijul Islam",
+        "Mahmudul Hasan Joy",
+        "Abu Hider",
+        "Mahedi Hasan",
+        "Nahid Rana",
+        "Sofor Ali",
+        "Anamul Haque Anam",
+        "Easin Hossain"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42348,
+    "url": "https://khelnow.com/live-cricket-score/acme-vs-blue-star-d3-t20-trophy-31st-december-2026-42348",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
