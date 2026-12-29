@@ -53,7 +53,6 @@ Version 1.0 · 27 Nov 2026 · Source of truth for the marketing skills in `.clau
 - Avoid: model jargon ("Monte Carlo", "simulations"), "AI predicts", "guaranteed", "sure shot", "tips".
 
 ## Brand Voice
-- The voice for all copy is set in `.claude/MY_OWN_VOICE.md` (calm expert, chosen 29 Dec 2026). It overrides the notes below.
 - Plain, confident, cricket-literate English a regular fan uses. Short sentences. Numbers over adjectives.
 - No AI slop: no "unlock the power", "it's not X, it's Y", triplet lists, hype words, exclamation marks.
 - Professional, never tipster-like.
