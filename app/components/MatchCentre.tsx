@@ -13,6 +13,7 @@ import VenueIntel from "@/components/VenueIntel";
 import { KIND, num, pct, range } from "@/lib/format";
 import { rate, type Rated } from "@/lib/ratings";
 import FantasyPitch from "@/components/FantasyPitch";
+import { PlayerLink, PlayerViews } from "@/components/PlayerSheet";
 import type { FantasyPicks, FantasySwap, FantasyTeam, MatchDoc, PlayerRow, TeamSummary } from "@/lib/types";
 import Info from "@/components/Info";
 
@@ -53,6 +54,11 @@ export const sectionsFor = (doc: MatchDoc): Section[] =>
 
 /** One section's content: the website shows it under a tab, the app on a screen of its own. */
 export function SectionView({ doc, section, live = true, onOpen, hrefFor, scoreboard }: { doc: MatchDoc; section: Section; live?: boolean;
+                              onOpen?: (s: Section) => void; hrefFor?: (s: Section) => string; scoreboard?: boolean }) {
+  return <PlayerViews doc={doc} scenario={!!doc.fantasy?.scenario}><SectionBody doc={doc} section={section} live={live} onOpen={onOpen} hrefFor={hrefFor} scoreboard={scoreboard} /></PlayerViews>;
+}
+
+function SectionBody({ doc, section, live, onOpen, hrefFor, scoreboard }: { doc: MatchDoc; section: Section; live?: boolean;
                               onOpen?: (s: Section) => void; hrefFor?: (s: Section) => string; scoreboard?: boolean }) {
   switch (section) {
     case "Overview": return <Overview doc={doc} live={live} onOpen={onOpen as ((s: string) => void) | undefined}
@@ -416,8 +422,8 @@ export function Ph({ full, short }: { full: string; short: string }) {
 
 /** A player's name; a newcomer with no past matches gets a "new" tag and a plain-words hover note. */
 function PlayerName({ p }: { p: PlayerRow }) {
-  if (p.known) return <span>{p.name}</span>;
-  return <span title="New player: no past matches to go on, so we expect an average performance">{p.name}
+  if (p.known) return <PlayerLink id={p.id}>{p.name}</PlayerLink>;
+  return <span title="New player: no past matches to go on, so we expect an average performance"><PlayerLink id={p.id}>{p.name}</PlayerLink>
     <span className="tag" style={{ marginLeft: 6 }}>new</span></span>;
 }
 
@@ -452,7 +458,7 @@ function FantasyTable({ doc, t }: { doc: MatchDoc; t: FantasyTeam }) {
         const mult = p === t.captain ? 2 : p === t.vice_captain ? 1.5 : 1;
         return (
           <tr key={p}>
-            <td><span className="team-dot" style={{ background: COLORS[r.team] }} />{r.name ?? p} <span className="small muted">{short[r.team]}</span>
+            <td><span className="team-dot" style={{ background: COLORS[r.team] }} /><PlayerLink id={p}>{r.name ?? p}</PlayerLink> <span className="small muted">{short[r.team]}</span>
               {mult === 2 && <span className="tag pro" style={{ marginLeft: 6 }}>C</span>}
               {mult === 1.5 && <span className="tag" style={{ marginLeft: 6 }}>VC</span>}</td>
             <td className="small muted fz-role">{ROLE[r.role ?? ""] ?? "—"}</td>
@@ -501,7 +507,7 @@ function FantasyRatings({ doc }: { doc: MatchDoc }) {
                                                : <span className="small muted">—</span>;
           return (
             <tr key={id}>
-              <td>{r.name ?? id}<span className="ph-line">{ROLE[r.role ?? ""] ?? "—"}</span>{hasSwap && <div className="swap-line small">Swap: {cell(true)}</div>}</td>
+              <td><PlayerLink id={id}>{r.name ?? id}</PlayerLink><span className="ph-line">{ROLE[r.role ?? ""] ?? "—"}</span>{hasSwap && <div className="swap-line small">Swap: {cell(true)}</div>}</td>
               <td><span className="team-dot" style={{ background: COLORS[r.team] }} />{short[r.team]}</td>
               <td className="small muted ph-hide">{ROLE[r.role ?? ""] ?? "—"}</td>
               <td className="num"><b>{rating(r.expected).toFixed(1)}</b><span className="small muted">/10</span></td>

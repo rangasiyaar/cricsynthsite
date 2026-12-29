@@ -5,6 +5,7 @@
 import { badgeScale } from "@/lib/format";
 import Link from "next/link";
 import { usePathname, useRouter, useSearchParams } from "next/navigation";
+import { CLOSE_EVENT } from "@/components/PlayerSheet";
 import { useCallback, useEffect, useRef, useState } from "react";
 import { TAB_ICONS, sectionName, type Section } from "@/components/MatchCentre";
 import ProOfferApp from "@/components/ProOfferApp";
@@ -71,6 +72,7 @@ export function AppRuntime() {
     let off = () => {};
     onBackButton(() => {
       if (drawer.close) { drawer.close(); return true; }
+      if (document.querySelector(".plv-panel")) { window.dispatchEvent(new Event(CLOSE_EVENT)); return true; }
       if (TOP.has(window.location.pathname) && !window.location.search.includes("s=")) return false;
       snapScreen(true);
       window.history.back();

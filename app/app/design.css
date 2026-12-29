@@ -648,3 +648,51 @@ p.guide-eg b { color: var(--cs-ink); }
 /* team codes stay on one line inside the round badge (Scoreboard.tsx scales long codes such as IND-A-W) */
 .sb-badge { white-space: nowrap; overflow: hidden; }
 .sb-code { letter-spacing: .02em; line-height: 1; }
+
+/* ── The player view (components/PlayerSheet.tsx): a panel on the right, a sheet from the bottom on phones ── */
+.pl-link { appearance: none; padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: left; cursor: pointer;
+  text-decoration: underline; text-decoration-color: var(--cs-line); text-decoration-thickness: 1px; text-underline-offset: 3px; }
+.pl-link:hover { text-decoration-color: currentColor; }
+.pl-link:focus-visible { outline: 2px solid var(--cs-steel); outline-offset: 2px; border-radius: 3px; }
+.plv-panel { position: fixed; z-index: 1000; top: 0; right: 0; bottom: 0; width: min(440px, 100vw); box-sizing: border-box; overflow-y: auto; overscroll-behavior: contain;
+  padding: 26px 26px calc(32px + env(safe-area-inset-bottom)); background: var(--cs-bg); border-left: 1px solid var(--cs-line); color: var(--cs-ink-2);
+  font: 400 15px/1.5 var(--cs-body); animation: plv-in .22s ease-out both; }
+.plv-panel:focus { outline: none; }
+.plv-panel .plv-top { display: flex; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+.plv-panel h2 { margin: 0 0 4px; font: 600 32px/1.05 var(--cs-head); letter-spacing: .01em; text-transform: uppercase; color: var(--cs-ink); }
+.plv-panel h3 { margin: 0 0 10px; font: 600 19px/1.2 var(--cs-head); letter-spacing: .02em; text-transform: uppercase; color: var(--cs-ink); }
+.plv-panel p { margin: 0; }
+.plv-panel section + section { margin-top: 24px; padding-top: 20px; border-top: 1px solid var(--cs-line); }
+.plv-panel section > .small.muted { margin-top: 10px; }
+.plv-five { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.plv-five + .plv-five { margin-top: 8px; }
+.plv-five ol { display: flex; gap: 6px; margin: 0; padding: 0; list-style: none; }
+.plv-five li { min-width: 42px; box-sizing: border-box; padding: 6px 4px; border: 1px solid var(--cs-line); border-radius: 8px; text-align: center; color: var(--cs-ink-2);
+  font: 600 16px/1.2 var(--cs-body); font-variant-numeric: tabular-nums; }
+.plv-five li.is-last { border-color: var(--cs-ink-3); color: var(--cs-ink); }
+.plv-ground { margin-top: 14px; }
+.plv-ground p { margin-top: 2px; color: var(--cs-ink); }
+.plv-why { margin: 0; padding: 0; list-style: none; }
+.plv-why + .plv-why { margin-top: 12px; }
+.plv-why li { display: flex; gap: 12px; }
+.plv-why li + li { margin-top: 12px; }
+.plv-why b { color: var(--cs-ink); }
+.plv-sign { flex: none; display: grid; place-items: center; width: 24px; height: 24px; border-radius: 50%; font: 700 16px/1 var(--cs-body); }
+.is-plus .plv-sign { background: color-mix(in srgb, #1f8a4c 18%, transparent); color: color-mix(in srgb, #1f8a4c 72%, var(--cs-ink)); }
+.is-minus .plv-sign { background: color-mix(in srgb, #c0392b 16%, transparent); color: color-mix(in srgb, #c0392b 72%, var(--cs-ink)); }
+.plv-range { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--cs-line); border-radius: 12px; }
+.plv-range > div { padding: 12px 8px; text-align: center; }
+.plv-range > div + div { border-left: 1px solid var(--cs-line); }
+.plv-range .cs-k { display: block; }
+.plv-range b { display: block; margin-top: 2px; font: 600 28px/1.1 var(--cs-head); color: var(--cs-ink); font-variant-numeric: tabular-nums; }
+.plv-panel section > .cs-k { display: block; margin-top: 14px; }
+.plv-targets { margin: 4px 0 0; padding: 0; list-style: none; }
+.plv-targets li { display: flex; justify-content: space-between; padding: 7px 0; border-top: 1px solid var(--cs-line); color: var(--cs-ink); }
+.plv-targets li:first-child { border-top: 0; }
+.plv-offer .btn { margin-top: 14px; }
+@keyframes plv-in { from { transform: translateX(24px); opacity: 0; } to { transform: none; opacity: 1; } }
+@media (max-width: 640px) {
+  .plv-panel { top: auto; left: 0; width: 100%; max-height: 88vh; padding: 22px 20px calc(26px + env(safe-area-inset-bottom)); border-left: 0; border-top: 1px solid var(--cs-line);
+    border-radius: 20px 20px 0 0; animation-name: info-up; }
+}
+@media (prefers-reduced-motion: reduce) { .plv-panel { animation: none; } }

@@ -122,3 +122,14 @@ def test_teaser_only_before_locking_is_switched_on(tmp_path):
     out = json.loads(f.read_text())
     assert "teaser" in out and "locked" not in out and not out.get("masked")
     assert out["summary"] == d["summary"]                       # nothing else changes until locking is on
+
+
+def test_a_locked_venue_file_keeps_the_free_part_of_the_player_view():
+    from cricsim.lock import lock_venue
+    v = {"players": {"batting": [{"id": f"p{i}", "name": f"P {i}", "team": "A", "innings": i, "runs": 10 * i, "balls": 9, "outs": 1,
+                                  "strike_rate": 100.0, "average": 5.0} for i in range(1, 9)], "bowling": []},
+         "fantasy": {"ground": None, "players": [{"id": f"p{i}", "name": f"P {i}", "team": "A",
+                                                  "form": {"last5": 50.0 + i, "usual": 40.0, "n": 30, "runs": [i] * 5, "wickets": [0] * 5}} for i in range(1, 9)]}}
+    out = lock_venue(v, "m1", "s3cret")
+    assert out["masked"] and out["free_players"]["p8"] == {"form": {"runs": [8] * 5, "wickets": [0] * 5}, "bat": {"runs": 80, "innings": 8, "strike_rate": 100.0}}
+    assert "last5" not in str(out["free_players"])           # the form reading itself stays Pro

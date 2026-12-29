@@ -255,11 +255,25 @@ def teaser(doc: dict, seed: str) -> dict:
     return {"summary": _rename(s, ids, names), "fantasy": _rename(f, ids, names) if f else None}
 
 
+def free_players(v: dict) -> dict:
+    """What the player view shows everyone (app/lib/playerView.ts): the last five matches and the record at the ground."""
+    out: dict[str, dict] = {}
+    for p in (v.get("fantasy") or {}).get("players") or []:
+        if p.get("form"):
+            out.setdefault(p["id"], {})["form"] = {k: p["form"].get(k) or [] for k in ("runs", "wickets")}
+    lists = v.get("players") or {}
+    for side, key, keep in (("batting", "bat", ("runs", "innings", "strike_rate")), ("bowling", "bowl", ("wickets", "matches", "balls", "economy"))):
+        for p in lists.get(side) or []:
+            out.setdefault(p["id"], {})[key] = {k: p.get(k) for k in keep}
+    return out
+
+
 def teaser_venue(v: dict, seed: str) -> dict:
     """The venue tab's shape: ground-level figures the Overview shows stay real; player lists keep TEASER_SHARE real."""
     rng = random.Random(seed)
     out = copy.deepcopy(v)
     out.pop("suggest", None)                                # the Lab's suggestions are Pro only
+    out["free_players"] = free_players(v)
     hist = out.get("history") or {}
     keep_hist = copy.deepcopy({k: hist.get(k) for k in ("matches", "from", "to", "first_innings", "bat_first_won", "recent") if k in hist})
     keep_bowling = copy.deepcopy(((out.get("bowling") or {}).get("here")) or {})      # pace v spin share (Overview)

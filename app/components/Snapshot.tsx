@@ -7,6 +7,7 @@ import { Num, Pct } from "@/components/charts";
 import { loadVenue } from "@/lib/data";
 import type { MatchDoc, Summary, TeamSummary, VenueIntel } from "@/lib/types";
 import Info from "@/components/Info";
+import { PlayerLink } from "@/components/PlayerSheet";
 import type { GlossaryKey } from "@/lib/glossary";
 
 const COLORS = ["var(--team-a)", "var(--team-b)"];
@@ -196,13 +197,13 @@ function WicketCurve({ s, short }: { s: Summary; short: string[] }) {
 const named = (n: string) => !/^(kn:\d+|new:.*|[0-9a-f]{8})$/.test(n);
 
 /** Horizontal bars for a few players' expected runs or wickets. */
-function MiniBars({ rows, color, digits = 0 }: { rows: { name: string; v: number }[]; color: string; digits?: number }) {
+function MiniBars({ rows, color, digits = 0 }: { rows: { id: string; name: string; v: number }[]; color: string; digits?: number }) {
   const max = Math.max(...rows.map((r) => r.v), 1e-9);
   return (
     <div className="snap-bars">
       {rows.map((r) => (
-        <div key={r.name} className="snap-bar">
-          <span className="snap-bar-name">{r.name}</span>
+        <div key={r.id} className="snap-bar">
+          <span className="snap-bar-name"><PlayerLink id={r.id}>{r.name}</PlayerLink></span>
           <span className="snap-bar-track"><span style={{ width: `${(100 * r.v) / max}%`, background: color }} /></span>
           <b className="snap-bar-v">{digits ? r.v.toFixed(digits) : Math.round(r.v)}</b>
         </div>
@@ -289,7 +290,7 @@ export default function Snapshot({ doc, scoreboard: _scoreboard, ...open }: { do
 
       {duel && (
         <Block title="Key duel" info="key-duel" tab="Matchups" open={open} wide>
-          <p className="snap-duel"><b>{names.get(duel.bowler) ?? duel.bowler}</b> <span className="snap-sub">dismisses</span> <b>{names.get(duel.batter) ?? duel.batter}</b>
+          <p className="snap-duel"><b><PlayerLink id={duel.bowler}>{names.get(duel.bowler) ?? duel.bowler}</PlayerLink></b> <span className="snap-sub">dismisses</span> <b><PlayerLink id={duel.batter}>{names.get(duel.batter) ?? duel.batter}</PlayerLink></b>
             {" "}<b className="snap-mid" style={{ marginLeft: 8 }}><Pct p={duel.p} /></b> <span className="snap-sub">chance</span></p>
         </Block>
       )}
@@ -321,11 +322,11 @@ export default function Snapshot({ doc, scoreboard: _scoreboard, ...open }: { do
               <div key={t.name} className="snap-team">
                 <div>
                 <div className="cs-k" style={{ color: COLORS[k] }}>{short[k]} · runs</div>
-                <MiniBars color={COLORS[k]} rows={bats.map((p) => ({ name: p.name, v: p.batting!.runs.mean ?? 0 }))} />
+                <MiniBars color={COLORS[k]} rows={bats.map((p) => ({ id: p.id, name: p.name, v: p.batting!.runs.mean ?? 0 }))} />
                 </div>
                 <div>
                 <div className="cs-k" style={{ color: COLORS[k] }}>{short[k]} · wickets</div>
-                <MiniBars color={COLORS[k]} digits={1} rows={bowls.map((p) => ({ name: p.name, v: p.bowling!.wickets.mean ?? 0 }))} />
+                <MiniBars color={COLORS[k]} digits={1} rows={bowls.map((p) => ({ id: p.id, name: p.name, v: p.bowling!.wickets.mean ?? 0 }))} />
                 </div>
               </div>
             );

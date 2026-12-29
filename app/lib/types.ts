@@ -117,8 +117,12 @@ export type ResultIndex = { matches: ResultSummary[]; hits: number; checks: numb
 // Venue intelligence (cricsim/venue_intel.py): venue/<match id>.json.
 export type VenueStat = { economy?: number | null; balls_per_wicket?: number | null; share_of_balls?: number | null;
                           share_of_wickets?: number | null; runs_per_over?: number; boundary_pct?: number | null; balls: number };
+type VenueBatting = { runs: number; innings: number; strike_rate: number | null };
+type VenueBowling = { wickets: number; matches: number; balls: number; economy: number | null };
 export type VenueIntel = {
   masked?: boolean; locked?: unknown;
+  // in a locked file: what the player view shows everyone (cricsim/lock.py free_players)
+  free_players?: Record<string, { form?: { runs: number[]; wickets: number[] }; bat?: VenueBatting; bowl?: VenueBowling }>;
   venue: { id: string; name?: string }; format: string; gender: string; since: string;
   model: { character: string; scoring_index: number; wicket_index: number } | null;
   history: {
