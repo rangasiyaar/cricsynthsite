@@ -1,0 +1,358 @@
+{
+ "id": "pun-v-raj-odi-anand-2026-12-29",
+ "innings": [
+  {
+   "team": "Punjab",
+   "runs": 264,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Sahaj Dhawan",
+     "dismissal": "lbw b M Suthar",
+     "runs": 22,
+     "balls": 40,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Prabhsimran Singh",
+     "dismissal": "b S Godara",
+     "runs": 22,
+     "balls": 31,
+     "fours": 5,
+     "sixes": 0
+    },
+    {
+     "name": "Anmolpreet Singh",
+     "dismissal": "c & b MK Lomror",
+     "runs": 13,
+     "balls": 13,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Uday Saharan",
+     "dismissal": "b M Suthar",
+     "runs": 16,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Arjun Rajput",
+     "dismissal": "runout (S Godara)",
+     "runs": 44,
+     "balls": 35,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Ramandeep Singh",
+     "dismissal": "lbw b MK Lomror",
+     "runs": 36,
+     "balls": 41,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Sanvir Singh",
+     "dismissal": "st R Saini b MK Lomror",
+     "runs": 3,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Harpreet Brar",
+     "dismissal": "not out",
+     "runs": 89,
+     "balls": 83,
+     "fours": 13,
+     "sixes": 2
+    },
+    {
+     "name": "Sukhdeep Singh Bajwa",
+     "dismissal": "b S Godara",
+     "runs": 11,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Havneet Singh",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Manav Suthar",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 36,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sharwan Godara",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Mohit Changra ",
+     "overs": "6",
+     "maidens": 1,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mahipal Lomror",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 55,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ansh Chaturvedi",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 56,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sachin Yadav",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 28,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Prabhsimran Singh",
+     "score": 33,
+     "over": "9.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Anmolpreet Singh",
+     "score": 57,
+     "over": "13.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Sahaj Dhawan",
+     "score": 65,
+     "over": "14.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Uday Saharan",
+     "score": 78,
+     "over": "16.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Arjun Rajput",
+     "score": 145,
+     "over": "26.1"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sanvir Singh",
+     "score": 154,
+     "over": "29.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Ramandeep Singh",
+     "score": 167,
+     "over": "33.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sukhdeep Singh Bajwa",
+     "score": 196,
+     "over": "38.6"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 2,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 38
+  },
+  {
+   "team": "Rajasthan",
+   "runs": 265,
+   "wickets": 3,
+   "overs": "42.1",
+   "batting": [
+    {
+     "name": "Sachin Yadav",
+     "dismissal": "b S Singh",
+     "runs": 79,
+     "balls": 77,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Mahipal Lomror",
+     "dismissal": "c SS Bajwa b H Singh",
+     "runs": 122,
+     "balls": 104,
+     "fours": 13,
+     "sixes": 2
+    },
+    {
+     "name": "Kartik Sharma",
+     "dismissal": "c A Rajput b S Singh",
+     "runs": 10,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Raj Sharma",
+     "dismissal": "not out",
+     "runs": 24,
+     "balls": 45,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Karan Lamba",
+     "dismissal": "not out",
+     "runs": 19,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Arjun Rajput",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sukhdeep Singh Bajwa",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gursimran Singh",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Uday Saharan",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Harpreet Brar",
+     "overs": "6.1",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sanvir Singh",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ramandeep Singh",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Havneet Singh",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Sachin Yadav",
+     "score": 189,
+     "over": "27.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Kartik Sharma",
+     "score": 203,
+     "over": "29.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mahipal Lomror",
+     "score": 228,
+     "over": "33.6"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 2,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Rajasthan won",
+ "winner": "Rajasthan"
+}
