@@ -19,6 +19,11 @@ export default function MatchesPage() {
   const [shown, setShown] = useState<Record<Status, number>>({ live: PAGE, upcoming: PAGE, result: PAGE });
   const now = useNow();
 
+  useEffect(() => {                     // ?f=finished (the About page, older links) or ?f=live opens on that tab
+    const f = new URLSearchParams(window.location.search).get("f");
+    const want = f === "finished" ? "result" : FILTERS.find((x) => x === f);
+    if (want) setFilter(want);
+  }, []);
   useEffect(() => {
     loadIndex().then((i) => setIndex(i.matches.filter((m) => m.published))).catch(() => setError(true));
     loadResults().then((r) => setResults(r.matches)).catch(() => setResults([]));

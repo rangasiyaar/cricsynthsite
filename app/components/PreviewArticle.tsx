@@ -91,7 +91,7 @@ export default function PreviewArticle({ a, ld, home = ["Match previews", "/prev
           {a.faq.map((f) => <div key={f.q} className="post-faq"><h3>{f.q}</h3><p>{f.a}</p></div>)}
           <div className="post-author">
             <p><b>{PREVIEW_AUTHOR.name}</b> · {PREVIEW_AUTHOR.role}</p>
-            <p>Written from our simulation of the match: every ball played out thousands of times with the actual XIs, ground and form. They are projections, not certainties.</p>
+            <p>Written from our simulation of the match: every ball played out many times over, using both sides&apos; XIs, the ground and recent form. They are projections, not certainties.</p>
           </div>
         </div>
         <nav className="post-toc" aria-label="In this article">

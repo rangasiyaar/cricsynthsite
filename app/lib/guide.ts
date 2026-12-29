@@ -66,7 +66,7 @@ export const GUIDE: GuidePage[] = [
         "Every player's record with bat and ball, how the ground tends to play, and how matches in the competition usually go. Once the toss and the playing XIs are known, they go in too. Until then we use the XIs we expect.",
       ] },
       { heading: "What moves a forecast", text: [
-        "We run it again when the XIs are named and again after the toss, so a big name left out or a reshuffled order shows up straight away. Once the XIs are named, the forecast is fixed: it doesn't change during the match, so you can check it against the result.",
+        "We run it again once the toss is done and the XIs are named, so a big name left out or a reshuffled order shows up. After that the forecast is fixed: it doesn't follow the score during the match, so you can check it against the result. If the XIs reach us late, that one update can land just after the start.",
       ] },
       { heading: "What no forecast can know", text: [
         "A mid-match injury, a dropped catch, rain that wasn't expected, someone playing the innings of their life. That's why we give chances, not calls. A team on 70% still loses about three games in ten.",
@@ -76,7 +76,7 @@ export const GUIDE: GuidePage[] = [
       ] },
     ],
     faq: [
-      ["Why did the forecast change before the start?", "It's run again when the playing XIs are named and after the toss. A change in the XI or the batting order can move the numbers."],
+      ["Why did the forecast change before the start?", "It's run again once the toss is done and the playing XIs are named. A change in the XI or the batting order can move the numbers."],
       ["Can a 70% favourite lose?", "Yes, about three times in ten. That's exactly what 70% means."],
     ],
   },
@@ -140,7 +140,7 @@ export const GUIDE: GuidePage[] = [
     section: "Scores",
     what: "Everything about runs: how often each total comes up, where the score usually stands at each over, how each phase goes, and what the side batting first needs to post.",
     see: [
-      "Final totals, showing how often each side finishes on each score. Switch to Chance of reaching for the odds of at least a given total, or to Batting first and Chasing to see each on its own.",
+      "Final totals, showing how often each side finishes on each score. Switch to Chance of reaching to see how likely each side is to pass a given total, or to Batting first and Chasing to see each on its own.",
       "Score through the innings, with the usual score at every over and a band for the normal range.",
       "Score at each stage, the usual score at the end of the powerplay, at halfway and at the end.",
       "Runs per over for both sides.",
@@ -379,7 +379,7 @@ export const GUIDE: GuidePage[] = [
     short: "AI-enabled suggestions that set the Lab up for the conditions of the match.",
     seoTitle: "Suggested presets in MatchSynth Lab: AI-enabled match conditions",
     description: "How MatchSynth Lab's AI-enabled suggestions set the pitch, dew, toss, player form and match script for each match, and how to use them.",
-    intro: "When you open a match in MatchSynth Lab, our AI reviews the conditions and recent form and switches on the presets that best describe how the match is likely to play. You start from a realistic picture of the match instead of a blank slate.",
+    intro: "When you open a match in MatchSynth Lab, it reviews the conditions and recent form and switches on the presets that best describe how the match is likely to play. You start from a realistic picture of the match instead of a blank slate.",
     blocks: [
       { heading: "What gets suggested", text: [
         "Each preset group can carry one suggestion: how the pitch plays, dew, the toss call, batting and bowling form for each side, and a match script.",

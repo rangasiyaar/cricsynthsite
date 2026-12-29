@@ -395,8 +395,8 @@ export function Subscription({ uid, plan, source, apiPlan, requests, refresh, se
   const [busy, setBusy] = useState(false);
   const reqOf = (u?: Upgrade) => requests?.find((r) => r.plan === u);
   const rows: [string, boolean, boolean][] = [
-    ["Forecasts for every covered match", true, true], ["Match centre: scores, wickets, players, match-ups", true, true],
-    ["Live simulation engine", true, true], ["MatchSynth Lab: conditions, toss, dew", false, true],
+    ["Match Overview for every covered match", true, true], ["Win chances, projected scores, players to watch", true, true],
+    ["Full match centre: scores, wickets, players, match-ups, venue, fantasy", false, true], ["MatchSynth Lab: conditions, toss, dew", false, true],
     ["Player form and bowler availability", false, true], ["Win probability from any match situation", false, true],
   ];
   const submit = async (e: React.FormEvent) => {

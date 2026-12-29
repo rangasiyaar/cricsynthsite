@@ -1,6 +1,7 @@
 import { seo } from "@/lib/seo";
 import type { Metadata } from "next";
 import Link from "next/link";
+import { ENDPOINTS } from "@/lib/apiref";
 
 export const metadata: Metadata = seo("/mcp/", "MCP server | CricSynthesis", "The CricSynthesis MCP server gives Claude, Cursor and other AI assistants read-only access to cricket analytics, match forecasts and fantasy tools. Connect by URL, sign in, and ask.");
 
@@ -28,6 +29,7 @@ const GROUPS: { title: string; text: string; tools: string[] }[] = [
   { title: "Fantasy and graphics", text: "Fantasy points projections, a best XI with captain and vice-captain, multi-entry portfolios, and shareable SVG cards.",
     tools: ["fantasy_projections", "fantasy_team", "fantasy_portfolio", "match_graphic", "analytics_graphic"] },
 ];
+const HOSTED = ENDPOINTS.filter((e) => e.hosted !== "local").length;     // the ones the hosted API answers
 const COUNT = GROUPS.reduce((n, g) => n + g.tools.length, 0);
 
 const ASK = [
@@ -110,7 +112,7 @@ export default function Mcp() {
       </div>
 
       <h2 style={{ marginTop: 56 }}>Beyond the assistant</h2>
-      <p className="muted" style={{ maxWidth: "64ch" }}>The same data is available as an HTTP API: <Link href="/developers/">56 endpoints</Link>{" "}
+      <p className="muted" style={{ maxWidth: "64ch" }}>The same data is available as an HTTP API: <Link href="/developers/">{HOSTED} endpoints</Link>{" "}
         on the same account and keys, documented in the <Link href="/docs/api/">API reference</Link>. To change the conditions,
         player form or match state and re-run a forecast, use <Link href="/lab/">MatchSynth Lab</Link>.</p>
       <div style={{ paddingBottom: 72 }} />

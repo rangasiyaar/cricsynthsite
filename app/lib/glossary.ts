@@ -195,7 +195,7 @@ export const GLOSSARY = {
   "fantasy-mega": {
     title: "Mega League teams",
     what: "A set of different teams for big contests, where you need something different from the crowd to finish near the top.",
-    read: "Each team bets on a different way the match could go, with different captains. Use them together, not just one.",
+    read: "Each team is built for a different way the match could go, with different captains. Use them together, not just one.",
   },
   "fantasy-ratings": {
     title: "All players",

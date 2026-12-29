@@ -27,7 +27,7 @@ const JSON_LD = JSON.stringify({
       description: HOME_DESC, inLanguage: "en-IN" },
     { "@type": "WebApplication", name: "CricSynthesis Match Centre", url: `${SITE}/match/`, applicationCategory: "SportsApplication",
       operatingSystem: "Any", offers: { "@type": "Offer", price: "0", priceCurrency: "INR" },
-      description: "Pre-match cricket forecasts: win probability, projected scores, top scorer and wicket-taker odds." },
+      description: "Pre-match cricket forecasts: win probability, projected scores, likely top scorers and wicket-takers." },
   ],
 });
 export const viewport: Viewport = { width: "device-width", initialScale: 1, themeColor: "#f2f2f3" };

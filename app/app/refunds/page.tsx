@@ -13,7 +13,7 @@ export default function Refunds() {
 
       <h2>1. Cancelling</h2>
       <ul>
-        <li><b>Any time, in one tap.</b> Cancel from your account: on the website under Account → Subscription, or in the app under
+        <li><b>Any time.</b> Cancel from your account: on the website under Account → Subscription, or in the app under
           Account → Plan. No email or call needed.</li>
         <li><b>During the free day.</b> If you cancel before your free day ends, you are not charged at all. Pro stays on until the
           free day ends. The ₹5 autopay check taken when you start is refunded automatically, whether or not you

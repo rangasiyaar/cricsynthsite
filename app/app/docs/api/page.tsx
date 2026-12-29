@@ -137,7 +137,7 @@ export default function Docs() {
           <section id="authentication" className="docs-section">
             <h2 className="docs-section-title">Authentication</h2>
             <p className="docs-section-desc">Send your key in the <code>X-API-Key</code> header (or <code>Authorization: Bearer</code>).
-              Keys are issued on request: <a href="/developers/#request-access">request access</a>.</p>
+              Create a free key in <a href="/account/#api-keys">your account</a>.</p>
             <div className="code-panel active"><pre>{`curl "${API}/v1/players?q=kohli" \\\n  -H "X-API-Key: cs_live_your_key"`}</pre></div>
           </section>
           <section id="rate-limits" className="docs-section">

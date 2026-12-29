@@ -4,7 +4,7 @@ import { PREVIEWS_LIVE, fantasyPath } from "@/lib/preview";
 import { seo } from "@/lib/seo";
 
 export const metadata = seo("/fantasy/", "Fantasy Cricket Predictions: Captain, Vice-Captain & Best XI | CricSynthesis",
-  "Fantasy predictions for every upcoming match we forecast: best XI, captain and vice-captain, safe picks, differentials and punts.",
+  "Fantasy predictions for every upcoming match we forecast: best XI, captain and vice-captain, safe picks, differentials and high-ceiling picks.",
   { noindex: !PREVIEWS_LIVE });
 
 export default function FantasyList() {

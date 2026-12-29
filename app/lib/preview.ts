@@ -450,7 +450,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
       { p: "Close to our XI on expected points but outside it: good swaps if you want a team that stands apart:" },
       { list: diffs.map((p) => `**${p.name}** (${short[p.team]}): ${p.expected.toFixed(0)} expected, ${why(p)}`) },
     ] } as Section] : []),
-    ...(punts.length ? [{ id: "punts", heading: "High-ceiling punts", blocks: [
+    ...(punts.length ? [{ id: "high-ceiling", heading: "High-ceiling picks", blocks: [
       { p: "Lower on average, but with a real chance of a match-winning haul (50+ runs or 3+ wickets):" },
       { list: punts.map((p) => `**${p.name}** (${short[p.team]}): ${pc(upside(p))} chance of a big haul, ${p.expected.toFixed(0)} expected`) },
     ] } as Section] : []),
@@ -488,11 +488,11 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
     ...(hot[0] ? [`In form: ${hot[0].name}.`] : []),
     ...(suits[0] ? [`Suits ${gName}: ${suits[0].name}.`] : []),
     ...(diffs[0] ? [`Differential: ${diffs[0].name}.`] : []),
-    ...(punts[0] ? [`High-ceiling punt: ${punts[0].name} (${pc(upside(punts[0]))} chance of a big haul).`] : []),
+    ...(punts[0] ? [`High-ceiling pick: ${punts[0].name} (${pc(upside(punts[0]))} chance of a big haul).`] : []),
     ...(venue?.model ? [`${groundShort} plays ${venue.model.character}.`] : []),
   ] : [   // the picks themselves stay in the locked sections until the match is played
     `Team split ${short[0]} ${split[0]} – ${split[1]} ${short[1]}; ${f.single.expected.toFixed(0)} expected points.`,
-    `Captain, vice-captain, ${hasSolid ? "must-haves" : "safe picks"}${diffs.length ? ", differentials" : ""}${punts.length ? " and a high-ceiling punt" : ""}: all picked below.`,
+    `Captain, vice-captain, ${hasSolid ? "must-haves" : "safe picks"}${diffs.length ? ", differentials" : ""}${punts.length ? " and a high-ceiling pick" : ""}: all picked below.`,
     ...(venue?.model ? [`${groundShort} plays ${venue.model.character}.`] : []),
   ];
   const faq = [
@@ -516,7 +516,7 @@ export function buildFantasy(doc: MatchDoc, venue: VenueIntel | null, results: R
     h1: `${codes} Fantasy Prediction: Projected Points${sections.some((x) => x.id === "pitch" || x.id === "ground") ? ", Captaincy Options and Pitch Report" : " and Captaincy Options"}${no ? ` for ${theMatch(no)}` : ""}`,
     description: played ? `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy team from our match simulations: ${cap.name} captain, ${vc.name} vice-captain, safe picks, differentials and ${f.teams.length} teams for multiple entries.`
       : `${codes}${fullNames ? ` (${fullNames})` : ""} fantasy prediction from our match simulations: projected points for every player, captaincy options, safe picks, differentials and ${f.teams.length} teams for multiple entries.`,
-    standfirst: `Our fantasy team for ${A} vs ${B}${no ? `, ${no}` : ""}${groundShort ? ` at ${groundShort}` : ""}${when ? ` on ${when}` : ""}: captain, vice-captain, safe picks, differentials and punts, from our match simulations with the ${xisWord} XIs.`,
+    standfirst: `Our fantasy team for ${A} vs ${B}${no ? `, ${no}` : ""}${groundShort ? ` at ${groundShort}` : ""}${when ? ` on ${when}` : ""}: captain, vice-captain, safe picks, differentials and high-ceiling picks, from our match simulations with the ${xisWord} XIs.`,
     keypoints, sections, faq,
     siblings: [{ href: previewPath(id), label: `${codes} prediction and pitch report` }, { href: matchPath(id), label: `${codes} match centre` }],
     date: (doc.generated_at ?? now.toISOString()).slice(0, 10), updated: doc.generated_at ?? now.toISOString(),
