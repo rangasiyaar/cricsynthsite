@@ -1,0 +1,114 @@
+{
+  "id": "as-v-ms-t20-adelaide-2026-12-31",
+  "title": "Adelaide Strikers v Melbourne Stars",
+  "date": "2026-12-31",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 18th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Adelaide Oval, Adelaide",
+  "venue_search": "adelaide oval",
+  "city": "Adelaide",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Adelaide Strikers",
+      "short": "AS",
+      "players": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Nathan McAndrew",
+        "Haris Rauf",
+        "Lloyd Pope",
+        "Harry Nielsen"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "WK"
+      ],
+      "captain": "Matthew Short",
+      "squad": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Nathan McAndrew",
+        "Haris Rauf",
+        "Lloyd Pope",
+        "Harry Nielsen"
+      ]
+    },
+    {
+      "name": "Melbourne Stars",
+      "short": "MS",
+      "players": [
+        "Finn Allen",
+        "Thomas Fraser Rogers",
+        "Macalister Wright",
+        "Hilton Cartwright",
+        "Blake Macdonald",
+        "Matthew Spoors",
+        "Glenn Maxwell",
+        "Jamie Overton",
+        "Craig Overton",
+        "Liam Hatcher",
+        "Peter Siddle"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Peter Siddle",
+      "squad": [
+        "Finn Allen",
+        "Thomas Fraser Rogers",
+        "Macalister Wright",
+        "Hilton Cartwright",
+        "Blake Macdonald",
+        "Matthew Spoors",
+        "Glenn Maxwell",
+        "Jamie Overton",
+        "Craig Overton",
+        "Liam Hatcher",
+        "Peter Siddle",
+        "Liam Blackford"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40558,
+    "url": "https://khelnow.com/live-cricket-score/adelaide-strikers-vs-melbourne-stars-big-bash-league-31st-december-2026-40558",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}
