@@ -1,0 +1,444 @@
+{
+ "id": "guj-v-ser-odi-bengaluru-2026-12-29",
+ "innings": [
+  {
+   "team": "Gujarat",
+   "runs": 346,
+   "wickets": 7,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Smit Patel",
+     "dismissal": "st A Reddy b AP Sharma",
+     "runs": 103,
+     "balls": 117,
+     "fours": 9,
+     "sixes": 1
+    },
+    {
+     "name": "Aarya Desai",
+     "dismissal": "c G Kochar b AP Sharma",
+     "runs": 81,
+     "balls": 75,
+     "fours": 10,
+     "sixes": 2
+    },
+    {
+     "name": "Urvil Patel",
+     "dismissal": "st A Reddy b A Shukla",
+     "runs": 6,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Jaymeet Patel",
+     "dismissal": "c Vineet Dhankhar b AP Sharma",
+     "runs": 62,
+     "balls": 50,
+     "fours": 3,
+     "sixes": 3
+    },
+    {
+     "name": "Vishal Jayswal",
+     "dismissal": "c A Shukla b AP Sharma",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ahaan Poddar",
+     "dismissal": "c (sub S Vashisht) b S Pandey",
+     "runs": 23,
+     "balls": 18,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "dismissal": "c V Hathwala b G Sharma",
+     "runs": 11,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Priyesh Patel",
+     "dismissal": "not out",
+     "runs": 33,
+     "balls": 16,
+     "fours": 2,
+     "sixes": 3
+    },
+    {
+     "name": "Chintan Gaja",
+     "dismissal": "not out",
+     "runs": 14,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Sachidanand Pandey",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Amarjeet Singh",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 60,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Gaurav Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 95,
+     "wickets": 1,
+     "no_balls": 3,
+     "wides": 4
+    },
+    {
+     "name": "Arjun Sharma",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 57,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Amit Shukla",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 67,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Vineet Dhankhar",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Aarya Desai",
+     "score": 150,
+     "over": "24.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Urvil Patel",
+     "score": 157,
+     "over": "25.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Jaymeet Patel",
+     "score": 261,
+     "over": "40.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vishal Jayswal",
+     "score": 261,
+     "over": "40.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Smit Patel",
+     "score": 274,
+     "over": "42.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ashutosh Sharma",
+     "score": 296,
+     "over": "45.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Ahaan Poddar",
+     "score": 298,
+     "over": "46.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 10,
+    "nb": 3,
+    "p": 0
+   },
+   "powerplay_runs": 55
+  },
+  {
+   "team": "Services",
+   "runs": 172,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Mudda Abhishek Reddy",
+     "dismissal": "b A Nagwaswalla",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shubham Rohilla",
+     "dismissal": "c A Desai b R Bishnoi",
+     "runs": 63,
+     "balls": 93,
+     "fours": 5,
+     "sixes": 2
+    },
+    {
+     "name": "Gaurav Kochar",
+     "dismissal": "lbw b A Nagwaswalla",
+     "runs": 0,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mohit Ahlawat",
+     "dismissal": "c U Patel b A Nagwaswalla",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vineet Dhankhar",
+     "dismissal": "c A Poddar b A Nagwaswalla",
+     "runs": 4,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Gaurav Sharma",
+     "dismissal": "c U Patel b A Nagwaswalla",
+     "runs": 1,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vikas Hathwala",
+     "dismissal": "c A Desai b S Patel",
+     "runs": 20,
+     "balls": 32,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Amit Shukla",
+     "dismissal": "c P Patel b V Jayswal",
+     "runs": 40,
+     "balls": 70,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Sachidanand Pandey",
+     "dismissal": "c J Patel b C Gaja",
+     "runs": 4,
+     "balls": 16,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Arjun Sharma",
+     "dismissal": "not out",
+     "runs": 14,
+     "balls": 42,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Amarjeet Singh",
+     "dismissal": "not out",
+     "runs": 13,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Arzan Nagwaswalla",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 29,
+     "wickets": 5,
+     "no_balls": 1,
+     "wides": 6
+    },
+    {
+     "name": "Chintan Gaja",
+     "overs": "8",
+     "maidens": 1,
+     "runs": 23,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Ravi Bishnoi",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 28,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ashutosh Sharma",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Aarya Desai",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Smit Patel",
+     "overs": "6",
+     "maidens": 1,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Vishal Jayswal",
+     "overs": "10",
+     "maidens": 2,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Priyesh Patel",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ahaan Poddar",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jaymeet Patel",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 2,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Mudda Abhishek Reddy",
+     "score": 0,
+     "over": "0.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Gaurav Kochar",
+     "score": 1,
+     "over": "0.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mohit Ahlawat",
+     "score": 3,
+     "over": "2.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Vineet Dhankhar",
+     "score": 19,
+     "over": "6.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Gaurav Sharma",
+     "score": 27,
+     "over": "10.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Vikas Hathwala",
+     "score": 87,
+     "over": "23.2"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shubham Rohilla",
+     "score": 108,
+     "over": "29.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Sachidanand Pandey",
+     "score": 135,
+     "over": "36.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Amit Shukla",
+     "score": 155,
+     "over": "43.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 10,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}

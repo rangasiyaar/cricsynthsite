@@ -1,0 +1,419 @@
+{
+ "id": "sau-v-hyd-odi-bengaluru-2026-12-29",
+ "innings": [
+  {
+   "team": "Hyderabad (India)",
+   "runs": 335,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Aman Rao Perala",
+     "dismissal": "c PN Mankad b Y Chudasama",
+     "runs": 69,
+     "balls": 65,
+     "fours": 7,
+     "sixes": 4
+    },
+    {
+     "name": "Abhirath Reddy",
+     "dismissal": "c PN Mankad b C Sakariya",
+     "runs": 7,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aravelly Avanish",
+     "dismissal": "c PN Mankad b K Fuletra",
+     "runs": 46,
+     "balls": 55,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Kodimela Himateja",
+     "dismissal": "c Harvik Desai b PN Mankad",
+     "runs": 29,
+     "balls": 30,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Aelgani Varun Goud",
+     "dismissal": "c H Pangalia b C Sakariya",
+     "runs": 38,
+     "balls": 52,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Gadugu Ganesh",
+     "dismissal": "c H Kotak b PN Mankad",
+     "runs": 72,
+     "balls": 42,
+     "fours": 8,
+     "sixes": 4
+    },
+    {
+     "name": "T Ravi Teja",
+     "dismissal": "c H Pangalia b CS Jani",
+     "runs": 8,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "dismissal": "runout (PN Mankad)",
+     "runs": 3,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Aniketh Reddy",
+     "dismissal": "b CS Jani",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "dismissal": "not out",
+     "runs": 39,
+     "balls": 21,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chetan Sakariya",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ankur Panwar",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Chirag Jani",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Prerak Mankad",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 64,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Yuvraj Chudasama",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 54,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Krains Fuletra",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Samar Gajjar",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 13,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhirath Reddy",
+     "score": 20,
+     "over": "2.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Aman Rao Perala",
+     "score": 132,
+     "over": "21.3"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aravelly Avanish",
+     "score": 134,
+     "over": "22.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Kodimela Himateja",
+     "score": 178,
+     "over": "31.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Aelgani Varun Goud",
+     "score": 248,
+     "over": "39.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "T Ravi Teja",
+     "score": 280,
+     "over": "43.6"
+    },
+    {
+     "wicket": 7,
+     "batter": "Gadugu Ganesh",
+     "score": 288,
+     "over": "44.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Aniketh Reddy",
+     "score": 291,
+     "over": "45.4"
+    },
+    {
+     "wicket": 9,
+     "batter": "Ajay Dev Goud",
+     "score": 302,
+     "over": "47.1"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 9,
+    "w": 11,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 68
+  },
+  {
+   "team": "Saurashtra",
+   "runs": 280,
+   "wickets": 7,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Vishvaraj Jadeja",
+     "dismissal": "c A Dev Goud b CR Readdi",
+     "runs": 6,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Harvik Desai",
+     "dismissal": "c CR Readdi b N Sai",
+     "runs": 53,
+     "balls": 44,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Prerak Mankad",
+     "dismissal": "c N Sai b A Reddy",
+     "runs": 11,
+     "balls": 15,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Samar Gajjar",
+     "dismissal": "c A Reddy b CR Readdi",
+     "runs": 10,
+     "balls": 12,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Harvansh Singh Pangalia",
+     "dismissal": "c A Dev Goud b AV Goud",
+     "runs": 6,
+     "balls": 21,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Hetvik Kotak",
+     "dismissal": "c A Avanish b A Dev Goud",
+     "runs": 28,
+     "balls": 41,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Chirag Jani",
+     "dismissal": "not out",
+     "runs": 74,
+     "balls": 85,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Krains Fuletra",
+     "dismissal": "c K Himateja b CR Readdi",
+     "runs": 69,
+     "balls": 64,
+     "fours": 5,
+     "sixes": 4
+    },
+    {
+     "name": "Chetan Sakariya",
+     "dismissal": "not out",
+     "runs": 14,
+     "balls": 8,
+     "fours": 1,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Chinntla Rakshann Readdi",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "T Ravi Teja",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 66,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Aniketh Reddy",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Aelgani Varun Goud",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nitin Sai Yadav",
+     "overs": "11",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ajay Dev Goud",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Vishvaraj Jadeja",
+     "score": 19,
+     "over": "2.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Prerak Mankad",
+     "score": 56,
+     "over": "8.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Samar Gajjar",
+     "score": 73,
+     "over": "11.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Harvik Desai",
+     "score": 86,
+     "over": "15.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Harvansh Singh Pangalia",
+     "score": 92,
+     "over": "18.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Hetvik Kotak",
+     "score": 142,
+     "over": "30.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Krains Fuletra",
+     "score": 264,
+     "over": "48.2"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Hyderabad (India) won",
+ "winner": "Hyderabad (India)"
+}
