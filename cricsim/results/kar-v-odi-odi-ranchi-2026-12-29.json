@@ -1,0 +1,451 @@
+{
+ "id": "kar-v-odi-odi-ranchi-2026-12-29",
+ "innings": [
+  {
+   "team": "Karnataka",
+   "runs": 285,
+   "wickets": 9,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Nikin Jose",
+     "dismissal": "c & b Lalit Yadav",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mayank Agarwal",
+     "dismissal": "b S Baral",
+     "runs": 28,
+     "balls": 36,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Karun Nair",
+     "dismissal": "c B Biswal b Lalit Yadav",
+     "runs": 140,
+     "balls": 136,
+     "fours": 15,
+     "sixes": 2
+    },
+    {
+     "name": "KV Aneesh",
+     "dismissal": "c B Samal b S Baral",
+     "runs": 4,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Smaran-R",
+     "dismissal": "c S Samal b S Baral",
+     "runs": 49,
+     "balls": 57,
+     "fours": 3,
+     "sixes": 2
+    },
+    {
+     "name": "Anvay Dravid",
+     "dismissal": "c B Samal b S Mohanty",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Manvanth Kumar",
+     "dismissal": "c B Samal b Lalit Yadav",
+     "runs": 6,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shreyas Gopal",
+     "dismissal": "c A Chhuria b Lalit Yadav",
+     "runs": 27,
+     "balls": 33,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Abhilash Shetty",
+     "dismissal": "c A Parida b A Chhuria",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Vidhwath Kaverappa",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Shreesha Achar",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Lalit Yadav",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Ashutosh Chhuria",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Sambit Baral",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 53,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 11
+    },
+    {
+     "name": "Badal Biswal",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Swastik Samal",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kartik Biswal",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Saswat Mohanty",
+     "overs": "7",
+     "maidens": 0,
+     "runs": 48,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Nikin Jose",
+     "score": 0,
+     "over": "0.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mayank Agarwal",
+     "score": 50,
+     "over": "9.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "KV Aneesh",
+     "score": 58,
+     "over": "13.3"
+    },
+    {
+     "wicket": 4,
+     "batter": "Smaran-R",
+     "score": 164,
+     "over": "31.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Anvay Dravid",
+     "score": 167,
+     "over": "32.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Manvanth Kumar",
+     "score": 180,
+     "over": "35.5"
+    },
+    {
+     "wicket": 7,
+     "batter": "Shreyas Gopal",
+     "score": 272,
+     "over": "47.6"
+    },
+    {
+     "wicket": 8,
+     "batter": "Abhilash Shetty",
+     "score": 277,
+     "over": "48.6"
+    },
+    {
+     "wicket": 9,
+     "batter": "Karun Nair",
+     "score": 277,
+     "over": "49.1"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 1,
+    "w": 18,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 50
+  },
+  {
+   "team": "Odisha",
+   "runs": 279,
+   "wickets": 10,
+   "overs": "49.3",
+   "batting": [
+    {
+     "name": "Gourav Choudhury",
+     "dismissal": "c A Dravid b A Shetty",
+     "runs": 0,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Swastik Samal",
+     "dismissal": "c A Dravid b S Achar",
+     "runs": 68,
+     "balls": 55,
+     "fours": 10,
+     "sixes": 1
+    },
+    {
+     "name": "Bikram Samal",
+     "dismissal": "c M Kumar b Vidhwath Kaverappa",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Subhranshu Senapati",
+     "dismissal": "c M Agarwal b M Kumar",
+     "runs": 47,
+     "balls": 61,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Kartik Biswal",
+     "dismissal": "c Smaran-R b M Kumar",
+     "runs": 96,
+     "balls": 91,
+     "fours": 10,
+     "sixes": 0
+    },
+    {
+     "name": "Saswat Mohanty",
+     "dismissal": "lbw b S Achar",
+     "runs": 1,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Anil Parida",
+     "dismissal": "c K Nair b M Kumar",
+     "runs": 49,
+     "balls": 61,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Sambit Baral",
+     "dismissal": "c A Dravid b M Kumar",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Lalit Yadav",
+     "dismissal": "runout (A Dravid)",
+     "runs": 8,
+     "balls": 6,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Ashutosh Chhuria",
+     "dismissal": "lbw b M Kumar",
+     "runs": 0,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Badal Biswal",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Vidhwath Kaverappa",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 62,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Abhilash Shetty",
+     "overs": "6",
+     "maidens": 1,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Manvanth Kumar",
+     "overs": "7.3",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 5,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Shreesha Achar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shreyas Gopal",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 42,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Nikin Jose",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 30,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Gourav Choudhury",
+     "score": 5,
+     "over": "1.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Bikram Samal",
+     "score": 8,
+     "over": "2.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Swastik Samal",
+     "score": 109,
+     "over": "20.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Subhranshu Senapati",
+     "score": 133,
+     "over": "23.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Saswat Mohanty",
+     "score": 136,
+     "over": "24.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Anil Parida",
+     "score": 235,
+     "over": "43.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Sambit Baral",
+     "score": 235,
+     "over": "43.4"
+    },
+    {
+     "wicket": 8,
+     "batter": "Lalit Yadav",
+     "score": 257,
+     "over": "46.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Ashutosh Chhuria",
+     "score": 270,
+     "over": "47.4"
+    },
+    {
+     "wicket": 10,
+     "batter": "Kartik Biswal",
+     "score": 279,
+     "over": "49.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 4,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
