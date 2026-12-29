@@ -1,0 +1,377 @@
+{
+ "id": "tri-v-up-odi-ranchi-2026-12-29",
+ "innings": [
+  {
+   "team": "Tripura",
+   "runs": 276,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Bikramkumar Das",
+     "dismissal": "c S Rizvi b P Veer",
+     "runs": 124,
+     "balls": 135,
+     "fours": 16,
+     "sixes": 1
+    },
+    {
+     "name": "Tanmay Ghosh",
+     "dismissal": "c P Veer b K Chaudhary",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Udiyan Bose",
+     "dismissal": "lbw b P Yadav",
+     "runs": 15,
+     "balls": 13,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Mandeep Singh",
+     "dismissal": "b P Veer",
+     "runs": 45,
+     "balls": 41,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Manisankar  Murasingh",
+     "dismissal": "c P Veer b K Chaudhary",
+     "runs": 24,
+     "balls": 27,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Bikramjit Debnath",
+     "dismissal": "lbw b Z Ansari",
+     "runs": 18,
+     "balls": 26,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Rajat Dey",
+     "dismissal": "c A Goswami b Kartik Yadav",
+     "runs": 12,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nirupam  Sen",
+     "dismissal": "not out",
+     "runs": 10,
+     "balls": 19,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Abhijit Sarkar",
+     "dismissal": "b Kartik Yadav",
+     "runs": 16,
+     "balls": 11,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Sandip Sarkar",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Karan Chaudhary",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 37,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kartik Tyagi",
+     "overs": "8",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 4
+    },
+    {
+     "name": "Prince Yadav",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kartik Yadav",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 52,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Zeeshan Ansari",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 49,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Prashant Veer",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 53,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rinku Singh",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Tanmay Ghosh",
+     "score": 3,
+     "over": "2.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Udiyan Bose",
+     "score": 43,
+     "over": "7.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mandeep Singh",
+     "score": 126,
+     "over": "21.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Manisankar  Murasingh",
+     "score": 180,
+     "over": "31.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Bikramkumar Das",
+     "score": 225,
+     "over": "39.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Bikramjit Debnath",
+     "score": 237,
+     "over": "42.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Rajat Dey",
+     "score": 246,
+     "over": "46.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Abhijit Sarkar",
+     "score": 264,
+     "over": "48.3"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 55
+  },
+  {
+   "team": "Uttar Pradesh",
+   "runs": 280,
+   "wickets": 5,
+   "overs": "48",
+   "batting": [
+    {
+     "name": "Abhishek Goswami",
+     "dismissal": "c empty & b AK Sarkar",
+     "runs": 19,
+     "balls": 25,
+     "fours": 4,
+     "sixes": 0
+    },
+    {
+     "name": "Prince Yadav",
+     "dismissal": "st NN Sen b C Paul",
+     "runs": 14,
+     "balls": 31,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aaditya Sharma",
+     "dismissal": "c NN Sen b C Paul",
+     "runs": 3,
+     "balls": 13,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Priyam Garg",
+     "dismissal": "c NN Sen b MB Murasingh",
+     "runs": 93,
+     "balls": 89,
+     "fours": 9,
+     "sixes": 2
+    },
+    {
+     "name": "Rinku Singh",
+     "dismissal": "not out",
+     "runs": 125,
+     "balls": 116,
+     "fours": 14,
+     "sixes": 1
+    },
+    {
+     "name": "Sameer Rizvi",
+     "dismissal": "c S Sarkar b C Paul",
+     "runs": 7,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Prashant Veer",
+     "dismissal": "not out",
+     "runs": 7,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Manisankar  Murasingh",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Abhijit Sarkar",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Chiranjit Paul",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Bikramjit Debnath",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Sandip Sarkar",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Mandeep Singh",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhishek Goswami",
+     "score": 31,
+     "over": "5.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Prince Yadav",
+     "score": 44,
+     "over": "11.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Aaditya Sharma",
+     "score": 45,
+     "over": "11.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Priyam Garg",
+     "score": 238,
+     "over": "42.5"
+    },
+    {
+     "wicket": 5,
+     "batter": "Sameer Rizvi",
+     "score": 247,
+     "over": "43.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 2,
+    "w": 10,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Uttar Pradesh won",
+ "winner": "Uttar Pradesh"
+}
