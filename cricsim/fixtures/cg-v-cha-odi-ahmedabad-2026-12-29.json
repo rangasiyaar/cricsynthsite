@@ -12,7 +12,7 @@
   "city": "Ahmedabad",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Chhattisgarh won the toss and bowl first.",
   "teams": [
     {
       "name": "Chandigarh",
@@ -21,27 +21,27 @@
         "Manan Vohra",
         "Devang Kaushik",
         "Gurneet Singh",
+        "Nipun Sharda",
         "Sanyam Saini",
-        "Raj Angad Bawa",
-        "Arjit Pannu",
-        "Chiragvir Dhindsa",
-        "Somit",
+        "Hardik Choudhary",
+        "Aarush Bhandari",
+        "Jagjit Singh Sandhu",
         "Nishunk Birla",
         "Mandeep Singh",
-        "Jagjit Singh Sandhu"
+        "Mohit Soni"
       ],
       "roles": [
         "BAT",
         "AR",
         "AR",
         "BAT",
+        "BAT",
         "AR",
         "WK",
-        "AR",
-        "AR",
+        "BOWL",
         "BOWL",
         "BAT",
-        "BOWL"
+        "BAT"
       ],
       "captain": "Manan Vohra",
       "squad": [
@@ -62,30 +62,30 @@
       "name": "Chhattisgarh",
       "short": "CHA",
       "players": [
-        "Rahul Pradhan",
-        "Sanjeet Desai",
-        "Sourabh Majumdar",
+        "Pratham Jachak",
         "Aayush Pandey",
-        "Amandeep Khare",
         "Vikalp Tiwari",
+        "Sanjeet Desai",
+        "Rahul Pradhan",
         "Ajay Mandal",
-        "Dharmendrasinh Jadeja",
+        "Shubham Agarwal",
+        "Vijay Yadav",
         "Dev Aditya Singh",
-        "Jayant Yadav",
-        "Bharat Gondwani"
+        "Dharmendrasinh Jadeja",
+        "Sourabh Majumdar"
       ],
       "roles": [
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
         "WK",
-        "BAT",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
+        "BOWL",
         "AR",
         "BOWL",
         "BOWL",
-        "BOWL",
-        "BOWL"
+        "BAT"
       ],
       "captain": "Vikalp Tiwari",
       "squad": [
@@ -107,7 +107,8 @@
     "kn": 42318,
     "url": "https://khelnow.com/live-cricket-score/chandigarh-vs-chhattisgarh-vijay-hazare-trophy-elite-29th-december-2026-42318",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }

@@ -1,0 +1,114 @@
+{
+  "id": "ina-w-v-phi-w-t20i-jimbaran-bali-indonesia-2026-12-29",
+  "title": "Indonesia Women v Philippines Women",
+  "date": "2026-12-29",
+  "start_time": "11:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Philippines Women tour of Indonesia · 2nd Match",
+  "comp_key": "intl-international-T20",
+  "venue": "Udayana Cricket Ground, Jimbaran, Bali, Indonesia",
+  "venue_search": "udayana cricket ground",
+  "city": "Jimbaran, Bali, Indonesia",
+  "status": "scheduled",
+  "published": true,
+  "note": "Playing XIs confirmed. Philippines Women won the toss and bowl first.",
+  "teams": [
+    {
+      "name": "Indonesia Women",
+      "short": "INA-W",
+      "players": [
+        "Anace Elna Elizabeth Yaung",
+        "Rahmawati Pangestuti",
+        "Lie Qiao",
+        "Ni Ariani",
+        "Ni Putu Ayu Nanda Sakarini",
+        "Maria Corazon",
+        "Ni Kadek Fitria Rada Rani",
+        "Dara Paramitha",
+        "Ni Luh Dewi",
+        "Kisi Kasse",
+        "Desi Wulandari"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "WK",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BAT",
+        "AR"
+      ],
+      "squad": [
+        "Anace Elna Elizabeth Yaung",
+        "Desi Wulandari",
+        "Dara Ahung Laksmi Paramitha",
+        "Maria Corazon",
+        "Ni Ariani",
+        "Ni Kadek Fitria Rada Rani",
+        "Ni Luh Dewi",
+        "Ni Made Putri Suwandewi",
+        "Ni Putu Ayu Nanda Sakarini",
+        "Rahmawati Pangestuti",
+        "Sang Maypriani"
+      ],
+      "captain": "Rahmawati Pangestuti"
+    },
+    {
+      "name": "Philippines Women",
+      "short": "PHI-W",
+      "players": [
+        "Amelia Valdez",
+        "Jessica Medianesta",
+        "Jomae Masaya",
+        "Katie Donovan",
+        "Karri Keen",
+        "Zoe Isabela Wong",
+        "Elyza Wall",
+        "Kyte Keen",
+        "Jhon Andreano",
+        "Kristine Wong",
+        "Mez Edwards"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Katie Donovan",
+      "squad": [
+        "Amelia Valdez",
+        "Elyza Wall",
+        "Jessica Medianesta",
+        "Jhon Andreano",
+        "Karri Keen",
+        "Katie Donovan",
+        "Kristine Wong",
+        "Kyte Keen",
+        "Reyven Castillo",
+        "Zoe Isabela Wong",
+        "Mez Edwards"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42388,
+    "url": "https://khelnow.com/live-cricket-score/indonesia-women-vs-philippines-women-philippines-women-tour-of-indonesia-29th-december-2026-42388",
+    "auto": true,
+    "xis": true
+  },
+  "series_id": "philippines-women-tour-of-indonesia-2026",
+  "batting_first": 0
+}

@@ -12,34 +12,34 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Mumbai won the toss and bat first.",
   "teams": [
     {
       "name": "Haryana",
       "short": "HAR",
       "players": [
-        "Yashvardhan Dalal",
-        "Samant Jakhar",
-        "Himanshu Rana",
         "Lakshay Dalal",
+        "Himanshu Rana",
+        "Yashvardhan Dalal",
         "Nishant Sindhu",
+        "Ashish Siwach",
         "Parth Vats",
-        "Rahul Tewatia",
-        "Anshul Kamboj",
-        "Ganesh Suthar",
+        "Sumit Kumar",
         "Kanishk Chouhan",
+        "Anuj Thakral",
+        "Anshul Kamboj",
         "Yuzvendra Chahal"
       ],
       "roles": [
+        "BAT",
+        "BAT",
         "WK",
+        "AR",
         "BAT",
-        "BAT",
-        "BAT",
         "AR",
         "AR",
         "AR",
-        "AR",
-        "AR",
+        "BOWL",
         "AR",
         "BOWL"
       ],
@@ -62,29 +62,29 @@
       "name": "Mumbai",
       "short": "MUM",
       "players": [
-        "Sarfaraz Khan",
-        "Surya Kumar Yadav",
         "Yashasvi Jaiswal",
+        "Angkrish Raghuvanshi",
+        "Divyaansh Saxena",
+        "Sarfaraz Khan",
+        "Tushar Deshpande",
         "Shams Mulani",
         "Tanush Kotian",
         "Suryansh Shedge",
-        "Angkrish Raghuvanshi",
         "Musheer Khan",
         "Hardik Tamore",
-        "Irfan Umair",
-        "Onkar Tukaram Tarmale"
+        "Irfan Umair"
       ],
       "roles": [
         "BAT",
         "BAT",
         "BAT",
-        "AR",
-        "AR",
         "BAT",
+        "BOWL",
+        "AR",
+        "AR",
         "BAT",
         "AR",
         "WK",
-        "BOWL",
         "BOWL"
       ],
       "captain": "Sarfaraz Khan",
@@ -107,7 +107,8 @@
     "kn": 42324,
     "url": "https://khelnow.com/live-cricket-score/haryana-vs-mumbai-vijay-hazare-trophy-elite-29th-december-2026-42324",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 1
 }
