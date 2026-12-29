@@ -12,7 +12,7 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Jammu & Kashmir won the toss and bat first.",
   "teams": [
     {
       "name": "Jammu & Kashmir",
@@ -21,13 +21,13 @@
         "Qamran Iqbal",
         "Shubham Khajuria",
         "Kanhaiya Wadhawan",
-        "Yawer Hassan",
+        "Musaif Aijaz",
         "Abdul Samad",
         "Vanshaj Sharma",
         "Vishal Kumar",
-        "Auqib Nabi Dar",
         "Shubham Pundir",
         "Brijesh Sharma",
+        "Sunil Ram Kumar",
         "Waseem Bashir"
       ],
       "roles": [
@@ -55,36 +55,37 @@
         "Shubham Pundir",
         "Brijesh Sharma",
         "Waseem Bashir"
-      ]
+      ],
+      "captain": "Shubham Khajuria"
     },
     {
       "name": "Jharkhand",
       "short": "JHA",
       "players": [
-        "Shikhar Mohan",
-        "Utkarsh Singh",
-        "Virat Singh",
-        "Sharandeep Singh",
         "Kumar Kushagra",
-        "Shubh Sharma",
-        "Md Kounain Quraishi",
+        "Utkarsh Singh",
+        "Nazim Siddiqui",
+        "Shikhar Mohan",
+        "Virat Singh",
         "Anukul Roy",
+        "Sahil Raj",
         "Sushant Mishra",
+        "Amit Kumar",
         "Harsh Raj",
-        "Shubham Kumar Singh"
+        "Pratyush Kumar"
       ],
       "roles": [
-        "BAT",
-        "AR",
-        "BAT",
-        "BAT",
         "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
         "BOWL",
-        "AR",
-        "AR",
         "BOWL",
         "BAT",
-        "AR"
+        "BOWL"
       ],
       "captain": "Kumar Kushagra",
       "squad": [
@@ -106,7 +107,8 @@
     "kn": 42317,
     "url": "https://khelnow.com/live-cricket-score/jammu-&-kashmir-vs-jharkhand-vijay-hazare-trophy-elite-29th-december-2026-42317",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
