@@ -24,6 +24,9 @@ export function matchMetadata(id: string, kind: Kind): Metadata {
              + `the key match-ups and the ground analysis. ${x.fav} start as favourites at ${Math.round(100 * x.pFav)}%.`);
 }
 
+/** Articles of matches over two weeks old may be retired to keep the deployment small (infra/cf_pages.py, KEEP_DAYS). */
+const articlesKept = (date?: string) => !date || date >= new Date(Date.now() - 14 * 86400e3).toISOString().slice(0, 10);
+
 export default function MatchSeoPage({ id, kind }: { id: string; kind: Kind }) {
   const doc = readMatch(id);
   if (!doc) return <LiveMatch id={id} tab={TAB[kind]} />;      // no text to write (placeholder or an odd document): the match centre alone
@@ -34,7 +37,7 @@ export default function MatchSeoPage({ id, kind }: { id: string; kind: Kind }) {
     <>
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: ldJson(jsonLd(x, kind, id, qa)) }} />
       {/* in the built page (the match centre itself draws in the browser): the match's articles, in words people search */}
-      {PREVIEWS_LIVE && <nav className="pv-links mc-siblings" aria-label="Articles for this match">
+      {PREVIEWS_LIVE && articlesKept(doc.match.date) && <nav className="pv-links mc-siblings" aria-label="Articles for this match">
         <span className="muted">{isUpcoming(doc) ? "Read before the match:" : "Our pre-match articles:"}</span>
         <Link href={previewPath(id)}>{codes} prediction, who will win and pitch report →</Link>
         {doc.fantasy && <Link href={fantasyPath(id)}>{codes} fantasy prediction →</Link>}
