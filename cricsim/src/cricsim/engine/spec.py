@@ -3,6 +3,8 @@ from __future__ import annotations
 
 from dataclasses import dataclass, field
 
+from cricsim.engine.winchance import scale_for
+
 from cricsim.engine.states import FORMAT_RULES
 
 
@@ -36,6 +38,11 @@ class MatchSpec:
     overs: int | None = None                    # reduced-overs match
     attributes: dict[str, dict] = field(default_factory=dict)   # pid → {"hand": .., "kind": ..} for unknowns
     team_type: str | None = None                # club | international: picks the level for a competition never seen
+    win_scale: float | None = None              # win-chance correction (winchance.py); None = from the players named
+
+    @property
+    def win_correction(self) -> float:
+        return self.win_scale if self.win_scale is not None else scale_for(p for t in self.teams for p in t.players)
 
     @property
     def rules(self) -> dict:

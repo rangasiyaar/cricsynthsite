@@ -86,7 +86,7 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
   const tossLine = edge == null ? "" : Math.abs(edge) < 0.02
     ? "The toss barely matters in our simulations: each side's chances are almost the same batting first or chasing."
     : `${edge > 0 ? "Batting first" : "Chasing"} is the better option here, worth about ${Math.round(100 * Math.abs(edge))} percentage points to either side. `
-      + `${A} win ${pc(pA1)} of simulations when they bat first; ${B} win ${pc(pB1)} when they do.`;
+      + `${A} have a ${pc(pA1)} chance if they bat first; ${B} have ${pc(pB1)} if they do.`;
 
   // ground
   const h = venue?.history ?? null;
@@ -149,8 +149,8 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
     ] } }] },
     { id: "prediction", heading: "Who will win", blocks: [
       { p: st.tone === "close"
-        ? `This looks like a close contest. **${fav}** edge it, winning **${pc(pFav)}** of our simulations to ${dog}'s ${pc(1 - pFav - s.result.tie)}, a margin small enough that one good spell or one big innings could settle it.`
-        : `**${fav}** go in as ${st.adj} favourites, winning **${pc(pFav)}** of our simulations of the match. ${dog} win ${pc(1 - pFav - s.result.tie)}${st.tone === "strong" ? ", so they need something special" : ", enough to keep this interesting"}.` },
+        ? `This looks like a close contest. **${fav}** edge it, with a **${pc(pFav)}** chance of winning to ${dog}'s ${pc(1 - pFav - s.result.tie)}, a margin small enough that one good spell or one big innings could settle it.`
+        : `**${fav}** go in as ${st.adj} favourites, with a **${pc(pFav)}** chance of winning. ${dog} have ${pc(1 - pFav - s.result.tie)}${st.tone === "strong" ? ", so they need something special" : ", enough to keep this interesting"}.` },
       { p: `When the side batting first wins, the typical margin is about ${r0(s.result.margin_runs.q["50"])} runs; when the chasing side wins, it is usually with around ${r0(s.result.margin_wickets.q["50"])} wickets in hand.${s.result.tie > 0.005 ? ` A tie comes up in ${pc(s.result.tie)} of simulations.` : ""}` },
       ...(tossLine ? [{ p: tossLine }] : []),
       { links: [{ href: matchPath(id), label: "Open the match centre" }, { href: tab(id, "Overview"), label: "Win probability in detail" }] },
@@ -207,7 +207,7 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
   const topBat = [...keyBat[0], ...keyBat[1]].sort((a, b) => b.batting!.p_top_scorer - a.batting!.p_top_scorer)[0];
   const topBowl = [...keyBowl[0], ...keyBowl[1]].sort((a, b) => b.bowling!.p_best_bowler - a.bowling!.p_best_bowler)[0];
   const keypoints = [
-    `${fav} win ${pc(pFav)} of our simulations${st.tone === "close" ? ": a close one" : ""}.`,
+    `${fav} have a ${pc(pFav)} chance of winning${st.tone === "close" ? ": a close one" : ""}.`,
     ...(edge != null && Math.abs(edge) >= 0.02 ? [`${edge > 0 ? "Batting first" : "Chasing"} is worth about ${Math.round(100 * Math.abs(edge))} points of win probability.`] : []),
     ...(played ? [
       `Projected scores: ${A} ${r0(med[0])}, ${B} ${r0(med[1])}.`,
@@ -218,7 +218,7 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
   ];
 
   const faq = [
-    { q: `Who will win ${A} vs ${B}?`, a: `${fav} are favourites, winning ${pc(pFav)} of our simulations; ${dog} win ${pc(1 - pFav - s.result.tie)}.` },
+    { q: `Who will win ${A} vs ${B}?`, a: `${fav} are favourites, with a ${pc(pFav)} chance of winning; ${dog} have ${pc(1 - pFav - s.result.tie)}.` },
     { q: `What is the score prediction for ${A} vs ${B}?`, a: played
       ? `${A} around ${r0(med[0])} (likely ${r0(ta.batting.score.q["25"])}–${r0(ta.batting.score.q["75"])}), ${B} around ${r0(med[1])} (likely ${r0(tb.batting.score.q["25"])}–${r0(tb.batting.score.q["75"])}).`
       : `We project each side's total from our ball-by-ball simulations of the match, with a likely range for both. It is in the Score prediction section, free when you sign in.` },
@@ -246,7 +246,7 @@ export function buildPreview(doc: MatchDoc, venue: VenueIntel | null, results: R
     title: `${codes} Prediction, Who Will Win: ${fullNames ? `${fullNames} ` : ""}Win Chances, Pitch Report & ${m.xis ? "Playing" : "Probable"} XIs${day ? `, ${day}` : ""}`,
     // the prediction-article headline readers know: codes, "Prediction", the question with the match number, the answer
     h1: `${codes} Prediction: Who Will Win${no ? ` ${theMatch(no)}` : ""}? Win Chances and Pitch Report`,
-    description: `${codes}${fullNames ? ` (${fullNames})` : ""}${no ? ` ${no}` : ""} prediction: ${fav} win ${pc(pFav)} of our simulations. Pitch report${groundShort ? ` for ${groundShort}` : ""}, ${xisWord} playing XIs, key players, score prediction and toss.`,
+    description: `${codes}${fullNames ? ` (${fullNames})` : ""}${no ? ` ${no}` : ""} prediction: ${fav} have a ${pc(pFav)} chance of winning. Pitch report${groundShort ? ` for ${groundShort}` : ""}, ${xisWord} playing XIs, key players, score prediction and toss.`,
     standfirst, keypoints, sections, faq,
     siblings: [...(doc.fantasy ? [{ href: fantasyPath(id), label: `${codes} fantasy prediction` }] : []), { href: matchPath(id), label: `${codes} match centre` }],
     date: (doc.generated_at ?? now.toISOString()).slice(0, 10), updated: doc.generated_at ?? now.toISOString(),

@@ -14,6 +14,7 @@ from cricsim.engine.model import Model
 from cricsim.engine.simulate import MatchSims, simulate
 from cricsim.engine.spec import MatchSpec, Scenario, StartState, TeamSpec
 from cricsim.engine.summary import _dist, _r, phases, summarize
+from cricsim.engine.winchance import calibrate
 
 SEED = 7
 
@@ -29,11 +30,12 @@ def _wins(sims: MatchSims) -> np.ndarray:
 def _short(sims: MatchSims, model: Model) -> dict:
     """Compact result: win %, median and 80% range of each side's score."""
     win = _wins(sims)
+    a = sims.spec.win_correction if sims.scenario.start is None else 1.0
     out = {"simulations": sims.n, "win": {}, "score": {}}
     for t in (0, 1):
         name = sims.spec.teams[t].name
         r = _team_runs(sims, t)
-        out["win"][name] = _r((win == t).mean(), 4)
+        out["win"][name] = _r(calibrate(float((win == t).mean()), a), 4)
         out["score"][name] = {"median": _r(np.median(r), 0), "q10": _r(np.percentile(r, 10), 0),
                               "q90": _r(np.percentile(r, 90), 0)}
     return out
@@ -115,7 +117,7 @@ def par_score(model: Model, spec: MatchSpec, n: int = 6000) -> dict:
             hit = np.flatnonzero(smooth >= p)
             return int(fs[hit[0]]) if len(hit) else None
         out["teams"].append({"batting_first": spec.teams[bf].name, "first_innings": _dist(first),
-                             "par": _r(np.median(first), 0), "win_batting_first": _r(won.mean(), 4),
+                             "par": _r(np.median(first), 0), "win_batting_first": _r(calibrate(float(won.mean()), spec.win_correction), 4),
                              "score_for_win_probability": {"50%": needed(0.5), "60%": needed(0.6), "70%": needed(0.7)}})
     spec.batting_first = None
     return out
@@ -166,7 +168,8 @@ def _replace(spec: MatchSpec, out_pid: str, in_pid: str) -> tuple[MatchSpec, int
             teams = list(spec.teams)
             teams[k] = TeamSpec(t.name, players, bowl, t.team_id)
             return MatchSpec(spec.format, spec.gender, tuple(teams), spec.venue_id, spec.comp_key,
-                             spec.batting_first, spec.overs, spec.attributes, spec.team_type), k
+                             spec.batting_first, spec.overs, spec.attributes, spec.team_type,
+                             spec.win_correction), k          # same correction before and after: only the player changes
     raise ValueError(f"{out_pid} is not in either XI")
 
 
@@ -210,7 +213,7 @@ def batting_order(model: Model, spec: MatchSpec, team: int, n: int = 2500, max_c
         sims = simulate(model, spec, n=n, scenario=sc, seed=SEED)
         runs = _team_runs(sims, team)
         rows.append({"order": [who(model, p)["name"] for p in o], "ids": o,
-                     "win": _r((_wins(sims) == team).mean(), 4), "median_score": _r(np.median(runs), 0),
+                     "win": _r(calibrate(float((_wins(sims) == team).mean()), spec.win_correction), 4), "median_score": _r(np.median(runs), 0),
                      "mean_score": _r(runs.mean(), 1)})
     base_row = rows[0]
     rows.sort(key=lambda r: (-r["win"], -r["mean_score"]))

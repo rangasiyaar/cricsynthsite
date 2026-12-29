@@ -63,3 +63,15 @@ test("the Lab's batting runs for the innings a batter plays (as the published fo
   const low = rows.filter((p) => p.batting!.p_bats < 0.8);
   assert.ok(low.every((p) => (p.batting!.runs_if_bats!.mean ?? 0) > (p.batting!.runs.mean ?? 0)), "lower order: higher when they bat");
 });
+
+test("win chances are pulled toward even when a player has no record", async () => {
+  const { calibrate, correctWin } = await import("../lib/engine/winchance.ts");
+  assert.equal(calibrate(0.78), 0.78);
+  assert.ok(Math.abs(calibrate(0.78, 0.65) - 0.6948) < 1e-3);          // as cricsim/engine/winchance.py
+  const r = { win: { A: 0.8, B: 0.2 }, by_toss: [{ win: { A: 0.9, B: 0.1 } }] } as Parameters<typeof correctWin>[0];
+  correctWin(r, 0.65);
+  assert.ok(Math.abs(r.win.A + r.win.B - 1) < 2e-4 && r.win.A < 0.72 && r.win_sim!.A === 0.8 && r.by_toss![0].win.A < 0.82);
+  const same = { win: { A: 0.8, B: 0.2 } } as Parameters<typeof correctWin>[0];
+  correctWin(same, undefined);
+  assert.deepEqual(same, { win: { A: 0.8, B: 0.2 } });
+});

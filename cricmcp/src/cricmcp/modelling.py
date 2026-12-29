@@ -6,6 +6,7 @@ projection from a live state are in server.py.
 """
 from __future__ import annotations
 
+import math
 import random
 import statistics
 
@@ -26,14 +27,25 @@ def team_runs(sims, team: int) -> list[int]:
     return [sim.team_innings(m, team)[0].runs for m in sims]
 
 
-def short(pack: dict, sims) -> dict:
+def calibrate(p: float, scale: float = 1.0) -> float:
+    """Win chances of a match with players we have no record of, pulled toward even (cricsim/engine/winchance.py)."""
+    if scale == 1.0 or not 0 < p < 1:
+        return p
+    return 1 / (1 + math.exp(-scale * math.log(p / (1 - p))))
+
+
+def _fix(pack: dict, p: float, sc: dict | None = None) -> float:
+    return p if (sc or {}).get("start") else calibrate(p, pack.get("winScale", 1.0))
+
+
+def short(pack: dict, sims, sc: dict | None = None) -> dict:
     """Compact result: win %, median and 80% range of each side's score (modelling._short)."""
     n = max(len(sims), 1)
     out = {"simulations": len(sims), "win": {}, "score": {}}
     for t in (0, 1):
         name = pack["teams"][t]["name"]
         r = team_runs(sims, t)
-        out["win"][name] = _r(sum(m.winner == t for m in sims) / n)
+        out["win"][name] = _r(_fix(pack, sum(m.winner == t for m in sims) / n, sc))
         out["score"][name] = {"median": _r(statistics.median(r), 0), "q10": _r(_pct(r, 10), 0), "q90": _r(_pct(r, 90), 0)}
     return out
 
@@ -62,7 +74,7 @@ def par_score(pack: dict, n: int = 3000) -> dict:
         def needed(p):
             return next((fs[i] for i, v in enumerate(smooth) if v >= p), None)
         out["teams"].append({"batting_first": pack["teams"][bf]["name"], "first_innings": sim.dist(first),
-                             "par": _r(statistics.median(first), 0), "win_batting_first": _r(sum(won) / len(won)),
+                             "par": _r(statistics.median(first), 0), "win_batting_first": _r(_fix(pack, sum(won) / len(won))),
                              "score_for_win_probability": {"50%": needed(0.5), "60%": needed(0.6), "70%": needed(0.7)}})
     return out
 
@@ -88,7 +100,7 @@ def toss(pack: dict, n: int = 4000) -> dict:
     by = {}
     for bf in (0, 1):
         sims = sim.simulate_matches(pack, n // 2, {"battingFirst": bf}, SEED + bf)
-        by[bf] = [sum(m.winner == t for m in sims) / len(sims) for t in (0, 1)]
+        by[bf] = [_fix(pack, sum(m.winner == t for m in sims) / len(sims)) for t in (0, 1)]
     for t in (0, 1):
         bat, chase = by[t][t], by[1 - t][t]
         out.append({"team": pack["teams"][t]["name"], "win_batting_first": _r(bat), "win_chasing": _r(chase),
@@ -97,8 +109,8 @@ def toss(pack: dict, n: int = 4000) -> dict:
 
 
 def compare(pack: dict, base: dict, alt: dict, n: int = 3000) -> dict:
-    a = short(pack, sim.simulate_matches(pack, n, base, SEED))
-    b = short(pack, sim.simulate_matches(pack, n, alt, SEED))
+    a = short(pack, sim.simulate_matches(pack, n, base, SEED), base)
+    b = short(pack, sim.simulate_matches(pack, n, alt, SEED), alt)
     return {"base": a, "scenario": b, "change": delta(a, b)}
 
 
@@ -124,7 +136,7 @@ def batting_order(pack: dict, team: int, n: int = 1500, max_candidates: int = 12
     for o in uniq[:max_candidates]:
         sims = sim.simulate_matches(pack, n, {"battingOrder": {team: o}}, SEED)
         runs = team_runs(sims, team)
-        rows.append({"order": [name(p) for p in o], "win": _r(sum(m.winner == team for m in sims) / len(sims)),
+        rows.append({"order": [name(p) for p in o], "win": _r(_fix(pack, sum(m.winner == team for m in sims) / len(sims))),
                      "median_score": _r(statistics.median(runs), 0), "mean_score": _r(sum(runs) / len(runs), 1)})
     given = rows[0]
     rows.sort(key=lambda r: (-r["win"], -r["mean_score"]))

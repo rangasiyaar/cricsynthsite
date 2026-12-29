@@ -93,3 +93,15 @@ def test_phase_terms_match_browser_engine(tmp_path):
     py = [[m.batting_first, m.winner, *([i.runs, i.wkts, i.legal, *i.bat_runs] for i in m.innings)]
           for m in sim.simulate_matches(pack, 40, {}, 11)]
     assert py == json.loads(out)
+
+
+def test_win_chance_correction_follows_the_pack():
+    from cricmcp import modelling, sim
+    pack = json.loads(PACK.read_text())
+    sims = sim.simulate_matches(pack, 300, {}, 7)
+    name = pack["teams"][0]["name"]
+    raw = modelling.short({k: v for k, v in pack.items() if k != "winScale"}, sims)["win"][name]
+    fixed = {**pack, "winScale": 0.65}
+    assert abs(modelling.short(fixed, sims)["win"][name] - modelling.calibrate(raw, 0.65)) < 1e-3
+    assert modelling.short(fixed, sims, {"start": {"innings": 1}})["win"][name] == raw
+    assert abs(modelling.calibrate(0.78, 0.65) - 0.6948) < 1e-3

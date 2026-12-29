@@ -13,6 +13,7 @@ import numpy as np
 from cricsim.engine import states as S
 from cricsim.engine.model import DISMISSALS, Model
 from cricsim.engine.simulate import InningsLog, MatchSims
+from cricsim.engine.winchance import calibrate
 
 Q = (5, 10, 25, 50, 75, 90, 95)
 
@@ -257,6 +258,12 @@ def summarize(sims: MatchSims, model: Model, mask: np.ndarray | None = None) -> 
         by_toss.append({"batting_first": spec.teams[bf].name, "n": int(sel.sum()),
                         "win": {spec.teams[t].name: _r((wv == t).mean()) for t in (0, 1)}})
     n_tot = max(n_sel, 1)
+    # pre-match forecasts with players we have no record of: the win chance is pulled toward even (winchance.py)
+    a = spec.win_correction if mask is None and sims.scenario.start is None else 1.0
+    raw = {spec.teams[t].name: _r(win[t] / n_tot) for t in (0, 1)}
+    if a != 1.0:
+        for b in by_toss:
+            b["win"] = {k: _r(calibrate(p, a)) for k, p in b["win"].items()}
     curve = _first_innings_curve(sims, mask)
     mr = np.concatenate(margins["runs"]) if margins["runs"] else np.array([])
     mw = np.concatenate(margins["wickets"]) if margins["wickets"] else np.array([])
@@ -264,7 +271,9 @@ def summarize(sims: MatchSims, model: Model, mask: np.ndarray | None = None) -> 
         "meta": {"format": spec.format, "gender": spec.gender, "venue_id": spec.venue_id, "comp_key": spec.comp_key,
                  "simulations": n_sel, "rules": sims.rules, "model": model.meta.get("cutoff"), "engine": _engine(model, sims),
                  "scenario": _scenario_dict(sims)},
-        "result": {"win": {spec.teams[t].name: _r(win[t] / n_tot) for t in (0, 1)}, "tie": _r(tie / n_tot),
+        "result": {"win": {k: _r(calibrate(p, a)) for k, p in raw.items()} if a != 1.0 else raw,
+                   **({"win_sim": raw} if a != 1.0 else {}),        # the simulations' own, to refit the correction
+                   "tie": _r(tie / n_tot),
                    "win_ci95": {spec.teams[t].name: _r(1.96 * np.sqrt(max(win[t] / n_tot * (1 - win[t] / n_tot), 1e-9) / n_tot), 4)
                                 for t in (0, 1)},
                    "win_by_first_innings": curve,

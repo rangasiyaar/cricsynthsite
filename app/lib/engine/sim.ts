@@ -15,6 +15,7 @@ export type Pack = {
   // ball context (engine FitConfig.context): [level][K] tables; batting[].hands are HANDS indices by slot
   context?: Record<"part" | "bover" | "after_wide" | "bpos" | "lr_pair", number[][]>;
   partEdges?: number[];
+  winScale?: number;                         // win-chance correction when a player has no record (winchance.ts)
   wideRuns: number[]; byeRuns: number[]; runoutNonStriker: number;
   dismissals: string[]; bowlerDismissals: boolean[]; runOut: number;
   conditionsSd: { boundary?: number; wicket?: number };

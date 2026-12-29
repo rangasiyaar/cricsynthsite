@@ -68,6 +68,9 @@ export const GUIDE: GuidePage[] = [
       { heading: "What moves a forecast", text: [
         "We run it again once the toss is done and the XIs are named, so a big name left out or a reshuffled order shows up. After that the forecast is fixed: it doesn't follow the score during the match, so you can check it against the result. If the XIs reach us late, that one update can land just after the start.",
       ] },
+      { heading: "When we don't know a player", text: [
+        "Some players have no matches in our records, mostly in smaller competitions. We treat them as an average newcomer, but we can't be as sure of the result, so the win chance for that match is pulled closer to even.",
+      ] },
       { heading: "What no forecast can know", text: [
         "A mid-match injury, a dropped catch, rain that wasn't expected, someone playing the innings of their life. That's why we give chances, not calls. A team on 70% still loses about three games in ten.",
       ] },

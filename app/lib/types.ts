@@ -60,6 +60,7 @@ export type Summary = {
     by_toss: { batting_first: string; n: number; win: Record<string, number> }[];
     margin_runs: Dist; margin_wickets: Dist;
     win_ci95?: Record<string, number>;
+    win_sim?: Record<string, number>;        // the simulations' own shares, when win holds the corrected ones
     win_by_first_innings?: { from: number; to: number; p_win: number; n: number }[];
   };
   teams: [TeamSummary, TeamSummary];

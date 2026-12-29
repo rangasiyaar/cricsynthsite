@@ -4,6 +4,7 @@
 import { simulateMatches, type Pack, type Scenario } from "./sim.ts";
 import { summarizeFull } from "./full.ts";
 import { summarizeLab } from "./summary.ts";
+import { calibrate, correctWin } from "./winchance.ts";
 import { fantasyPicks } from "./fantasy.ts";
 import { scriptSims } from "./script.ts";
 import { rate } from "../ratings.ts";
@@ -30,13 +31,16 @@ self.onmessage = (e: MessageEvent<Req>) => {
         const mvp = Object.fromEntries(rate(summary).map((r) => [r.p.id, r.mvp]));
         fantasy = scenario.start ? null : fantasyPicks(pack, sims, 6, mvp);
       } catch { fantasy = null; }
+      if (!scenario.start) correctWin(summary.result, pack.winScale);
       (self as unknown as Worker).postMessage({ id, full: summary, fantasy, rare: scripted?.rare ?? false, ms: performance.now() - t0 });
       return;
     }
     // quick runs (win chances for "what moved it") start a script part-way, which is far cheaper
     const sims = simulateMatches(pack, n, scenario.script ? { ...scenario, start: scenario.script, script: undefined } : scenario, seed);
     if (!raw) {
-      (self as unknown as Worker).postMessage({ id, summary: summarizeLab(pack, sims), ms: performance.now() - t0 });
+      const s = summarizeLab(pack, sims);
+      if (!scenario.start) s.win = [calibrate(s.win[0], pack.winScale), calibrate(s.win[1], pack.winScale)];
+      (self as unknown as Worker).postMessage({ id, summary: s, ms: performance.now() - t0 });
       return;
     }
     const out: RawBatch = { n: sims.length, wins: [0, 0], balls: 0, scores: [[], []], samples: [] };

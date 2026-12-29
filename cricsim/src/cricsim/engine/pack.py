@@ -63,4 +63,5 @@ def engine_pack(model: Model, spec: MatchSpec) -> dict:
         **({"context": {k: _round(v) for k, v in T0.ctx.items()}, "partEdges": S.PART_EDGES.tolist()}
            if T0.ctx is not None else {}),
         "teams": [{"name": t.name, "players": t.players} for t in spec.teams], "players": players,
+        **({"winScale": spec.win_correction} if spec.win_correction != 1.0 else {}),
     }

@@ -877,3 +877,30 @@ def test_role_hint_keeps_a_listed_keeper_without_a_record_out_even_with_no_role_
     finally:
         m.meta["sim"] = saved
     assert got.get(non_bowler, 0) == 0 and got.get("new:Keeper Newman", 0) == 0
+
+
+def test_win_chances_are_pulled_toward_even_when_a_player_has_no_record(world):
+    """winchance.py: only the win chance moves, only before a match, and every read-out agrees."""
+    from cricsim.engine import modelling as M
+    from cricsim.engine.pack import engine_pack
+    from cricsim.engine.spec import MatchSpec, Scenario, StartState, TeamSpec
+    from cricsim.engine.winchance import UNKNOWN_SCALE, calibrate
+    assert calibrate(0.5, UNKNOWN_SCALE) == 0.5 and 0.69 < calibrate(0.78, UNKNOWN_SCALE) < 0.70
+    assert abs(calibrate(0.8, UNKNOWN_SCALE) + calibrate(0.2, UNKNOWN_SCALE) - 1) < 1e-12
+    m, known = world["model"], _spec(world["world"])
+    assert known.win_correction == 1.0 and "winScale" not in engine_pack(m, known)
+    assert "win_sim" not in summarize(simulate(m, known, n=500, seed=3), m)["result"]
+    t0, t1 = known.teams
+    spec = MatchSpec(known.format, known.gender, (t0, TeamSpec(t1.name, [*t1.players[:-1], "new:Someone"])), venue_id=known.venue_id)
+    names = [t0.name, t1.name]
+    assert spec.win_correction == UNKNOWN_SCALE and engine_pack(m, spec)["winScale"] == UNKNOWN_SCALE
+    sims = simulate(m, spec, n=3000, seed=3)
+    r = summarize(sims, m)["result"]
+    for k in names:
+        assert abs(r["win"][k] - calibrate(r["win_sim"][k], UNKNOWN_SCALE)) < 2e-3
+        assert abs(M._short(sims, m)["win"][k] - r["win"][k]) < 2e-3
+    assert abs(sum(r["win"].values()) - 1) < 2e-3
+    live = simulate(m, spec, n=500, seed=3, scenario=Scenario(start=StartState(innings=1, runs=60, wickets=1, balls=36)))
+    assert "win_sim" not in summarize(live, m)["result"]
+    # swapping the unknown player out keeps the same correction, so the change is the player's alone
+    assert M._replace(spec, "new:Someone", t1.players[-1])[0].win_correction == UNKNOWN_SCALE
