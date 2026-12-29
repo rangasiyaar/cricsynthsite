@@ -1,0 +1,372 @@
+{
+ "id": "hh-v-ms-t20-hobart-2026-12-29",
+ "innings": [
+  {
+   "team": "Melbourne Stars",
+   "runs": 204,
+   "wickets": 4,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Thomas Fraser Rogers",
+     "dismissal": "not out",
+     "runs": 64,
+     "balls": 48,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Finn Allen",
+     "dismissal": "c SD Hope b BJ Stanlake",
+     "runs": 9,
+     "balls": 6,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Macalister Wright",
+     "dismissal": "c BR McDermott b N Ellis",
+     "runs": 63,
+     "balls": 38,
+     "fours": 7,
+     "sixes": 2
+    },
+    {
+     "name": "Hilton Cartwright",
+     "dismissal": "c W Prestwidge b BJ Webster",
+     "runs": 13,
+     "balls": 5,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Glenn Maxwell",
+     "dismissal": "c N Hobson b A Zampa",
+     "runs": 9,
+     "balls": 6,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Matthew Spoors",
+     "dismissal": "not out",
+     "runs": 38,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 3
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Nikhil Chaudhary",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 11,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Beau Webster",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Billy Stanlake",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Nathan Ellis",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Adam Zampa",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 47,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Rishad Hossain",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Finn Allen",
+     "score": 28,
+     "over": "2.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Macalister Wright",
+     "score": 131,
+     "over": "13.5"
+    },
+    {
+     "wicket": 3,
+     "batter": "Hilton Cartwright",
+     "score": 144,
+     "over": "14.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Glenn Maxwell",
+     "score": 153,
+     "over": "15.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 8,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 50
+  },
+  {
+   "team": "Hobart Hurricanes",
+   "runs": 142,
+   "wickets": 10,
+   "overs": "18.2",
+   "batting": [
+    {
+     "name": "Shai Hope",
+     "dismissal": "c G Maxwell b C Overton",
+     "runs": 10,
+     "balls": 7,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Will Prestwidge",
+     "dismissal": "c J Overton b M Spoors",
+     "runs": 68,
+     "balls": 46,
+     "fours": 5,
+     "sixes": 3
+    },
+    {
+     "name": "Beau Webster",
+     "dismissal": "lbw b M Spoors",
+     "runs": 31,
+     "balls": 21,
+     "fours": 3,
+     "sixes": 1
+    },
+    {
+     "name": "Ben McDermott",
+     "dismissal": "c & b G Maxwell",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Nikhil Chaudhary",
+     "dismissal": "c MB Wright b M Spoors",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tim David",
+     "dismissal": "b Liam Hatcher",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nick Hobson",
+     "dismissal": "c MB Wright b J Overton",
+     "runs": 7,
+     "balls": 7,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Nathan Ellis",
+     "dismissal": "c J Overton b C Overton",
+     "runs": 9,
+     "balls": 9,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Rishad Hossain",
+     "dismissal": "c M Spoors b Liam Hatcher",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Adam Zampa",
+     "dismissal": "c G Maxwell b J Overton",
+     "runs": 3,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Billy Stanlake",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Craig Overton",
+     "overs": "3.2",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Liam Hatcher",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Glenn Maxwell",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jamie Overton",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Peter Siddle",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Matthew Spoors",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 19,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Shai Hope",
+     "score": 23,
+     "over": "2.3"
+    },
+    {
+     "wicket": 2,
+     "batter": "Beau Webster",
+     "score": 73,
+     "over": "8.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ben McDermott",
+     "score": 86,
+     "over": "9.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nikhil Chaudhary",
+     "score": 87,
+     "over": "10.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Tim David",
+     "score": 94,
+     "over": "11.4"
+    },
+    {
+     "wicket": 6,
+     "batter": "Will Prestwidge",
+     "score": 122,
+     "over": "14.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Nick Hobson",
+     "score": 124,
+     "over": "15.1"
+    },
+    {
+     "wicket": 8,
+     "batter": "Rishad Hossain",
+     "score": 133,
+     "over": "16.2"
+    },
+    {
+     "wicket": 9,
+     "batter": "Adam Zampa",
+     "score": 137,
+     "over": "17.2"
+    },
+    {
+     "wicket": 10,
+     "batter": "Nathan Ellis",
+     "score": 142,
+     "over": "18.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
