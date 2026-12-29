@@ -1,0 +1,366 @@
+{
+ "id": "cib-v-bls-t20-dhaka-2026-12-29",
+ "innings": [
+  {
+   "team": "Blue Star",
+   "runs": 151,
+   "wickets": 5,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Anamul Haque Bijoy",
+     "dismissal": "c H Murad b Leon Islam",
+     "runs": 12,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Mahfijul Islam",
+     "dismissal": "runout (AH Tamim)",
+     "runs": 23,
+     "balls": 22,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Mahmudul Hasan Joy",
+     "dismissal": "c Leon Islam b Anik Debbarma",
+     "runs": 35,
+     "balls": 25,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Nurul Hasan",
+     "dismissal": "c J Alam b Leon Islam",
+     "runs": 28,
+     "balls": 30,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Afif Hossain",
+     "dismissal": "not out",
+     "runs": 24,
+     "balls": 17,
+     "fours": 2,
+     "sixes": 1
+    },
+    {
+     "name": "Anamul Haque Anam",
+     "dismissal": "c I Shukkur b Leon Islam",
+     "runs": 0,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mahedi Hasan",
+     "dismissal": "not out",
+     "runs": 18,
+     "balls": 8,
+     "fours": 3,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tofael Ahmed",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 25,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Leon Islam",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Anik Debbarma",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Hasan Murad",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sumon Khan",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Azizul Hakim Tamim",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Anamul Haque Bijoy",
+     "score": 18,
+     "over": "4.2"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mahmudul Hasan Joy",
+     "score": 72,
+     "over": "10.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Mahfijul Islam",
+     "score": 72,
+     "over": "10.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Nurul Hasan",
+     "score": 125,
+     "over": "18.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Anamul Haque Anam",
+     "score": 125,
+     "over": "18.2"
+    }
+   ],
+   "extras": {
+    "b": 5,
+    "lb": 3,
+    "w": 3,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 28
+  },
+  {
+   "team": "Citizens Bank",
+   "runs": 152,
+   "wickets": 8,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Jishan Alam",
+     "dismissal": "c E Hossain b A Hider",
+     "runs": 42,
+     "balls": 32,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Mohammad Naim Sheikh",
+     "dismissal": "c AF Hossain b A H Anam",
+     "runs": 22,
+     "balls": 22,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Ashiqur Zaman",
+     "dismissal": "c A H Anam b E Hossain",
+     "runs": 11,
+     "balls": 15,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Azizul Hakim Tamim",
+     "dismissal": "runout (M Hasan / N Hasan)",
+     "runs": 8,
+     "balls": 11,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jaker Ali Anik",
+     "dismissal": "c & b N Rana",
+     "runs": 31,
+     "balls": 19,
+     "fours": 1,
+     "sixes": 3
+    },
+    {
+     "name": "Irfan Shukkur",
+     "dismissal": "c AF Hossain b A H Anam",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Tofael Ahmed",
+     "dismissal": "st AH Bijoy b E Hossain",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Sumon Khan",
+     "dismissal": "not out",
+     "runs": 30,
+     "balls": 12,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Hasan Murad",
+     "dismissal": "c & b N Rana",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Leon Islam",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Mahedi Hasan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Nahid Rana",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sofor Ali",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 14,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Easin Hossain",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Anamul Haque Anam",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Abu Hider",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Jishan Alam",
+     "score": 59,
+     "over": "7.6"
+    },
+    {
+     "wicket": 2,
+     "batter": "Mohammad Naim Sheikh",
+     "score": 66,
+     "over": "9.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ashiqur Zaman",
+     "score": 83,
+     "over": "13.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Azizul Hakim Tamim",
+     "score": 83,
+     "over": "13.4"
+    },
+    {
+     "wicket": 5,
+     "batter": "Irfan Shukkur",
+     "score": 87,
+     "over": "14.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Tofael Ahmed",
+     "score": 90,
+     "over": "15.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jaker Ali Anik",
+     "score": 132,
+     "over": "18.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Hasan Murad",
+     "score": 134,
+     "over": "18.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ]
+}
