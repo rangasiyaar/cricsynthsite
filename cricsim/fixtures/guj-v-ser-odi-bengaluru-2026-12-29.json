@@ -12,36 +12,36 @@
   "city": "Bengaluru",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Gujarat won the toss and bat first.",
   "teams": [
     {
       "name": "Gujarat",
       "short": "GUJ",
       "players": [
-        "Smit Patel",
         "Aarya Desai",
+        "Smit Patel",
         "Urvil Patel",
         "Jaymeet Patel",
         "Ahaan Poddar",
+        "Priyesh Patel",
         "Ashutosh Sharma",
         "Vishal Jayswal",
         "Chintan Gaja",
         "Ravi Bishnoi",
-        "Arzan Nagwaswalla",
-        "Japgyana Bhatt"
+        "Arzan Nagwaswalla"
       ],
       "roles": [
-        "BOWL",
         "BAT",
+        "BOWL",
         "WK",
         "BAT",
         "AR",
         "BAT",
+        "BAT",
         "AR",
         "BOWL",
         "BOWL",
-        "BOWL",
-        "AR"
+        "BOWL"
       ],
       "captain": "Urvil Patel",
       "squad": [
@@ -62,17 +62,17 @@
       "name": "Services",
       "short": "SER",
       "players": [
-        "Mohit Ahlawat",
-        "Amit Shukla",
-        "Vineet Dhankhar",
-        "Rajat Paliwal",
         "Mudda Abhishek Reddy",
         "Shubham Rohilla",
-        "Gaurav Sharma",
-        "Vikas Hathwala",
-        "Amarjeet Singh",
+        "Vineet Dhankhar",
+        "Mohit Ahlawat",
+        "Gaurav Kochar",
         "Arjun Sharma",
-        "Sachidanand Pandey"
+        "Vikas Hathwala",
+        "Amit Shukla",
+        "Gaurav Sharma",
+        "Sachidanand Pandey",
+        "Amarjeet Singh"
       ],
       "roles": [
         "WK",
@@ -80,14 +80,14 @@
         "BAT",
         "BAT",
         "BAT",
-        "BAT",
-        "BAT",
+        "BOWL",
         "AR",
         "BAT",
+        "BAT",
         "BOWL",
-        "BOWL"
+        "BAT"
       ],
-      "captain": "Rajat Paliwal",
+      "captain": "Mohit Ahlawat",
       "squad": [
         "Mohit Ahlawat",
         "Amit Shukla",
@@ -107,7 +107,8 @@
     "kn": 42323,
     "url": "https://khelnow.com/live-cricket-score/gujarat-vs-services-vijay-hazare-trophy-elite-29th-december-2026-42323",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "vijay-hazare-trophy-elite-2026"
+  "series_id": "vijay-hazare-trophy-elite-2026",
+  "batting_first": 0
 }
