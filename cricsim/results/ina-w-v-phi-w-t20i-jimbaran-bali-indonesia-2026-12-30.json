@@ -1,0 +1,383 @@
+{
+ "id": "ina-w-v-phi-w-t20i-jimbaran-bali-indonesia-2026-12-30",
+ "innings": [
+  {
+   "team": "Indonesia Women",
+   "runs": 138,
+   "wickets": 4,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Maria Corazon",
+     "dismissal": "c K Donovan b K Keen",
+     "runs": 67,
+     "balls": 62,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Rahmawati Pangestuti",
+     "dismissal": "c Z I Wong b K Keen",
+     "runs": 44,
+     "balls": 43,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Ni Luh Dewi",
+     "dismissal": "b K Donovan",
+     "runs": 4,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ni Putu Ayu Nanda Sakarini",
+     "dismissal": "c Z I Wong b K Keen",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kisi Kasse",
+     "dismissal": "not out",
+     "runs": 5,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Desi Wulandari",
+     "dismissal": "not out",
+     "runs": 4,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kyte Keen",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 5
+    },
+    {
+     "name": "Jhon Andreano",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 33,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 2
+    },
+    {
+     "name": "Zoe Isabela Wong",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Elyza Wall",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 15,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    },
+    {
+     "name": "Reyven Castillo",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Katie Donovan",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 24,
+     "wickets": 1,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Karri Keen",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 12,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Rahmawati Pangestuti",
+     "score": 98,
+     "over": "14.1"
+    },
+    {
+     "wicket": 2,
+     "batter": "Ni Luh Dewi",
+     "score": 116,
+     "over": "16.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Ni Putu Ayu Nanda Sakarini",
+     "score": 126,
+     "over": "17.4"
+    },
+    {
+     "wicket": 4,
+     "batter": "Maria Corazon",
+     "score": 133,
+     "over": "19.1"
+    }
+   ],
+   "extras": {
+    "b": 1,
+    "lb": 0,
+    "w": 9,
+    "nb": 3,
+    "p": 0
+   },
+   "powerplay_runs": 47
+  },
+  {
+   "team": "Philippines Women",
+   "runs": 49,
+   "wickets": 10,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Amelia Valdez",
+     "dismissal": "c K Kasse b S Maypriani",
+     "runs": 6,
+     "balls": 31,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Elyza Wall",
+     "dismissal": "c Ni Sakarini b Maria Corazon",
+     "runs": 7,
+     "balls": 29,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Karri Keen",
+     "dismissal": "st Ni Sakarini b Ni Ariani",
+     "runs": 10,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Katie Donovan",
+     "dismissal": "c S Maypriani b Maria Corazon",
+     "runs": 1,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Ashley Miranda",
+     "dismissal": "b S Maypriani",
+     "runs": 2,
+     "balls": 9,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Mez Edwards",
+     "dismissal": "c Maria Corazon b A Yaung",
+     "runs": 0,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Reyven Castillo",
+     "dismissal": "c Ni Sakarini b A Yaung",
+     "runs": 8,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Zoe Isabela Wong",
+     "dismissal": "c Ni Ariani b A Yaung",
+     "runs": 2,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jomae Masaya",
+     "dismissal": "not out",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Jhon Andreano",
+     "dismissal": "c Maria Corazon b Ni Ariani",
+     "runs": 1,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kyte Keen",
+     "dismissal": "runout (A Yaung)",
+     "runs": 1,
+     "balls": 4,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Anace Elna Elizabeth Yaung",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 9,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Ni Luh Dewi",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 8,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    },
+    {
+     "name": "Ni Ariani",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Sang Maypriani",
+     "overs": "4",
+     "maidens": 1,
+     "runs": 4,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Lie Qiao",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 6,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Maria Corazon",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 9,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 2
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Amelia Valdez",
+     "score": 13,
+     "over": "8.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Elyza Wall",
+     "score": 25,
+     "over": "11.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Katie Donovan",
+     "score": 27,
+     "over": "13.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Ashley Miranda",
+     "score": 32,
+     "over": "15.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Mez Edwards",
+     "score": 35,
+     "over": "16.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Karri Keen",
+     "score": 41,
+     "over": "17.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Reyven Castillo",
+     "score": 45,
+     "over": "18.2"
+    },
+    {
+     "wicket": 8,
+     "batter": "Zoe Isabela Wong",
+     "score": 46,
+     "over": "18.5"
+    },
+    {
+     "wicket": 9,
+     "batter": "Jhon Andreano",
+     "score": 47,
+     "over": "19.1"
+    },
+    {
+     "wicket": 10,
+     "batter": "Kyte Keen",
+     "score": 49,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 5,
+    "nb": 1,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Philippines Women won",
+ "winner": "Philippines Women"
+}
