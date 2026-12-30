@@ -12,7 +12,7 @@
   "city": "Hamilton",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Northern Brave Women won the toss and bowl first.",
   "teams": [
     {
       "name": "Northern Brave Women",
@@ -32,14 +32,14 @@
       ],
       "roles": [
         "AR",
-        "AR",
-        "BOWL",
         "BAT",
         "BOWL",
         "BAT",
         "AR",
+        "BAT",
         "BOWL",
         "BOWL",
+        "AR",
         "WK",
         "BOWL"
       ],
@@ -81,7 +81,7 @@
         "BAT",
         "AR",
         "BAT",
-        "AR",
+        "BOWL",
         "BOWL",
         "WK",
         "BOWL",
@@ -107,7 +107,8 @@
     "kn": 42144,
     "url": "https://khelnow.com/live-cricket-score/northern-brave-women-vs-central-hinds-women's-super-smash-30th-december-2026-42144",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "women-s-super-smash-2026"
+  "series_id": "women-s-super-smash-2026",
+  "batting_first": 1
 }
