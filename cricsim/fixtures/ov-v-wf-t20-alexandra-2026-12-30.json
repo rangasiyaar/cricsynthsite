@@ -12,16 +12,16 @@
   "city": "Alexandra",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Otago Volts won the toss and bat first.",
   "teams": [
     {
       "name": "Otago Volts",
       "short": "OV",
       "players": [
-        "Jacob Cumming",
+        "Max Chu",
         "Jack Boyle",
         "Thorn Parkes",
-        "Max Chu",
+        "Jacob Cumming",
         "Tom Jones",
         "Troy Johnson",
         "Ben Lockrose",
@@ -31,10 +31,10 @@
         "Jarrod McKay"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BAT",
         "WK",
+        "BAT",
+        "BAT",
+        "BAT",
         "BAT",
         "AR",
         "BOWL",
@@ -65,10 +65,10 @@
         "Nick Greenwood",
         "Sam Morgan",
         "Muhammad Arslan Abbas",
-        "Jesse Tashkoff",
-        "Oscar Jackson",
-        "Gareth Severin",
         "Callum McLachlan",
+        "Oscar Jackson",
+        "Jesse Tashkoff",
+        "Gareth Severin",
         "Henry Shipley",
         "Peter Younghusband",
         "James Hartshorn",
@@ -77,14 +77,14 @@
       "roles": [
         "BAT",
         "BAT",
-        "AR",
-        "AR",
-        "AR",
         "BAT",
         "WK",
-        "BOWL",
+        "AR",
         "AR",
         "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
         "BOWL"
       ],
       "captain": "James Hartshorn",
@@ -107,7 +107,8 @@
     "kn": 42359,
     "url": "https://khelnow.com/live-cricket-score/otago-volts-vs-wellington-firebirds-super-smash-30th-december-2026-42359",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "super-smash-2026"
+  "series_id": "super-smash-2026",
+  "batting_first": 0
 }
