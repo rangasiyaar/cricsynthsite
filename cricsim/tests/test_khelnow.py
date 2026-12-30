@@ -315,3 +315,17 @@ def test_players_are_linked_to_the_record_they_already_have():
 def test_links_checked_by_hand_are_well_formed():
     links = {k: v for k, v in json.loads(kn.LINKS.read_text()).items() if not k.startswith("_")}
     assert links and all(k.isdigit() and len(v) == 8 for k, v in links.items()) and len(set(links.values())) == len(links)
+
+
+def test_the_same_surname_and_initial_is_not_enough_when_the_first_names_differ():
+    could = kn._could_be
+    assert not could("Gursimran Singh", ["Gurkeerat Singh"]) and not could("Sahab Yuvraj Singh", ["Shivendra Singh"])
+    assert not could("Subham Chatterjee", ["Sudip Chatterjee"]) and not could("Subham Chatterjee", ["S Chatterjee", "Sudip Chatterjee"])
+    assert could("Rishabh Pant", ["RR Pant"]) and could("Matthew Short", ["MW Short", "Matt Short"]) and could("Nathan McAndrew", ["N McAndrew"])
+    assert could("Mohammed Siraj", ["Mohammad Siraj"]) and could("Tim Seifert", ["Timothy Seifert"]) and could("Kangabam Priyojit Singh", ["Kangabam Singh"])
+    d = kn.data_of(page(status=2, inns=_inns(), winner=IND_ID, margin="9 wickets"))
+    side, who = kn.team_key("New Zealand", "male"), pid(NZ_ID, 0)                   # Tim Seifert
+    wrong = {side: {"Thomas Seifert": "z"}}
+    assert who not in kn.link_players(d, wrong, {})
+    assert who not in kn.link_players(d, wrong, {who: "z"})                         # a wrong link saved earlier goes
+    assert kn.link_players(d, wrong, {who: "z"}, sure=frozenset({who}))[who] == "z"  # unless checked by hand

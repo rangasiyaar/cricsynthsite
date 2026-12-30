@@ -22,6 +22,7 @@ import unicodedata
 import urllib.error
 import urllib.request
 import zipfile
+from difflib import SequenceMatcher
 from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
@@ -676,6 +677,19 @@ def covered(i: dict, roster: dict[str, dict[str, str]]) -> bool:
     return all(team_key(t["name"], i["gender"]) in roster for t in i["teams"])
 
 
+def _could_be(name: str, names) -> bool:
+    """False when every spelled-out first name on a record is someone else's: "Gursimran Singh" isn't "Gurkeerat Singh",
+    though surname and initial agree. Initials alone ("RR Pant") say nothing either way."""
+    first = (tokens(name) or [""])[0]
+    if len(first) < 2:
+        return True
+    spelled = {tokens(n)[0] for n in names if len(tokens(n)) > 1 and len(tokens(n)[0]) > 1
+               and not (n.split()[0].isupper() and len(n.split()[0]) <= 5)}
+    words = set(tokens(name))
+    return not spelled or any(x in words or x.startswith(first) or first.startswith(x)
+                              or SequenceMatcher(None, first, x).ratio() >= 0.75 for x in spelled)
+
+
 def _find(name: str, cand: dict[str, str], full: dict[str, set[str]]) -> str | None:
     """The one player of a side a page name can be: by full name (the scorecard's or the register's), then surname with
     the same first initial ("Matthew Short": "MW Short", not "DJM Short"), then surname with that initial anywhere."""
@@ -683,14 +697,14 @@ def _find(name: str, cand: dict[str, str], full: dict[str, set[str]]) -> str | N
     initial = lambda nm: (t := tokens(nm)) and want and t[-1] == want[-1] and t[0][0] == want[0][0]     # noqa: E731
     for test in (lambda nm, rid: any(tokens(x) == want for x in (nm, *full.get(rid, ()))),
                  lambda nm, rid: initial(nm), lambda nm, rid: _same_person(name, nm)):
-        fits = {rid for nm, rid in cand.items() if test(nm, rid)}
+        fits = {rid for nm, rid in cand.items() if test(nm, rid) and _could_be(name, (nm, *full.get(rid, ())))}
         if fits:
             return fits.pop() if len(fits) == 1 else None
     return None
 
 
 def link_players(d: dict, roster: dict[str, dict[str, str]], known: dict[str, str], older: dict[str, dict[str, str]] | None = None,
-                 full: dict[str, set[str]] | None = None) -> dict[str, str]:
+                 full: dict[str, set[str]] | None = None, sure: frozenset[str] = frozenset()) -> dict[str, str]:
     """Khel Now player id → Cricsheet register id for this match's XIs: the saved links, else the player's record for
     that team in the last three years, else in the last LINK_YEARS, else the only player anywhere (same gender, same
     years) with exactly that full name: a national player's state or county side may have no record of them.
@@ -698,6 +712,13 @@ def link_players(d: dict, roster: dict[str, dict[str, str]], known: dict[str, st
     i, out, older, full = info(d), {}, older or {}, full or {}
     keys = {t["id"]: team_key(t["name"], i["gender"]) for t in i["teams"]}
     everyone: dict[str, set[str]] = {}
+    called: dict[str, set[str]] = {rid: set(x) for rid, x in full.items()}       # every name a record goes by
+    for r in (*roster.values(), *older.values()):
+        for nm, rid in r.items():
+            called.setdefault(rid, set()).add(nm)
+    # a saved link is kept unless the record is clearly someone else's (`sure`: checked by hand)
+    saved = {p["pid"]: known[p["pid"]] for sq in squads(d).values() for p in sq["xi"] if p["pid"] in known
+             and (p["pid"] in sure or _could_be(p["name"], called.get(known[p["pid"]], ())))}
     for key, r in older.items():
         if key.startswith(i["gender"] + "|"):
             for nm, rid in r.items():
@@ -707,7 +728,7 @@ def link_players(d: dict, roster: dict[str, dict[str, str]], known: dict[str, st
         key = keys.get(tid, "")
         for p in sq["xi"]:
             words = tokens(p["name"])
-            rid = known.get(p["pid"]) or _find(p["name"], roster.get(key, {}), full) or _find(p["name"], older.get(key, {}), full)
+            rid = saved.get(p["pid"]) or _find(p["name"], roster.get(key, {}), full) or _find(p["name"], older.get(key, {}), full)
             if not rid and len(words) >= 2 and len(words[0]) > 1:
                 same = everyone.get(" ".join(words), set())
                 rid = next(iter(same)) if len(same) == 1 else None
@@ -719,7 +740,7 @@ def link_players(d: dict, roster: dict[str, dict[str, str]], known: dict[str, st
     # one record can't be two players; the same player listed twice (a corrected team sheet) keeps it by full name
     named = {p["pid"] for sq in squads(d).values() for p in sq["xi"]
              if any(tokens(x) == tokens(p["name"]) for x in full.get(out.get(p["pid"], ""), ()))}
-    return {pid: rid for pid, rid in out.items() if seen[rid] == 1 or pid in known or pid in named}
+    return {pid: rid for pid, rid in out.items() if seen[rid] == 1 or pid in saved or pid in named}
 
 
 # ── why an innings doesn't add up (read-only diagnosis for the bridge check) ──────────────────────────────────────
@@ -798,7 +819,8 @@ def bridge(cricsheet_zip: Path, cache: Path, out_zip: Path, days: int = 21, page
     cache.mkdir(parents=True, exist_ok=True)
     links_path = cache / "links.json"
     known = json.loads(links_path.read_text()) if links_path.exists() else {}
-    known.update({k: v for k, v in json.loads(LINKS.read_text()).items() if not k.startswith("_")})       # checked by hand
+    hand = {k: v for k, v in json.loads(LINKS.read_text()).items() if not k.startswith("_")}              # checked by hand
+    known.update(hand)
     since = (now - timedelta(days=days)).date()
     have, roster, older = _cricsheet_index(cricsheet_zip, since)
     full = full_names(cricsheet_zip.with_name("names.csv"))       # downloaded next to the zip
@@ -830,7 +852,9 @@ def bridge(cricsheet_zip: Path, cache: Path, out_zip: Path, days: int = 21, page
         if _in_cricsheet(i, have):
             stats["in_cricsheet"] += 1
             continue
-        reg = link_players(d, roster, known, older, full)
+        reg = link_players(d, roster, known, older, full, frozenset(hand))
+        for p in (p for sq in squads(d).values() for p in sq["xi"]):
+            known.pop(p["pid"], None)                              # a saved link found to be wrong goes
         known.update(reg)
         cs = to_cricsheet(d, reg)
         if cs:
