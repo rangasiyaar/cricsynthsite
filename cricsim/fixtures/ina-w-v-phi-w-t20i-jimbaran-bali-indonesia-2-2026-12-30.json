@@ -12,38 +12,38 @@
   "city": "Jimbaran, Bali, Indonesia",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Philippines Women won the toss and bowl first.",
   "teams": [
     {
       "name": "Indonesia Women",
       "short": "INA-W",
       "players": [
         "Anace Elna Elizabeth Yaung",
-        "Rahmawati Pangestuti",
-        "Lie Qiao",
-        "Ni Ariani",
-        "Ni Putu Ayu Nanda Sakarini",
-        "Maria Corazon",
-        "Ni Kadek Fitria Rada Rani",
-        "Dara Paramitha",
-        "Ni Luh Dewi",
+        "Desi Wulandari",
+        "Kadek Winda Prastini",
         "Kisi Kasse",
-        "Desi Wulandari"
+        "Lie Qiao",
+        "Maria Corazon",
+        "Ni Ariani",
+        "Ni Luh Dewi",
+        "Ni Putu Ayu Nanda Sakarini",
+        "Rahmawati Pangestuti",
+        "Sang Maypriani"
       ],
       "roles": [
-        "BAT",
-        "BAT",
-        "BOWL",
-        "AR",
         "WK",
+        "AR",
         "BAT",
         "BAT",
         "BOWL",
         "BAT",
+        "AR",
         "BAT",
-        "AR"
+        "BAT",
+        "BAT",
+        "BOWL"
       ],
-      "captain": "Rahmawati Pangestuti",
+      "captain": "Ni Putu Ayu Nanda Sakarini",
       "squad": [
         "Anace Elna Elizabeth Yaung",
         "Rahmawati Pangestuti",
@@ -63,28 +63,28 @@
       "short": "PHI-W",
       "players": [
         "Amelia Valdez",
+        "Ashley Miranda",
         "Elyza Wall",
-        "Jessica Medianesta",
+        "Katie Donovan",
+        "Zoe Isabela Wong",
         "Jhon Andreano",
         "Karri Keen",
-        "Katie Donovan",
-        "Kristine Wong",
         "Kyte Keen",
+        "Mez Edwards",
         "Reyven Castillo",
-        "Zoe Isabela Wong",
-        "Mez Edwards"
+        "Sheena May Cabang"
       ],
       "roles": [
         "AR",
+        "BAT",
         "AR",
+        "BOWL",
         "WK",
         "AR",
         "BOWL",
         "BOWL",
+        "AR",
         "BOWL",
-        "BOWL",
-        "BOWL",
-        "BAT",
         "AR"
       ],
       "captain": "Katie Donovan",
@@ -107,7 +107,8 @@
     "kn": 42390,
     "url": "https://khelnow.com/live-cricket-score/indonesia-women-vs-philippines-women-philippines-women-tour-of-indonesia-30th-december-2026-42390",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "philippines-women-tour-of-indonesia-2026"
+  "series_id": "philippines-women-tour-of-indonesia-2026",
+  "batting_first": 0
 }
