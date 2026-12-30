@@ -1,0 +1,355 @@
+{
+ "id": "nd-v-cs-t20-hamilton-2026-12-30",
+ "innings": [
+  {
+   "team": "Central Districts",
+   "runs": 224,
+   "wickets": 2,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Llew Johnson",
+     "dismissal": "c Kristian Clarke b J Naylor",
+     "runs": 26,
+     "balls": 17,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Curtis Heaphy",
+     "dismissal": "not out",
+     "runs": 91,
+     "balls": 58,
+     "fours": 10,
+     "sixes": 2
+    },
+    {
+     "name": "Dane Cleaver",
+     "dismissal": "c J Naylor b Kristian Clarke",
+     "runs": 72,
+     "balls": 32,
+     "fours": 5,
+     "sixes": 6
+    },
+    {
+     "name": "Josh Clarkson",
+     "dismissal": "not out",
+     "runs": 23,
+     "balls": 15,
+     "fours": 3,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Kristian Clarke",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 39,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Scott Kuggeleijn",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 51,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "James Naylor",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 45,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Tim Pringle",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Josh Brown",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 27,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Brett Hampton",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 21,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 3
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Llew Johnson",
+     "score": 49,
+     "over": "5.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Dane Cleaver",
+     "score": 148,
+     "over": "14.2"
+    }
+   ],
+   "extras": {
+    "b": 2,
+    "lb": 1,
+    "w": 7,
+    "nb": 2,
+    "p": 0
+   },
+   "powerplay_runs": 59
+  },
+  {
+   "team": "Northern Districts",
+   "runs": 160,
+   "wickets": 10,
+   "overs": "16.1",
+   "batting": [
+    {
+     "name": "Katene Dalton Clarke",
+     "dismissal": "c S Cassidy b J Lennox",
+     "runs": 46,
+     "balls": 25,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Brett Hampton",
+     "dismissal": "c JA Clarkson b TC Bruce",
+     "runs": 20,
+     "balls": 16,
+     "fours": 1,
+     "sixes": 1
+    },
+    {
+     "name": "Nick Kelly",
+     "dismissal": "runout (D Cleaver / JA Clarkson)",
+     "runs": 3,
+     "balls": 5,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Robert O Donnell",
+     "dismissal": "c Jake Gibson b O Mabin",
+     "runs": 9,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Xavier Bell",
+     "dismissal": "c D Cleaver b AY Patel",
+     "runs": 40,
+     "balls": 17,
+     "fours": 3,
+     "sixes": 4
+    },
+    {
+     "name": "Ben Pomare",
+     "dismissal": "lbw b O Mabin",
+     "runs": 2,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Scott Kuggeleijn",
+     "dismissal": "c J Lennox b JA Clarkson",
+     "runs": 5,
+     "balls": 4,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Kristian Clarke",
+     "dismissal": "c D Cleaver b JA Clarkson",
+     "runs": 19,
+     "balls": 14,
+     "fours": 3,
+     "sixes": 0
+    },
+    {
+     "name": "Tim Pringle",
+     "dismissal": "b JA Clarkson",
+     "runs": 5,
+     "balls": 3,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Josh Brown",
+     "dismissal": "c O Mabin b Jake Gibson",
+     "runs": 3,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "James Naylor",
+     "dismissal": "not out",
+     "runs": 0,
+     "balls": 0,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ajaz Patel",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 32,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Brett Randell",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 23,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Oscar Mabin",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 41,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jake Gibson",
+     "overs": "2.1",
+     "maidens": 0,
+     "runs": 17,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Jayden Lennox",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 22,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Tom Bruce",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 3,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Josh Clarkson",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 3,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Katene Dalton Clarke",
+     "score": 71,
+     "over": "6.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Brett Hampton",
+     "score": 73,
+     "over": "7.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Nick Kelly",
+     "score": 75,
+     "over": "7.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Robert O Donnell",
+     "score": 108,
+     "over": "10.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ben Pomare",
+     "score": 110,
+     "over": "10.5"
+    },
+    {
+     "wicket": 6,
+     "batter": "Scott Kuggeleijn",
+     "score": 115,
+     "over": "11.3"
+    },
+    {
+     "wicket": 7,
+     "batter": "Xavier Bell",
+     "score": 145,
+     "over": "14.3"
+    },
+    {
+     "wicket": 8,
+     "batter": "Kristian Clarke",
+     "score": 157,
+     "over": "15.3"
+    },
+    {
+     "wicket": 9,
+     "batter": "Tim Pringle",
+     "score": 160,
+     "over": "15.6"
+    },
+    {
+     "wicket": 10,
+     "batter": "Josh Brown",
+     "score": 160,
+     "over": "16.1"
+    }
+   ],
+   "extras": {
+    "b": 4,
+    "lb": 0,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Central Districts won",
+ "winner": "Central Districts"
+}
