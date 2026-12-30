@@ -1,5 +1,25 @@
 {
   "_about": "Khel Now player id → Cricsheet register id, for players whose names the two write too differently to match (cricsim.khelnow link_players). Each checked by hand against the register: name, team and dates.",
+  "_names": {
+    "_about": "Register id → the name team sheets use for the player, where the register has no such name (cricsim.resolve).",
+    "5b7ab5a9": "Varun Chakaravarthy",
+    "b0482a1d": "N. Tilak Varma",
+    "470f446b": "Vaibhav Sooryavanshi",
+    "85e0cf10": "Prasidh Krishna",
+    "08548b13": "Kamindu Mendis",
+    "583ce32c": "Shree Charani",
+    "7298db76": "Renuka Thakur",
+    "b8527c3d": "Rasikh Salam Dar",
+    "7c3c0337": "Auqib Nabi Dar",
+    "c1e53c3f": "Smaran-R",
+    "9219eff0": "Jimmy Neesham",
+    "7a12be0a": "Katene Dalton Clarke",
+    "1e1a8922": "Kristian Clarke",
+    "a573ad7a": "Llew Johnson",
+    "46804558": "Aidan O’Connor",
+    "d04fc4a4": "Ni Luh Dewi",
+    "a0f612b6": "Thomas Andrews"
+  },
   "90910": "5b7ab5a9",
   "94429": "b0482a1d",
   "133475": "470f446b",
@@ -9,5 +29,11 @@
   "47899": "7298db76",
   "94090": "b8527c3d",
   "94089": "7c3c0337",
-  "111103": "c1e53c3f"
+  "111103": "c1e53c3f",
+  "31430": "9219eff0",
+  "93445": "7a12be0a",
+  "95505": "1e1a8922",
+  "93530": "a573ad7a",
+  "134942": "46804558",
+  "50835": "a0f612b6"
 }

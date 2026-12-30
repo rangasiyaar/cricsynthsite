@@ -677,6 +677,14 @@ def covered(i: dict, roster: dict[str, dict[str, str]]) -> bool:
     return all(team_key(t["name"], i["gender"]) in roster for t in i["teams"])
 
 
+# short forms that don't start like the name ("Tom" for Thomas)
+NICKNAMES = [set(x.split()) for x in (
+    "thomas tom tommy", "james jim jimmy jamie", "jacob jake", "william will bill billy", "robert rob bob bobby", "richard rick richie dick",
+    "michael mike mick mickey", "anthony tony", "edward ed eddie ted", "joseph joe joey", "john jack johnny jonathan jonny", "charles charlie",
+    "henry harry", "nicholas nick nic nicky", "alexander alexandra alex", "katherine kathryn catherine kate katie", "elizabeth liz beth ellie",
+    "andrew andy drew", "christopher chris kit", "stephen steven steve", "lawrence laurence larry laurie", "mohammad mohammed muhammad md mohd")]
+
+
 def _could_be(name: str, names) -> bool:
     """False when every spelled-out first name on a record is someone else's: "Gursimran Singh" isn't "Gurkeerat Singh",
     though surname and initial agree. Initials alone ("RR Pant") say nothing either way."""
@@ -687,6 +695,7 @@ def _could_be(name: str, names) -> bool:
                and not (n.split()[0].isupper() and len(n.split()[0]) <= 5)}
     words = set(tokens(name))
     return not spelled or any(x in words or x.startswith(first) or first.startswith(x)
+                              or any(first in g and x in g for g in NICKNAMES)
                               or SequenceMatcher(None, first, x).ratio() >= 0.75 for x in spelled)
 
 

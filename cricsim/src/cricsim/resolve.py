@@ -54,9 +54,12 @@ def candidates(con, parquet: Path, team: str | None, gender: str) -> list[dict]:
         LEFT JOIN read_parquet('{pl}') p ON p.player_id = x.player_id
         WHERE (x.team = ? OR ? IS NULL) AND m.gender = ? AND x.player_id IS NOT NULL
         GROUP BY x.player_id""", [team, team, gender]).fetchall()
+    sheet = json.loads(Path(__file__).with_name("player_links.json").read_text())["_names"]     # checked by hand
     out = []
     for pid, scored, last, n, reg, uniq, aliases in rows:
         names = {x for x in [scored, reg, uniq, *(aliases or [])] if x and (pid, x) not in WRONG_ALIASES}
+        if pid in sheet:
+            names.add(sheet[pid])
         out.append({"id": pid, "name": scored or reg, "last": str(last), "n": n, "names": names})
     return out
 

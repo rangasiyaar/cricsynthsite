@@ -252,3 +252,29 @@ def test_the_registers_wrong_overton_name_is_ignored(tmp_path):
     cands = candidates(con, tmp_path, "Melbourne Stars", "male")
     assert match_name("Craig Overton", cands)[0]["id"] == "e9987a94"
     assert match_name("Jamie Overton", cands)[0]["id"] == "59559bc2"
+
+
+def test_team_sheet_names_the_register_does_not_have(tmp_path):
+    """Once linked to their real record, these players must also be found by the name on the team sheet."""
+    import duckdb
+
+    from cricsim.resolve import candidates
+    con = duckdb.connect()
+    for d in ("match_players", "matches", "players"):
+        (tmp_path / d).mkdir()
+    con.execute(f"""COPY (SELECT * FROM (VALUES (1, '583ce32c', 'N Shree Charani', 'India'), (1, '7298db76', 'Renuka Singh', 'India'),
+        (1, 'zz', 'SN Thakur', 'India')) t(match_id, player_id, name, team)) TO '{tmp_path}/match_players/a.parquet'""")
+    con.execute(f"COPY (SELECT 1 AS match_id, DATE '2026-12-29' AS match_date, 'female' AS gender) TO '{tmp_path}/matches/a.parquet'")
+    con.execute(f"""COPY (SELECT * FROM (VALUES ('583ce32c', 'N Shree Charani', 'N Shree Charani', ['x'])) t(player_id, name, unique_name, aliases))
+        TO '{tmp_path}/players/a.parquet'""")
+    cands = candidates(con, tmp_path, "India", "female")
+    assert match_name("Shree Charani", cands)[0]["id"] == "583ce32c" and match_name("Renuka Thakur", cands)[0]["id"] == "7298db76"
+
+
+def test_every_hand_link_has_a_team_sheet_name():
+    import json
+    from pathlib import Path
+
+    import cricsim
+    d = json.loads((Path(cricsim.__file__).parent / "player_links.json").read_text())
+    assert {v for k, v in d.items() if not k.startswith("_")} <= {k for k in d["_names"] if not k.startswith("_")}
