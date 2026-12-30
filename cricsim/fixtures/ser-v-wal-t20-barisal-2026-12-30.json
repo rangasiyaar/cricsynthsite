@@ -12,34 +12,34 @@
   "city": "Barisal",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Walton won the toss and bowl first.",
   "teams": [
     {
       "name": "Seven Rings",
       "short": "SER",
       "players": [
-        "Anisul Islam Emon",
-        "Zakir Hasan",
-        "Saif Hassan",
         "Mushfiqur Rahim",
-        "Mohammad Mithun",
-        "Shamim Hossain Patwari",
+        "Saif Hassan",
         "Khaled Ahmed",
-        "Mahfuzur Rahman Rabby",
+        "Zakir Hasan",
+        "Shamim Hossain Patwari",
+        "Mohammad Mithun",
         "Sheikh Paevez Jibon",
+        "Mrittunjoy Chowdhury",
+        "Mahfuzur Rahman Rabby",
         "Rohanat Doullah Borson",
         "Tafsir Arafat Tasib"
       ],
       "roles": [
+        "BAT",
         "AR",
+        "BOWL",
         "BAT",
         "AR",
         "WK",
-        "BAT",
-        "AR",
         "BOWL",
         "AR",
-        "BOWL",
+        "AR",
         "BOWL",
         "BOWL"
       ],
@@ -63,28 +63,28 @@
       "short": "WAL",
       "players": [
         "Litton Das",
-        "Habibur Rahman Sohan",
-        "Ariful Islam",
-        "SM Meherob Hasan",
         "Mehidy Hasan Miraz",
-        "Samiun Basir Ratul",
+        "Ariful Islam",
         "Rizwan Chowdhury",
-        "Nasum Ahmed",
+        "Habibur Rahman Sohan",
         "Iqbal Hasan Emon",
+        "Nasum Ahmed",
         "Rony Talukdar",
-        "Rejaur Rahman Raja"
+        "Samiun Basir Ratul",
+        "SM Meherob Hasan",
+        "Ziaur Rahman"
       ],
       "roles": [
         "WK",
-        "BAT",
-        "BAT",
-        "AR",
-        "AR",
         "AR",
         "BAT",
-        "AR",
+        "BAT",
+        "BAT",
         "BOWL",
+        "AR",
         "BAT",
+        "AR",
+        "AR",
         "BOWL"
       ],
       "captain": "Mehidy Hasan Miraz",
@@ -107,7 +107,8 @@
     "kn": 42346,
     "url": "https://khelnow.com/live-cricket-score/seven-rings-vs-walton-d3-t20-trophy-30th-december-2026-42346",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "d3-t20-trophy-2026"
+  "series_id": "d3-t20-trophy-2026",
+  "batting_first": 0
 }
