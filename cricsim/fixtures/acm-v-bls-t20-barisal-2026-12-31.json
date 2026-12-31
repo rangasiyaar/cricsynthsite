@@ -12,34 +12,34 @@
   "city": "Barisal",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Blue Star won the toss and bowl first.",
   "teams": [
     {
       "name": "Acme",
       "short": "ACM",
       "players": [
-        "Mahmudullah",
-        "Zawad Abrar",
         "Parvez Hossain Emon",
-        "Ahrar Amin",
-        "Abdul Gaffar Saqlain",
-        "Ripon Mondol",
-        "Rakibul Hasan",
-        "Md Rubel",
+        "Zawad Abrar",
+        "Alamin Hossain",
         "Khalid Hasan",
+        "Mahmudullah",
+        "Ahrar Amin",
+        "Mosaddek Hossain Saikat",
+        "Md Rubel",
+        "Abdul Gaffar Saqlain",
         "Ruyel Miah",
-        "Mosaddek Hossain Saikat"
+        "Rakibul Hasan"
       ],
       "roles": [
-        "AR",
-        "BAT",
         "WK",
-        "AR",
-        "BOWL",
-        "BOWL",
-        "AR",
-        "BOWL",
         "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
         "BOWL",
         "AR"
       ],
@@ -64,20 +64,20 @@
       "players": [
         "Nurul Hasan",
         "Anamul Haque Bijoy",
-        "Afif Hossain",
-        "Mahfijul Islam",
         "Mahmudul Hasan Joy",
-        "Abu Hider",
-        "Mahedi Hasan",
-        "Nahid Rana",
+        "Sadikur Rahman",
+        "Iftakhar Hossain Ifti",
+        "Afif Hossain",
+        "Abu Hasim",
         "Sofor Ali",
         "Anamul Haque Anam",
-        "Easin Hossain"
+        "Easin Hossain",
+        "Nahid Rana"
       ],
       "roles": [
-        "BAT",
         "WK",
-        "AR",
+        "BAT",
+        "BAT",
         "BAT",
         "BAT",
         "AR",
@@ -107,7 +107,8 @@
     "kn": 42348,
     "url": "https://khelnow.com/live-cricket-score/acme-vs-blue-star-d3-t20-trophy-31st-december-2026-42348",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "d3-t20-trophy-2026"
+  "series_id": "d3-t20-trophy-2026",
+  "batting_first": 0
 }
