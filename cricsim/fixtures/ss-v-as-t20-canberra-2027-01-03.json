@@ -1,0 +1,112 @@
+{
+  "id": "ss-v-as-t20-canberra-2027-01-03",
+  "title": "Sydney Sixers v Adelaide Strikers",
+  "date": "2027-01-03",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 22nd Match",
+  "comp_key": "big-bash-league",
+  "venue": "Manuka Oval, Canberra",
+  "venue_search": "manuka oval",
+  "city": "Canberra",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Sydney Sixers",
+      "short": "SS",
+      "players": [
+        "Tim Seifert",
+        "Oliver Davies",
+        "Josh Philippe",
+        "Lachlan Shaw",
+        "Jack Edwards",
+        "Jordan Silk",
+        "Joel Davies",
+        "Ben Dwarshuis",
+        "Chris Jordan",
+        "Hayden Kerr",
+        "Sean Abbott"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Jack Edwards",
+      "squad": [
+        "Tim Seifert",
+        "Oliver Davies",
+        "Josh Philippe",
+        "Lachlan Shaw",
+        "Jack Edwards",
+        "Jordan Silk",
+        "Joel Davies",
+        "Ben Dwarshuis",
+        "Chris Jordan",
+        "Hayden Kerr",
+        "Sean Abbott"
+      ]
+    },
+    {
+      "name": "Adelaide Strikers",
+      "short": "AS",
+      "players": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jason Sangha",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Nathan McAndrew",
+        "Haris Rauf",
+        "Lloyd Pope"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Matthew Short",
+        "Ben Stokes",
+        "Mackenzie Harvey",
+        "Liam Scott",
+        "Mark Chapman",
+        "Jason Sangha",
+        "Jerrssis Wadia",
+        "Lachlan Bangs",
+        "Nathan McAndrew",
+        "Haris Rauf",
+        "Lloyd Pope"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40570,
+    "url": "https://khelnow.com/live-cricket-score/sydney-sixers-vs-adelaide-strikers-big-bash-league-3rd-january-2027-40570",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}
