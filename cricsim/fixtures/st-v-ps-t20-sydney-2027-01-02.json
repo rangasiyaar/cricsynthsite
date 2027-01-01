@@ -1,0 +1,111 @@
+{
+  "id": "st-v-ps-t20-sydney-2027-01-02",
+  "title": "Sydney Thunder v Perth Scorchers",
+  "date": "2027-01-02",
+  "start_time": "13:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 21st Match",
+  "comp_key": "big-bash-league",
+  "venue": "Sydney Showground Stadium, Sydney",
+  "venue_search": "sydney showground stadium",
+  "city": "Sydney",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Sydney Thunder",
+      "short": "ST",
+      "players": [
+        "David Warner",
+        "Cameron Bancroft",
+        "Matthew Gilkes",
+        "Sam Billings",
+        "Hugo Burdon",
+        "Chris Green",
+        "Daniel Sams",
+        "Thomas Andrews",
+        "Lockie Ferguson",
+        "Trent Boult",
+        "Tanveer Sangha"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "David Warner",
+        "Cameron Bancroft",
+        "Matthew Gilkes",
+        "Sam Billings",
+        "Hugo Burdon",
+        "Chris Green",
+        "Daniel Sams",
+        "Thomas Andrews",
+        "Lockie Ferguson",
+        "Trent Boult",
+        "Tanveer Sangha"
+      ]
+    },
+    {
+      "name": "Perth Scorchers",
+      "short": "PS",
+      "players": [
+        "Mitchell Marsh",
+        "Aneurin Donald",
+        "Cooper Connolly",
+        "Zak Crawley",
+        "Aaron Hardie",
+        "Will Malajczuk",
+        "Ashton Turner",
+        "Ashton Agar",
+        "Jhye Richardson",
+        "Lance Morris",
+        "Mahli Beardman"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Mitchell Marsh",
+        "Aneurin Donald",
+        "Cooper Connolly",
+        "Zak Crawley",
+        "Aaron Hardie",
+        "Will Malajczuk",
+        "Ashton Turner",
+        "Ashton Agar",
+        "Jhye Richardson",
+        "Lance Morris",
+        "Mahli Beardman"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40567,
+    "url": "https://khelnow.com/live-cricket-score/sydney-thunder-vs-perth-scorchers-big-bash-league-2nd-january-2027-40567",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "wf-v-ov-t20-wellington-2027-01-02",
+  "title": "Wellington Firebirds v Otago Volts",
+  "date": "2027-01-02",
+  "start_time": "08:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super Smash · 9th Match",
+  "comp_key": "super-smash",
+  "venue": "Basin Reserve, Wellington",
+  "venue_search": "basin reserve",
+  "city": "Wellington",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Wellington Firebirds",
+      "short": "WF",
+      "players": [
+        "Nick Greenwood",
+        "Sam Morgan",
+        "Muhammad Arslan Abbas",
+        "Callum McLachlan",
+        "Oscar Jackson",
+        "Jesse Tashkoff",
+        "Gareth Severin",
+        "Henry Shipley",
+        "Peter Younghusband",
+        "James Hartshorn",
+        "Yahya Zeb"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "squad": [
+        "Nick Greenwood",
+        "Sam Morgan",
+        "Muhammad Arslan Abbas",
+        "Callum McLachlan",
+        "Oscar Jackson",
+        "Jesse Tashkoff",
+        "Gareth Severin",
+        "Henry Shipley",
+        "Peter Younghusband",
+        "James Hartshorn",
+        "Yahya Zeb"
+      ]
+    },
+    {
+      "name": "Otago Volts",
+      "short": "OV",
+      "players": [
+        "Max Chu",
+        "Jack Boyle",
+        "Thorn Parkes",
+        "Jacob Cumming",
+        "Tom Jones",
+        "Troy Johnson",
+        "Ben Lockrose",
+        "Zac Cumming",
+        "Danru Ferns",
+        "Matthew Bacon",
+        "Jarrod McKay"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Max Chu",
+        "Jack Boyle",
+        "Thorn Parkes",
+        "Jacob Cumming",
+        "Tom Jones",
+        "Troy Johnson",
+        "Ben Lockrose",
+        "Zac Cumming",
+        "Danru Ferns",
+        "Matthew Bacon",
+        "Jarrod McKay"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42363,
+    "url": "https://khelnow.com/live-cricket-score/wellington-firebirds-vs-otago-volts-super-smash-2nd-january-2027-42363",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "super-smash-2026"
+}

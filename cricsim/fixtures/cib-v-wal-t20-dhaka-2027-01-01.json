@@ -1,0 +1,111 @@
+{
+  "id": "cib-v-wal-t20-dhaka-2027-01-01",
+  "title": "Citizens Bank v Walton",
+  "date": "2027-01-01",
+  "start_time": "13:15",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 14th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+  "venue_search": "shere bangla national stadium, mirpur",
+  "city": "Dhaka",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Citizens Bank",
+      "short": "CIB",
+      "players": [
+        "Irfan Shukkur",
+        "Anik Debbarma",
+        "Hasan Murad",
+        "Iqbal Hosen",
+        "Jaker Ali Anik",
+        "Jishan Alam",
+        "Leon Islam",
+        "Mohammad Naim Sheikh",
+        "Moin Khan",
+        "Sumon Khan",
+        "Tofael Ahmed"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR"
+      ],
+      "squad": [
+        "Irfan Shukkur",
+        "Anik Debbarma",
+        "Hasan Murad",
+        "Iqbal Hosen",
+        "Jaker Ali Anik",
+        "Jishan Alam",
+        "Leon Islam",
+        "Mohammad Naim Sheikh",
+        "Moin Khan",
+        "Sumon Khan",
+        "Tofael Ahmed"
+      ]
+    },
+    {
+      "name": "Walton",
+      "short": "WAL",
+      "players": [
+        "Litton Das",
+        "Mehidy Hasan Miraz",
+        "Ariful Islam",
+        "Rizwan Chowdhury",
+        "Habibur Rahman Sohan",
+        "Iqbal Hasan Emon",
+        "Nasum Ahmed",
+        "Rony Talukdar",
+        "Samiun Basir Ratul",
+        "SM Meherob Hasan",
+        "Ziaur Rahman"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "squad": [
+        "Litton Das",
+        "Mehidy Hasan Miraz",
+        "Ariful Islam",
+        "Rizwan Chowdhury",
+        "Habibur Rahman Sohan",
+        "Iqbal Hasan Emon",
+        "Nasum Ahmed",
+        "Rony Talukdar",
+        "Samiun Basir Ratul",
+        "SM Meherob Hasan",
+        "Ziaur Rahman"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42349,
+    "url": "https://khelnow.com/live-cricket-score/citizens-bank-vs-walton-d3-t20-trophy-1st-january-2027-42349",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}

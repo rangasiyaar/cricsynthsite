@@ -1,0 +1,111 @@
+{
+  "id": "ch-w-v-can-w-t20-new-plymouth-2027-01-02",
+  "title": "Central Hinds v Canterbury Magicians",
+  "date": "2027-01-02",
+  "start_time": "04:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Women's Super Smash · 8th Match",
+  "comp_key": "women-s-super-smash",
+  "venue": "Pukekura Park, New Plymouth",
+  "venue_search": "pukekura park",
+  "city": "New Plymouth",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Central Hinds",
+      "short": "CH-W",
+      "players": [
+        "Gaby Lewis",
+        "Georgia Kate Atkinson",
+        "Flora Devonshire",
+        "Grace Scrivens",
+        "Emma McLeod",
+        "Kerry-Anne Tomlinson",
+        "Hannah Rowe",
+        "Rosemary Mair",
+        "Kate Gaging",
+        "Ashtuti Kumar",
+        "Aniela Apperley"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "BOWL",
+        "BOWL",
+        "WK",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Gaby Lewis",
+        "Georgia Kate Atkinson",
+        "Flora Devonshire",
+        "Grace Scrivens",
+        "Emma McLeod",
+        "Kerry-Anne Tomlinson",
+        "Hannah Rowe",
+        "Rosemary Mair",
+        "Kate Gaging",
+        "Ashtuti Kumar",
+        "Aniela Apperley"
+      ]
+    },
+    {
+      "name": "Canterbury Magicians",
+      "short": "CAN-W",
+      "players": [
+        "Kate Anderson",
+        "Olivia Gain",
+        "Izzy Sharp",
+        "Bridget Patterson",
+        "Abigale Gerken",
+        "Eleanor Larosa",
+        "Kate Chandler",
+        "Ciara Hartland",
+        "Sarah Asmussen",
+        "Gabby Sullivan",
+        "Stella Cornelius"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Kate Anderson",
+        "Olivia Gain",
+        "Izzy Sharp",
+        "Bridget Patterson",
+        "Abigale Gerken",
+        "Eleanor Larosa",
+        "Kate Chandler",
+        "Ciara Hartland",
+        "Sarah Asmussen",
+        "Gabby Sullivan",
+        "Stella Cornelius"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42146,
+    "url": "https://khelnow.com/live-cricket-score/central-hinds-vs-canterbury-magicians-women's-super-smash-1st-january-2027-42146",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "women-s-super-smash-2026"
+}

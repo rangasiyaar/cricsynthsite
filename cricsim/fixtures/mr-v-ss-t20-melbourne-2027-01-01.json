@@ -1,0 +1,111 @@
+{
+  "id": "mr-v-ss-t20-melbourne-2027-01-01",
+  "title": "Melbourne Renegades v Sydney Sixers",
+  "date": "2027-01-01",
+  "start_time": "10:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 19th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Melbourne Cricket Ground, Melbourne",
+  "venue_search": "melbourne cricket ground",
+  "city": "Melbourne",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Melbourne Renegades",
+      "short": "MR",
+      "players": [
+        "Jake Fraser-McGurk",
+        "Harry Dixon",
+        "Jonny Bairstow",
+        "Michael Bracewell",
+        "Will Sutherland",
+        "Ben Manenti",
+        "Tom Stewart Rogers",
+        "Matt Hennig",
+        "Callum Stow",
+        "Mustafizur Rahman",
+        "Harry Manenti"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "WK",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "squad": [
+        "Jake Fraser-McGurk",
+        "Harry Dixon",
+        "Jonny Bairstow",
+        "Michael Bracewell",
+        "Will Sutherland",
+        "Ben Manenti",
+        "Tom Stewart Rogers",
+        "Matt Hennig",
+        "Callum Stow",
+        "Mustafizur Rahman",
+        "Harry Manenti"
+      ]
+    },
+    {
+      "name": "Sydney Sixers",
+      "short": "SS",
+      "players": [
+        "Oliver Davies",
+        "Josh Philippe",
+        "Lachlan Shaw",
+        "Jack Edwards",
+        "Jordan Silk",
+        "Joel Davies",
+        "Ben Dwarshuis",
+        "Chris Jordan",
+        "Sean Abbott",
+        "Jafer Chohan",
+        "Jake Scott"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "squad": [
+        "Oliver Davies",
+        "Josh Philippe",
+        "Lachlan Shaw",
+        "Jack Edwards",
+        "Jordan Silk",
+        "Joel Davies",
+        "Ben Dwarshuis",
+        "Chris Jordan",
+        "Sean Abbott",
+        "Jafer Chohan",
+        "Jake Scott"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40561,
+    "url": "https://khelnow.com/live-cricket-score/melbourne-renegades-vs-sydney-sixers-big-bash-league-1st-january-2027-40561",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}

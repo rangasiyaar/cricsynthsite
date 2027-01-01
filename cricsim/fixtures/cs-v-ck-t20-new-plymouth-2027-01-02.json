@@ -1,0 +1,111 @@
+{
+  "id": "cs-v-ck-t20-new-plymouth-2027-01-02",
+  "title": "Central Districts v Canterbury Kings",
+  "date": "2027-01-02",
+  "start_time": "08:15",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super Smash · 7th Match",
+  "comp_key": "super-smash",
+  "venue": "Pukekura Park, New Plymouth",
+  "venue_search": "pukekura park",
+  "city": "New Plymouth",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Central Districts",
+      "short": "CS",
+      "players": [
+        "Curtis Heaphy",
+        "Llew Johnson",
+        "Dane Cleaver",
+        "Tom Bruce",
+        "Josh Clarkson",
+        "Sam Cassidy",
+        "Jake Gibson",
+        "Jayden Lennox",
+        "Ajaz Patel",
+        "Brett Randell",
+        "Oscar Mabin"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BAT"
+      ],
+      "squad": [
+        "Curtis Heaphy",
+        "Llew Johnson",
+        "Dane Cleaver",
+        "Tom Bruce",
+        "Josh Clarkson",
+        "Sam Cassidy",
+        "Jake Gibson",
+        "Jayden Lennox",
+        "Ajaz Patel",
+        "Brett Randell",
+        "Oscar Mabin"
+      ]
+    },
+    {
+      "name": "Canterbury Kings",
+      "short": "CK",
+      "players": [
+        "Mitchell Hay",
+        "Rhys Mariu",
+        "Chad Bowes",
+        "Leo Carter",
+        "Matt Boyle",
+        "Angus McKenzie",
+        "Cole McConchie",
+        "Raunaq Kapur",
+        "Matt Rowe",
+        "Lachie Harper",
+        "Fraser Sheat"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "squad": [
+        "Mitchell Hay",
+        "Rhys Mariu",
+        "Chad Bowes",
+        "Leo Carter",
+        "Matt Boyle",
+        "Angus McKenzie",
+        "Cole McConchie",
+        "Raunaq Kapur",
+        "Matt Rowe",
+        "Lachie Harper",
+        "Fraser Sheat"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42361,
+    "url": "https://khelnow.com/live-cricket-score/central-districts-vs-canterbury-kings-super-smash-2nd-january-2027-42361",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "super-smash-2026"
+}

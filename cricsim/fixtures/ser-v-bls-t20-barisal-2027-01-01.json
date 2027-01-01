@@ -1,0 +1,111 @@
+{
+  "id": "ser-v-bls-t20-barisal-2027-01-01",
+  "title": "Seven Rings v Blue Star",
+  "date": "2027-01-01",
+  "start_time": "18:15",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · 15th Match",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Kobi Jibanananda Das Stadium, Barisal",
+  "venue_search": "kobi jibanananda das stadium",
+  "city": "Barisal",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Seven Rings",
+      "short": "SER",
+      "players": [
+        "Mushfiqur Rahim",
+        "Saif Hassan",
+        "Khaled Ahmed",
+        "Zakir Hasan",
+        "Shamim Hossain Patwari",
+        "Mohammad Mithun",
+        "Sheikh Paevez Jibon",
+        "Mrittunjoy Chowdhury",
+        "Mahfuzur Rahman Rabby",
+        "Rohanat Doullah Borson",
+        "Tafsir Arafat Tasib"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "BOWL",
+        "BAT",
+        "AR",
+        "WK",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Mushfiqur Rahim",
+        "Saif Hassan",
+        "Khaled Ahmed",
+        "Zakir Hasan",
+        "Shamim Hossain Patwari",
+        "Mohammad Mithun",
+        "Sheikh Paevez Jibon",
+        "Mrittunjoy Chowdhury",
+        "Mahfuzur Rahman Rabby",
+        "Rohanat Doullah Borson",
+        "Tafsir Arafat Tasib"
+      ]
+    },
+    {
+      "name": "Blue Star",
+      "short": "BLS",
+      "players": [
+        "Nurul Hasan",
+        "Anamul Haque Bijoy",
+        "Mahmudul Hasan Joy",
+        "Sadikur Rahman",
+        "Iftakhar Hossain Ifti",
+        "Afif Hossain",
+        "Abu Hasim",
+        "Sofor Ali",
+        "Anamul Haque Anam",
+        "Easin Hossain",
+        "Nahid Rana"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Nurul Hasan",
+        "Anamul Haque Bijoy",
+        "Mahmudul Hasan Joy",
+        "Sadikur Rahman",
+        "Iftakhar Hossain Ifti",
+        "Afif Hossain",
+        "Abu Hasim",
+        "Sofor Ali",
+        "Anamul Haque Anam",
+        "Easin Hossain",
+        "Nahid Rana"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42350,
+    "url": "https://khelnow.com/live-cricket-score/seven-rings-vs-blue-star-d3-t20-trophy-1st-january-2027-42350",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
