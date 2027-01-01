@@ -1,0 +1,111 @@
+{
+  "id": "kar-v-guj-odi-vizianagaram-2027-01-03",
+  "title": "Karnataka v Gujarat",
+  "date": "2027-01-03",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Quarter Final 4",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "Dr PVG Raju ACA Sports Complex, Vizianagaram",
+  "venue_search": "dr pvg raju aca sports complex",
+  "city": "Vizianagaram",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Karnataka",
+      "short": "KAR",
+      "players": [
+        "Nikin Jose",
+        "Mayank Agarwal",
+        "Karun Nair",
+        "KV Aneesh",
+        "Smaran-R",
+        "Anvay Dravid",
+        "Manvanth Kumar",
+        "Abhilash Shetty",
+        "Vidhwath Kaverappa",
+        "Shreyas Gopal",
+        "Shreesha Achar"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Nikin Jose",
+        "Mayank Agarwal",
+        "Karun Nair",
+        "KV Aneesh",
+        "Smaran-R",
+        "Anvay Dravid",
+        "Manvanth Kumar",
+        "Abhilash Shetty",
+        "Vidhwath Kaverappa",
+        "Shreyas Gopal",
+        "Shreesha Achar"
+      ]
+    },
+    {
+      "name": "Gujarat",
+      "short": "GUJ",
+      "players": [
+        "Aarya Desai",
+        "Smit Patel",
+        "Urvil Patel",
+        "Jaymeet Patel",
+        "Ahaan Poddar",
+        "Priyesh Patel",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Chintan Gaja",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla"
+      ],
+      "roles": [
+        "BAT",
+        "BOWL",
+        "WK",
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Aarya Desai",
+        "Smit Patel",
+        "Urvil Patel",
+        "Jaymeet Patel",
+        "Ahaan Poddar",
+        "Priyesh Patel",
+        "Ashutosh Sharma",
+        "Vishal Jayswal",
+        "Chintan Gaja",
+        "Ravi Bishnoi",
+        "Arzan Nagwaswalla"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42327,
+    "url": "https://khelnow.com/live-cricket-score/karnataka-vs-gujarat-vijay-hazare-trophy-elite-3rd-january-2027-42327",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}

@@ -1,0 +1,111 @@
+{
+  "id": "pun-v-and-odi-mangalagiri-2027-01-03",
+  "title": "Punjab v Andhra",
+  "date": "2027-01-03",
+  "start_time": "09:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Vijay Hazare Trophy Elite · Quarter Final 3",
+  "comp_key": "vijay-hazare-trophy-elite",
+  "venue": "ACA International Stadium, Mangalagiri",
+  "venue_search": "aca international stadium",
+  "city": "Mangalagiri",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Punjab",
+      "short": "PUN",
+      "players": [
+        "Sahaj Dhawan",
+        "Prabhsimran Singh",
+        "Arjun Rajput",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Sukhdeep Singh Bajwa",
+        "Harpreet Brar",
+        "Havneet Singh",
+        "Gursimran Singh"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR"
+      ],
+      "squad": [
+        "Sahaj Dhawan",
+        "Prabhsimran Singh",
+        "Arjun Rajput",
+        "Anmolpreet Singh",
+        "Uday Saharan",
+        "Ramandeep Singh",
+        "Sanvir Singh",
+        "Sukhdeep Singh Bajwa",
+        "Harpreet Brar",
+        "Havneet Singh",
+        "Gursimran Singh"
+      ]
+    },
+    {
+      "name": "Andhra",
+      "short": "AND",
+      "players": [
+        "M Hemanth Reddy",
+        "CR Gnaneshwar",
+        "Shaik Rasheed",
+        "Marathala Dhanush",
+        "Nitish Kumar Reddy",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KS Narasimha Raju",
+        "Tripurana Vijay",
+        "Satyanarayana Raju",
+        "T Bharath"
+      ],
+      "roles": [
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "WK",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "M Hemanth Reddy",
+        "CR Gnaneshwar",
+        "Shaik Rasheed",
+        "Marathala Dhanush",
+        "Nitish Kumar Reddy",
+        "Ashwin Hebbar",
+        "SDNV Prasad",
+        "KS Narasimha Raju",
+        "Tripurana Vijay",
+        "Satyanarayana Raju",
+        "T Bharath"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42328,
+    "url": "https://khelnow.com/live-cricket-score/punjab-vs-andhra-vijay-hazare-trophy-elite-3rd-january-2027-42328",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "vijay-hazare-trophy-elite-2026"
+}
