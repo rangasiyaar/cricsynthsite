@@ -12,25 +12,26 @@
   "city": "Melbourne",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sydney Sixers won the toss and bat first.",
   "teams": [
     {
       "name": "Melbourne Renegades",
       "short": "MR",
       "players": [
         "Jake Fraser-McGurk",
+        "Josh Brown",
         "Harry Dixon",
         "Jonny Bairstow",
         "Michael Bracewell",
         "Will Sutherland",
+        "Harry Manenti",
         "Ben Manenti",
         "Tom Stewart Rogers",
         "Matt Hennig",
-        "Callum Stow",
-        "Mustafizur Rahman",
-        "Harry Manenti"
+        "Mustafizur Rahman"
       ],
       "roles": [
+        "BAT",
         "BAT",
         "AR",
         "WK",
@@ -38,10 +39,9 @@
         "AR",
         "AR",
         "AR",
+        "AR",
         "BOWL",
-        "BOWL",
-        "BOWL",
-        "AR"
+        "BOWL"
       ],
       "squad": [
         "Jake Fraser-McGurk",
@@ -55,12 +55,14 @@
         "Callum Stow",
         "Mustafizur Rahman",
         "Harry Manenti"
-      ]
+      ],
+      "captain": "Will Sutherland"
     },
     {
       "name": "Sydney Sixers",
       "short": "SS",
       "players": [
+        "Tim Seifert",
         "Oliver Davies",
         "Josh Philippe",
         "Lachlan Shaw",
@@ -69,11 +71,11 @@
         "Joel Davies",
         "Ben Dwarshuis",
         "Chris Jordan",
-        "Sean Abbott",
-        "Jafer Chohan",
-        "Jake Scott"
+        "Hayden Kerr",
+        "Sean Abbott"
       ],
       "roles": [
+        "BAT",
         "BAT",
         "WK",
         "BAT",
@@ -82,9 +84,8 @@
         "AR",
         "BOWL",
         "AR",
-        "BOWL",
-        "BOWL",
-        "AR"
+        "AR",
+        "BOWL"
       ],
       "squad": [
         "Oliver Davies",
@@ -98,14 +99,16 @@
         "Sean Abbott",
         "Jafer Chohan",
         "Jake Scott"
-      ]
+      ],
+      "captain": "Jack Edwards"
     }
   ],
   "live": {
     "kn": 40561,
     "url": "https://khelnow.com/live-cricket-score/melbourne-renegades-vs-sydney-sixers-big-bash-league-1st-january-2027-40561",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 1
 }
