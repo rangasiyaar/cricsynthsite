@@ -1,0 +1,111 @@
+{
+  "id": "can-w-v-ota-w-t20-christchurch-2027-01-04",
+  "title": "Canterbury Magicians v Otago Sparks",
+  "date": "2027-01-04",
+  "start_time": "06:30",
+  "format": "T20",
+  "gender": "female",
+  "competition": "Women's Super Smash · 12th Match",
+  "comp_key": "women-s-super-smash",
+  "venue": "Hagley Oval, Christchurch",
+  "venue_search": "hagley oval",
+  "city": "Christchurch",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Canterbury Magicians",
+      "short": "CAN-W",
+      "players": [
+        "Kate Anderson",
+        "Olivia Gain",
+        "Izzy Sharp",
+        "Bridget Patterson",
+        "Abigale Gerken",
+        "Eleanor Larosa",
+        "Kate Chandler",
+        "Ciara Hartland",
+        "Sarah Asmussen",
+        "Gabby Sullivan",
+        "Stella Cornelius"
+      ],
+      "roles": [
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Kate Anderson",
+        "Olivia Gain",
+        "Izzy Sharp",
+        "Bridget Patterson",
+        "Abigale Gerken",
+        "Eleanor Larosa",
+        "Kate Chandler",
+        "Ciara Hartland",
+        "Sarah Asmussen",
+        "Gabby Sullivan",
+        "Stella Cornelius"
+      ]
+    },
+    {
+      "name": "Otago Sparks",
+      "short": "OTA-W",
+      "players": [
+        "Bella James",
+        "Suzie Bates",
+        "Anna Browning",
+        "Laura Harris",
+        "Polly Inglis",
+        "Anika Todd",
+        "Hannah Darlington",
+        "Poppy Jay Watkins",
+        "Eden Carson",
+        "Emma Black",
+        "Louisa KotKamp"
+      ],
+      "roles": [
+        "BAT",
+        "AR",
+        "AR",
+        "BAT",
+        "WK",
+        "AR",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR"
+      ],
+      "squad": [
+        "Bella James",
+        "Suzie Bates",
+        "Anna Browning",
+        "Laura Harris",
+        "Polly Inglis",
+        "Anika Todd",
+        "Hannah Darlington",
+        "Poppy Jay Watkins",
+        "Eden Carson",
+        "Emma Black",
+        "Louisa KotKamp"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42150,
+    "url": "https://khelnow.com/live-cricket-score/canterbury-magicians-vs-otago-sparks-women's-super-smash-4th-january-2027-42150",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "women-s-super-smash-2026"
+}
