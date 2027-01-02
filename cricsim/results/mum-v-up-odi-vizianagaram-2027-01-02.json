@@ -1,0 +1,361 @@
+{
+ "id": "mum-v-up-odi-vizianagaram-2027-01-02",
+ "innings": [
+  {
+   "team": "Uttar Pradesh",
+   "runs": 327,
+   "wickets": 8,
+   "overs": "50",
+   "batting": [
+    {
+     "name": "Abhishek Goswami",
+     "dismissal": "lbw b TU Deshpande",
+     "runs": 4,
+     "balls": 5,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Aryan Juyal",
+     "dismissal": "c I Umair b S Dube",
+     "runs": 11,
+     "balls": 22,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Prince Yadav",
+     "dismissal": "st Hardik Tamore b M Khan",
+     "runs": 60,
+     "balls": 65,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Priyam Garg",
+     "dismissal": "runout (M Khan / S Shedge)",
+     "runs": 53,
+     "balls": 58,
+     "fours": 5,
+     "sixes": 1
+    },
+    {
+     "name": "Rinku Singh",
+     "dismissal": "c S Khan b TU Deshpande",
+     "runs": 84,
+     "balls": 71,
+     "fours": 4,
+     "sixes": 5
+    },
+    {
+     "name": "Sameer Rizvi",
+     "dismissal": "c M Khan b TU Deshpande",
+     "runs": 60,
+     "balls": 48,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Prashant Veer",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Bhuvneshwar Kumar",
+     "dismissal": "c S Khan b I Umair",
+     "runs": 4,
+     "balls": 7,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Kartik Yadav",
+     "dismissal": "c S Shedge b TU Deshpande",
+     "runs": 21,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 3
+    },
+    {
+     "name": "Zeeshan Ansari",
+     "dismissal": "not out",
+     "runs": 1,
+     "balls": 1,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tushar Deshpande",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 52,
+     "wickets": 4,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Irfan Umair",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 72,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Shivam Dube",
+     "overs": "10",
+     "maidens": 1,
+     "runs": 65,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Suryansh Shedge",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 18,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Musheer Khan",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 58,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Shams Mulani",
+     "overs": "9",
+     "maidens": 0,
+     "runs": 59,
+     "wickets": 0,
+     "no_balls": 1,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Abhishek Goswami",
+     "score": 5,
+     "over": "0.5"
+    },
+    {
+     "wicket": 2,
+     "batter": "Aryan Juyal",
+     "score": 23,
+     "over": "5.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Prince Yadav",
+     "score": 130,
+     "over": "24.2"
+    },
+    {
+     "wicket": 4,
+     "batter": "Priyam Garg",
+     "score": 134,
+     "over": "26.3"
+    },
+    {
+     "wicket": 5,
+     "batter": "Rinku Singh",
+     "score": 263,
+     "over": "43.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Sameer Rizvi",
+     "score": 282,
+     "over": "45.1"
+    },
+    {
+     "wicket": 7,
+     "batter": "Bhuvneshwar Kumar",
+     "score": 289,
+     "over": "46.5"
+    },
+    {
+     "wicket": 8,
+     "batter": "Kartik Yadav",
+     "score": 319,
+     "over": "49.2"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 3,
+    "w": 4,
+    "nb": 1,
+    "p": 0
+   },
+   "powerplay_runs": 34
+  },
+  {
+   "team": "Mumbai",
+   "runs": 330,
+   "wickets": 4,
+   "overs": "41.5",
+   "batting": [
+    {
+     "name": "Yashasvi Jaiswal",
+     "dismissal": "c A Goswami b P Veer",
+     "runs": 117,
+     "balls": 71,
+     "fours": 10,
+     "sixes": 9
+    },
+    {
+     "name": "Angkrish Raghuvanshi",
+     "dismissal": "c R Singh b Z Ansari",
+     "runs": 13,
+     "balls": 29,
+     "fours": 2,
+     "sixes": 0
+    },
+    {
+     "name": "Divyaansh Saxena",
+     "dismissal": "c R Singh b P Veer",
+     "runs": 67,
+     "balls": 65,
+     "fours": 9,
+     "sixes": 0
+    },
+    {
+     "name": "Musheer Khan",
+     "dismissal": "not out",
+     "runs": 45,
+     "balls": 44,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Sarfaraz Khan",
+     "dismissal": "c & b Z Ansari",
+     "runs": 66,
+     "balls": 34,
+     "fours": 5,
+     "sixes": 6
+    },
+    {
+     "name": "Shivam Dube",
+     "dismissal": "not out",
+     "runs": 17,
+     "balls": 10,
+     "fours": 2,
+     "sixes": 1
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Bhuvneshwar Kumar",
+     "overs": "6",
+     "maidens": 0,
+     "runs": 50,
+     "wickets": 0,
+     "no_balls": 2,
+     "wides": 1
+    },
+    {
+     "name": "Karan Chaudhary",
+     "overs": "7",
+     "maidens": 1,
+     "runs": 54,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kartik Yadav",
+     "overs": "5",
+     "maidens": 0,
+     "runs": 44,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Zeeshan Ansari",
+     "overs": "10",
+     "maidens": 0,
+     "runs": 65,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Prince Yadav",
+     "overs": "1",
+     "maidens": 0,
+     "runs": 10,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Rinku Singh",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 38,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Prashant Veer",
+     "overs": "8.5",
+     "maidens": 0,
+     "runs": 68,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Angkrish Raghuvanshi",
+     "score": 75,
+     "over": "10.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Yashasvi Jaiswal",
+     "score": 176,
+     "over": "22.4"
+    },
+    {
+     "wicket": 3,
+     "batter": "Divyaansh Saxena",
+     "score": 232,
+     "over": "31.5"
+    },
+    {
+     "wicket": 4,
+     "batter": "Sarfaraz Khan",
+     "score": 306,
+     "over": "38.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 1,
+    "w": 2,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ]
+}
