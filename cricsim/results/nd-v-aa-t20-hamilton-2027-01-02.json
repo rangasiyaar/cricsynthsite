@@ -1,0 +1,360 @@
+{
+ "id": "nd-v-aa-t20-hamilton-2027-01-02",
+ "innings": [
+  {
+   "team": "Auckland Aces",
+   "runs": 224,
+   "wickets": 7,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Dale Phillips",
+     "dismissal": "c H Cooper b Kristian Clarke",
+     "runs": 80,
+     "balls": 44,
+     "fours": 8,
+     "sixes": 4
+    },
+    {
+     "name": "Simon Keene",
+     "dismissal": "c X Bell b H Cooper",
+     "runs": 36,
+     "balls": 19,
+     "fours": 4,
+     "sixes": 3
+    },
+    {
+     "name": "Sean Solia",
+     "dismissal": "b H Cooper",
+     "runs": 4,
+     "balls": 2,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Lachlan Stackpole",
+     "dismissal": "c X Bell b J Brown",
+     "runs": 20,
+     "balls": 12,
+     "fours": 0,
+     "sixes": 2
+    },
+    {
+     "name": "Ryan Harrison",
+     "dismissal": "c NF Kelly b Brett Hampton",
+     "runs": 40,
+     "balls": 20,
+     "fours": 1,
+     "sixes": 4
+    },
+    {
+     "name": "Jimmy Neesham",
+     "dismissal": "c X Bell b Kristian Clarke",
+     "runs": 1,
+     "balls": 3,
+     "fours": 0,
+     "sixes": 0
+    },
+    {
+     "name": "Cam Fletcher",
+     "dismissal": "not out",
+     "runs": 32,
+     "balls": 18,
+     "fours": 4,
+     "sixes": 1
+    },
+    {
+     "name": "Jock McKenzie",
+     "dismissal": "c KD Clarke b Brett Hampton",
+     "runs": 2,
+     "balls": 2,
+     "fours": 0,
+     "sixes": 0
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Tim Pringle",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Kristian Clarke",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 37,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 2
+    },
+    {
+     "name": "Brett Hampton",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 36,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Josh Brown",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Flynn Morey",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 34,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Henry Cooper",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 40,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 0
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Simon Keene",
+     "score": 91,
+     "over": "7.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Sean Solia",
+     "score": 95,
+     "over": "7.6"
+    },
+    {
+     "wicket": 3,
+     "batter": "Lachlan Stackpole",
+     "score": 135,
+     "over": "11.6"
+    },
+    {
+     "wicket": 4,
+     "batter": "Dale Phillips",
+     "score": 146,
+     "over": "13.1"
+    },
+    {
+     "wicket": 5,
+     "batter": "Jimmy Neesham",
+     "score": 151,
+     "over": "13.6"
+    },
+    {
+     "wicket": 6,
+     "batter": "Ryan Harrison",
+     "score": 222,
+     "over": "19.4"
+    },
+    {
+     "wicket": 7,
+     "batter": "Jock McKenzie",
+     "score": 224,
+     "over": "19.6"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 5,
+    "w": 4,
+    "nb": 0,
+    "p": 0
+   },
+   "powerplay_runs": 74
+  },
+  {
+   "team": "Northern Districts",
+   "runs": 184,
+   "wickets": 6,
+   "overs": "20",
+   "batting": [
+    {
+     "name": "Katene Dalton Clarke",
+     "dismissal": "c Jock McKenzie b R Harrison",
+     "runs": 7,
+     "balls": 10,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Brett Hampton",
+     "dismissal": "c DN Phillips b S Dixit",
+     "runs": 25,
+     "balls": 14,
+     "fours": 2,
+     "sixes": 2
+    },
+    {
+     "name": "Nick Kelly",
+     "dismissal": "b J Neesham",
+     "runs": 44,
+     "balls": 22,
+     "fours": 6,
+     "sixes": 2
+    },
+    {
+     "name": "Robert O Donnell",
+     "dismissal": "c R Harrison b S Dixit",
+     "runs": 15,
+     "balls": 18,
+     "fours": 1,
+     "sixes": 0
+    },
+    {
+     "name": "Xavier Bell",
+     "dismissal": "b A Ashok",
+     "runs": 10,
+     "balls": 8,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Ben Pomare",
+     "dismissal": "c Simon Keene b A Ashok",
+     "runs": 11,
+     "balls": 10,
+     "fours": 0,
+     "sixes": 1
+    },
+    {
+     "name": "Kristian Clarke",
+     "dismissal": "not out",
+     "runs": 46,
+     "balls": 25,
+     "fours": 6,
+     "sixes": 1
+    },
+    {
+     "name": "Tim Pringle",
+     "dismissal": "not out",
+     "runs": 21,
+     "balls": 14,
+     "fours": 0,
+     "sixes": 2
+    }
+   ],
+   "bowling": [
+    {
+     "name": "Ben Lister",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 29,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Simon Keene",
+     "overs": "2",
+     "maidens": 0,
+     "runs": 26,
+     "wickets": 0,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Jimmy Neesham",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 20,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 0
+    },
+    {
+     "name": "Adithya Ashok",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 31,
+     "wickets": 2,
+     "no_balls": 1,
+     "wides": 1
+    },
+    {
+     "name": "Ryan Harrison",
+     "overs": "3",
+     "maidens": 0,
+     "runs": 35,
+     "wickets": 1,
+     "no_balls": 0,
+     "wides": 1
+    },
+    {
+     "name": "Siddhesh Dixit",
+     "overs": "4",
+     "maidens": 0,
+     "runs": 43,
+     "wickets": 2,
+     "no_balls": 0,
+     "wides": 1
+    }
+   ],
+   "fall_of_wickets": [
+    {
+     "wicket": 1,
+     "batter": "Brett Hampton",
+     "score": 28,
+     "over": "3.4"
+    },
+    {
+     "wicket": 2,
+     "batter": "Katene Dalton Clarke",
+     "score": 38,
+     "over": "4.2"
+    },
+    {
+     "wicket": 3,
+     "batter": "Nick Kelly",
+     "score": 92,
+     "over": "10.1"
+    },
+    {
+     "wicket": 4,
+     "batter": "Robert O Donnell",
+     "score": 96,
+     "over": "11.2"
+    },
+    {
+     "wicket": 5,
+     "batter": "Ben Pomare",
+     "score": 115,
+     "over": "13.2"
+    },
+    {
+     "wicket": 6,
+     "batter": "Xavier Bell",
+     "score": 116,
+     "over": "13.4"
+    }
+   ],
+   "extras": {
+    "b": 0,
+    "lb": 0,
+    "w": 3,
+    "nb": 2,
+    "p": 0
+   }
+  }
+ ],
+ "result": "Auckland Aces won",
+ "winner": "Auckland Aces"
+}
