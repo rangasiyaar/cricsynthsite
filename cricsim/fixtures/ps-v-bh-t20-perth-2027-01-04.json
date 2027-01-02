@@ -1,0 +1,113 @@
+{
+  "id": "ps-v-bh-t20-perth-2027-01-04",
+  "title": "Perth Scorchers v Brisbane Heat",
+  "date": "2027-01-04",
+  "start_time": "15:45",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Big Bash League · 24th Match",
+  "comp_key": "big-bash-league",
+  "venue": "Perth Stadium, Perth",
+  "venue_search": "perth stadium",
+  "city": "Perth",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Perth Scorchers",
+      "short": "PS",
+      "players": [
+        "Aneurin Donald",
+        "Cooper Connolly",
+        "Zak Crawley",
+        "Aaron Hardie",
+        "Ashton Turner",
+        "Will Malajczuk",
+        "Ashton Agar",
+        "Joel Paris",
+        "Lance Morris",
+        "Mahli Beardman",
+        "Calvin Harrison"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR"
+      ],
+      "captain": "Ashton Turner",
+      "squad": [
+        "Aneurin Donald",
+        "Cooper Connolly",
+        "Zak Crawley",
+        "Aaron Hardie",
+        "Ashton Turner",
+        "Will Malajczuk",
+        "Ashton Agar",
+        "Joel Paris",
+        "Lance Morris",
+        "Mahli Beardman",
+        "Calvin Harrison"
+      ]
+    },
+    {
+      "name": "Brisbane Heat",
+      "short": "BH",
+      "players": [
+        "Jimmy Peirson",
+        "Hugh Weibgen",
+        "Tim Robinson",
+        "Marnus Labuschagne",
+        "Bevon Jacobs",
+        "Nathan McSweeney",
+        "Max Bryant",
+        "Tom Curran",
+        "Callum Vidler",
+        "Spencer Johnson",
+        "Xavier Bartlett"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BAT",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Nathan McSweeney",
+      "squad": [
+        "Jimmy Peirson",
+        "Hugh Weibgen",
+        "Tim Robinson",
+        "Marnus Labuschagne",
+        "Bevon Jacobs",
+        "Nathan McSweeney",
+        "Max Bryant",
+        "Tom Curran",
+        "Callum Vidler",
+        "Spencer Johnson",
+        "Xavier Bartlett"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 40577,
+    "url": "https://khelnow.com/live-cricket-score/perth-scorchers-vs-brisbane-heat-big-bash-league-4th-january-2027-40577",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "big-bash-league-2026"
+}
