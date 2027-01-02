@@ -1,0 +1,111 @@
+{
+  "id": "ind-v-zim-odi-kolkata-2027-01-03",
+  "title": "India v Zimbabwe",
+  "date": "2027-01-03",
+  "start_time": "14:00",
+  "format": "OD",
+  "gender": "male",
+  "competition": "Zimbabwe tour of India · 1st Match",
+  "comp_key": "intl-international-OD",
+  "venue": "Eden Gardens, Kolkata",
+  "venue_search": "eden gardens",
+  "city": "Kolkata",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "India",
+      "short": "IND",
+      "players": [
+        "Vaibhav Sooryavanshi",
+        "Abhishek Sharma",
+        "Ishan Kishan",
+        "Shreyas Iyer",
+        "N. Tilak Varma",
+        "Naman Dhir",
+        "Shivam Dube",
+        "Axar Patel",
+        "Gurnoor Singh Brar",
+        "Varun Chakaravarthy",
+        "Mohammed Siraj"
+      ],
+      "roles": [
+        "BAT",
+        "BAT",
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Vaibhav Sooryavanshi",
+        "Abhishek Sharma",
+        "Ishan Kishan",
+        "Shreyas Iyer",
+        "N. Tilak Varma",
+        "Naman Dhir",
+        "Shivam Dube",
+        "Axar Patel",
+        "Gurnoor Singh Brar",
+        "Varun Chakaravarthy",
+        "Mohammed Siraj"
+      ]
+    },
+    {
+      "name": "Zimbabwe",
+      "short": "ZIM",
+      "players": [
+        "Brian Bennett",
+        "Innocent Kaia",
+        "Sikandar Raza",
+        "Ryan Burl",
+        "Tadiwanashe Marumani",
+        "Wessly Madhevere",
+        "Tafadzwa Tsiga",
+        "Ernest Masuku",
+        "Newman Nyamhuri",
+        "Vincent Masekesa",
+        "Blessing Muzarabani"
+      ],
+      "roles": [
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "WK",
+        "AR",
+        "WK",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "squad": [
+        "Brian Bennett",
+        "Innocent Kaia",
+        "Sikandar Raza",
+        "Ryan Burl",
+        "Tadiwanashe Marumani",
+        "Wessly Madhevere",
+        "Tafadzwa Tsiga",
+        "Ernest Masuku",
+        "Newman Nyamhuri",
+        "Vincent Masekesa",
+        "Blessing Muzarabani"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42412,
+    "url": "https://khelnow.com/live-cricket-score/india-vs-zimbabwe-zimbabwe-tour-of-india-3rd-january-2027-42412",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "zimbabwe-tour-of-india-2027"
+}
