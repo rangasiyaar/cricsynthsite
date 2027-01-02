@@ -12,7 +12,7 @@
   "city": "Hamilton",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Northern Districts won the toss and bowl first.",
   "teams": [
     {
       "name": "Northern Districts",
@@ -24,11 +24,11 @@
         "Robert O Donnell",
         "Xavier Bell",
         "Ben Pomare",
-        "Scott Kuggeleijn",
         "Kristian Clarke",
         "Tim Pringle",
+        "Henry Cooper",
         "Josh Brown",
-        "James Naylor"
+        "Flynn Morey"
       ],
       "roles": [
         "BAT",
@@ -37,11 +37,11 @@
         "BAT",
         "BAT",
         "WK",
-        "AR",
         "BOWL",
         "AR",
         "BAT",
-        "BOWL"
+        "BAT",
+        "AR"
       ],
       "squad": [
         "Katene Dalton Clarke",
@@ -55,34 +55,35 @@
         "Tim Pringle",
         "Josh Brown",
         "James Naylor"
-      ]
+      ],
+      "captain": "Robert O Donnell"
     },
     {
       "name": "Auckland Aces",
       "short": "AA",
       "players": [
-        "Cam Fletcher",
+        "Dale Phillips",
+        "Simon Keene",
         "Sean Solia",
         "Lachlan Stackpole",
-        "Dale Phillips",
-        "Jimmy Neesham",
-        "Simon Keene",
         "Ryan Harrison",
+        "Jimmy Neesham",
+        "Cam Fletcher",
         "Jock McKenzie",
+        "Siddhesh Dixit",
         "Adithya Ashok",
-        "Ben Lister",
-        "Angus Olliver"
+        "Ben Lister"
       ],
       "roles": [
+        "BAT",
+        "AR",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
         "WK",
-        "BAT",
-        "BAT",
-        "BAT",
         "AR",
         "AR",
-        "AR",
-        "AR",
-        "BOWL",
         "BOWL",
         "BOWL"
       ],
@@ -98,14 +99,16 @@
         "Adithya Ashok",
         "Ben Lister",
         "Angus Olliver"
-      ]
+      ],
+      "captain": "Adithya Ashok"
     }
   ],
   "live": {
     "kn": 42362,
     "url": "https://khelnow.com/live-cricket-score/northern-districts-vs-auckland-aces-super-smash-2nd-january-2027-42362",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "super-smash-2026"
+  "series_id": "super-smash-2026",
+  "batting_first": 1
 }
