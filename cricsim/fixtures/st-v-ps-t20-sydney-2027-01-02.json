@@ -12,15 +12,15 @@
   "city": "Sydney",
   "status": "scheduled",
   "published": true,
-  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "note": "Playing XIs confirmed. Sydney Thunder won the toss and bat first.",
   "teams": [
     {
       "name": "Sydney Thunder",
       "short": "ST",
       "players": [
         "David Warner",
-        "Cameron Bancroft",
         "Matthew Gilkes",
+        "Cameron Bancroft",
         "Sam Billings",
         "Hugo Burdon",
         "Chris Green",
@@ -55,36 +55,37 @@
         "Lockie Ferguson",
         "Trent Boult",
         "Tanveer Sangha"
-      ]
+      ],
+      "captain": "David Warner"
     },
     {
       "name": "Perth Scorchers",
       "short": "PS",
       "players": [
-        "Mitchell Marsh",
         "Aneurin Donald",
         "Cooper Connolly",
         "Zak Crawley",
         "Aaron Hardie",
-        "Will Malajczuk",
         "Ashton Turner",
+        "Will Malajczuk",
         "Ashton Agar",
-        "Jhye Richardson",
+        "Joel Paris",
         "Lance Morris",
-        "Mahli Beardman"
+        "Mahli Beardman",
+        "Calvin Harrison"
       ],
       "roles": [
-        "BAT",
         "WK",
         "AR",
         "BAT",
         "AR",
-        "AR",
         "BAT",
         "AR",
+        "AR",
         "BOWL",
         "BOWL",
-        "BOWL"
+        "BOWL",
+        "AR"
       ],
       "squad": [
         "Mitchell Marsh",
@@ -98,14 +99,16 @@
         "Jhye Richardson",
         "Lance Morris",
         "Mahli Beardman"
-      ]
+      ],
+      "captain": "Ashton Turner"
     }
   ],
   "live": {
     "kn": 40567,
     "url": "https://khelnow.com/live-cricket-score/sydney-thunder-vs-perth-scorchers-big-bash-league-2nd-january-2027-40567",
     "auto": true,
-    "xis": false
+    "xis": true
   },
-  "series_id": "big-bash-league-2026"
+  "series_id": "big-bash-league-2026",
+  "batting_first": 0
 }
