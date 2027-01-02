@@ -1,0 +1,112 @@
+{
+  "id": "cib-v-frt-t20-dhaka-2027-01-03",
+  "title": "Citizens Bank v Fortune",
+  "date": "2027-01-03",
+  "start_time": "12:00",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · Eliminator",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+  "venue_search": "shere bangla national stadium, mirpur",
+  "city": "Dhaka",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Citizens Bank",
+      "short": "CIB",
+      "players": [
+        "Jaker Ali Anik",
+        "Iqbal Hosen",
+        "Irfan Shukkur",
+        "Mohammad Naim Sheikh",
+        "Moin Khan",
+        "Jishan Alam",
+        "Tofael Ahmed",
+        "Anik Debbarma",
+        "Hasan Murad",
+        "Leon Islam",
+        "Sumon Khan"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "captain": "Irfan Shukkur",
+      "squad": [
+        "Jaker Ali Anik",
+        "Iqbal Hosen",
+        "Irfan Shukkur",
+        "Mohammad Naim Sheikh",
+        "Moin Khan",
+        "Jishan Alam",
+        "Tofael Ahmed",
+        "Anik Debbarma",
+        "Hasan Murad",
+        "Leon Islam",
+        "Sumon Khan"
+      ]
+    },
+    {
+      "name": "Fortune",
+      "short": "FRT",
+      "players": [
+        "Akbar Ali",
+        "Towhid Hridoy",
+        "Md Abdullah",
+        "Abdullah Al Mamun",
+        "Mohammad Musfik Hasan",
+        "Najmul Hossain Shanto",
+        "Nuhayel Sandeed",
+        "Shabbir Roman",
+        "Shadhin Islam",
+        "Shamim Mia",
+        "Tanzid Hasan Tamim"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "BAT",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "squad": [
+        "Akbar Ali",
+        "Towhid Hridoy",
+        "Md Abdullah",
+        "Abdullah Al Mamun",
+        "Mohammad Musfik Hasan",
+        "Najmul Hossain Shanto",
+        "Nuhayel Sandeed",
+        "Shabbir Roman",
+        "Shadhin Islam",
+        "Shamim Mia",
+        "Tanzid Hasan Tamim"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42392,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-d3-t20-trophy-3rd-january-2027-42392",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}

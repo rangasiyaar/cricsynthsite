@@ -1,0 +1,113 @@
+{
+  "id": "ser-v-wal-t20-dhaka-2027-01-03",
+  "title": "Seven Rings v Walton",
+  "date": "2027-01-03",
+  "start_time": "17:30",
+  "format": "T20",
+  "gender": "male",
+  "competition": "D3 T20 Trophy · Qualifier 1",
+  "comp_key": "d3-t20-trophy",
+  "venue": "Shere Bangla National Stadium, Mirpur, Dhaka",
+  "venue_search": "shere bangla national stadium, mirpur",
+  "city": "Dhaka",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Seven Rings",
+      "short": "SER",
+      "players": [
+        "Mohammad Mithun",
+        "Anisul Islam Emon",
+        "Mahfuzur Rahman Rabby",
+        "Rohanat Doullah Borson",
+        "Saif Hassan",
+        "Shamim Hossain Patwari",
+        "Sheikh Paevez Jibon",
+        "Khaled Ahmed",
+        "Tafsir Arafat Tasib",
+        "Taijul Islam",
+        "Zakir Hasan"
+      ],
+      "roles": [
+        "WK",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL",
+        "AR",
+        "BAT"
+      ],
+      "captain": "Mohammad Mithun",
+      "squad": [
+        "Mohammad Mithun",
+        "Anisul Islam Emon",
+        "Mahfuzur Rahman Rabby",
+        "Rohanat Doullah Borson",
+        "Saif Hassan",
+        "Shamim Hossain Patwari",
+        "Sheikh Paevez Jibon",
+        "Khaled Ahmed",
+        "Tafsir Arafat Tasib",
+        "Taijul Islam",
+        "Zakir Hasan"
+      ]
+    },
+    {
+      "name": "Walton",
+      "short": "WAL",
+      "players": [
+        "Litton Das",
+        "Imran Uzzaman",
+        "Rony Talukdar",
+        "Habibur Rahman Sohan",
+        "Rizwan Chowdhury",
+        "Ziaur Rahman",
+        "Samiun Basir Ratul",
+        "SM Meherob Hasan",
+        "Mehidy Hasan Miraz",
+        "Nasum Ahmed",
+        "Iqbal Hasan Emon"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BOWL",
+        "AR",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL"
+      ],
+      "captain": "Mehidy Hasan Miraz",
+      "squad": [
+        "Litton Das",
+        "Imran Uzzaman",
+        "Rony Talukdar",
+        "Habibur Rahman Sohan",
+        "Rizwan Chowdhury",
+        "Ziaur Rahman",
+        "Samiun Basir Ratul",
+        "SM Meherob Hasan",
+        "Mehidy Hasan Miraz",
+        "Nasum Ahmed",
+        "Iqbal Hasan Emon"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42393,
+    "url": "https://khelnow.com/live-cricket-score/tba-vs-tba-d3-t20-trophy-3rd-january-2027-42393",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "d3-t20-trophy-2026"
+}
