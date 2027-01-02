@@ -1,0 +1,111 @@
+{
+  "id": "ck-v-ov-t20-christchurch-2027-01-04",
+  "title": "Canterbury Kings v Otago Volts",
+  "date": "2027-01-04",
+  "start_time": "10:15",
+  "format": "T20",
+  "gender": "male",
+  "competition": "Super Smash · 12th Match",
+  "comp_key": "super-smash",
+  "venue": "Hagley Oval, Christchurch",
+  "venue_search": "hagley oval",
+  "city": "Christchurch",
+  "status": "scheduled",
+  "published": true,
+  "note": "Probable XIs from the last matches; updated when the teams are named.",
+  "teams": [
+    {
+      "name": "Canterbury Kings",
+      "short": "CK",
+      "players": [
+        "Mitchell Hay",
+        "Rhys Mariu",
+        "Chad Bowes",
+        "Leo Carter",
+        "Matt Boyle",
+        "Angus McKenzie",
+        "Cole McConchie",
+        "Raunaq Kapur",
+        "Matt Rowe",
+        "Lachie Harper",
+        "Fraser Sheat"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "AR",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL"
+      ],
+      "squad": [
+        "Mitchell Hay",
+        "Rhys Mariu",
+        "Chad Bowes",
+        "Leo Carter",
+        "Matt Boyle",
+        "Angus McKenzie",
+        "Cole McConchie",
+        "Raunaq Kapur",
+        "Matt Rowe",
+        "Lachie Harper",
+        "Fraser Sheat"
+      ]
+    },
+    {
+      "name": "Otago Volts",
+      "short": "OV",
+      "players": [
+        "Max Chu",
+        "Jack Boyle",
+        "Thorn Parkes",
+        "Jacob Cumming",
+        "Tom Jones",
+        "Troy Johnson",
+        "Ben Lockrose",
+        "Zac Cumming",
+        "Danru Ferns",
+        "Matthew Bacon",
+        "Jarrod McKay"
+      ],
+      "roles": [
+        "WK",
+        "BAT",
+        "BAT",
+        "BAT",
+        "BAT",
+        "AR",
+        "BOWL",
+        "AR",
+        "BOWL",
+        "BOWL",
+        "BOWL"
+      ],
+      "squad": [
+        "Max Chu",
+        "Jack Boyle",
+        "Thorn Parkes",
+        "Jacob Cumming",
+        "Tom Jones",
+        "Troy Johnson",
+        "Ben Lockrose",
+        "Zac Cumming",
+        "Danru Ferns",
+        "Matthew Bacon",
+        "Jarrod McKay"
+      ]
+    }
+  ],
+  "live": {
+    "kn": 42366,
+    "url": "https://khelnow.com/live-cricket-score/canterbury-kings-vs-otago-volts-super-smash-4th-january-2027-42366",
+    "auto": true,
+    "xis": false
+  },
+  "series_id": "super-smash-2026"
+}
